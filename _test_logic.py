@@ -627,6 +627,88 @@ check("12/3 상세에 2일차", "2일 중 2일차" in (res3.get("det03") or ""))
 check("🎬 촬영 탭에 새 카드", "JTBC 〈50일의 썸〉 촬영 (추정)" in (res3.get("shootHtml") or ""))
 check("타임라인 카드에 12.02~12.03 배지", res3.get("tlPeriod") == 1, res3.get("tlPeriod"))
 
+# ---------- 〈50일의 썸〉 첫 촬영일 11/24 (사용자가 직접 확인) ----------
+print()
+print("[13] 〈50일의 썸〉 첫 촬영일 11/24 반영")
+_sum = [e for e in DATA["entries"] if e["platform"] == "shoot"
+        and "50일의 썸" in e["title"] and not e.get("endDate")]
+check("〈50일의 썸〉 진행 중 촬영 항목 1건", len(_sum) == 1, len(_sum))
+if _sum:
+    _e = _sum[0]
+    check("시작일 = 2026-11-24", _e["date"] == "2026-11-24", _e["date"])
+    check("approx 해제(확정 시작일)", not _e.get("approx"), _e.get("approx"))
+    check("ongoing 유지", _e.get("ongoing") is True, _e.get("ongoing"))
+    check("summary 에 '2026-11-24 첫 촬영'", "2026-11-24 첫 촬영" in _e["summary"], (_e["summary"] or "")[:80])
+    check("summary 에 '11-01부터' 없음", "11-01부터" not in _e["summary"])
+_nov = shoot_days_in(DATA, "2026-11")
+_exp_nov, _d = [], _dt.date(2026, 11, 24)
+_end_nov = min(_dt.date.fromisoformat(TODAY), _dt.date(2026, 11, 30))
+while _d <= _end_nov:
+    _exp_nov.append(_d.isoformat())
+    _d += _dt.timedelta(days=1)
+# 여행 중인 날은 달력 칸이 여행 라벨을 먼저 보여 준다(기존 규칙)
+_exp_ssum = [d for d in _exp_nov
+             if not any(t["start"] <= d <= t["end"] for t in DATA.get("trips", []))]
+check("50일의 썸 촬영 기간 = 11/24부터", _exp_nov and _exp_nov[0] == "2026-11-24", _exp_nov[:3])
+
+NOVFIX = r"""
+var __registry = {};
+function El(id){ this.id=id; this.innerHTML=""; this.textContent=""; this.value=""; this.hidden=false; this.attrs={}; this._h={}; this.style={}; this.className=""; }
+El.prototype.setAttribute=function(k,v){ this.attrs[k]=String(v); };
+El.prototype.getAttribute=function(k){ return this.attrs[k]; };
+El.prototype.removeAttribute=function(k){ delete this.attrs[k]; };
+El.prototype.addEventListener=function(t,f){ this._h[t]=f; };
+El.prototype.focus=function(){};
+El.prototype.closest=function(){ return null; };
+El.prototype.querySelectorAll=function(){ return []; };
+El.prototype.appendChild=function(){};
+var __tabs=[]; ["timeline","gallery","profile"].forEach(function(v){ var b=new El("tab-"+v); b.setAttribute("data-view",v); b.setAttribute("aria-selected", v==="timeline"?"true":"false"); __tabs.push(b); });
+var document={ readyState:"complete", title:"", body:new El("body"), getElementById:function(id){ if(!__registry[id]) __registry[id]=new El(id); return __registry[id]; }, querySelectorAll:function(s){ return s===".tab"?__tabs:[]; }, querySelector:function(){ return null; }, addEventListener:function(){} };
+var window={ scrollTo:function(){} };
+var setTimeout=function(f){ return f(); };
+var clearTimeout=function(){};
+var fetch=function(){ return { then:function(){ return this; }, catch:function(cb){ cb(); return this; } }; };
+__registry["boot-fallback"]=new El("boot-fallback"); __registry["boot-fallback"].textContent=FALLBACK;
+var __ls={};
+var localStorage={ getItem:function(k){ return Object.prototype.hasOwnProperty.call(__ls,k)?__ls[k]:null; }, setItem:function(k,v){ __ls[k]=String(v); }, removeItem:function(k){ delete __ls[k]; } };
+function count(html,needle){ var n=0,i=0; while((i=html.indexOf(needle,i))!==-1){ n++; i+=needle.length; } return n; }
+function calNav(n){ __registry["cal"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-calnav]"?{ getAttribute:function(){ return String(n); } }:null; } } }); }
+function calCell(ds){ __registry["cal"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-caldate]"?{ getAttribute:function(){ return ds; } }:null; } } }); }
+/*BODY*/
+var out={};
+for (var k=0;k<24;k++){ var mm=(__registry["cal"].innerHTML.match(/calmonth\">([^<]*)</)||["",""])[1]; if (mm.indexOf("11월")!==-1) break; calNav(-1); }
+out.month=(__registry["cal"].innerHTML.match(/calmonth\">([^<]*)</)||["",""])[1];
+function cellcls(ds){ return (__registry["cal"].innerHTML.match(new RegExp('<button type="button" class="([^"]*)" data-caldate="' + ds + '"'))||["_none_","_none_"])[1]; }
+out.cell02=cellcls("2026-11-02");
+out.cell23=cellcls("2026-11-23");
+out.cell24=cellcls("2026-11-24");
+out.ssumDays=[];
+var re=/<button type="button" class="[^"]*" data-caldate="([^"]*)"[\s\S]*?<\/button>/g, m2;
+while((m2=re.exec(__registry["cal"].innerHTML))){ if(m2[0].indexOf('class="ev">썸<')!==-1) out.ssumDays.push(m2[1]); }
+calCell("2026-11-24"); out.det24=__registry["cal"].innerHTML;
+__tabs[2]._h["click"](); out.prof=__registry["view"].innerHTML;
+JSON.stringify(out);
+"""
+ctx4 = quickjs.Context()
+_lit4 = json.dumps(json.dumps(DATA, ensure_ascii=True, separators=(",", ":")))
+_pre4, _post4 = NOVFIX.split("/*BODY*/")
+res4 = json.loads(ctx4.eval(_pre4.replace("FALLBACK", _lit4) + APP + _post4 + "\n"))
+check("11월 달력으로 이동", "11월" in (res4.get("month") or ""), res4.get("month"))
+check("11/02 칸은 촬영(할매가 계속 진행 중)",
+      "shoot" in (res4.get("cell02") or ""), res4.get("cell02"))
+check("11/24 칸 = shoot(기간 시작)",
+      "shoot" in (res4.get("cell24") or "") and "rstart" in (res4.get("cell24") or ""), res4.get("cell24"))
+check("11/24 칸 = 진행 중", "ongoing" in (res4.get("cell24") or ""), res4.get("cell24"))
+check("'썸' 라벨 칸 = 11/24부터 %d개(여행 칸 제외)" % len(_exp_ssum),
+      res4.get("ssumDays") == _exp_ssum, "%s vs %s" % (res4.get("ssumDays"), _exp_ssum))
+_det = res4.get("det24") or ""
+check("11/24 상세 = 〈50일의 썸〉 11.24~진행 중", "11.24~진행 중" in _det, _det[:300])
+check("11/24 상세 제목", "JTBC 〈50일의 썸〉 촬영" in _det, _det[:200])
+check("11/24 상세에 ≈11.24 없음", "≈11.24" not in _det)
+_prof = res4.get("prof") or ""
+check("프로필 촬영 일정 11.24~", "11.24~" in _prof and "≈11.24" not in _prof, _prof[:200])
+check("프로필에 11.01 촬영 일정 없음", "11.01~" not in _prof)
+
 print()
 if fails:
     print("✗ 실패 %d개: %s" % (len(fails), ", ".join(fails)))
