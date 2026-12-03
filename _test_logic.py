@@ -112,7 +112,7 @@ def thumb_video(e, i):
         return None
     m = re.search(r"/youtube/([\w-]{6,})\.(?:jpe?g|png|webp)$", src, re.I)
     if m:
-        return {"embed": "https://www.youtube.com/embed/" + m.group(1)}
+        return {"name": m.group(1), "embed": "https://www.youtube.com/embed/" + m.group(1)}
     return None
 
 
@@ -165,6 +165,11 @@ def video_form(e, v):
         + " " + str(e.get("sourceUrl") or "")
     if re.search(r"/shorts?/|/reels?/|shorts?[-_]", hay, re.I):
         return "short"
+    vid = str(v.get("name") or "")
+    if vid:
+        for l in (e.get("links") or []):
+            if "/shorts/" + vid in str(l.get("url") or ""):
+                return "short"
     return "long"
 
 
@@ -579,6 +584,17 @@ if (out.detailSpec){
     return sel === "[data-dclose]" ? { getAttribute: function(){ return "1"; } } : null; } } });
   out.dpageClosed = __registry["dpage"].hidden === true;
 }
+/* 유튜브 쇼츠/롱폼 구분 — 11/23 묶음 상세를 따로 열어 확인 */
+var __yt = /data-detail="([^"]*2026-11-23-youtube[^"]*)"/.exec(view.innerHTML);
+out.ytSpec = __yt ? __yt[1] : "";
+out.ytWrap = "";
+if (__yt){
+  __registry["view"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-detail]" ? { getAttribute: function(){ return __yt[1]; } } : null; } } });
+  out.ytWrap = String(__registry["dwrap"].innerHTML || "");
+  __registry["dpage"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-dclose]" ? { getAttribute: function(){ return "1"; } } : null; } } });
+}
 out.oneSum = 0;
 out.oneSpec = ((view.innerHTML.match(/<article class="card" data-entry="([^"]+)">/) || ["",""])[1]);
 out.oneH3 = "";
@@ -796,6 +812,11 @@ check("썸네일 클릭 → 전체화면 연속 스와이프",
       "open=%s pos=%s" % (result["detailLbOpen"], result["detailLbPos"]))
 check("상세에서 연 썸네일이 그 기록", result["detailLbEntry"] in [e["id"] for e in _dspec], result["detailLbEntry"])
 check("목록으로 돌아가기", result["dpageClosed"] is True)
+_yt = [e for e in ENTRIES if e["id"] in set((result.get("ytSpec") or "").split(","))]
+check("유튜브 쇼츠/롱폼 구분(11/23 묶음)", bool(_yt) and dgroups(result["ytWrap"]) == media_groups(_yt),
+      "%r vs %r" % (dgroups(result["ytWrap"]), media_groups(_yt)))
+check("11/23 쇼츠 1편 · 롱폼 2편", dgroups(result["ytWrap"]).get("쇼츠") == 1
+      and dgroups(result["ytWrap"]).get("롱폼") == 2, dgroups(result["ytWrap"]))
 
 print()
 print("[9] 수정 메모 — 저장 키 분리")
