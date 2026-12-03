@@ -360,6 +360,34 @@ __registry["view"]._h["click"]({ target: { closest: function(sel){
 } } });
 out.tagKeys = Object.keys(__ls);
 out.tagStore = JSON.parse(__ls["yunsik:tagOverrides"] || "{}");
+out.timelineShotsAgain = countCards(view.innerHTML);
+
+/* 11. 썸네일 클릭 — 영상 썸네일은 바로 재생, 사진 썸네일은 사진 */
+var mVid = /<div class="simg vid" data-shot="(\d+)"/.exec(view.innerHTML);
+var mPh = /<div class="simg" data-shot="(\d+)"/.exec(view.innerHTML);
+out.vthumbShot = mVid ? Number(mVid[1]) : -1;
+out.pthumbShot = mPh ? Number(mPh[1]) : -1;
+out.vthumbBadges = (view.innerHTML.match(/class="vplay"/g) || []).length;
+if (out.vthumbShot >= 0){
+  clickShot(out.vthumbShot);
+  out.vOpen = __registry["lb"].hidden === false;
+  out.vFrameSrc = String(__registry["lbvid"].attrs["src"] || "");
+  out.vFrameShown = __registry["lbvid"].hidden === false;
+  out.vImgHidden = __registry["lbimg"].hidden === true;
+  out.vEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+  out.vCap = String(__registry["lbcap"].textContent || "");
+  out.vLinks = count(__registry["lblinks"].innerHTML, "linkbtn");
+  __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+  out.vClosed = __registry["lb"].hidden === true;
+  out.vFrameCleared = !__registry["lbvid"].attrs["src"];
+}
+if (out.pthumbShot >= 0){
+  clickShot(out.pthumbShot);
+  out.pImg = String(__registry["lbimg"].src || "");
+  out.pFrameShown = __registry["lbvid"].hidden === false;
+  out.pImgShown = __registry["lbimg"].hidden === false;
+  __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+}
 
 JSON.stringify(out);
 """
@@ -480,6 +508,30 @@ if result["firstShot"] != "-1":
     check("모달 닫힘", bool(result["lbClosed"]))
 else:
     check("상세 모달(썸네일 있는 기록 필요)", False, "no shot")
+
+print()
+print("[8b] 썸네일 클릭 — 영상은 바로 재생, 사진은 사진")
+check("카드에 영상 썸네일 ▶ 배지", result["vthumbBadges"] > 0, result["vthumbBadges"])
+if result["vthumbShot"] >= 0:
+    check("영상 썸네일 클릭 → 상세 열림", result["vOpen"] is True)
+    check("정지 이미지 대신 영상 프레임",
+          result["vFrameShown"] is True and result["vImgHidden"] is True,
+          "frame=%s imgHidden=%s" % (result["vFrameShown"], result["vImgHidden"]))
+    check("프레임 주소 = 재생 임베드",
+          result["vFrameSrc"].startswith("https://") and
+          ("/preview" in result["vFrameSrc"] or "/embed/" in result["vFrameSrc"]),
+          result["vFrameSrc"])
+    check("그 영상의 기록 상세", result["vEntry"] != "" and "영상" in result["vCap"], result["vCap"])
+    check("상세에 원문·영상 링크", result["vLinks"] >= 1, result["vLinks"])
+    check("닫으면 영상 프레임 정리", result["vClosed"] is True and result["vFrameCleared"] is True)
+else:
+    check("영상 썸네일 찾음", False, "no video thumb")
+if result["pthumbShot"] >= 0:
+    check("사진 썸네일은 그대로 큰 사진",
+          result["pImg"].startswith("assets/") and result["pImgShown"] is True and result["pFrameShown"] is False,
+          "%s / frame=%s" % (result["pImg"], result["pFrameShown"]))
+else:
+    check("사진 썸네일 찾음", False, "no photo thumb")
 
 print()
 print("[9] 수정 메모 — 저장 키 분리")
