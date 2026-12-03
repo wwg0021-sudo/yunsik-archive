@@ -565,6 +565,68 @@ check("기간 시작/끝 칸 표시", res2.get("shootRStart") == _edges[0] and r
 check("기간 중간 날짜 상세에 기간 표시", bool(res2.get("detail21Range")), res2.get("detail21"))
 check("기간 중간 날짜 상세에 촬영 일정", bool(res2.get("detail21Title")))
 
+# ---------- 12/2~12/3 〈50일의 썸〉 회차 촬영 (실제 데이터) ----------
+print()
+print("[12] 새 촬영 일정 — 12/2~12/3 〈50일의 썸〉 회차")
+NEWFIX = r"""
+var __registry = {};
+function El(id){ this.id=id; this.innerHTML=""; this.textContent=""; this.value=""; this.hidden=false; this.attrs={}; this._h={}; this.style={}; this.className=""; }
+El.prototype.setAttribute=function(k,v){ this.attrs[k]=String(v); };
+El.prototype.getAttribute=function(k){ return this.attrs[k]; };
+El.prototype.removeAttribute=function(k){ delete this.attrs[k]; };
+El.prototype.addEventListener=function(t,f){ this._h[t]=f; };
+El.prototype.focus=function(){};
+El.prototype.closest=function(){ return null; };
+El.prototype.querySelectorAll=function(){ return []; };
+El.prototype.appendChild=function(){};
+var __tabs=[]; ["timeline","gallery","profile"].forEach(function(v){ var b=new El("tab-"+v); b.setAttribute("data-view",v); b.setAttribute("aria-selected", v==="timeline"?"true":"false"); __tabs.push(b); });
+var document={ readyState:"complete", title:"", body:new El("body"), getElementById:function(id){ if(!__registry[id]) __registry[id]=new El(id); return __registry[id]; }, querySelectorAll:function(s){ return s===".tab"?__tabs:[]; }, querySelector:function(){ return null; }, addEventListener:function(){} };
+var window={ scrollTo:function(){} };
+var setTimeout=function(f){ return f(); };
+var clearTimeout=function(){};
+var fetch=function(){ return { then:function(){ return this; }, catch:function(cb){ cb(); return this; } }; };
+__registry["boot-fallback"]=new El("boot-fallback"); __registry["boot-fallback"].textContent=FALLBACK;
+var __ls={};
+var localStorage={ getItem:function(k){ return Object.prototype.hasOwnProperty.call(__ls,k)?__ls[k]:null; }, setItem:function(k,v){ __ls[k]=String(v); }, removeItem:function(k){ delete __ls[k]; } };
+function count(html,needle){ var n=0,i=0; while((i=html.indexOf(needle,i))!==-1){ n++; i+=needle.length; } return n; }
+function calNav(n){ __registry["cal"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-calnav]"?{ getAttribute:function(){ return String(n); } }:null; } } }); }
+function calCell(ds){ __registry["cal"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-caldate]"?{ getAttribute:function(){ return ds; } }:null; } } }); }
+function clickChip(id){ __registry["chips"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-platform]"?{ getAttribute:function(){ return id; } }:null; } } }); }
+/*BODY*/
+var out={};
+/* 12월로 이동 */
+for (var k=0;k<12;k++){ var mm=(__registry["cal"].innerHTML.match(/calmonth\">([^<]*)</)||["",""])[1]; if (mm.indexOf("12월")!==-1) break; calNav(1); }
+out.month=(__registry["cal"].innerHTML.match(/calmonth\">([^<]*)</)||["",""])[1];
+out.calHtml=__registry["cal"].innerHTML;
+out.shootCells=count(out.calHtml,"calcell shoot");
+out.cell02=(out.calHtml.match(/<button type="button" class="([^"]*)" data-caldate="2026-12-02"/)||["_none_","_none_"])[1];
+out.cell03=(out.calHtml.match(/<button type="button" class="([^"]*)" data-caldate="2026-12-03"/)||["_none_","_none_"])[1];
+out.evSsum=count(out.calHtml,'class="ev">썸 촬영<');
+out.evSsumOnly=count(out.calHtml,'class="ev">썸<');
+calCell("2026-12-02"); out.det02=__registry["cal"].innerHTML;
+calCell("2026-12-03"); out.det03=__registry["cal"].innerHTML;
+clickChip("shoot"); out.shootHtml=__registry["view"].innerHTML;
+clickChip("all");
+out.tlPeriod=count(__registry["view"].innerHTML,'class="tm period">12.02~12.03<');
+JSON.stringify(out);
+"""
+ctx3 = quickjs.Context()
+_lit3 = json.dumps(json.dumps(DATA, ensure_ascii=True, separators=(",", ":")))
+_pre3, _post3 = NEWFIX.split("/*BODY*/")
+res3 = json.loads(ctx3.eval(_pre3.replace("FALLBACK", _lit3) + APP + _post3 + "\n"))
+_dec12 = shoot_days_in(DATA, "2026-12")
+check("12월 촬영 칸 %d개(진행 중 + 12/2 회차)" % len(_dec12), res3.get("shootCells") == len(_dec12), res3.get("shootCells"))
+check("12/2·12/3가 촬영 칸", "2026-12-02" in _dec12 and "2026-12-03" in _dec12, _dec12)
+check("12/2 칸 = shoot(기간 시작)", "shoot" in (res3.get("cell02") or "") and "rstart" in (res3.get("cell02") or ""), res3.get("cell02"))
+check("12/3 칸 = shoot(기간 끝)", "shoot" in (res3.get("cell03") or "") and "rend" in (res3.get("cell03") or ""), res3.get("cell03"))
+check("12/2·12/3 칸 라벨 '썸 촬영'", res3.get("evSsum") == 2, res3.get("evSsum"))
+check("12/2 상세에 12.02~12.03 기간", "12.02~12.03" in (res3.get("det02") or ""), (res3.get("det02") or "")[:300])
+check("12/2 상세에 〈50일의 썸〉 회차 제목", "JTBC 〈50일의 썸〉 촬영 (추정)" in (res3.get("det02") or ""))
+check("12/2 상세에 1일차", "2일 중 1일차" in (res3.get("det02") or ""))
+check("12/3 상세에 2일차", "2일 중 2일차" in (res3.get("det03") or ""))
+check("🎬 촬영 탭에 새 카드", "JTBC 〈50일의 썸〉 촬영 (추정)" in (res3.get("shootHtml") or ""))
+check("타임라인 카드에 12.02~12.03 배지", res3.get("tlPeriod") == 1, res3.get("tlPeriod"))
+
 print()
 if fails:
     print("✗ 실패 %d개: %s" % (len(fails), ", ".join(fails)))
