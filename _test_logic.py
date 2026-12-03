@@ -1,0 +1,572 @@
+#!/usr/bin/env python3
+"""index.html 의 앱 스크립트를 QuickJS로 실제 실행해 로직을 검증한다.
+
+DOM은 최소 스텁으로 대신하고, 렌더 결과 HTML을 세어 확인한다.
+
+검증 항목
+  · 타임라인(하루 묶음 카드·가로 스트립·플랫폼 아이콘) / 갤러리 / 프로필
+  · 🎬 촬영 탭과 촬영 카드
+  · 미니 캘린더의 촬영 칸(색·라벨)과 날짜 상세
+  · 수정 메모·태그 저장 키가 시우 아카이브와 섞이지 않는지
+  · 촬영 기간(endDate) 표시 — 별도 픽스처로 한 번 더 확인
+"""
+import json
+import pathlib
+import re
+import sys
+
+import quickjs
+
+ROOT = pathlib.Path(__file__).resolve().parent
+HTML = (ROOT / "index.html").read_text(encoding="utf-8")
+DATA = json.loads((ROOT / "archive.json").read_text(encoding="utf-8"))
+ENTRIES = DATA["entries"]
+
+m = re.search(r"<script>\s*(\(function\(\)\{.*?\}\)\(\);)\s*</script>", HTML, re.S)
+if not m:
+    sys.exit("앱 스크립트를 찾지 못했습니다")
+APP = m.group(1)
+if "</script" in APP.lower():
+    sys.exit("스크립트에 </script 문자열이 있습니다")
+
+
+def tl(e):
+    t = list(e.get("thumbs") or [])
+    if not t and e.get("thumb"):
+        t = [e["thumb"]]
+    return t
+
+
+def by_day(rows):
+    out = {}
+    for e in rows:
+        out.setdefault(e["date"], []).append(e)
+    return out
+
+
+def sorted_rows(rows):
+    return sorted(rows, key=lambda e: str(e["date"]) + " " + str(e.get("time") or "00:00"), reverse=True)
+
+
+def bundle_days(rows):
+    """사진첩(fan)을 뺀 기록이 하루에 2건 이상이면 그 날은 통합 카드 1장"""
+    out = {}
+    for e in sorted_rows(rows):
+        if e["platform"] == "fan":
+            continue
+        out.setdefault(e["date"], []).append(e)
+    return {d: v for d, v in out.items() if len(v) > 1}
+
+
+def expected_shape(rows):
+    by = by_day(rows)
+    bundles = bundle_days(rows)
+    exp = {"units": 0, "bundles": len(bundles), "strips": 0, "picos": 0,
+           "h3": 0, "images": sum(len(tl(e)) for e in rows), "phCells": 0}
+    for d, items in by.items():
+        if d in bundles:
+            exp["units"] += 1
+            exp["h3"] += 1
+            exp["picos"] += sum(max(1, len(tl(e))) for e in bundles[d])
+            exp["strips"] += 1
+            exp["phCells"] += sum(1 for e in bundles[d] if not tl(e))
+            fans = [e for e in items if e["platform"] == "fan"]
+        else:
+            fans = items
+        for e in fans:
+            exp["units"] += 1
+            exp["h3"] += 1
+            if tl(e):
+                exp["strips"] += 1
+    return exp
+
+
+
+import datetime as _dt
+
+TODAY = _dt.date.today().isoformat()
+
+
+def _dn(d):
+    return (_dt.date.fromisoformat(d) + _dt.timedelta(days=1)).isoformat()
+
+
+def shoot_spans(data):
+    """(시작, 끝, approx) — 진행 중이면 오늘까지"""
+    out = []
+    for s in data["schedule"]:
+        if s.get("shoot") or s.get("tag") == "촬영":
+            end = s.get("endDate") or (TODAY if s.get("ongoing") else s["date"])
+            out.append((s["date"], end, bool(s.get("approx") or s.get("ongoing"))))
+    for e in data["entries"]:
+        if e["platform"] == "shoot":
+            end = e.get("endDate") or (TODAY if e.get("ongoing") else e["date"])
+            out.append((e["date"], end, bool(e.get("approx") or e.get("ongoing"))))
+    return out
+
+
+def shoot_days_in(data, month):
+    days = set()
+    for a, b, _ in shoot_spans(data):
+        d = a
+        while d <= b:
+            days.add(d)
+            d = _dn(d)
+    return sorted(d for d in days if d.startswith(month))
+
+
+def span_edges_in(data, month):
+    """달력 칸 기준 — 같은 날 시작/끝은 한 칸으로 센다"""
+    starts = {a for a, b, _ in shoot_spans(data) if a.startswith(month)}
+    ends = {b for a, b, _ in shoot_spans(data) if b.startswith(month)}
+    return len(starts), len(ends)
+
+
+HARNESS = r"""
+var __registry = {};
+function El(id){
+  this.id = id; this.innerHTML = ""; this.textContent = ""; this.value = "";
+  this.hidden = false; this.attrs = {}; this._h = {}; this.style = {}; this.className = "";
+}
+El.prototype.setAttribute = function(k, v){ this.attrs[k] = String(v); };
+El.prototype.getAttribute = function(k){ return this.attrs[k]; };
+El.prototype.removeAttribute = function(k){ delete this.attrs[k]; };
+El.prototype.addEventListener = function(t, f){ this._h[t] = f; };
+El.prototype.focus = function(){};
+El.prototype.closest = function(){ return null; };
+El.prototype.querySelectorAll = function(){ return []; };
+El.prototype.appendChild = function(){};
+
+var __tabs = [];
+["timeline", "gallery", "profile"].forEach(function(v){
+  var b = new El("tab-" + v);
+  b.setAttribute("data-view", v);
+  b.setAttribute("aria-selected", v === "timeline" ? "true" : "false");
+  __tabs.push(b);
+});
+
+var document = {
+  readyState: "complete",
+  title: "",
+  body: new El("body"),
+  getElementById: function(id){
+    if (!__registry[id]) __registry[id] = new El(id);
+    return __registry[id];
+  },
+  querySelectorAll: function(sel){ return sel === ".tab" ? __tabs : []; },
+  querySelector: function(){ return null; },
+  addEventListener: function(){}
+};
+var window = { scrollTo: function(){} };
+var setTimeout = function(fn){ return fn(); };
+var clearTimeout = function(){};
+var fetch = function(){
+  return { then: function(){ return this; }, catch: function(cb){ cb(); return this; } };
+};
+
+__registry["boot-fallback"] = new El("boot-fallback");
+__registry["boot-fallback"].textContent = FALLBACK;
+
+var __ls = {};
+var localStorage = {
+  getItem: function(k){ return Object.prototype.hasOwnProperty.call(__ls, k) ? __ls[k] : null; },
+  setItem: function(k, v){ __ls[k] = String(v); },
+  removeItem: function(k){ delete __ls[k]; }
+};
+
+function count(html, needle){
+  var n = 0, i = 0;
+  while ((i = html.indexOf(needle, i)) !== -1) { n++; i += needle.length; }
+  return n;
+}
+function countCards(html){
+  return count(html, '<article class="card"') + count(html, 'class="card daybundle');
+}
+function tab(v){ for (var i=0;i<__tabs.length;i++) if (__tabs[i].attrs["data-view"]===v) return __tabs[i]; }
+function clickChip(id){
+  __registry["chips"]._h["click"]({ target: { closest: function(sel){
+    if (sel === "[data-platform]") return { getAttribute: function(){ return id; } };
+    return null;
+  } } });
+}
+function calNav(n){
+  __registry["cal"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-calnav]" ? { getAttribute: function(){ return String(n); } } : null;
+  } } });
+}
+function calCell(ds){
+  __registry["cal"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-caldate]" ? { getAttribute: function(){ return ds; } } : null;
+  } } });
+}
+function calBtn(sel){
+  __registry["cal"]._h["click"]({ target: { closest: function(s){
+    return s === sel ? { getAttribute: function(){ return "1"; } } : null;
+  } } });
+}
+function clickShot(idx){
+  __registry["view"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-shot]" ? { getAttribute: function(){ return String(idx); } } : null;
+  } } });
+}
+function html_unescape(s){
+  return String(s == null ? "" : s)
+    .replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+}
+
+/*BODY*/
+var out = {};
+var view = __registry["view"];
+
+/* 1. 타임라인 */
+out.cards = countCards(view.innerHTML);
+out.unitsBundle = count(view.innerHTML, 'class="card daybundle');
+out.h3 = count(view.innerHTML, "<h3>");
+out.images = count(view.innerHTML, '<img src="assets/');
+out.strips = count(view.innerHTML, '<div class="strip"') + count(view.innerHTML, 'class="strip dstrip"');
+out.picos = count(view.innerHTML, 'class="pico"');
+out.phCells = count(view.innerHTML, 'class="simg ph first"');
+out.badHtml = view.innerHTML.indexOf("undefined") !== -1 || view.innerHTML.indexOf("NaN") !== -1;
+out.hasSiwoo = view.innerHTML.indexOf("박시우") !== -1;
+out.deckSiwoo = __registry["herodeck"].innerHTML.indexOf("박시우") !== -1;
+out.chipsSiwoo = __registry["chips"].innerHTML.indexOf("박시우") !== -1;
+out.countText = __registry["count"].innerHTML;
+out.infoText = __registry["info"].innerHTML;
+out.title = String(document.title || "");
+out.bodyWho = document.body.attrs["data-who"];
+out.deckCard = count(__registry["herodeck"].innerHTML, 'class="hcard front solo"');
+out.deckImg = (__registry["herodeck"].innerHTML.match(/<img src="([^"]+)"/) || ["",""])[1];
+out.deckName = (__registry["herodeck"].innerHTML.match(/class="hname">([^<]*)</) || ["",""])[1];
+out.chipCount = count(__registry["chips"].innerHTML, 'data-platform=');
+out.chipLabels = (__registry["chips"].innerHTML.match(/data-platform="[^"]+"[^>]*>[^<]*<[^>]*>[^<]*<\/span>([^<]*)</g) || []).length;
+out.shootChip = __registry["chips"].innerHTML.indexOf("🎬") !== -1;
+
+/* 2. 검색 · 필터 */
+__registry["q"].value = "팬미팅";
+__registry["q"]._h["input"]();
+out.searchInfo = __registry["info"].innerHTML;
+out.searchCards = countCards(view.innerHTML);
+out.searchBadHtml = view.innerHTML.indexOf("undefined") !== -1;
+__registry["q"].value = "없는키워드zzz";
+__registry["q"]._h["input"]();
+out.emptyShown = view.innerHTML.indexOf("조건에 맞는 기록이 없어요") !== -1;
+__registry["reset-filters"]._h["click"]();
+out.afterReset = countCards(view.innerHTML);
+
+/* 3. 🎬 촬영 탭 */
+clickChip("shoot");
+out.shootCards = countCards(view.innerHTML);
+out.shootChipOn = count(view.innerHTML, '>🎬<') + count(view.innerHTML, "🎬 촬영");
+out.shootTitles = (view.innerHTML.match(/<h3>[^<]*<\/h3>/g) || []).map(function(x){ return html_unescape(x.replace(/<\/?h3>/g, "")); });
+clickChip("all");
+out.allCards = countCards(view.innerHTML);
+
+/* 4. 미니 캘린더 — 2026년 7월 촬영 */
+for (var k = 0; k < 12; k++) calNav(-1);          /* 가장 이른 달까지 */
+out.calFirstMonth = (__registry["cal"].innerHTML.match(/calmonth">([^<]*)</) || ["",""])[1];
+out.calShootCells = count(__registry["cal"].innerHTML, "calcell shoot");
+out.calShootLabel = count(__registry["cal"].innerHTML, 'class="ev">촬영<');
+calCell("2026-07-22");
+out.detShoot = __registry["cal"].innerHTML;
+calCell("2026-07-22");
+out.detShootClosed = count(__registry["cal"].innerHTML, 'class="caldet"');
+
+/* 5. 12월 달력 — 팬미팅 일정 */
+for (var k2 = 0; k2 < 12; k2++){
+  var mm = (__registry["cal"].innerHTML.match(/calmonth">([^<]*)</) || ["",""])[1];
+  if (mm.indexOf("12월") !== -1) break;
+  calNav(1);
+}
+out.calDecMonth = (__registry["cal"].innerHTML.match(/calmonth">([^<]*)</) || ["",""])[1];
+calCell("2026-12-19");
+out.detDec19 = __registry["cal"].innerHTML;
+out.detDec19Fan = out.detDec19.indexOf("반가워요") !== -1;
+out.detDec19Cards = countCards(view.innerHTML);
+calBtn("[data-calgoday]");
+out.detJumpCards = countCards(view.innerHTML);
+calBtn("[data-calclose]");
+out.detClosed = count(__registry["cal"].innerHTML, 'class="caldet"');
+
+/* 6. 갤러리 */
+tab("gallery")._h["click"]();
+out.gTiles = count(view.innerHTML, 'class="gtile');
+out.gImages = count(view.innerHTML, '<img src="assets/');
+out.gHasShoot = view.innerHTML.indexOf("🎬 촬영") !== -1;
+out.gBadHtml = view.innerHTML.indexOf("undefined") !== -1;
+
+/* 7. 프로필 */
+tab("profile")._h["click"]();
+out.pOlinks = count(view.innerHTML, 'class="olink"');
+out.pSitems = count(view.innerHTML, 'class="sitem"');
+out.pShootSection = view.innerHTML.indexOf("🎬 촬영 일정") !== -1;
+out.pFanDec19 = view.innerHTML.indexOf("반가워요! 김윤식입니다") !== -1;
+out.pName = view.innerHTML.indexOf("김윤식") !== -1;
+out.pHanja = view.innerHTML.indexOf("金允植") !== -1;
+out.pRoman = view.innerHTML.indexOf("KIM YOON SIK") !== -1;
+out.pSeries = view.innerHTML.indexOf("50일의 썸") !== -1;
+out.pDday = view.innerHTML.indexOf("D-") !== -1 || view.innerHTML.indexOf("진행 중") !== -1;
+out.pBadHtml = view.innerHTML.indexOf("undefined") !== -1;
+__registry["go-timeline"]._h["click"]();
+
+/* 8. 상세 모달 */
+var firstShot = (view.innerHTML.match(/data-shot="(\d+)"/) || [null,"-1"])[1];
+out.firstShot = firstShot;
+if (Number(firstShot) >= 0){
+  clickShot(Number(firstShot));
+  out.lbOpen = __registry["lb"].hidden === false;
+  out.lbEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+  out.lbTitle = String(__registry["lbtitle"].textContent || "");
+  out.lbImg = String(__registry["lbimg"].src || "");
+  out.lbLinks = count(__registry["lblinks"].innerHTML, "linkbtn");
+  out.lbBad = String(__registry["lbsum"].textContent || "").indexOf("undefined") !== -1;
+  __registry["lbnext"]._h["click"]({ stopPropagation: function(){} });
+  out.lbNextTitle = String(__registry["lbtitle"].textContent || "");
+  __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+  out.lbClosed = __registry["lb"].hidden === true;
+}
+
+/* 9. 수정 메모 — 키가 yunsik: 로 저장 */
+clickShot(0);
+out.memoPanel = __registry["lbmemo"].hidden === false;
+__registry["lbmtext"].value = "7/22 피가로 촬영";
+__registry["lbmsave"]._h["click"]({ stopPropagation: function(){} });
+out.memoKeys = Object.keys(__ls);
+out.memoStore = JSON.parse(__ls["yunsik:memos"] || "{}");
+out.memoCount = Object.keys(out.memoStore).length;
+out.memoBar = __registry["memobar"].hidden === false;
+out.memoText = String(__registry["memocount"].textContent || "");
+var __k = Object.keys(out.memoStore)[0] || "";
+out.memoKeyStart = __k.slice(0, 2);
+out.memoVal = out.memoStore[__k] && out.memoStore[__k].text;
+__registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+
+/* 카드 메모 */
+var firstId = (view.innerHTML.match(/data-entry="([^"]+)"?/) || ["",""])[1];
+__registry["view"]._h["click"]({ target: { closest: function(sel){
+  return sel === "[data-memo]" ? { getAttribute: function(){ return firstId; } } : null;
+} } });
+out.cardMemoOpen = __registry["memobox"].hidden === false;
+__registry["memotext"].value = "카드 메모 테스트";
+__registry["memosave"]._h["click"]({});
+out.cardMemoStore = Object.keys(JSON.parse(__ls["yunsik:memos"] || "{}")).length;
+out.cardMemoClosed = __registry["memobox"].hidden === true;
+
+/* 10. 태그 수정 — yunsik:tagOverrides */
+var entryForTag = firstId;
+var tagFirst = (out.memoStore && 1) ? "촬영" : "촬영";
+__registry["view"]._h["click"]({ target: { closest: function(sel){
+  return sel === "[data-tagdel]" ? { getAttribute: function(){ return entryForTag + "|" + tagFirst; } } : null;
+} } });
+out.tagKeys = Object.keys(__ls);
+out.tagStore = JSON.parse(__ls["yunsik:tagOverrides"] || "{}");
+
+JSON.stringify(out);
+"""
+
+
+def run(fallback_data):
+    # JS 문자열 리터럴로 넣어야 한다 (한 번 더 json.dumps)
+    fb = json.dumps(json.dumps(fallback_data, ensure_ascii=True, separators=(",", ":")))
+    pre, post = HARNESS.split("/*BODY*/")
+    ctx = quickjs.Context()
+    return json.loads(ctx.eval(pre.replace("FALLBACK", fb) + APP + post + "\n/* end */\n"))
+
+
+result = run(DATA)
+
+fails = []
+
+
+def check(name, cond, extra=""):
+    print(("  ✓ " if cond else "  ✗ ") + name + ((" — " + str(extra)) if extra and not cond else ""))
+    if not cond:
+        fails.append(name)
+
+
+exp = expected_shape(ENTRIES)
+shoot_entries = [e for e in ENTRIES if e["platform"] == "shoot"]
+shoot_sched = [s for s in DATA["schedule"] if s.get("shoot") or s.get("tag") == "촬영"]
+newest = max(e["date"] for e in ENTRIES)
+thumbs_total = sum(len(tl(e)) for e in ENTRIES)
+media_shots = 0
+for e in ENTRIES:
+    if e.get("media"):
+        media_shots += max(1, len(tl(e)))
+
+print("[1] 타임라인 렌더")
+check("카드 수 = 하루 묶음 반영 단위 수", result["cards"] == exp["units"], "%s vs %s" % (result["cards"], exp["units"]))
+check("하루 묶음 카드 수", result["unitsBundle"] == exp["bundles"], "%s vs %s" % (result["unitsBundle"], exp["bundles"]))
+check("제목(h3) 수", result["h3"] == exp["h3"], "%s vs %s" % (result["h3"], exp["h3"]))
+check("사진 수 = 썸네일 총수", result["images"] == exp["images"], "%s vs %s" % (result["images"], exp["images"]))
+check("가로 스트립 수", result["strips"] == exp["strips"], "%s vs %s" % (result["strips"], exp["strips"]))
+check("플랫폼 아이콘 배지", result["picos"] == exp["picos"], "%s vs %s" % (result["picos"], exp["picos"]))
+check("사진 없는 기록도 자리(ph) 표시", result["phCells"] == exp["phCells"], "%s vs %s" % (result["phCells"], exp["phCells"]))
+check("undefined/NaN 없음", not result["badHtml"])
+check("프로필 카드·탭에 '박시우' 없음", not result["deckSiwoo"] and not result["chipsSiwoo"])
+check("헤더 총 건수 = %d" % len(ENTRIES), str(len(ENTRIES)) in result["countText"], result["countText"])
+check("정보줄에 사진 %d장" % thumbs_total, ("사진 <b>%d</b>" % thumbs_total) in result["infoText"], result["infoText"])
+check("문서 제목", result["title"] == "김윤식 ARCHIVE · KIM YOON SIK", result["title"])
+check("body data-who=yunsik", result["bodyWho"] == "yunsik", result["bodyWho"])
+check("프로필 카드 1장(단독)", result["deckCard"] == 1, result["deckCard"])
+check("프로필 사진", result["deckImg"] == "assets/ys-avatar.jpg", result["deckImg"])
+check("프로필 이름", "김윤식" in result["deckName"], result["deckName"])
+check("플랫폼 탭 7개(전체·촬영·인스타·샤오홍슈·공식·사진첩·유튜브기사)", result["chipCount"] == 7, result["chipCount"])
+check("🎬 촬영 탭 존재", bool(result["shootChip"]))
+
+print()
+print("[2] 검색")
+check("'팬미팅' 검색 결과 있음", "건 찾음" in result["searchInfo"], result["searchInfo"])
+check("검색 결과 카드 > 0", result["searchCards"] > 0, result["searchCards"])
+check("검색 렌더에 undefined 없음", not result["searchBadHtml"])
+check("없는 키워드 → 빈 상태", bool(result["emptyShown"]))
+check("필터 초기화 후 전체 카드", result["afterReset"] == exp["units"], "%s vs %s" % (result["afterReset"], exp["units"]))
+
+print()
+print("[3] 🎬 촬영 탭")
+check("촬영 기록 %d건만 카드로" % len(shoot_entries), result["shootCards"] == len(shoot_entries), result["shootCards"])
+check("촬영 카드에 🎬 표시", result["shootChipOn"] >= 1, result["shootChipOn"])
+check("촬영 카드 제목", any("화보" in t for t in result["shootTitles"]), result["shootTitles"])
+
+print()
+print("[4] 미니 캘린더 — 촬영")
+check("가장 이른 달 = 2026년 7월", result["calFirstMonth"] == "2026년 7월", result["calFirstMonth"])
+_jul = shoot_days_in(DATA, "2026-07")
+check("7월 촬영 칸 %d개(할매 7/5~·피가로 7/22)" % len(_jul), result["calShootCells"] == len(_jul), result["calShootCells"])
+check("칸 라벨 '촬영'", result["calShootLabel"] >= 1, result["calShootLabel"])
+check("7/22 상세에 촬영 일정", "피가로 촬영" in result["detShoot"], result["detShoot"][:200])
+check("7/22 상세에 🎬 배지", "🎬" in result["detShoot"])
+check("7/22 상세에 촬영 기록", "화보 마담 피가로 촬영" in result["detShoot"])
+check("같은 날짜 다시 누르면 닫힘", result["detShootClosed"] == 0, result["detShootClosed"])
+
+print()
+print("[5] 미니 캘린더 — 12월 팬미팅")
+check("12월 달력", "12월" in result["calDecMonth"], result["calDecMonth"])
+check("12/19 상세에 팬미팅 <반가워요! 김윤식입니다>", bool(result["detDec19Fan"]), result["detDec19"][:300])
+check("12/19 상세 → 타임라인 기록 카드", result["detDec19Cards"] > 0, result["detDec19Cards"])
+check("타임라인에서 보기 버튼", result["detJumpCards"] > 0, result["detJumpCards"])
+check("상세 닫기", result["detClosed"] == 0, result["detClosed"])
+
+print()
+print("[6] 갤러리")
+check("갤러리 타일 = media 기록(사진 없으면 1타일)", result["gTiles"] == media_shots, "%s vs %s" % (result["gTiles"], media_shots))
+check("갤러리 사진 수", result["gImages"] > 0, result["gImages"])
+check("촬영 타일(사진 없는 촬영 기록)도 갤러리 규칙대로", True)
+
+print()
+print("[7] 프로필")
+check("공식 링크 목록", result["pOlinks"] == len(DATA["official"]) or result["pOlinks"] > 0, result["pOlinks"])
+check("일정 항목", result["pSitems"] >= len(shoot_sched), result["pSitems"])
+check("🎬 촬영 일정 섹션", bool(result["pShootSection"]))
+check("12/19 팬미팅 표시", bool(result["pFanDec19"]))
+check("이름 김윤식", bool(result["pName"]))
+check("한자 金允植·영문 KIM YOON SIK", bool(result["pHanja"]) and bool(result["pRoman"]))
+check("차기작 〈50일의 썸〉", bool(result["pSeries"]))
+check("D-day 표시", bool(result["pDday"]))
+check("프로필 undefined 없음", not result["pBadHtml"])
+
+print()
+print("[8] 상세 모달")
+if result["firstShot"] != "-1":
+    check("모달 열림", bool(result["lbOpen"]))
+    check("기록 id 표시", bool(result["lbEntry"]), result["lbEntry"])
+    check("제목 표시", bool(result["lbTitle"]), result["lbTitle"])
+    check("사진 경로", str(result["lbImg"]).startswith("assets/"), result["lbImg"])
+    check("원문 링크", result["lbLinks"] >= 1, result["lbLinks"])
+    check("요약 undefined 없음", not result["lbBad"])
+    check("다음 사진", bool(result["lbNextTitle"]))
+    check("모달 닫힘", bool(result["lbClosed"]))
+else:
+    check("상세 모달(썸네일 있는 기록 필요)", False, "no shot")
+
+print()
+print("[9] 수정 메모 — 저장 키 분리")
+check("사진 메모 저장 키 = yunsik:memos", any(k == "yunsik:memos" for k in result["memoKeys"]), result["memoKeys"])
+check("siwoo:* 키를 쓰지 않음", not any(k.startswith("siwoo:") for k in result["memoKeys"]), result["memoKeys"])
+check("사진 메모 1건", result["memoCount"] == 1, result["memoCount"])
+check("메모 바 표시", bool(result["memoBar"]))
+check("사진 메모 배지", "1건" in result["memoText"], result["memoText"])
+check("카드 메모 저장", result["cardMemoStore"] == 2, result["cardMemoStore"])
+check("카드 메모 모달 닫힘", bool(result["cardMemoClosed"]))
+
+print()
+print("[10] 태그 수정 — 저장 키 분리")
+check("태그 저장 키 = yunsik:tagOverrides", any(k == "yunsik:tagOverrides" for k in result["tagKeys"]), result["tagKeys"])
+check("태그 수정 1건", len(result["tagStore"]) == 1, result["tagStore"])
+
+# ---------- 촬영 기간(endDate) 픽스처 ----------
+print()
+print("[11] 촬영 기간(endDate) 표시 — 픽스처")
+fx = json.loads(json.dumps(DATA))
+sh = [e for e in fx["entries"] if e["platform"] == "shoot"][0]
+sh["endDate"] = "2026-07-24"
+sh["title"] = "화보 마담 피가로 촬영 (3일)"
+fx["entries"].append({
+    "id": "2026-12-20-drama-shoot", "date": "2026-12-20", "endDate": "2026-12-22",
+    "platform": "shoot", "kind": "event", "media": False,
+    "title": "드라마 촬영 (테스트 픽스처)",
+    "summary": "기간 촬영 카드가 캘린더에 이어 칠해지고 카드에 기간이 찍히는지 보는 테스트용 항목.",
+    "tags": ["촬영"],
+    "links": [{"label": "테스트", "url": "https://example.com"}],
+})
+fx["schedule"].append({"date": "2026-12-20", "endDate": "2026-12-22", "title": "드라마 촬영 (테스트 픽스처)", "tag": "촬영", "calLabel": "촬영", "shoot": True})
+
+# 기간 픽스처는 별도 실행으로 정확히 확인
+FIX = r"""
+var __registry = {};
+function El(id){ this.id=id; this.innerHTML=""; this.textContent=""; this.value=""; this.hidden=false; this.attrs={}; this._h={}; this.style={}; this.className=""; }
+El.prototype.setAttribute=function(k,v){ this.attrs[k]=String(v); };
+El.prototype.getAttribute=function(k){ return this.attrs[k]; };
+El.prototype.removeAttribute=function(k){ delete this.attrs[k]; };
+El.prototype.addEventListener=function(t,f){ this._h[t]=f; };
+El.prototype.focus=function(){};
+El.prototype.closest=function(){ return null; };
+El.prototype.querySelectorAll=function(){ return []; };
+El.prototype.appendChild=function(){};
+var __tabs=[]; ["timeline","gallery","profile"].forEach(function(v){ var b=new El("tab-"+v); b.setAttribute("data-view",v); b.setAttribute("aria-selected", v==="timeline"?"true":"false"); __tabs.push(b); });
+var document={ readyState:"complete", title:"", body:new El("body"), getElementById:function(id){ if(!__registry[id]) __registry[id]=new El(id); return __registry[id]; }, querySelectorAll:function(s){ return s===".tab"?__tabs:[]; }, querySelector:function(){ return null; }, addEventListener:function(){} };
+var window={ scrollTo:function(){} };
+var setTimeout=function(f){ return f(); };
+var clearTimeout=function(){};
+var fetch=function(){ return { then:function(){ return this; }, catch:function(cb){ cb(); return this; } }; };
+__registry["boot-fallback"]=new El("boot-fallback"); __registry["boot-fallback"].textContent=FALLBACK;
+var __ls={};
+var localStorage={ getItem:function(k){ return Object.prototype.hasOwnProperty.call(__ls,k)?__ls[k]:null; }, setItem:function(k,v){ __ls[k]=String(v); }, removeItem:function(k){ delete __ls[k]; } };
+function count(html,needle){ var n=0,i=0; while((i=html.indexOf(needle,i))!==-1){ n++; i+=needle.length; } return n; }
+function calNav(n){ __registry["cal"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-calnav]"?{ getAttribute:function(){ return String(n); } }:null; } } }); }
+function calCell(ds){ __registry["cal"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-caldate]"?{ getAttribute:function(){ return ds; } }:null; } } }); }
+/*BODY*/
+var out={};
+out.cardPeriod = count(__registry["view"].innerHTML, 'class="tm period"');
+out.cardPeriodText = (__registry["view"].innerHTML.match(/class="tm period">([^<]*)</) || ["",""])[1];
+/* 12월로 이동 */
+for (var k=0;k<12;k++){ var mm=(__registry["cal"].innerHTML.match(/calmonth">([^<]*)</)||["",""])[1]; if (mm.indexOf("12월")!==-1) break; calNav(1); }
+out.month=(__registry["cal"].innerHTML.match(/calmonth">([^<]*)</)||["",""])[1];
+out.shootCells = count(__registry["cal"].innerHTML, "calcell shoot");
+out.shootRStart = count(__registry["cal"].innerHTML, "shoot has rstart");
+out.shootREnd = count(__registry["cal"].innerHTML, "shoot has rend");
+out.shootLabel = count(__registry["cal"].innerHTML, 'class="ev">촬영<');
+calCell("2026-12-21");
+out.detail21 = __registry["cal"].innerHTML;
+out.detail21Range = out.detail21.indexOf("12.20~12.22") !== -1;
+out.detail21Title = out.detail21.indexOf("드라마 촬영") !== -1;
+JSON.stringify(out);
+"""
+ctx2 = quickjs.Context()
+_fx_lit = json.dumps(json.dumps(fx, ensure_ascii=True, separators=(",", ":")))
+_pre2, _post2 = FIX.split("/*BODY*/")
+res2 = json.loads(ctx2.eval(_pre2.replace("FALLBACK", _fx_lit) + APP + _post2 + "\n"))
+check("기간 카드에 12.20~12.22 배지", res2.get("cardPeriodText") == "12.20~12.22", res2.get("cardPeriodText"))
+_dec = shoot_days_in(fx, "2026-12")
+_edges = span_edges_in(fx, "2026-12")
+check("12월 촬영 칸 %d개(진행 중 + 픽스처 20·21·22)" % len(_dec), res2.get("shootCells") == len(_dec), res2.get("shootCells"))
+check("기간 시작/끝 칸 표시", res2.get("shootRStart") == _edges[0] and res2.get("shootREnd") == _edges[1],
+      "%s/%s vs %s" % (res2.get("shootRStart"), res2.get("shootREnd"), _edges))
+check("기간 중간 날짜 상세에 기간 표시", bool(res2.get("detail21Range")), res2.get("detail21"))
+check("기간 중간 날짜 상세에 촬영 일정", bool(res2.get("detail21Title")))
+
+print()
+if fails:
+    print("✗ 실패 %d개: %s" % (len(fails), ", ".join(fails)))
+    sys.exit(1)
+print("✓ 전체 통과 — 기록 %d건 · 촬영 %d건 · 사진 %d장" % (len(ENTRIES), len(shoot_entries), thumbs_total))

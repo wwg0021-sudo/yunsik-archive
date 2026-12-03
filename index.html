@@ -1,0 +1,2516 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>김윤식 ARCHIVE · KIM YOON SIK</title>
+<meta name="description" content="김윤식(KIM YOON SIK) 아카이브 — 공식 인스타·소속사·중국 브랜드·보도 기록을 날짜 타임라인과 갤러리로, 촬영·팬미팅 일정을 미니 캘린더로 모았습니다.">
+<meta name="theme-color" content="#0EA5E9">
+<meta property="og:title" content="김윤식 ARCHIVE · KIM YOON SIK">
+<meta property="og:description" content="김윤식의 공식 활동 기록과 촬영·팬미팅 일정을 한 페이지에서.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%230EA5E9'/%3E%3Ctext x='50' y='70' font-size='54' text-anchor='middle'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --lilac:#8B5CF6;
+    --lilac-d:#6D28D9;
+    --lilac-dd:#5B21B6;
+    --lilac-soft:#F2EAFE;
+    --lilac-line:#E7DDFB;
+    --cream:#FCFAFF;
+    --ink:#241B35;
+    --ink-2:#4B4260;
+    --ink-3:#7A7290;
+    --card:#FFFFFF;
+    --radius:16px;
+    --tabh:64px;
+    --shadow:0 6px 22px rgba(109,40,217,.07), 0 1px 2px rgba(36,27,53,.04);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1100px 420px at 50% -140px, #EFE6FF 0%, rgba(239,230,255,0) 62%),
+      var(--cream);
+    color:var(--ink);
+    font-family:'Pretendard','Apple SD Gothic Neo','Malgun Gothic',system-ui,-apple-system,'Segoe UI',Roboto,
+      'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;
+    font-size:15px;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 18px);
+  }
+  a{color:inherit}
+  button{font-family:inherit}
+  .dot{width:7px;height:7px;border-radius:50%;display:inline-block;flex:none}
+  .wrap{max-width:720px;margin:0 auto;padding:0 16px}
+
+  /* ---------- top bar ---------- */
+  header{padding:16px 0 2px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+  .brand{display:flex;align-items:center;gap:9px;min-width:0}
+  .heart{display:flex;color:var(--lilac)}
+  .heart svg{width:24px;height:24px;filter:drop-shadow(0 2px 6px rgba(139,92,246,.35))}
+  h1{margin:0;font-size:20px;letter-spacing:-.5px;font-weight:800;white-space:nowrap}
+  h1 .thin{font-weight:600;color:var(--lilac-d);letter-spacing:.2px;font-size:16px}
+  .roman{margin:1px 0 0;font-size:10px;letter-spacing:1.5px;color:var(--ink-3);font-weight:600}
+  .count{
+    flex:none;text-align:right;background:#fff;border:1px solid var(--lilac-line);
+    border-radius:12px;padding:5px 10px;box-shadow:var(--shadow);
+  }
+  .count b{display:block;font-size:16px;color:var(--lilac-d);line-height:1.1}
+  .count span{font-size:10px;color:var(--ink-3);letter-spacing:.2px}
+
+  /* ---------- hero (profile) ---------- */
+  .hero{display:flex;align-items:center;gap:14px;padding:18px 2px 16px}
+  .avatar{
+    position:relative;flex:none;width:86px;height:86px;border-radius:50%;overflow:hidden;
+    background:linear-gradient(140deg,var(--lilac),var(--lilac-dd));
+    box-shadow:0 0 0 3px #fff, 0 10px 24px rgba(109,40,217,.2);
+  }
+  .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .avatar .bear{
+    position:absolute;right:-2px;bottom:-2px;width:26px;height:26px;border-radius:50%;
+    background:#fff;display:flex;align-items:center;justify-content:center;
+    box-shadow:0 2px 8px rgba(36,27,53,.14);
+  }
+  .avatar .bear svg{width:15px;height:15px;color:var(--lilac)}
+  .pinfo{min-width:0;flex:1}
+  .pname{margin:0;font-size:23px;font-weight:800;letter-spacing:-.6px;display:flex;align-items:center;gap:5px}
+  .verified{display:inline-flex;width:16px;height:16px;border-radius:50%;align-items:center;justify-content:center;
+    background:linear-gradient(135deg,#A78BFA,#7C3AED);color:#fff;flex:none}
+  .verified svg{width:10px;height:10px}
+  .prole{margin:3px 0 0;font-size:12.5px;color:var(--ink-3);font-weight:600}
+  .pintro{margin:5px 0 0;font-size:12.5px;color:var(--lilac-d);font-weight:600;word-break:keep-all}
+  .pfollow{
+    flex:none;align-self:flex-start;margin-top:4px;text-decoration:none;white-space:nowrap;
+    border:1px solid var(--lilac-line);background:#fff;color:var(--lilac-d);
+    border-radius:999px;padding:7px 12px;font-size:11.5px;font-weight:800;box-shadow:var(--shadow);
+  }
+  .pfollow:active{transform:scale(.97)}
+
+  /* ---------- platform tabs ---------- */
+  .tabsbar{
+    position:sticky;top:0;z-index:30;background:rgba(252,250,255,.94);backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(231,221,251,.9);
+    margin:0 -16px;padding:9px 0 8px;
+  }
+  .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 16px 2px;
+    -webkit-mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent);
+    mask-image:linear-gradient(to right,#000 calc(100% - 22px),transparent)}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:none;display:inline-flex;align-items:center;gap:5px;
+    border:1px solid var(--lilac-line);background:#fff;color:var(--ink-2);
+    border-radius:999px;padding:8px 14px;font-size:13px;font-weight:700;cursor:pointer;
+    transition:.16s;white-space:nowrap;
+  }
+  .chip .em{font-size:12px;line-height:1;opacity:.9}
+  .chip .n{font-size:11px;font-weight:800;opacity:.55;margin-left:1px;font-variant-numeric:tabular-nums}
+  .chip[aria-pressed="true"]{
+    background:linear-gradient(135deg,var(--lilac),var(--lilac-d));color:#fff;border-color:transparent;
+    box-shadow:0 4px 12px rgba(109,40,217,.28);
+  }
+  .chip[aria-pressed="true"] .em{opacity:1}
+  .chip[aria-pressed="true"] .n{opacity:.85}
+
+  /* ---------- search / meta ---------- */
+  .searchbox{
+    display:flex;align-items:center;gap:8px;margin:12px 0 0;
+    background:#fff;border:1px solid var(--lilac-line);border-radius:14px;
+    padding:9px 12px;box-shadow:var(--shadow);
+  }
+  .searchbox .ico{display:flex;opacity:.55;flex:none}
+  .searchbox .ico svg{width:16px;height:16px}
+  .searchbox input{flex:1;border:0;outline:0;background:transparent;font-size:14px;color:var(--ink);min-width:0}
+  .searchbox input::placeholder{color:#A79FBB}
+  .searchbox button{
+    border:0;background:#F1ECFA;color:var(--lilac-d);border-radius:999px;
+    width:24px;height:24px;font-size:12px;line-height:1;cursor:pointer;flex:none;
+  }
+
+  .metaline{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 12px;flex-wrap:wrap}
+  .metaline .info{font-size:12.5px;color:var(--ink-3)}
+  .metaline .info b{color:var(--lilac-d)}
+  .sorttoggle{display:inline-flex;background:#fff;border:1px solid var(--lilac-line);border-radius:999px;padding:2px;box-shadow:var(--shadow)}
+  .sorttoggle button{
+    border:0;background:transparent;color:var(--ink-3);font-size:12px;font-weight:700;
+    padding:5px 11px;border-radius:999px;cursor:pointer;
+  }
+  .sorttoggle button[aria-pressed="true"]{background:var(--lilac-soft);color:var(--lilac-dd)}
+
+  /* ---------- timeline ---------- */
+  .timeline{position:relative}
+  .timeline:before{
+    content:"";position:absolute;left:71px;top:10px;bottom:14px;width:2px;z-index:0;
+    background:linear-gradient(180deg,var(--lilac-line),rgba(231,221,251,.2));
+    border-radius:2px;
+  }
+  .tlrow{
+    position:relative;display:grid;grid-template-columns:56px 16px minmax(0,1fr);
+    column-gap:8px;margin-bottom:18px;
+  }
+  .tlside{padding-top:2px;min-width:0}
+  .tlside .y{display:block;font-size:10.5px;font-weight:700;color:#A79FBB;letter-spacing:.5px;line-height:1.4}
+  .tlside .d{display:block;font-size:19px;font-weight:800;color:var(--lilac-dd);letter-spacing:-.6px;line-height:1.2;font-variant-numeric:tabular-nums}
+  .tlside .w{display:block;font-size:10.5px;font-weight:600;color:#A79FBB;margin-top:1px}
+  .tlrail{position:relative}
+  .tlrail .bdot{
+    position:absolute;left:4px;top:9px;width:9px;height:9px;border-radius:50%;
+    background:var(--lilac);box-shadow:0 0 0 3px rgba(139,92,246,.14);
+  }
+  .tlmain{min-width:0}
+
+  .card{
+    background:var(--card);border:1px solid var(--lilac-line);border-radius:15px;
+    padding:12px 13px;margin-bottom:9px;box-shadow:var(--shadow);
+  }
+  .cardtop{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:7px}
+  .cat{
+    display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:800;
+    padding:4px 9px;border-radius:999px;letter-spacing:.1px;
+  }
+  .kindtag{font-size:11px;color:var(--ink-3);font-weight:600}
+  .tm{margin-left:auto;font-size:11px;color:#A79FBB;font-weight:700;font-variant-numeric:tabular-nums}
+  .card h3{margin:0 0 5px;font-size:15px;font-weight:800;letter-spacing:-.3px;line-height:1.35}
+  .card p.sum{margin:0;font-size:12.8px;line-height:1.62;color:var(--ink-2);word-break:keep-all}
+  .thumbs{display:grid;gap:6px;margin-top:10px}
+  .thumbs.solo{grid-template-columns:minmax(0,68%)}
+  .thumb{
+    position:relative;border-radius:11px;overflow:hidden;background:var(--lilac-soft);
+    aspect-ratio:3/4;
+  }
+  .thumb.solo{aspect-ratio:4/5}
+  .thumb.solo img{object-fit:contain;background:#F7F2FF}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .thumb.more:after{
+    content:attr(data-more);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    background:rgba(22,16,36,.5);color:#fff;font-size:14px;font-weight:800;letter-spacing:.3px;
+  }
+  .tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+  .tags span{
+    font-size:11px;color:var(--lilac-dd);background:var(--lilac-soft);border-radius:7px;padding:2.5px 7px;font-weight:600;
+  }
+  .links{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  .linkbtn{
+    display:inline-flex;align-items:center;gap:4px;text-decoration:none;
+    font-size:12px;font-weight:700;color:var(--lilac-dd);
+    background:#fff;border:1px solid #DCCEFA;border-radius:10px;padding:6px 10px;
+    transition:.14s;
+  }
+  .linkbtn:active{transform:scale(.97);background:var(--lilac-soft)}
+  .linkbtn .ar{font-size:11px;opacity:.8}
+
+  /* ---------- gallery ---------- */
+  .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .gcard{
+    display:flex;flex-direction:column;text-decoration:none;color:inherit;
+    background:#fff;border:1px solid var(--lilac-line);border-radius:15px;overflow:hidden;
+    box-shadow:var(--shadow);
+  }
+  .gthumb{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--lilac-soft)}
+  .gthumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .gthumb.fallback{display:flex;align-items:center;justify-content:center}
+  .gthumb.fallback .big{width:54px;height:54px;display:flex;align-items:center;justify-content:center;opacity:.96}
+  .gthumb.fallback .big svg{width:100%;height:100%;filter:drop-shadow(0 4px 14px rgba(0,0,0,.22))}
+  .gthumb .pbadge{
+    position:absolute;top:8px;left:8px;z-index:2;background:rgba(255,255,255,.94);
+    color:#2B2140;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px;
+    display:inline-flex;align-items:center;gap:4px;box-shadow:0 1px 4px rgba(36,27,53,.08);
+  }
+  .gthumb .gd{
+    position:absolute;left:0;right:0;bottom:0;z-index:2;padding:18px 9px 7px;color:#fff;
+    font-size:10.5px;font-weight:800;letter-spacing:.2px;font-variant-numeric:tabular-nums;
+    background:linear-gradient(180deg,rgba(15,10,28,0),rgba(15,10,28,.55));
+  }
+  .gthumb .kd{
+    position:absolute;right:7px;bottom:7px;z-index:2;width:22px;height:22px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;background:rgba(20,14,34,.5);color:#fff;
+  }
+  .gthumb .kd svg{width:12px;height:12px}
+  .gbody{padding:8px 10px 10px}
+  .gtitle{
+    font-size:12.5px;font-weight:800;line-height:1.38;letter-spacing:-.2px;color:var(--ink);
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  }
+
+  /* ---------- gallery wall (모든 사진 타일) ---------- */
+  .gwall{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+  @media (min-width:520px){.gwall{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}}
+  @media (min-width:860px){.gwall{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}}
+  .gtile{
+    position:relative;display:block;padding:0;border:0;width:100%;
+    background:var(--lilac-soft);border-radius:10px;overflow:hidden;
+    aspect-ratio:3/4;cursor:zoom-in;-webkit-appearance:none;appearance:none;
+  }
+  .gtile img{width:100%;height:100%;object-fit:cover;display:block}
+  .gtile:active{opacity:.86}
+  .gtile .pbadge{
+    position:absolute;top:5px;left:5px;z-index:2;background:rgba(255,255,255,.92);
+    color:#2B2140;font-size:9.5px;font-weight:800;padding:2px 6px;border-radius:999px;
+    display:inline-flex;align-items:center;gap:3px;
+  }
+  .gtile .pbadge .dot{width:5px;height:5px;border-radius:50%;display:inline-block}
+  .gtile .gd{
+    position:absolute;left:0;right:0;bottom:0;z-index:2;padding:14px 6px 5px;color:#fff;
+    font-size:9.5px;font-weight:800;letter-spacing:.2px;font-variant-numeric:tabular-nums;
+    background:linear-gradient(180deg,rgba(15,10,28,0),rgba(15,10,28,.6));
+  }
+  .gtile .kd{
+    position:absolute;right:4px;bottom:4px;z-index:2;width:17px;height:17px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;background:rgba(20,14,34,.5);color:#fff;
+  }
+  .gtile .kd svg{width:9px;height:9px}
+  .gtile.fallback{display:flex;align-items:center;justify-content:center;cursor:pointer}
+  .gtile.fallback .big{width:30px;height:30px;display:flex;align-items:center;justify-content:center}
+  .gtile.fallback .big svg{width:100%;height:100%;filter:drop-shadow(0 3px 10px rgba(0,0,0,.22))}
+
+  /* ---------- lightbox ---------- */
+  .lb{
+    position:fixed;inset:0;z-index:80;background:rgba(10,6,20,.94);
+    display:flex;align-items:stretch;justify-content:center;padding:0;
+    -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  }
+  .lb[hidden]{display:none}
+  .lb img[hidden],.lb iframe[hidden],.lb video[hidden],.lb .lbph[hidden]{display:none!important}
+  .lbcard{position:relative;display:flex;flex-direction:column;width:100%;max-width:640px;
+    height:100%;background:#140E24;overflow:hidden}
+  @media (min-width:720px){ .lbcard{height:auto;max-height:94vh;margin:auto;border-radius:16px} }
+  .lbhead{flex:none;display:flex;align-items:center;gap:6px;
+    padding:calc(7px + env(safe-area-inset-top)) 10px 7px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .lbstage{position:relative;flex:1 1 auto;min-height:0;display:flex;align-items:center;justify-content:center;
+    background:#0A0714;padding:2px 4px}
+  .lb img{max-width:100%;max-height:100%;object-fit:contain;border-radius:8px;display:block}
+  .lb iframe,.lb video{width:min(92vw,860px);height:100%;max-height:100%;border:0;border-radius:10px;background:#000;display:block}
+  .lbph{display:flex;flex-direction:column;align-items:center;gap:7px;color:#B9AED2;font-size:11.5px;font-weight:700}
+  .lbph .big{width:54px;height:54px;border-radius:17px;display:flex;align-items:center;justify-content:center;color:#fff}
+  .lbph .big svg{width:24px;height:24px}
+  .lbdetail{flex:none;max-height:48%;overflow-y:auto;-webkit-overflow-scrolling:touch;
+    padding:11px 13px calc(13px + env(safe-area-inset-bottom));background:#171029;
+    border-top:1px solid rgba(255,255,255,.08);color:#fff}
+  .lbdetail h3{margin:0 0 4px;font-size:14.5px;font-weight:800;line-height:1.35;letter-spacing:-.2px;color:#fff}
+  .lbdetail .lbsum{margin:0;font-size:12px;line-height:1.55;color:#CFC4E4;word-break:keep-all}
+  .lbtags{display:flex;flex-wrap:wrap;gap:4px;margin-top:7px}
+  .lbtags span{font-size:9.5px;font-weight:700;color:#DDD2F6;background:rgba(255,255,255,.1);
+    border-radius:6px;padding:1.5px 6px}
+  .lbtags span{gap:2px;align-items:center;display:inline-flex}
+  .lbtags .tagdel{color:#C4B5E8}
+  .lbtags .tagadd{background:transparent;color:#DDD2F6;border-color:rgba(255,255,255,.26)}
+  .lblinks{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+  .lb .linkbtn{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.22);color:#fff;font-size:10.5px;padding:4px 9px}
+  .lb .linkbtn.play{background:#fff;border-color:#fff;color:#111827}
+  .lb .pchip{display:inline-flex;align-items:center;gap:4px;color:#fff;font-size:10px;font-weight:800;
+    border-radius:999px;padding:2px 8px 2px 3px;line-height:1.6;flex:none}
+  .lb .pchip .pi{display:flex;align-items:center;justify-content:center;width:15px;height:15px;
+    border-radius:50%;background:rgba(255,255,255,.92);color:#241833}
+  .lb .pchip .pi svg{width:9px;height:9px}
+  .vbadge{
+    display:inline-flex;align-items:center;gap:3px;font-size:9.5px;font-weight:800;letter-spacing:.02em;
+    color:#fff;background:#111827;border-radius:999px;padding:1px 6px;line-height:1.5;
+  }
+  .vbadge svg{width:8px;height:8px}
+  .gtile .vtag{
+    position:absolute;left:6px;bottom:6px;display:inline-flex;align-items:center;gap:3px;
+    font-size:9.5px;font-weight:800;color:#fff;background:rgba(17,24,39,.82);border-radius:999px;padding:1px 6px;
+  }
+  .linkbtn.play{background:#111827;border-color:#111827;color:#fff}
+  .chip[data-videos]{border-style:dashed}
+  .chip[aria-pressed="true"][data-videos]{border-style:solid}
+  .lb .lbcap{position:static;flex:1;min-width:0;text-align:left;color:#C9BEE0;font-size:10px;
+    font-weight:700;line-height:1.4;opacity:1;font-variant-numeric:tabular-nums;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lb .lbbtn{
+    position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;
+    border:0;background:rgba(255,255,255,.18);color:#fff;font-size:17px;line-height:1;z-index:3;
+    display:flex;align-items:center;justify-content:center;cursor:pointer;
+  }
+  .lb .lbbtn.prev{left:6px}
+  .lb .lbbtn.next{right:6px}
+
+  /* ---------- 수정 메모 ---------- */
+  .simg{position:relative}
+  .simg .pmemo{position:absolute;right:2px;top:2px;font-size:8.5px;line-height:1.1;
+    background:rgba(109,40,217,.92);color:#fff;border-radius:6px;padding:1.5px 3px;
+    box-shadow:0 1px 3px rgba(0,0,0,.25);pointer-events:none}
+  .simg .pair{position:absolute;left:2px;top:2px;font-size:8.5px;line-height:1.1;
+    background:rgba(17,24,39,.86);color:#fff;border-radius:6px;padding:1.5px 4px;
+    box-shadow:0 1px 3px rgba(0,0,0,.25);pointer-events:none}
+  .gtile .gmemo{position:absolute;right:5px;top:5px;z-index:3;font-size:9px;line-height:1.1;
+    background:rgba(109,40,217,.92);color:#fff;border-radius:6px;padding:2px 4px;pointer-events:none}
+  .memobtn{border:1px dashed #CDBBF5;background:#fff;color:var(--lilac-dd);font-size:10px;
+    font-weight:700;border-radius:8px;padding:2.5px 7px;font-family:inherit;cursor:pointer;
+    display:inline-flex;align-items:center;gap:2px;line-height:1.3}
+  .memobtn.on{background:var(--lilac-soft);border-style:solid;border-color:#D9C6FB}
+  .bbadge{display:inline-flex;align-items:center;font-size:9px;font-weight:800;color:var(--lilac-dd);
+    background:var(--lilac-soft);border-radius:999px;padding:1px 6px;margin-left:2px}
+  .memobar{position:fixed;right:10px;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 8px);
+    z-index:60;display:flex;align-items:center;gap:5px;background:#fff;border:1px solid var(--lilac-line);
+    border-radius:14px;padding:5px 6px 5px 10px;box-shadow:0 8px 24px rgba(36,27,53,.16);
+    max-width:calc(100% - 20px)}
+  .memobar[hidden]{display:none}
+  .memobar .mcount{flex:1;min-width:0;font-size:10.5px;font-weight:800;color:var(--lilac-d);
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .memobar button{border:0;border-radius:9px;font-size:10.5px;font-weight:800;padding:5px 9px;
+    font-family:inherit;cursor:pointer}
+  #memocopy{background:var(--lilac);color:#fff}
+  #memoclear{background:#fff;color:var(--lilac-dd);border:1px solid var(--lilac-line)}
+  .lb .lbmemo{position:static;margin:10px 0 0;background:rgba(28,20,46,.93);
+    border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:7px 8px}
+  .lb .lbmemo[hidden]{display:none}
+  .lb .lbmtarget{display:block;font-size:9.3px;font-weight:700;color:#D9CCFF;margin-bottom:4px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .lb .lbmrow{display:flex;gap:5px}
+  .lb .lbmrow input{flex:1;min-width:0;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);
+    color:#fff;border-radius:8px;font-size:16px;padding:6px 8px;font-family:inherit;outline:none}
+  .lb .lbmrow input::placeholder{color:#B9AED2}
+  .lb .lbmrow button{border:0;border-radius:8px;font-size:10.5px;font-weight:800;padding:0 9px;font-family:inherit}
+  #lbmsave{background:var(--lilac);color:#fff}
+  #lbmdel{background:rgba(255,255,255,.15);color:#FBD5DC}
+  .lb .lbmnote{font-size:9.4px;color:#D9CCFF;margin:4px 0 0;min-height:12px;line-height:1.3}
+  .sheet{position:fixed;inset:0;z-index:90;background:rgba(12,8,22,.58);display:flex;
+    align-items:flex-end;justify-content:center;padding:14px}
+  .sheet[hidden]{display:none}
+  .sheetpanel{width:100%;max-width:520px;background:#fff;border-radius:16px;padding:12px;box-shadow:var(--shadow)}
+  .sheethead{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+  .sheethead b{font-size:12.5px;color:var(--ink);line-height:1.3}
+  .sheethead button{margin-left:auto;border:1px solid var(--lilac-line);background:#fff;border-radius:8px;
+    font-size:11px;padding:2px 8px;color:var(--lilac-dd);font-weight:800;font-family:inherit;cursor:pointer}
+  .sheet textarea{width:100%;box-sizing:border-box;border:1px solid var(--lilac-line);border-radius:10px;
+    padding:8px;font-family:inherit;font-size:16px;line-height:1.45;color:var(--ink);resize:vertical;min-height:76px}
+  .sheet .srow{display:flex;gap:6px;margin-top:7px;align-items:center}
+  .sheet .srow button{border:0;border-radius:9px;font-size:11px;font-weight:800;padding:6px 12px;
+    font-family:inherit;cursor:pointer}
+  #memosave{background:var(--lilac);color:#fff}
+  #memodel{background:#fff;border:1px solid #F3D6DC;color:#B4233B}
+  #copyselect,#copydone{background:#fff;border:1px solid var(--lilac-line)!important;color:var(--lilac-dd)}
+  .sheet .snote{font-size:10px;color:var(--ink-3);margin:6px 0 0;line-height:1.4}
+  .lb .lbclose{
+    position:static;margin-left:auto;flex:none;width:30px;height:30px;border-radius:50%;border:0;
+    background:rgba(255,255,255,.16);color:#fff;font-size:14px;cursor:pointer;
+  }
+  body.lb-open{overflow:hidden}
+
+  body[data-view="profile"] .hero,
+  body[data-view="profile"] .hero-deck,
+  body[data-view="profile"] .tabsbar,
+  body[data-view="profile"] .searchbox,
+  body[data-view="profile"] .metaline{display:none}
+
+  /* ---------- profile ---------- */
+  .pcard{
+    background:linear-gradient(150deg,#F7F0FF 0%,#FFFFFF 46%,#FBF7FF 100%);
+    border:1px solid var(--lilac-line);border-radius:20px;padding:18px;box-shadow:var(--shadow);
+  }
+  .prow{display:flex;gap:14px;align-items:center}
+  .pavatar{
+    flex:none;width:72px;height:72px;border-radius:50%;overflow:hidden;
+    background:linear-gradient(140deg,var(--lilac),var(--lilac-dd));
+    display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;font-weight:800;
+    letter-spacing:-.5px;box-shadow:0 8px 20px rgba(109,40,217,.28);
+  }
+  .pavatar img{width:100%;height:100%;object-fit:cover;display:block}
+  .pmeta{margin:3px 0 0;font-size:12.5px;color:var(--ink-2)}
+  .ptags{display:flex;flex-wrap:wrap;gap:5px;margin-top:12px}
+  .ptags span{font-size:11px;font-weight:700;color:var(--lilac-dd);background:#fff;border:1px solid var(--lilac-line);border-radius:999px;padding:3px 9px}
+  .plines{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+  .plines li{position:relative;padding-left:13px;font-size:12.8px;line-height:1.6;color:var(--ink-2);word-break:keep-all}
+  .plines li:before{content:"";position:absolute;left:0;top:8px;width:5px;height:5px;border-radius:50%;background:var(--lilac)}
+  .pstats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:15px}
+  .pstat{background:#fff;border:1px solid var(--lilac-line);border-radius:12px;padding:9px 10px;text-align:center}
+  .pstat b{display:block;font-size:12.5px;color:var(--lilac-dd);line-height:1.3}
+  .pstat span{font-size:10.5px;color:var(--ink-3)}
+
+  .sect{margin:24px 0 10px;display:flex;align-items:center;gap:8px}
+  .sect h2{margin:0;font-size:15px;font-weight:800;letter-spacing:-.2px}
+  .sect .line{flex:1;height:1px;background:var(--lilac-line)}
+
+  .linklist{display:grid;gap:8px}
+  .olink{
+    display:flex;align-items:center;gap:10px;text-decoration:none;background:#fff;
+    border:1px solid var(--lilac-line);border-radius:13px;padding:11px 12px;box-shadow:var(--shadow);
+  }
+  .olink .em{font-size:17px;flex:none}
+  .olink .tx{min-width:0;flex:1}
+  .olink .tx b{display:block;font-size:13.2px;font-weight:800}
+  .olink .tx span{display:block;font-size:11.5px;color:var(--ink-3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .olink .go{color:var(--lilac);font-size:13px;font-weight:800}
+
+  .sched{display:grid;gap:8px}
+  .sitem{
+    display:flex;gap:11px;background:#fff;border:1px solid var(--lilac-line);
+    border-radius:13px;padding:11px 12px;box-shadow:var(--shadow);
+  }
+  .sdate{flex:none;width:54px;text-align:center;background:var(--lilac-soft);border-radius:10px;padding:7px 2px}
+  .sdate b{display:block;font-size:14.5px;color:var(--lilac-dd);line-height:1.15;font-variant-numeric:tabular-nums;letter-spacing:-.2px}
+  .sdate span{display:block;font-size:10px;color:var(--lilac-d);font-weight:700;margin-top:1px}
+  .sbody{min-width:0;flex:1}
+  .sbody b{display:block;font-size:13.4px;font-weight:800;line-height:1.35}
+  .sbody p{margin:3px 0 0;font-size:11.8px;color:var(--ink-3);line-height:1.5;word-break:keep-all}
+  .stags{display:flex;align-items:center;gap:5px;margin-top:6px;flex-wrap:wrap}
+  .stags i{font-style:normal;font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--lilac-soft);color:var(--lilac-dd)}
+  .stags u{text-decoration:none;font-size:10.5px;font-weight:700;color:var(--ink-3);font-variant-numeric:tabular-nums}
+  .dday{font-size:10.5px;font-weight:800;padding:2px 7px;border-radius:999px;background:#EFEAF8;color:#6B6480}
+  .dday.soon{background:#EDE4FF;color:#5B21B6}
+  .dday.now{background:linear-gradient(135deg,var(--lilac),var(--lilac-d));color:#fff}
+  .dday.done{background:#F3F1F7;color:#A79FBB}
+
+  /* ---------- empty / footer ---------- */
+  .empty{text-align:center;padding:44px 16px;color:var(--ink-3)}
+  .empty .big{font-size:34px;margin-bottom:8px}
+  .empty p{margin:4px 0;font-size:13.5px}
+  .empty button{
+    margin-top:12px;border:1px solid #DCCEFA;background:#fff;color:var(--lilac-dd);
+    border-radius:10px;padding:8px 14px;font-size:12.5px;font-weight:800;cursor:pointer;
+  }
+  footer{margin:28px 0 6px;padding-top:14px;border-top:1px solid var(--lilac-line);color:#A79FBB;font-size:11.5px;line-height:1.6}
+  footer b{color:var(--ink-3)}
+
+  /* ---------- tabbar ---------- */
+  .tabbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:40;
+    background:rgba(255,255,255,.94);backdrop-filter:blur(16px);
+    border-top:1px solid var(--lilac-line);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  .tabinner{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);height:var(--tabh)}
+  .tab{
+    border:0;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+    color:#9A92AE;font-size:11px;font-weight:700;cursor:pointer;padding:0;position:relative;
+  }
+  .tab .em{display:flex;align-items:center;justify-content:center;height:21px;opacity:.55;transition:.16s}
+  .tab .em svg{width:21px;height:21px}
+  .tab[aria-selected="true"]{color:var(--lilac-dd)}
+  .tab[aria-selected="true"] .em{opacity:1;transform:translateY(-1px)}
+  .tab[aria-selected="true"]:before{
+    content:"";position:absolute;top:0;width:28px;height:3px;border-radius:0 0 3px 3px;
+    background:linear-gradient(90deg,var(--lilac),var(--lilac-d));
+  }
+
+  @media (min-width:620px){
+    h1{font-size:23px}
+    h1 .thin{font-size:18px}
+    .gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{padding:14px 16px}
+    .timeline:before{left:71px}
+    body{font-size:15.5px}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .view-enter{animation:fade .22s ease both}
+    @keyframes fade{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+  }
+
+  /* ===== compact timeline (2026-12-02) ===== */
+  .tlmain{display:flex;flex-direction:column;gap:7px}
+  .tlrow{padding:7px 0}
+  .card{padding:8px 10px;border-radius:12px;margin:0}
+  .card .cardtop{margin:0 0 3px;gap:5px}
+  .card .cat{font-size:10px;padding:1px 6px;border-radius:999px}
+  .card .kindtag{display:none}
+  .card .tm{font-size:10px}
+  .card h3{font-size:13px;margin:0 0 2px;line-height:1.32;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .card p.sum{font-size:11.4px;line-height:1.45;margin:0;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .stripwrap{position:relative;margin-top:6px}
+  .strip{display:flex;gap:5px;overflow-x:auto;scroll-snap-type:x mandatory;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}
+  .strip::-webkit-scrollbar{display:none}
+  .simg{flex:none;width:72px;height:72px;border-radius:9px;overflow:hidden;
+    background:var(--lilac-soft);scroll-snap-align:start}
+  .simg[data-shot]{cursor:zoom-in}
+  .simg img{width:100%;height:100%;object-fit:cover;display:block}
+  .simg.tall{width:58px}
+  /* ===== 하루 통합 카드 — 가로 슬라이드 썸네일 (2026-12-02) ===== */
+  .card.daybundle{padding:0;overflow:hidden;border-color:#E3D5FB;
+    background:linear-gradient(180deg,#FCFAFF,#fff 46%)}
+  .daybundle .bhead{display:flex;align-items:center;gap:4px;flex-wrap:wrap;padding:8px 10px 0}
+  .daybundle .bcount{font-size:10px;font-weight:800;color:#7C3AED;background:#F1E8FE;
+    border-radius:999px;padding:1.5px 6px;line-height:1.5;font-variant-numeric:tabular-nums}
+  .daybundle .btime{margin-left:auto;font-size:9.5px;font-weight:700;color:#A79FBB;
+    font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:52%}
+  .daybundle h3{margin:5px 10px 0;font-size:13px;line-height:1.3;letter-spacing:-.2px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .daybundle .stripwrap{margin:6px 0 0;padding:0 8px 8px}
+  .dstrip{display:flex;gap:5px;overflow-x:auto;scroll-snap-type:x proximity;
+    -webkit-overflow-scrolling:touch;scrollbar-width:none;padding:1px 1px 3px}
+  .dstrip::-webkit-scrollbar{display:none}
+  .dstrip .simg{width:62px;height:62px;scroll-snap-align:start}
+  .dstrip .simg.first{margin-left:3px}
+  .dstrip .simg.ph{background:linear-gradient(150deg,#EFE6FF,#D9C7FA);
+    display:flex;align-items:center;justify-content:center}
+  .dstrip .simg.ph svg{width:20px;height:20px;opacity:.7}
+  /* 썸네일 모서리 플랫폼 아이콘 배지 */
+  .pico{position:absolute;left:3px;top:3px;width:15px;height:15px;border-radius:5px;z-index:2;
+    display:flex;align-items:center;justify-content:center;color:#fff;
+    box-shadow:0 1px 3px rgba(20,12,40,.34);pointer-events:none}
+  .pico svg{width:9px;height:9px}
+  .morebadge{position:absolute;right:4px;bottom:6px;pointer-events:none;
+    background:rgba(22,16,36,.66);color:#fff;font-size:10px;font-weight:800;
+    padding:1.5px 6px;border-radius:999px;letter-spacing:.2px}
+  .links{margin-top:6px;gap:5px}
+  .linkbtn{font-size:11px;padding:4px 8px;border-radius:9px}
+
+  /* ===== 인라인 태그 ===== */
+  .tags{margin-top:5px;gap:4px;align-items:center}
+  .tags .tg{display:inline-flex;align-items:center;gap:2px;font-size:10px;padding:1px 5px 1px 6px}
+  .tagdel{border:0;background:transparent;color:var(--lilac-d);font-size:11px;
+    line-height:1;padding:0 1px;cursor:pointer;opacity:.6}
+  .tagdel:active{opacity:1}
+  .tagadd{border:1px dashed #CDBBF5;background:#fff;color:var(--lilac-dd);
+    font-size:10px;font-weight:700;border-radius:7px;padding:1.5px 6px;cursor:pointer}
+  .taginput{border:1px solid var(--lilac);border-radius:7px;font-size:11px;
+    padding:2px 6px;width:104px;outline:none;font-family:inherit}
+  .tagbar{display:flex;align-items:center;gap:8px;margin:6px 0 2px}
+  .tagbar[hidden]{display:none}
+  .tagbar button{border:1px solid var(--lilac-line);background:#fff;color:var(--lilac-dd);
+    font-size:10.5px;font-weight:700;border-radius:9px;padding:4px 8px}
+  .tagbar span{font-size:10px;color:var(--ink-3)}
+
+  /* ===== 미니 캘린더 ===== */
+  .cal{margin:8px 0 4px;background:#fff;border:1px solid var(--lilac-line);
+    border-radius:14px;padding:8px 8px 9px;box-shadow:var(--shadow)}
+  .calhead{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0 0 5px}
+  .calmonth{font-size:12px;font-weight:800;color:var(--lilac-d);letter-spacing:-.2px}
+  .calnav{display:flex;gap:4px}
+  .calnav button{border:1px solid var(--lilac-line);background:#fff;border-radius:8px;
+    min-width:22px;width:auto;height:22px;font-size:11px;line-height:1;color:var(--lilac-dd);padding:0 6px}
+  .calgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+  .calwd{font-size:9px;color:var(--ink-3);text-align:center;font-weight:700;padding:1px 0}
+  .calcell{position:relative;min-height:33px;border-radius:7px;padding:2px 2px 1px;
+    font-size:9px;color:var(--ink-3);background:transparent;border:1px solid transparent;
+    overflow:hidden;text-align:left;cursor:default}
+  .calcell.blank{background:transparent}
+  .calcell.has{background:var(--lilac-soft);color:var(--ink);cursor:pointer}
+  .calcell.trip{background:#E7DBFB}
+  .calcell.trip.start,.calcell.trip.end{background:#D8C5F8}
+  .calcell .dn{display:block;font-weight:800;font-size:9px;color:var(--ink-2);line-height:1.1}
+  .calcell .ev{display:-webkit-box;font-size:7.6px;line-height:1.12;color:var(--lilac-dd);
+    font-weight:700;word-break:keep-all;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+    overflow:hidden}
+  .calcell .ev.long{font-size:7px;letter-spacing:-.1px}
+  .calcell .io{display:inline-block;font-size:7px;font-weight:800;color:#fff;
+    background:var(--lilac);border-radius:3px;padding:0 2px;margin-top:1px}
+  .calcell.flash{outline:2px solid var(--lilac)}
+  /* 오늘 날짜 강조 — KST 기준 */
+  .calcell.today{box-shadow:inset 0 0 0 1.6px var(--lilac)}
+  .calcell.today .dn{color:var(--lilac-d)}
+  .calcell.today .dn::after{content:"오늘";display:inline-block;margin-left:2px;font-size:6px;
+    line-height:1.2;font-weight:800;color:#fff;background:var(--lilac);border-radius:3px;
+    padding:0 2px;letter-spacing:-.2px;vertical-align:1px}
+  .tlrow.flash .card{box-shadow:0 0 0 2px var(--lilac), var(--shadow)}
+  @media (max-width:360px){ .simg{width:62px;height:62px} }
+
+
+  /* ===== density pass 2 ===== */
+  .tlrow{padding:4px 0;margin-bottom:8px}
+  .tlside .y{font-size:9px;line-height:1.25}
+  .tlside .d{font-size:15.5px;letter-spacing:-.4px}
+  .tlside .w{font-size:9px;margin-top:0}
+  .tlrail .bdot{top:6px;width:7px;height:7px}
+  .card{padding:6px 9px;border-radius:11px}
+  .card .cardtop{margin:0 0 2px}
+  .card .cat{font-size:9.5px;padding:1px 5px}
+  .card h3{font-size:12.6px;line-height:1.28;-webkit-line-clamp:2;margin:0}
+  .card p.sum{font-size:10.7px;line-height:1.38;-webkit-line-clamp:2;margin-top:1px}
+  .simg{width:56px;height:56px;border-radius:8px}
+  .simg img{object-position:center 22%}
+  .stripwrap{margin-top:4px}
+  .strip{gap:4px}
+  .morebadge{font-size:9px;padding:1px 5px;right:3px;bottom:4px}
+  .tags{margin-top:3px;flex-wrap:wrap;max-height:34px;overflow:hidden}
+  .links{margin-top:3px}
+  .linkbtn{font-size:10.5px;padding:3px 7px;border-radius:8px}
+  .tlmain{gap:6px}
+  .cal.collapsed .calgrid{display:none}
+  .caltoggle{border:1px solid var(--lilac-line);background:#fff;border-radius:8px;
+    font-size:10px;font-weight:700;color:var(--lilac-dd);padding:2px 6px}
+
+  /* ===== 캘린더 날짜 상세 ===== */
+  .calcell.sel{outline:2px solid var(--lilac);background:#EFE4FF}
+  .calcell.sel .dn{color:var(--lilac-d)}
+  .caldet{margin-top:7px;border-top:1px dashed var(--lilac-line);padding-top:6px}
+  .cdhead{display:flex;align-items:baseline;gap:5px;margin:0 0 3px}
+  .cddate{font-size:12px;font-weight:800;color:var(--lilac-d);letter-spacing:-.2px}
+  .cdwd{font-size:9.5px;font-weight:700;color:var(--ink-2)}
+  .cdyr{font-size:8.5px;font-weight:700;color:var(--ink-3)}
+  .cdclose{margin-left:auto;border:1px solid var(--lilac-line);background:#fff;
+    color:var(--lilac-dd);border-radius:7px;font-size:9px;font-weight:700;padding:1px 6px;cursor:pointer}
+  .cdev{display:flex;gap:6px;align-items:flex-start;padding:2.5px 0}
+  .cdtime{flex:none;min-width:32px;text-align:right;font-size:9px;font-weight:800;
+    color:var(--lilac);line-height:1.45;font-variant-numeric:tabular-nums}
+  .cdbody{min-width:0;display:block}
+  .cdtitle{display:block;font-size:10.6px;font-weight:700;color:var(--ink);line-height:1.3}
+  .cdnote{display:block;font-size:9.3px;color:var(--ink-3);line-height:1.36;margin-top:1px}
+  .cdtag{display:inline-block;font-size:8.3px;font-weight:800;color:var(--lilac-dd);
+    background:var(--lilac-soft);border-radius:5px;padding:0 4px;margin-right:3px}
+  .cdrange{font-weight:800;color:var(--lilac-dd);font-size:9px;margin-right:2px}
+  .cdrecs{margin-top:4px;padding-top:4px;border-top:1px solid #F4EEFE}
+  .cdrl{display:block;font-size:9.3px;color:var(--ink-2);line-height:1.4;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .cdgo{margin-top:5px;border:0;background:var(--lilac);color:#fff;border-radius:8px;
+    font-size:10px;font-weight:800;padding:3.5px 9px;cursor:pointer;font-family:inherit}
+  .cdnone{display:block;font-size:9.3px;color:var(--ink-3);margin-top:3px}
+  .cdempty{margin:2px 0 0;font-size:9.6px;color:var(--ink-3)}
+
+  /* ===== 하루 통합 카드 여백·정렬 보정 (2026-12-02) =====
+     density pass 이후 규칙(.card h3{margin:0} 등)이 통합 카드 여백을 0으로 덮어
+     제목이 카드 왼쪽 테두리에 붙어 잘리던 문제를 되돌린다. */
+  .card.daybundle{padding:9px 11px 10px;overflow:hidden;border-color:#E3D5FB;
+    background:linear-gradient(180deg,#FCFAFF,#fff 46%)}
+  .card.daybundle .bhead{padding:0;margin:0;gap:5px 5px;align-items:center}
+  .card.daybundle .bhead .cat{font-size:9.5px;padding:1.5px 6px;line-height:1.45;border-radius:999px}
+  .card.daybundle .bcount{font-size:9.5px;padding:1.5px 7px;line-height:1.45}
+  .card.daybundle h3{margin:7px 0 0;font-size:12.8px;line-height:1.36;letter-spacing:-.2px;
+    font-weight:800;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;
+    overflow:hidden}
+  .card.daybundle .btime{margin:0 0 0 auto;max-width:100%;font-size:9.5px;font-weight:700;
+    color:#A79FBB;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis}
+  .card.daybundle .stripwrap{margin:8px -11px 0;padding:0}
+  .card.daybundle .dstrip{padding:0 11px 2px;scroll-padding:0 11px}
+  .card.daybundle .dstrip .simg.first{margin-left:0}
+  @media (max-width:400px){
+    .card.daybundle{padding:8px 10px 9px}
+    .card.daybundle h3{margin-top:6px;font-size:12.6px}
+    .card.daybundle .stripwrap{margin:7px -10px 0}
+    .card.daybundle .dstrip{padding:0 10px 2px;scroll-padding:0 10px}
+  }
+
+  /* ===== 두 배우 헤더 ===== */
+  header{gap:8px}
+  .brand{flex:1;min-width:0}
+  h1{font-size:17.5px;letter-spacing:-.6px;overflow:hidden;text-overflow:ellipsis}
+  h1 .thin{font-size:12px;letter-spacing:.3px}
+  .roman{font-size:9px;letter-spacing:1.1px}
+  @media (max-width:380px){
+    h1{font-size:15.5px}
+    h1 .thin{font-size:10.5px}
+    .count span{font-size:9px}
+  }
+
+  /* ===== 두 배우 겹침 카드 스위처 (2026-12-02) ===== */
+  .hero-deck{position:relative;height:126px;margin:16px 0 10px}
+  .hcard{
+    position:absolute;top:0;bottom:0;width:72%;padding:11px;border-radius:18px;
+    background:#fff;border:1.5px solid var(--lilac-line);box-shadow:0 6px 20px rgba(36,27,53,.07);
+    cursor:pointer;-webkit-tap-highlight-color:transparent;
+    transition:transform .42s cubic-bezier(.22,.85,.3,1), box-shadow .3s, border-color .3s, background .3s, opacity .3s;
+  }
+  .hcard.left{left:0}
+  .hcard.right{right:0}
+  .hcard.front{
+    z-index:2;border-color:var(--lilac);
+    background:linear-gradient(155deg,#fff 42%,var(--lilac-soft) 135%);
+    box-shadow:0 12px 26px rgba(109,40,217,.18), 0 2px 4px rgba(36,27,53,.05);
+  }
+  .hcard.back{
+    z-index:1;transform:scale(.94);
+    background:linear-gradient(160deg,#fff 26%,var(--lilac-soft) 100%);
+    box-shadow:0 4px 12px rgba(36,27,53,.08);
+  }
+  .hcard.back .hfull{opacity:0;visibility:hidden}
+  .hcard.front .hpeek{opacity:0;visibility:hidden}
+  .hcard:focus-visible{outline:2px solid var(--lilac);outline-offset:2px}
+  .hfull{display:flex;flex-direction:column;height:100%;transition:opacity .18s;text-align:left}
+  .hmain{display:flex;gap:9px;align-items:flex-start;min-width:0}
+  .hav{position:relative;flex:none;width:54px;height:54px}
+  .hav img{width:54px;height:54px;border-radius:50%;object-fit:cover;display:block;
+    box-shadow:0 0 0 2.5px #fff, 0 6px 14px rgba(109,40,217,.18)}
+  .hav .hheart{position:absolute;right:-2px;bottom:-2px;width:18px;height:18px;border-radius:50%;background:#fff;
+    color:var(--lilac);font-size:10px;display:flex;align-items:center;justify-content:center;font-style:normal;
+    box-shadow:0 1px 4px rgba(36,27,53,.18)}
+  .hbody{min-width:0;flex:1;display:flex;flex-direction:column;gap:1px}
+  .hname{font-size:17px;font-weight:800;letter-spacing:-.4px;display:flex;align-items:center;gap:4px;
+    line-height:1.25;white-space:nowrap;color:var(--ink)}
+  .hrole{font-size:10.5px;font-weight:700;color:var(--lilac-d);line-height:1.4;
+    overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .hintro{font-size:10.5px;color:var(--ink-3);font-weight:600;line-height:1.4;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+  .hfoot{margin-top:auto;display:flex;justify-content:flex-start}
+  .hcard .pfollow{margin:0;padding:4px 10px;font-size:10.5px;box-shadow:none}
+  .hpeek{position:absolute;top:0;bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:3px;width:100px;transition:opacity .18s}
+  .hcard.back.left .hpeek{left:4px}
+  .hcard.back.right .hpeek{right:4px}
+  .hpeek .hpeekav{width:38px;height:38px;border-radius:50%;object-fit:cover;
+    box-shadow:0 0 0 2px #fff, 0 4px 10px rgba(109,40,217,.16)}
+  .hpeek b{font-size:11.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink);white-space:nowrap}
+  .hpeek span{font-size:9px;font-weight:800;color:#fff;background:var(--lilac);border-radius:999px;
+    padding:1.5px 7px;letter-spacing:.2px;line-height:1.4}
+
+  /* ===== 김윤식 테마 (하늘색) ===== */
+  body[data-who="yunsik"]{
+    --lilac:#0EA5E9; --lilac-d:#0284C7; --lilac-dd:#075985; --lilac-soft:#E4F4FE;
+    --lilac-line:#CFEAFB; --cream:#F7FCFF;
+    background:
+      radial-gradient(1100px 420px at 50% -140px, #DEF2FF 0%, rgba(222,242,255,0) 62%),
+      var(--cream);
+  }
+  body[data-who="yunsik"] .hcard.front{box-shadow:0 12px 26px rgba(2,132,199,.18), 0 2px 4px rgba(36,27,53,.05)}
+  body[data-who="yunsik"] .hav .hheart,body[data-who="yunsik"] .pavatar{box-shadow:0 6px 14px rgba(2,132,199,.2)}
+  body[data-who="yunsik"] .verified{background:linear-gradient(135deg,#7DD3FC,#0284C7)}
+  body[data-who="yunsik"] .chip[aria-pressed="true"]{box-shadow:0 4px 12px rgba(2,132,199,.3)}
+  body[data-who="yunsik"] .daybundle{border-color:#CFEAFB;background:linear-gradient(180deg,#F7FCFF,#fff 46%)}
+  body[data-who="yunsik"] .daybundle .bcount{color:#0369A1;background:#E0F2FE}
+  body[data-who="yunsik"] .calcell.trip{background:#DBF0FE}
+  body[data-who="yunsik"] .calcell.trip.start,body[data-who="yunsik"] .calcell.trip.end{background:#BFE6FD}
+  body[data-who="yunsik"] .calcell.sel{background:#E4F4FE}
+  body[data-who="yunsik"] .thumb.solo img{background:#F2FAFF}
+  body[data-who="yunsik"] .pcard{background:linear-gradient(150deg,#EFF9FF 0%,#FFFFFF 46%,#F7FCFF 100%)}
+  body[data-who="yunsik"] .dday.soon{background:#E0F2FE;color:#075985}
+  body[data-who="yunsik"] .dday.now{background:linear-gradient(135deg,#0EA5E9,#0284C7)}
+  body[data-who="yunsik"] .sdate{background:#E4F4FE}
+  body[data-who="yunsik"] .memobtn,body[data-who="yunsik"] .tagadd{border-color:#A9DCF7}
+  body[data-who="yunsik"] #memocopy{background:#0EA5E9}
+  body[data-who="yunsik"] .lbcard{background:#081A27}
+  body[data-who="yunsik"] .lbdetail{background:#0D2233}
+  body[data-who="yunsik"] .lbstage{background:#061520}
+  @media (min-width:620px){
+    .hero-deck{height:150px;margin:18px 0 12px}
+    .hcard{width:66%;padding:14px 16px;border-radius:20px}
+    .hav,.hav img{width:72px;height:72px}
+    .hname{font-size:21px;gap:5px}
+    .hname .verified{width:18px;height:18px}
+    .hrole{font-size:12.5px}
+    .hintro{font-size:12.5px}
+    .hcard .pfollow{font-size:11.5px;padding:6px 12px}
+    .hpeek .hpeekav{width:46px;height:46px}
+    .hpeek b{font-size:13px}
+    .hpeek span{font-size:10px}
+  }
+  @media (max-width:360px){
+    .hcard{width:74%;padding:9px}
+    .hav,.hav img{width:46px;height:46px}
+    .hname{font-size:15.5px}
+    .hrole,.hintro{font-size:9.8px}
+    .hpeek{width:88px}
+  }
+
+  /* ===== 김윤식 단독 아카이브 · 촬영(🎬) 강조 (2026-12-03) ===== */
+  .hero-deck{height:auto}
+  .hcard.solo{position:relative;width:100%;height:auto;min-height:112px;cursor:default;transform:none}
+  .hcard.solo .hfull{opacity:1;visibility:visible}
+  .hcard.solo .hpeek{display:none}
+  .calcell.shoot{background:#FEF1DF;border-color:#F6D7AC;cursor:pointer}
+  .calcell.shoot .ev{color:#B45309}
+  .calcell.shoot .dn{color:#8A4B0F}
+  .calcell.shoot.rstart{border-top-left-radius:7px;border-bottom-left-radius:7px}
+  .calcell.shoot.rend{border-top-right-radius:7px;border-bottom-right-radius:7px}
+  .calcell.shoot.approx{background:#FFF9EE}
+  .calcell.shoot.approx .ev{color:#A16207}
+  .calcell.shoot.approx.rstart,.calcell.shoot.approx.rend{border:1px dashed #E8C48B}
+  .calcell.shoot.sel{background:#FBE3C2;outline-color:#B45309}
+  .calcell.shoot.sel .dn{color:#8A4B0F}
+  .calcell.today.shoot{box-shadow:inset 0 0 0 1.6px #B45309}
+  .cdtag.shoot{background:#FEF1DF;color:#B45309}
+  .cardtop .tm.period{color:#B45309;background:#FEF1DF;border-radius:6px;padding:0 5px;font-weight:800}
+  .sect h2 .shootmark{font-size:12px;color:#B45309}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <span class="heart" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-7.5-4.6-9.6-9.1C1 8.4 3.1 4.7 6.7 4.7c2 0 3.6 1.1 4.5 2.6.2.3.6.3.8 0 .9-1.5 2.5-2.6 4.5-2.6 3.6 0 5.7 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></span>
+      <div>
+        <h1>김윤식 <span class="thin">ARCHIVE</span></h1>
+        <p class="roman">KIM YOON SIK · OFFICIAL LOG</p>
+      </div>
+    </div>
+    <div class="count" id="count"><b>—</b><span>아카이브</span></div>
+  </header>
+
+  <section class="hero-deck" id="herodeck" aria-label="김윤식 프로필"></section>
+
+  <div class="cal" id="cal" aria-label="월간 일정 달력"></div>
+  <div class="tabsbar">
+    <div class="chips" id="chips" role="group" aria-label="플랫폼 필터"></div>
+  </div>
+
+  <div class="tagbar" id="tagbar" hidden><button type="button" id="tagcopy">태그 수정분 복사(JSON)</button><span id="tagnote"></span></div>
+  <div class="searchbox">
+    <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5 21 21" stroke-linecap="round"/></svg></span>
+    <input id="q" type="search" placeholder="키워드로 찾기 — 마카오, 화보집, DPDP" autocomplete="off" aria-label="아카이브 검색">
+    <button id="qclear" type="button" hidden aria-label="검색어 지우기">✕</button>
+  </div>
+
+  <div class="metaline">
+    <div class="info" id="info">불러오는 중…</div>
+    <div class="sorttoggle" role="group" aria-label="정렬">
+      <button type="button" id="sort-desc" aria-pressed="true">최신순</button>
+      <button type="button" id="sort-asc" aria-pressed="false">과거순</button>
+    </div>
+  </div>
+
+  <main id="view" aria-live="polite"></main>
+
+  <footer>
+    <b>김윤식 ARCHIVE</b> · 공식 계정과 보도에 올라온 기록, 그리고 저장해 둔 사진을 함께 모았습니다. 미니 캘린더에서 다가오는 촬영·팬미팅 일정을 색으로 확인할 수 있고, ‘사진첩’ 탭은 저장일 기준입니다.<br>
+    새 기록은 <b>archive.json</b>에 항목을 추가하고 <b>python3 build.py</b>를 실행하면 이 페이지에 그대로 반영됩니다.<br>
+    <span id="updated"></span>
+  </footer>
+</div>
+
+<nav class="tabbar" role="tablist" aria-label="보기 전환">
+  <div class="tabinner">
+    <button class="tab" type="button" role="tab" data-view="timeline" aria-selected="true"><span class="em" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="16" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/><path d="M8 14h3M8 17.5h6"/></svg></span>타임라인</button>
+    <button class="tab" type="button" role="tab" data-view="gallery" aria-selected="false"><span class="em" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="8.5" cy="9.5" r="1.6"/><path d="M4.5 17.5 10 12l4 4 2.5-2.5 3 3"/></svg></span>갤러리</button>
+    <button class="tab" type="button" role="tab" data-view="profile" aria-selected="false"><span class="em" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s6.5-6.1 6.5-11a6.5 6.5 0 0 0-13 0c0 4.9 6.5 11 6.5 11z"/><circle cx="12" cy="10" r="2.4"/></svg></span>프로필·일정</button>
+  </div>
+</nav>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="게시물 상세" hidden>
+  <div class="lbcard" id="lbcard">
+    <div class="lbhead">
+      <span id="lbplat"></span>
+      <span class="lbcap" id="lbcap"></span>
+      <button class="lbclose" type="button" id="lbclose" aria-label="닫기">✕</button>
+    </div>
+    <div class="lbstage">
+      <button class="lbbtn prev" type="button" id="lbprev" aria-label="이전">‹</button>
+      <img id="lbimg" alt="">
+      <iframe id="lbvid" title="영상" allow="autoplay; fullscreen; encrypted-media" allowfullscreen hidden></iframe>
+      <div class="lbph" id="lbph" hidden><span class="big" id="lbphbig"></span><span id="lbphtx">사진 없음 · 원문에서 확인</span></div>
+      <button class="lbbtn next" type="button" id="lbnext" aria-label="다음">›</button>
+    </div>
+    <div class="lbdetail" id="lbdetail">
+      <h3 id="lbtitle"></h3>
+      <p class="lbsum" id="lbsum"></p>
+      <div class="lbtags" id="lbtags"></div>
+      <div class="lblinks" id="lblinks"></div>
+      <div class="lbmemo" id="lbmemo" hidden>
+        <span class="lbmtarget" id="lbmtarget"></span>
+        <div class="lbmrow">
+          <input id="lbmtext" type="text" placeholder="이 사진 수정 메모 (예: 10/19 MLB로 이동)" autocomplete="off" aria-label="사진 수정 메모">
+          <button type="button" id="lbmsave">저장</button>
+          <button type="button" id="lbmdel" hidden>삭제</button>
+        </div>
+        <p class="lbmnote" id="lbmnote"></p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="memobar" id="memobar" hidden>
+  <span class="mcount" id="memocount">📋 수정 메모 0건</span>
+  <button type="button" id="memocopy">복사</button>
+  <button type="button" id="memoclear">비우기</button>
+</div>
+
+<div class="sheet" id="memobox" role="dialog" aria-modal="true" aria-label="카드 수정 메모" hidden>
+  <div class="sheetpanel">
+    <div class="sheethead"><b id="memotitle">수정 메모</b><button type="button" id="memoclose" aria-label="닫기">✕</button></div>
+    <textarea id="memotext" rows="3" placeholder="이 기록에 대한 수정 메모 (예: 날짜 2026-09-24)"></textarea>
+    <div class="srow"><button type="button" id="memosave">저장</button><button type="button" id="memodel" hidden>삭제</button></div>
+    <p class="snote" id="memonote">이 브라우저에 자동 저장됩니다.</p>
+  </div>
+</div>
+
+<div class="sheet" id="copybox" role="dialog" aria-modal="true" aria-label="수정 메모 복사" hidden>
+  <div class="sheetpanel">
+    <div class="sheethead"><b>📋 수정 메모 복사</b><button type="button" id="copyclose" aria-label="닫기">✕</button></div>
+    <textarea id="copytext" rows="6" readonly></textarea>
+    <div class="srow"><button type="button" id="copyselect">전체 선택</button><button type="button" id="copydone">닫기</button></div>
+    <p class="snote">클립보드에 복사되지 않았다면 위 내용을 길게 눌러 선택해 복사하세요.</p>
+  </div>
+</div>
+
+<script type="application/json" id="boot-fallback">{"version":2,"meta":{"title":"김윤식 ARCHIVE","roman":"KIM YOON SIK","handle":"@kimyoonsik_","subtitle":"2026년 7월 ~ 2027년 6월, 공식 활동 기록과 촬영·팬미팅 일정","updated":"2026-12-03","periodStart":"2026-07-05","periodEnd":"2027-06-26","note":"김윤식의 공식 인스타그램·소속사·중국 브랜드 채널과 보도에 실제로 올라온 기록을 모았습니다. 일정은 yoonsiksiwookr.github.io의 일정 데이터(구글 시트 연동)에서 김윤식·공동 일정을 그대로 가져왔고, 2026-12-19 단독 팬미팅 <반가워요! 김윤식입니다>처럼 확인된 일정을 더했습니다. 촬영 일정은 확인된 것만 '🎬 촬영'으로 기록하며, 확인되지 않은 촬영은 추측해서 넣지 않습니다. 현장 사진이나 비하인드가 나오면 같은 카드에 사진을 붙이면 됩니다."},"platforms":[{"id":"instagram","label":"인스타","emoji":"📸","c":"#C13584","soft":"#FCE9F3"},{"id":"official","label":"공식·X","emoji":"💜","c":"#6D28D9","soft":"#F0E8FE"},{"id":"youtube","label":"유튜브","emoji":"▶️","c":"#B45309","soft":"#FDEEE5"},{"id":"xiaohongshu","label":"샤오홍슈","emoji":"📕","c":"#D92B3F","soft":"#FDE9EC"},{"id":"press","label":"기사·행사","emoji":"📰","c":"#0369A1","soft":"#E6F3FB"},{"id":"fan","label":"사진첩","emoji":"📷","c":"#0F766E","soft":"#E6F7F4"},{"id":"shoot","label":"촬영","emoji":"🎬","c":"#B45309","soft":"#FEF1DF"}],"profile":{"name":"김윤식","roman":"KIM YOON SIK","hanja":"金允植","birthday":"5월 18일","based":"서울 · 애닉이엔티(ANIC ENT)","tags":["배우","〈검사실의 제안〉 주태선 역","JTBC 〈50일의 썸〉","넷플릭스 〈할매〉","SANSHI","freiol","RockingZoo","Aarye"],"lines":["2018년 웹드라마로 데뷔해 몇 해 동안 윤도건이라는 예명으로 활동했고, 2024년 본명으로 돌아왔다.","2026년 드라마 〈검사실의 제안〉 주태선 역으로 주연을 맡았고, 박시우와 함께 마카오·방콕·호찌민 팬미팅 무대에 올랐다.","차기작은 JTBC 〈50일의 썸〉(양지훈 역, 8부작)과 넷플릭스 〈할매〉(김수겸 역) — 모두 2027년 공개를 목표로 한다.","중국에서는 삼식(SANSHI)·프라이웰(freiol)·리켄(LEECN)·락킹주(RockingZoo)·Aarye(안우예) 브랜드와 함께하고, 12월 19일 첫 단독 팬미팅을 연다."],"stats":[{"label":"데뷔","value":"2018"},{"label":"첫 주연","value":"2026 〈검사실의 제안〉"},{"label":"첫 단독 팬미팅","value":"2026-12-19"}],"role":"배우 · ANIC ENT","intro":"공식 SNS·보도만 모은 기록","photo":"assets/ys-avatar.jpg"},"official":[{"label":"김윤식 인스타그램","handle":"@kimyoonsik_","url":"https://www.instagram.com/kimyoonsik_/","kind":"instagram"},{"label":"애닉이엔티 인스타","handle":"@anicent_official","url":"https://www.instagram.com/anicent_official/","kind":"instagram"},{"label":"프롬 스토어 (시즌그리팅)","handle":"store.frommyarti.com","url":"https://store.frommyarti.com/","kind":"shop"},{"label":"2027 시즌그리팅 [IN BETWEEN]","handle":"fromm store","url":"https://store.frommyarti.com/goods/73020","kind":"shop"},{"label":"팬미팅 예매 공지 (티켓링크)","handle":"ticketlink.co.kr","url":"https://m.ticketlink.co.kr/help/notice/66623","kind":"shop"},{"label":"데이즈드 코리아 인스타","handle":"@dazedkorea","url":"https://www.instagram.com/dazedkorea/","kind":"magazine"},{"label":"백상예술대상 인스타","handle":"@baeksang.official","url":"https://www.instagram.com/baeksang.official/","kind":"magazine"}],"schedule":[{"date":"2026-07-22","title":"화보 피가로 촬영","tag":"화보","calLabel":"촬영"},{"date":"2026-08-22","title":"검사실의 제안 서울 팬미팅","tag":"팬미팅","calLabel":"서울팬미","time":"14:00","note":"명화라이브홀"},{"date":"2026-09-20","title":"Aarye(安野屋) 브랜드 앰배서더 공개","tag":"화보","calLabel":"Aarye"},{"date":"2026-10-03","title":"YOHJI YAMAMOTO SS27","tag":"행사","calLabel":"요지","time":"02:00","note":"파리 PFW"},{"date":"2026-10-03","title":"검사실의 제안 방영 100일","tag":"기념일","calLabel":"100일"},{"date":"2026-10-04","title":"LACOSTE SS27","tag":"행사","calLabel":"라코스테","time":"17:30","note":"파리 PFW"},{"date":"2026-10-08","title":"SANSHI 인터뷰","tag":"인터뷰","calLabel":"SANSHI","time":"18:00"},{"date":"2026-10-08","title":"SEROVA 비하인드 프로필 비디오","tag":"활동","calLabel":"SEROVA","time":"19:00"},{"date":"2026-10-08","title":"LEECN 라이브","tag":"라이브","calLabel":"LEECN","time":"20:30"},{"date":"2026-10-08","title":"SEROVA 버라이티쇼 인터뷰 비디오","tag":"인터뷰","calLabel":"SEROVA","time":"21:00"},{"date":"2026-10-08","title":"교통카드 영상통화","tag":"영상","calLabel":"영상","time":"22:30"},{"date":"2026-10-10","title":"프라이웰 freiol 티저 포스터 공개","tag":"화보","calLabel":"freiol","time":"11:00"},{"date":"2026-10-11","title":"프라이웰 freiol 티저 영상 공개","tag":"영상","calLabel":"freiol","time":"11:00"},{"date":"2026-10-11","title":"SEROVA 영상 공개","tag":"영상","calLabel":"SEROVA","time":"11:00"},{"date":"2026-10-12","title":"freiol 브랜드 앰배서더 발표","tag":"활동","calLabel":"freiol","time":"11:00"},{"date":"2026-10-12","title":"프라이웰 freiol WB 영상공개","tag":"영상","calLabel":"freiol","time":"11:30"},{"date":"2026-10-12","title":"프라이웰 freiol 옥외 대형 스크린 5개 도시 공개","tag":"활동","calLabel":"freiol","time":"12:00"},{"date":"2026-10-12","title":"프라이웰 freiol 샤오홍슈 영상공개","tag":"영상","calLabel":"freiol","time":"14:14"},{"date":"2026-10-13","title":"freiol 제품소개","tag":"활동","calLabel":"freiol","time":"11:30"},{"date":"2026-10-13","title":"freiol 현장 꽃 장식 영상 1","tag":"영상","calLabel":"freiol","time":"14:14"},{"date":"2026-10-13","title":"freiol 김윤식 상품 소개 영상 2","tag":"영상","calLabel":"freiol","time":"15:00"},{"date":"2026-10-13","title":"freiol 브랜드 상품 소개 영상 2","tag":"영상","calLabel":"freiol","time":"16:20"},{"date":"2026-10-14","title":"프라이웰 freiol 촬영 현장 영상공개","tag":"화보","calLabel":"freiol","time":"11:00"},{"date":"2026-10-14","title":"freiol 주변 상품 2차 이벤트","tag":"활동","calLabel":"freiol","time":"11:30"},{"date":"2026-10-14","title":"freiol ID 영상 2","tag":"영상","calLabel":"freiol","time":"12:00"},{"date":"2026-10-14","title":"freiol 현장 꽃 장식 영상 2","tag":"영상","calLabel":"freiol","time":"13:00"},{"date":"2026-10-14","title":"프라이웰 freiol Q&A 영상 공개","tag":"인터뷰","calLabel":"freiol","time":"16:00"},{"date":"2026-10-15","title":"프라이웰 freiol 배경화면 공개","tag":"활동","calLabel":"freiol","time":"12:00"},{"date":"2026-10-15","title":"프라이웰 freiol 비하인드 영상 공개","tag":"영상","calLabel":"freiol","time":"13:00"},{"date":"2026-10-16","title":"NYLON 10월호 미리보기","tag":"활동","calLabel":"NYLON","time":"14:00"},{"date":"2026-10-16","title":"NYLON 10월호 미리보기2","tag":"활동","calLabel":"NYLON","time":"14:20"},{"date":"2026-10-16","title":"NYLON 10월호 영상공개 챕터1","tag":"영상","calLabel":"NYLON","time":"14:45"},{"date":"2026-10-16","title":"NYLON 10월호 영상공개 챕터2","tag":"영상","calLabel":"NYLON","time":"15:00"},{"date":"2026-10-16","title":"NYLON 10월호 영상공개 챕터3","tag":"영상","calLabel":"NYLON","time":"15:20"},{"date":"2026-10-17","title":"인천-마카오 이동","tag":"이동","calLabel":"이동"},{"date":"2026-10-18","title":"마카오 팬미팅","tag":"팬미팅","calLabel":"마카오팬미","time":"14:00","note":"마카오 브로드웨이"},{"date":"2026-10-19","title":"NYLON A형 화보 공개","tag":"화보","calLabel":"NYLON","time":"14:00"},{"date":"2026-10-19","title":"NYLON B형 화보 공개","tag":"화보","calLabel":"NYLON","time":"14:18"},{"date":"2026-10-19","title":"NYLON 10월호 챕터1 영상 공개","tag":"영상","calLabel":"NYLON","time":"14:40"},{"date":"2026-10-19","title":"NYLON 10월호 챕터2 영상 공개","tag":"영상","calLabel":"NYLON","time":"15:18"},{"date":"2026-10-19","title":"NYLON 10월호 챕터3 영상 공개","tag":"영상","calLabel":"NYLON","time":"15:38"},{"date":"2026-10-19","title":"NYLON 촬영 현장 영상","tag":"화보","calLabel":"NYLON","time":"16:27"},{"date":"2026-10-19","title":"NYLON 표지촬영 현장 영상","tag":"화보","calLabel":"NYLON","time":"17:04"},{"date":"2026-10-19","title":"NYLON 자기소개 영상","tag":"영상","calLabel":"NYLON","time":"18:56"},{"date":"2026-10-19","title":"마카오-인천 이동","tag":"이동","calLabel":"이동"},{"date":"2026-10-20","title":"NYLON 브이로그 영상","tag":"영상","calLabel":"브이로그","time":"09:22"},{"date":"2026-10-20","title":"녹색동행카드 펜던트 사진 공개","tag":"화보","calLabel":"녹색카드","time":"11:24"},{"date":"2026-10-20","title":"녹색동행카드 영상 공개","tag":"영상","calLabel":"녹색카드","time":"15:00"},{"date":"2026-10-21","title":"녹색동행카드 굿즈 사양 공개","tag":"활동","calLabel":"녹색카드","time":"11:00"},{"date":"2026-10-21","title":"녹색동행교통카드 비하인드영상","tag":"영상","calLabel":"녹색카드","time":"15:00"},{"date":"2026-10-21","title":"녹색동행카드 비하인드영상2","tag":"영상","calLabel":"녹색카드","time":"17:00"},{"date":"2026-10-21","title":"넷플릭스 \"할매\" 합류소식","tag":"캐스팅","calLabel":"캐스팅"},{"date":"2026-10-22","title":"녹색동행카드 기념펜던트 교통카드 발표","tag":"활동","calLabel":"녹색카드","time":"11:00"},{"date":"2026-10-22","title":"LEECN 오픈 예고 홍보 포스터 공개","tag":"화보","calLabel":"LEECN","time":"11:00"},{"date":"2026-10-22","title":"방콕 팬미팅 인사 영상","tag":"팬미팅","calLabel":"영상","time":"14:00"},{"date":"2026-10-22","title":"녹색동행카드 비하인드 영상","tag":"영상","calLabel":"녹색카드","time":"15:00"},{"date":"2026-10-22","title":"녹색동행카드 비하인드 영상2","tag":"영상","calLabel":"녹색카드","time":"17:06"},{"date":"2026-10-22","title":"녹색동행카드 중국어 음성","tag":"활동","calLabel":"녹색카드","time":"21:01"},{"date":"2026-10-23","title":"LEECN 향수 감정·감별 이벤트 예열 포스터 공개","tag":"화보","calLabel":"LEECN","time":"11:00"},{"date":"2026-10-23","title":"LEECN 예열 영상 공개","tag":"영상","calLabel":"LEECN","time":"11:05"},{"date":"2026-10-24","title":"LEECN 향수 예열 홍보 포스터 공개 주변 홍보 포스터 공개 및 사전 예약 링크 오픈","tag":"화보","calLabel":"LEECN","time":"11:00"},{"date":"2026-10-24","title":"LEECN 향수 소개 포스터 공개","tag":"화보","calLabel":"LEECN","time":"11:05"},{"date":"2026-10-24","title":"스낵 페이퍼 한정 스페셜 출시","tag":"발매","calLabel":"스낵","time":"15:49"},{"date":"2026-10-24","title":"스낵 페이퍼 한정 스페셜 구매 링크","tag":"활동","calLabel":"스낵","time":"21:00"},{"date":"2026-10-25","title":"LEECN 공식 홍보 영상 공개 판매 방식 안내 포스터 및 판매 링크 오픈","tag":"발매","calLabel":"LEECN","time":"11:00"},{"date":"2026-10-25","title":"LEECN 비하인드 영상 공개","tag":"영상","calLabel":"LEECN","time":"14:14"},{"date":"2026-10-25","title":"LEECN 굿즈 예약 판매 링크 안내","tag":"발매","calLabel":"LEECN","time":"20:56"},{"date":"2026-10-25","title":"LEECN Redemption 향수 영상","tag":"영상","calLabel":"LEECN","time":"21:05"},{"date":"2026-10-26","title":"LEECN 촬영 비하인드","tag":"화보","calLabel":"LEECN","time":"18:20"},{"date":"2026-10-29","title":"프라이웰 freiol 한정판 선물세트 구매링크 안내","tag":"활동","calLabel":"freiol","time":"19:00"},{"date":"2026-10-30","title":"프라이웰 freiol 한정판 상품 티저 사진 공개","tag":"화보","calLabel":"freiol","time":"11:00"},{"date":"2026-10-30","title":"인천-방콕 이동","tag":"이동","calLabel":"이동"},{"date":"2026-10-31","title":"방콕 팬미팅","tag":"팬미팅","calLabel":"방콕팬미","time":"15:00","note":"방콕 PHENIX GRAND BALLROOM"},{"date":"2026-11-01","title":"프라이웰 freiol 한정판 선물세트 판매 시작","tag":"발매","calLabel":"freiol","time":"11:00"},{"date":"2026-11-01","title":"LEECN 신청 안내 홍보 포스터","tag":"화보","calLabel":"LEECN","time":"13:00"},{"date":"2026-11-01","title":"freiol 오프라인 행사","tag":"행사","calLabel":"freiol","note":"중국 닝보"},{"date":"2026-11-02","title":"중국-한국 이동","tag":"이동","calLabel":"이동"},{"date":"2026-11-03","title":"프라이웰 freiol 브랜드론칭 이벤트 후기 영상","tag":"영상","calLabel":"freiol","time":"17:00"},{"date":"2026-11-04","title":"파리 패션위크 브이로그","tag":"영상","calLabel":"브이로그","time":"14:24"},{"date":"2026-11-04","title":"틱장애 아동 지원을 위한 기부👏👍","tag":"활동","calLabel":"기부"},{"date":"2026-11-05","title":"프라이웰 freiol 굿즈 풀세트 언박싱 영상","tag":"영상","calLabel":"freiol","time":"11:00"},{"date":"2026-11-05","title":"프라이웰 freiol 오프라인 행사 후기사진","tag":"행사","calLabel":"freiol","time":"18:00"},{"date":"2026-11-08","title":"마카오 팬미팅 브이로그","tag":"팬미팅","calLabel":"브이로그","time":"18:57"},{"date":"2026-11-10","title":"2027 시즌그리팅 [IN BETWEEN] 출시예정","tag":"발매","calLabel":"예판","time":"15:00"},{"date":"2026-11-14","title":"김포-상하이 출국","tag":"이동","calLabel":"출국"},{"date":"2026-11-14","title":"LEEKN 이벤트","tag":"활동","calLabel":"활동","note":"상하이"},{"date":"2026-11-14","title":"상하이-김포 입국","tag":"이동","calLabel":"입국"},{"date":"2026-11-18","time":"21:00","title":"백상예술대상 공식 인스타 — 김윤식 영상통화","tag":"영상","calLabel":"백상영상"},{"date":"2026-11-19","time":"18:30","title":"2027 시즌그리팅 [IN BETWEEN] 티저 릴스","tag":"발매","calLabel":"티저"},{"date":"2026-11-20","title":"SANSHI 三式 2.0 사진 공개","tag":"화보","calLabel":"SANSHI","time":"13:00"},{"date":"2026-11-20","title":"SANSHI 三式 2.0 사진2","tag":"화보","calLabel":"SANSHI","time":"14:00"},{"date":"2026-11-20","title":"SANSHI 三式 2.0 사진공개3","tag":"화보","calLabel":"SANSHI","time":"15:00"},{"date":"2026-11-20","title":"SANSHI 三式 Q&A 영상","tag":"인터뷰","calLabel":"SANSHI","time":"17:00"},{"date":"2026-11-20","time":"17:40","title":"호찌민 팬미팅 출국 (인천공항)","tag":"이동","calLabel":"호찌민출국"},{"date":"2026-11-20","title":"SANSHI 三式 2.0 영상&사진","tag":"영상","calLabel":"SANSHI"},{"date":"2026-11-21","title":"검사실의 제안 팬미팅","tag":"팬미팅","calLabel":"호찌민팬미","time":"15:00","note":"베트남 호찌민"},{"date":"2026-11-21","time":"17:19","title":"인스타 「너라서 행복해🎁」 릴스","tag":"영상","calLabel":"릴스"},{"date":"2026-11-22","title":"SANSHI 三式 2.0 예약판매시작","tag":"발매","calLabel":"SANSHI","time":"11:00"},{"date":"2026-11-22","title":"SANSHI 三式 라이브 스트리밍 공지","tag":"라이브","calLabel":"SANSHI","time":"15:00"},{"date":"2026-11-22","title":"호찌민 팬미팅 후 귀국 (인천공항 입국)","tag":"이동","calLabel":"호찌민입국"},{"date":"2026-11-23","title":"RockingZoo 라이브 예고 공지","tag":"라이브","calLabel":"락킹주","time":"11:00"},{"date":"2026-11-23","title":"SANSHI 三式 준비과정 하이라이트","tag":"활동","calLabel":"SANSHI","time":"13:00"},{"date":"2026-11-23","title":"SANSHI 三式 라이브","tag":"라이브","calLabel":"SANSHI","time":"21:00"},{"date":"2026-11-25","title":"KIMYOONSIK 2027 SEASON'S GREETINGS [IN BETWEEN] 대면 팬싸 당첨발표","tag":"팬싸","calLabel":"팬사인회","time":"15:00"},{"date":"2026-11-25","title":"RockingZoo 라이브","tag":"라이브","calLabel":"락킹주","time":"20:00"},{"date":"2026-11-25","title":"Spes 영상통화 싸인회","tag":"영상","calLabel":"Spes"},{"date":"2026-11-27","title":"팬미팅 멤버쉽 선예매 인증 기간 27일 18:00~30일 23:59","tag":"예매","calLabel":"예매","endDate":"2026-11-30","time":"18:00","note":"2026-11-30까지"},{"date":"2026-11-27","title":"인천-마카오 출국","tag":"이동","calLabel":"출국"},{"date":"2026-11-28","title":"검사실의 제안 팬미팅","tag":"팬미팅","calLabel":"마카오팬미","time":"15:00","note":"중국 마카오"},{"date":"2026-11-30","time":"18:30","title":"데이즈드 릴스 ‘김윤식이 사이코가 된다면’","tag":"영상","calLabel":"사이코"},{"date":"2026-11-30","title":"팬미팅 멤버쉽 선예매","tag":"예매","calLabel":"예매","time":"20:00"},{"date":"2026-12-01","time":"18:14","title":"데이즈드 코리아 이모지 퀴즈 릴스·유튜브","tag":"영상","calLabel":"데이즈드"},{"date":"2026-12-01","title":"팬미팅 일반 예매","tag":"예매","calLabel":"예매","time":"20:00"},{"date":"2026-12-09","title":"팬미팅 라이브 스트리밍 판매 시작","tag":"라이브","calLabel":"라이브","time":"16:00"},{"date":"2026-12-09","title":"데이즈드 코리아 2026 무비 에디션 발매","tag":"발매","calLabel":"데이즈드","note":"부록 A·B·C 3종 · 권당 2만 원(할인가 약 1만 9천 원) · 알라딘·교보 등 온라인 서점"},{"date":"2026-12-10","title":"알라딘 데이즈드 D형(부록 B) 출고","tag":"발매","calLabel":"데이즈드출고","note":"11-26 주문분 · 출고 알림 대기"},{"date":"2026-12-15","title":"2026 에이판 스타 어워즈 투표 마감","tag":"시상식","calLabel":"투표마감","time":"23:59","note":"유픽 50% + 아이돌챔프 50% · 남자 배우 인기상·베스트 커플상 후보"},{"date":"2026-12-19","title":"2026 김윤식 팬미팅 <반가워요! 김윤식입니다> 1회차","tag":"팬미팅","calLabel":"윤식팬미","time":"15:00","note":"연세대학교 백주년기념관 콘서트홀"},{"date":"2026-12-19","title":"2026 김윤식 팬미팅 <반가워요! 김윤식입니다> 2회차","tag":"팬미팅","calLabel":"윤식팬미","time":"19:00","note":"연세대학교 백주년기념관 콘서트홀"},{"date":"2026-12-23","title":"2026 에이판 스타 어워즈 본식","tag":"시상식","calLabel":"에이판","note":"상명아트센터 계당홀"},{"date":"2027-05-18","title":"생일","tag":"생일","calLabel":"생일"},{"date":"2027-06-26","title":"검사실의 제안 방영 1주년","tag":"기념일","calLabel":"1주년"}],"entries":[{"id":"2026-07-05-netflix-halmae-shoot","date":"2026-07-05","ongoing":true,"approx":true,"platform":"shoot","kind":"event","media":false,"calLabel":"할매","title":"넷플릭스 〈할매〉 촬영","summary":"넷플릭스 시리즈 〈할매〉 제작 촬영이 2026-07-05 크랭크인해 이어지고 있다. 김윤식은 청화그룹 행동대 2팀 부팀장 김수겸 역으로 합류가 10-21 보도됐다. 11-05 보도는 '촬영을 마친', 11-20 보도는 '촬영에 한창'으로 갈려 정확한 종료 시점은 확인되지 않았다. 김윤식의 개인 촬영일도 비공개라, 달력에는 제작 촬영 기간을 보도 기준(≈)으로 오늘까지 이어 칠한다.","tags":["촬영","할매","넷플릭스","김수겸"],"links":[{"label":"나무위키 〈할매〉 촬영 기간","url":"https://namu.wiki/w/%ED%95%A0%EB%A7%A4(%EB%93%9C%EB%9D%BC%EB%A7%88)"},{"label":"스탭 공고 (7/5 크랭크인 이후 6~7개월)","url":"https://www.filmmakers.co.kr/proCrewRecruiting/28636512"},{"label":"KtN 11-21 배우 인사이트","url":"http://www.k-trendynews.com/news/articleView.html?idxno=207085"}],"thumbs":[],"thumb":""},{"id":"2026-07-22-figaro-shoot","date":"2026-07-22","platform":"shoot","kind":"event","media":false,"title":"화보 마담 피가로 촬영","summary":"공동 일정 시트에 '화보 피가로 촬영'으로 잡혀 있던 날. 박시우·김윤식 두 사람 일정으로 기록돼 있고, 아직 현장 사진은 공개되지 않았다. 사진·비하인드가 풀리면 이 카드에 그대로 붙인다.","tags":["촬영","화보","피가로"],"shoot":true,"links":[{"label":"일정 원문 (yoonsiksiwookr)","url":"https://yoonsiksiwookr.github.io/index.html"}],"thumbs":[],"thumb":""},{"id":"2026-09-20-aarye-ambassador","date":"2026-09-20","time":"10:05","platform":"official","kind":"news","media":true,"title":"Aarye(安野屋) 첫 브랜드 앰배서더 공개","summary":"2026-09-20 뷰티 브랜드 Aarye(安野屋, 한국 팬덤은 ‘안우예’)가 김윤식을 첫 브랜드 앰배서더로 공개했다. 웨이보 글은 ‘清冽的果香在静谧中缓缓流淌… 很高兴成为 @Aarye安野屋 品牌大使! 「允」你香甜，「植」手可及’이라고 전했다. 핸드크림·립 제품 화보와 굿즈 포카까지 이어졌다.","tags":["Aarye","안우예","앰배서더","화보"],"links":[{"label":"웨이보 원문","url":"https://weibo.com/9118458188/5345164316639851"}],"thumbs":["assets/ys-aarye-1.jpg","assets/ys-aarye-2.jpg","assets/ys-aarye-3.jpg"],"thumb":"assets/ys-aarye-1.jpg"},{"id":"2026-10-19-nylon-october","date":"2026-10-19","time":"14:00","platform":"press","kind":"photo","media":true,"title":"NYLON 10월호 커버·화보 6종 공개","summary":"10-19 14:00 NYLON 10월호 판매와 함께 A·B형 화보가 차례로 공개됐다. 같은 날 챕터 영상 3편과 촬영 현장·자기소개 영상까지 이어졌고, 야외 로케이션 커버컷과 실내 화보를 함께 실었다.","tags":["NYLON","화보","10월호","커버"],"links":[{"label":"NYLON 코리아","url":"https://www.instagram.com/nylonkorea/"}],"thumbs":["assets/ys-nylon-cover.jpg","assets/ys-nylon-1.jpg","assets/ys-nylon-2.jpg"],"thumb":"assets/ys-nylon-cover.jpg"},{"id":"2026-11-01-jtbc-fifty-days-shoot","date":"2026-11-01","ongoing":true,"approx":true,"platform":"shoot","kind":"event","media":false,"calLabel":"썸","title":"JTBC 〈50일의 썸〉 촬영","summary":"JTBC 〈50일의 썸〉(40분 8부작, 2027년 방송 목표) 촬영이 10월 말~11월 초 시작돼 이어지고 있다. 김윤식은 신세기 디지털 홍대점 점장 양지훈 역. 정확한 시작일·종료일은 비공개라 11-01부터 보도 기준(≈)으로 칠하고 오늘까지 이어 붙인다.","tags":["촬영","50일의 썸","JTBC","양지훈"],"links":[{"label":"조이뉴스24 10-01 (10월 말~11월 초 촬영 시작)","url":"https://www.joynews24.com/view/2010923"},{"label":"KtN 11-05 (촬영에 박차)","url":"http://www.k-trendynews.com/news/articleView.html?idxno=206631"},{"label":"캐스팅맵 작품 정보","url":"https://castingmap.co.kr/casting-board/40"}],"thumbs":[],"thumb":""},{"id":"2026-11-10-sg-preorder","date":"2026-11-10","time":"15:00","platform":"official","kind":"news","media":true,"title":"2027 시즌그리팅 〈IN BETWEEN〉 예약 판매 시작","summary":"프롬 스토어에서 11-10 15:00 KST 예약 판매를 시작했다. 프롬 스토어 X 공지는 ‘KIM YOON SIK 2027 SEASON’S GREETINGS [IN BETWEEN] — 2026.11.10 15:00 (KST) COMING SOON’이었고, 이후 11-25 15시 이후 대면 팬사인회 당첨자가 발표됐다.","tags":["시즌그리팅","IN BETWEEN","프롬","예약판매"],"links":[{"label":"프롬 스토어 X","url":"https://x.com/fromm_store/status/2119263647281111151"},{"label":"프롬 스토어","url":"https://store.frommyarti.com/goods/73020"}],"thumbs":["assets/ys-sg-poster.jpg"],"thumb":"assets/ys-sg-poster.jpg"},{"id":"2026-11-18-baeksang-video","date":"2026-11-18","time":"21:00","platform":"instagram","kind":"video","media":true,"title":"백상예술대상 공식 인스타 — 김윤식 영상통화","summary":"백상예술대상 공식 인스타그램(@baeksang.official)이 11-18 저녁 올린 출첵 영상. ‘뚜두두두- 김윤식에게서 영상통화가 왔습니다’라는 캡션으로 안정형·불안형 남자친구 콘셉트를 소개하며 JTBC 〈50일의 썸〉을 언급했다. 확인 시점 좋아요 2만 2천·댓글 5,275.","tags":["백상예술대상","50일의 썸","영상","인스타그램"],"links":[{"label":"영상 원문","url":"https://www.instagram.com/p/Df4dOJPBEfo/"}],"thumbs":["assets/ys-baeksang.jpg"],"thumb":"assets/ys-baeksang.jpg"},{"id":"2026-11-19-sg-teaser-reel","date":"2026-11-19","time":"18:30","platform":"instagram","kind":"video","media":true,"title":"2027 시즌그리팅 [IN BETWEEN] 티저 릴스","summary":"소속사 애닉이엔티(@anicent_official)가 18:25~18:30경 올린 티저 릴스. 캡션은 ‘IN BETWEEN, KIM YOON SIK 2027 SEASON’S GREETINGS — 10초, 아니 10년을 세어도 All I want is you’다. 11-10 15:00 프롬 스토어에서 예약 판매를 시작했다.","tags":["시즌그리팅","IN BETWEEN","티저","애닉"],"links":[{"label":"릴스 원문","url":"https://www.instagram.com/reel/Df6vlbnv-vI/"},{"label":"프롬 스토어","url":"https://store.frommyarti.com/goods/73020"}],"thumbs":["assets/ys-sg-teaser.jpg","assets/ys-sg-poster.jpg"],"thumb":"assets/ys-sg-teaser.jpg"},{"id":"2026-11-20-hochiminh-departure","date":"2026-11-20","time":"17:40","platform":"youtube","kind":"video","media":true,"title":"호찌민 출국 — MTN STAR·디스패치 4K 영상","summary":"11-20 17:40 KST 인천공항에서 박시우와 함께 호찌민 팬미팅 차 출국했다. MTN STAR 최재현 기자의 직캠 2편과 디스패치 4K 출국 영상이 같은 날 밤 올라왔다. 11-21 15:00 호아빈극장에서 〈검사실의 제안〉 팬미팅이 열렸다.","tags":["출국","호찌민","MTN STAR","디스패치"],"links":[{"label":"MTN STAR 1","url":"https://www.youtube.com/watch?v=Ly6bM6oOwpU"},{"label":"MTN STAR 2","url":"https://www.youtube.com/watch?v=4gyJQ6Dzwy4"},{"label":"디스패치 4K","url":"https://www.youtube.com/watch?v=guS7-VNkIyU"}],"thumbs":["assets/ys-mtn-1.jpg","assets/ys-dispatch.jpg"],"thumb":"assets/ys-mtn-1.jpg"},{"id":"2026-11-21-x-applewood-yunsik","date":"2026-11-21","time":"20:30","platform":"official","bundleTitle":"호치민 팬미팅 · 〈THE PROSECUTOR'S PROPOSAL〉","kind":"photo","media":true,"title":"애플우드 공식 X — 김윤식 호찌민 팬미팅 고화질 10장","summary":"애플우드(@applewood_kr)가 12-02 20:30 KST에 김윤식 단독 컷 10장을 올렸다. 11-21 호찌민 팬미팅 무대의 김윤식을 4096px 원본으로 담았고, 캡션은 '판결이 내려졌다, 김윤식은 우리 마음을 설레게 한 죄'라는 베트남어 문구로 시작한다. 같은 날 올라온 커플 20장·박시우 10장과 짝을 이루는 세트다.","tags":["X","애플우드","김윤식","호찌민","팬미팅","고화질"],"links":[{"label":"애플우드 공식 X","url":"https://x.com/applewood_kr/status/2128089298708619577"}],"sourceUrl":"https://x.com/applewood_kr/status/2128089298708619577","thumbs":["assets/2026-11-21-x-yunsik-01.jpg","assets/2026-11-21-x-yunsik-02.jpg","assets/2026-11-21-x-yunsik-03.jpg","assets/2026-11-21-x-yunsik-04.jpg","assets/2026-11-21-x-yunsik-05.jpg","assets/2026-11-21-x-yunsik-06.jpg","assets/2026-11-21-x-yunsik-07.jpg","assets/2026-11-21-x-yunsik-08.jpg","assets/2026-11-21-x-yunsik-09.jpg","assets/2026-11-21-x-yunsik-10.jpg"],"thumb":"assets/2026-11-21-x-yunsik-01.jpg"},{"id":"2026-11-21-x-applewood-couple","date":"2026-11-21","time":"20:10","platform":"official","bundleTitle":"호치민 팬미팅 · 〈THE PROSECUTOR'S PROPOSAL〉","badge":"👥 커플","kind":"photo","media":true,"title":"애플우드 공식 X — 호찌민 팬미팅 커플 고화질 20장","summary":"소속사 애플우드(@applewood_kr)가 12-02 20:10 KST에 호찌민 팬미팅 현장 사진 20장을 올렸다. 11-21 호아빈극장 〈검사실의 제안〉 팬미팅에서 김윤식·박시우가 나란히 선 무대·게임 코너·하이터치 장면을 4096px 원본으로 담았고, 캡션은 베트남어로 '사건은 끝났지만 기억은 남는다, 호찌민 고마워'라는 인사다. 두 배우 타임라인에 같은 기록으로 넣고 👥 커플 표기를 붙였다.","tags":["X","애플우드","커플","호찌민","팬미팅","고화질"],"links":[{"label":"애플우드 공식 X","url":"https://x.com/applewood_kr/status/2128084261789958182"}],"sourceUrl":"https://x.com/applewood_kr/status/2128084261789958182","thumbs":["assets/2026-11-21-x-couple-01.jpg","assets/2026-11-21-x-couple-02.jpg","assets/2026-11-21-x-couple-03.jpg","assets/2026-11-21-x-couple-04.jpg","assets/2026-11-21-x-couple-05.jpg","assets/2026-11-21-x-couple-06.jpg","assets/2026-11-21-x-couple-07.jpg","assets/2026-11-21-x-couple-08.jpg","assets/2026-11-21-x-couple-09.jpg","assets/2026-11-21-x-couple-10.jpg","assets/2026-11-21-x-couple-11.jpg","assets/2026-11-21-x-couple-12.jpg","assets/2026-11-21-x-couple-13.jpg","assets/2026-11-21-x-couple-14.jpg","assets/2026-11-21-x-couple-15.jpg","assets/2026-11-21-x-couple-16.jpg","assets/2026-11-21-x-couple-17.jpg","assets/2026-11-21-x-couple-18.jpg","assets/2026-11-21-x-couple-19.jpg","assets/2026-11-21-x-couple-20.jpg"],"thumb":"assets/2026-11-21-x-couple-01.jpg"},{"id":"2026-11-21-happy-reel","date":"2026-11-21","time":"17:19","platform":"instagram","kind":"video","media":true,"title":"「너라서 행복해🎁」 릴스","summary":"김윤식 공식 인스타그램(@kimyoonsik_)에 11-21 올라온 릴스. 무대에서 노래하는 모습과 짧은 영상, 캡션은 ‘너라서 행복해🎁’다. 올라오자마자 원본 영상까지 받아 두었다.","tags":["릴스","인스타그램","너라서 행복해"],"links":[{"label":"릴스 원문","url":"https://www.instagram.com/reel/Df_x7IihAau/"}],"thumbs":["assets/ys-happy.jpg"],"thumb":"assets/ys-happy.jpg"},{"id":"2026-11-23-sanshi-lucky-cafe","date":"2026-11-23","time":"21:00","platform":"official","kind":"event","media":true,"title":"SANSHI 三式 ‘LUCKY CAFÉ’ 라이브 — 점장 콘셉트","summary":"11-23 21:00 KST(20:00 CST) 삼식(SANSHI) 웨이보 라이브. ‘幸运咖啡馆 LUCKY CAFÉ’ 오픈에 맞춰 점장 콘셉트 화보와 Q&A를 연속 공개했고, 11-22부터 2.0 예약 판매도 시작했다.","tags":["SANSHI","삼식","라이브","중국"],"links":[{"label":"라이브 공지","url":"https://weibo.com/7373387924/5368053709669503"},{"label":"예약 판매","url":"https://weibo.com/7373387924/5367993308808906"}],"thumbs":["assets/ys-sanshi-1.jpg","assets/ys-sanshi-2.jpg","assets/ys-sanshi-3.jpg"],"thumb":"assets/ys-sanshi-1.jpg"},{"id":"2026-11-25-rockingzoo-live","date":"2026-11-25","time":"20:00","platform":"official","kind":"video","media":false,"title":"락킹주(RockingZoo) 더우인 라이브 — 클렌징 세트·포토카드","summary":"11-25 20:00 KST(19:00 CST) 락킹주 더우인 라이브. 클렌징 세트와 포토카드 특전 구성을 함께 안내했다. 공식 웨이보가 11-23 라이브 예고와 링크를 먼저 올렸다.","tags":["락킹주","더우인","라이브","중국"],"links":[{"label":"라이브 예고","url":"https://weibo.com/7333102698/5368355696674284"}],"thumb":""},{"id":"2026-11-27-icn-fan","date":"2026-11-27","time":"09:30","platform":"fan","kind":"photo","media":true,"title":"인천공항 출국 — 마카오 피날레 가는 길","summary":"11-27 오전 인천공항 출국길. 갈색 코트에 검은 가방, 손 흔들어 인사하는 컷까지 현장 팬캠 4장을 저장해 두었다. 같은 날 박시우도 함께 출국했다.","tags":["공항","출국","팬캠","마카오"],"links":[{"label":"현장 사진 1","url":"https://x.com/Wsshhuuaa/status/2126170007512154443"},{"label":"현장 사진 2","url":"https://x.com/o3o_ikham/status/2126183587443847515"}],"thumbs":["assets/ys-airport-1.jpg","assets/ys-airport-2.jpg","assets/ys-airport-3.jpg","assets/ys-airport-4.jpg"],"thumb":"assets/ys-airport-1.jpg"},{"id":"2026-11-28-macau-finale","date":"2026-11-28","time":"15:00","platform":"press","kind":"event","media":true,"title":"〈검사실의 제안〉 마카오 피날레 팬미팅","summary":"11-28 15:00 KST(현지 14:00) 마카오 피셔먼즈 워프 컨벤션 센터에서 ‘FINAL IN MACAU 最終場’ 팬미팅을 열었다. 8월 마카오에서 시작해 방콕·호찌민을 거쳐 다시 마카오로 돌아온 아시아 투어의 마지막 무대다. 11-27 인천공항 출국길과 마카오 현장 컷을 함께 모았다.","tags":["팬미팅","마카오","피날레","검사실의 제안"],"links":[{"label":"공식 안내","url":"https://x.com/salmonent666/status/2120683001608634663"}],"thumbs":["assets/ys-macau-1.jpg","assets/ys-macau-2.jpg"],"thumb":"assets/ys-macau-1.jpg"},{"id":"2026-11-30-dazed-psycho-reel","date":"2026-11-30","time":"18:30","platform":"instagram","kind":"video","media":true,"title":"데이즈드 코리아 릴스 — ‘김윤식이 사이코가 된다면’","summary":"데이즈드 코리아가 올린 즉흥연기 릴스. 캡션은 ‘POV. 김윤식이 사이코가 된다면 — 김윤식의 즉흥 연기로 엿보는 〈데이즈드〉 무비 에디션 부록 콘셉트 스포일러!’이다. 확인 시점 좋아요 9,565·댓글 1,448. 12-09 발매되는 무비 에디션 부록 콘셉트를 미리 보여주는 영상.","tags":["릴스","데이즈드","무비 에디션","즉흥연기"],"links":[{"label":"릴스 원문","url":"https://www.instagram.com/reel/DgWtUgsBCUV/"}],"thumbs":["assets/ys-dazed-psycho.jpg"],"thumb":"assets/ys-dazed-psycho.jpg"},{"id":"2026-12-01-dazed-movie-reel","date":"2026-12-01","time":"18:14","platform":"instagram","kind":"video","media":true,"title":"데이즈드 코리아 — 이모지 퀴즈 릴스 & 사인 폴라로이드 이벤트","summary":"데이즈드 코리아(@dazedkorea)가 올린 ‘이모지 퀴즈 with 김윤식’ 릴스. 캡션은 ‘음악 감상이 취미라는 김윤식을 위해 준비한 이모지 노래 제목 퀴즈. 풀버전을 포함한 사인 폴라로이드 이벤트는 〈데이즈드〉 유튜브에서’이다. 확인 시점 좋아요 1만 2천·댓글 1,121. 12-09 나오는 2026 무비 에디션 홍보 릴스로, 유튜브에 풀버전이 함께 올라왔다.","tags":["릴스","데이즈드","무비 에디션","유튜브"],"links":[{"label":"릴스 원문","url":"https://www.instagram.com/reel/DgZmyVRyzxq/"},{"label":"유튜브 풀버전","url":"https://youtu.be/oBZw-HPiYXY"}],"thumbs":["assets/ys-dazed-ig.jpg","assets/ys-dazed-yt.jpg"],"thumb":"assets/ys-dazed-ig.jpg"},{"id":"2026-12-09-dazed-movie-edition","date":"2026-12-09","platform":"press","kind":"news","media":true,"title":"데이즈드 코리아 2026 무비 에디션 — 김윤식 부록 A·B·C","summary":"12-09 발매. 김윤식 부록은 A(레드 클로즈업)·B(니트)·C(흑백) 3종이고 권당 2만 원, 할인가로는 약 1만 9천 원이다. 알라딘·교보 등 온라인 서점에서 예약 판매하며, 부록 B는 D형으로 12-10 출고된다. 데이즈드가 공개한 커버컷을 함께 모았다.","tags":["데이즈드","무비 에디션","부록","발매"],"links":[{"label":"데이즈드 코리아","url":"https://www.instagram.com/dazedkorea/"},{"label":"무비 에디션 릴스","url":"https://www.instagram.com/reel/DgWtUgsBCUV/"}],"thumbs":["assets/ys-dazed-cover-1.jpg","assets/ys-dazed-cover-2.jpg","assets/ys-dazed-cover-3.jpg"],"thumb":"assets/ys-dazed-cover-1.jpg"}],"trips":[{"start":"2026-10-17","end":"2026-10-19","place":"마카오","label":"마카오팬미"},{"start":"2026-10-30","end":"2026-11-01","place":"방콕","label":"방콕팬미"},{"start":"2026-11-14","end":"2026-11-15","place":"상하이","label":"상해행사"},{"start":"2026-11-20","end":"2026-11-22","place":"호찌민","label":"호찌민팬미"},{"start":"2026-11-27","end":"2026-11-30","place":"마카오","label":"마카오피날레"}]}</script>
+<script>
+(function(){
+  "use strict";
+
+  var DATA = null;      /* 지금 보고 있는 배우의 데이터 */
+  var ROOT = null;      /* archive.json 전체 */
+  var state = { view: "timeline", who: "yunsik", platform: "all", sort: "desc", q: "", shots: [], shotIdx: {}, lb: null, lbRange: null, calMonth: null, calOpen: true, calSel: null, videosOnly: false, memoEdit: null, lbmKey: null, lbmLabel: "" };  
+  function isVideo(e){ return !!e && (e.kind === "video" || (e.videos && e.videos.length) || !!e.videoUrl); }
+  function firstVideo(e){ return (e && e.videos && e.videos[0]) || null; }
+  function videoOpenUrl(e){
+    if (!e) return "#";
+    if (e.embed) return safeUrl(e.embed);
+    var v = firstVideo(e);
+    if (v && v.embed) return safeUrl(v.embed);
+    if (e.videoUrl) return safeUrl(e.videoUrl);
+    if (v && v.videoUrl) return safeUrl(v.videoUrl);
+    if (e.sourceUrl) return safeUrl(e.sourceUrl);
+    var l = linksOf(e)[0];
+    return l ? safeUrl(l.url) : "#";
+  }
+  var PLATFORM_FALLBACK = { id: "press", label: "기사·행사", emoji: "📰", c: "#0369A1", soft: "#E6F3FB" };
+  var KIND_LABEL = { photo: "사진", video: "영상", news: "소식", event: "행사" };
+
+  /* 그룹 탭 — 유튜브와 기사는 한 탭으로 묶는다 */
+  var GROUPS = [
+    { id: "all", label: "전체", emoji: "💜" },
+    { id: "shoot", label: "촬영", emoji: "🎬" },
+    { id: "instagram", label: "인스타", emoji: "📸" },
+    { id: "xiaohongshu", label: "샤오홍슈", emoji: "📕" },
+    { id: "official", label: "공식·X", emoji: "💜" },
+    { id: "fan", label: "사진첩", emoji: "📷" },
+    { id: "youtube,press", label: "유튜브·기사", emoji: "📰" }
+  ];
+  var THUMB = {
+    instagram: ["#F58529", "#C13584"],
+    official: ["#A78BFA", "#6D28D9"],
+    youtube: ["#FB923C", "#B45309"],
+    xiaohongshu: ["#FB7185", "#D92B3F"],
+    press: ["#7DD3FC", "#0369A1"],
+    shoot: ["#F6C177", "#B45309"]
+  };
+  var WEEKDAY = ["일", "월", "화", "수", "목", "금", "토"];
+
+  /* 플랫폼 아이콘 — 썸네일 모서리·상세 모달 배지 (9~24px에서도 구분되게) */
+  var PLAT_ICON = {
+    instagram: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><rect x="3.8" y="3.8" width="16.4" height="16.4" rx="5"/><circle cx="12" cy="12" r="3.9"/><circle cx="17" cy="6.9" r="1.25" fill="currentColor" stroke="none"/></svg>',
+    official: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2h3.2l-7.3 8.4L23 22h-6.7l-5.2-6.8L4.9 22H1.7l7.8-9L1 2h6.9l4.7 6.2L18.9 2zm-1.1 17.9h1.8L6.6 3.9H4.7l13.1 16z"/></svg>',
+    youtube: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 7.2v9.6l8-4.8z"/></svg>',
+    xiaohongshu: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><rect x="7.2" y="3.4" width="9.6" height="17.2" rx="2.2"/><path d="M10.2 8.2h3.6M10.2 12h3.6M10.2 15.8h2.2"/></svg>',
+    press: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4.6" width="16" height="14.8" rx="2"/><path d="M7.6 9h8.8M7.6 12.4h8.8M7.6 15.8h5"/></svg>',
+    fan: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"><rect x="3.6" y="5.6" width="16.8" height="12.8" rx="2.4"/><circle cx="8.6" cy="10" r="1.4" fill="currentColor" stroke="none"/><path d="M4.9 16.4 10 11.5l3.4 3.3 2.4-2 3.5 3.6"/></svg>'
+  };
+  function platIcon(id){ return PLAT_ICON[id] || PLAT_ICON.press; }
+  function picoHTML(p){
+    return '<span class="pico" style="background:' + esc(p.c || "#6D28D9") + '" title="' + esc(p.label) +
+      '" aria-hidden="true">' + platIcon(p.id) + '</span>';
+  }
+
+  function $(id){ return document.getElementById(id); }
+  function esc(v){
+    return String(v == null ? "" : v)
+      .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function safeUrl(u){
+    return /^https?:\/\//i.test(String(u || "")) ? String(u) : "#";
+  }
+  function platformOf(id){
+    var list = (DATA && DATA.platforms) || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return PLATFORM_FALLBACK;
+  }
+  function platforms(){ return (DATA && DATA.platforms) || []; }
+  function entries(){ return (DATA && DATA.entries) || []; }
+  function linksOf(e){ return (e && e.links) || []; }
+  function linkTotal(list){
+    return list.reduce(function(n, e){ return n + linksOf(e).length; }, 0);
+  }
+  function thumbsOf(e){
+    var t = (e && e.thumbs) || [];
+    if (!t.length && e && e.thumb) t = [e.thumb];
+    return t.filter(function(x){ return !!x; });
+  }
+  function thumbCount(list){
+    return list.reduce(function(n, e){ return n + thumbsOf(e).length; }, 0);
+  }
+
+  function parseDate(s){
+    var p = String(s || "").split("-");
+    return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2]));
+  }
+  function shortDate(s){
+    var p = String(s || "").split("-");
+    return (p[1] || "") + "." + (p[2] || "");
+  }
+  function yearOf(s){ return String(s || "").slice(0, 4); }
+  function weekdayOf(s){ return WEEKDAY[parseDate(s).getDay()] || ""; }
+  function todayMidnight(){
+    var n = new Date();
+    return new Date(n.getFullYear(), n.getMonth(), n.getDate());
+  }
+  function ddayText(start, end){
+    var t = todayMidnight().getTime();
+    var s = parseDate(start).getTime();
+    var e = end ? parseDate(end).getTime() : s;
+    var day = 86400000;
+    if (t > e) return { text: "종료", cls: "done" };
+    if (t >= s && t <= e) return { text: end && end !== start ? "진행 중" : "오늘", cls: "now" };
+    var diff = Math.round((s - t) / day);
+    return { text: "D-" + diff, cls: diff <= 3 ? "soon" : "" };
+  }
+
+  function norm(s){ return String(s == null ? "" : s).toLowerCase(); }
+
+  function inGroup(platform){
+    if (state.platform === "all") return true;
+    return state.platform.split(",").indexOf(platform) !== -1;
+  }
+
+  function filtered(){
+    var q = norm(state.q).trim();
+    var out = entries().filter(function(e){
+      if (!inGroup(e.platform)) return false;
+      if (state.videosOnly && !isVideo(e)) return false;
+      if (!q) return true;
+      var hay = [e.title, e.summary, e.date, tagsOf(e).join(" "), platformOf(e.platform).label, KIND_LABEL[e.kind] || ""].join(" ");
+      return norm(hay).indexOf(q) !== -1;
+    });
+    out.sort(function(a, b){
+      var da = String(a.date) + " " + String(a.time || "00:00");
+      var db = String(b.date) + " " + String(b.time || "00:00");
+      if (da === db) return 0;
+      return state.sort === "desc" ? (da < db ? 1 : -1) : (da > db ? 1 : -1);
+    });
+    return out;
+  }
+
+  function groupKeyOf(platform){
+    return platform === "youtube" || platform === "press" ? "youtube,press" : platform;
+  }
+
+  function counts(){
+    var base = entries().filter(function(e){
+      if (!state.q) return true;
+      var q = norm(state.q).trim();
+      var hay = [e.title, e.summary, e.date, tagsOf(e).join(" "), platformOf(e.platform).label].join(" ");
+      return norm(hay).indexOf(q) !== -1;
+    });
+    var map = { all: base.length };
+    GROUPS.forEach(function(g){ if (g.id !== "all") map[g.id] = 0; });
+    base.forEach(function(e){
+      var k = groupKeyOf(e.platform);
+      map[k] = (map[k] || 0) + 1;
+    });
+    return map;
+  }
+
+  /* ---------- 김윤식 단독 아카이브 ---------- */
+  function hasPerson(who){ return who === "yunsik" && !!(ROOT && ROOT.entries); }
+  function personData(who){
+    if (!ROOT) return null;
+    return {
+      meta: ROOT.meta || {}, profile: ROOT.profile || {}, official: ROOT.official || [],
+      schedule: ROOT.schedule || [], entries: ROOT.entries || [], trips: ROOT.trips || [],
+      platforms: ROOT.platforms || []
+    };
+  }
+  function applyPerson(who){
+    DATA = personData(who);
+    if (document.body && document.body.setAttribute) document.body.setAttribute("data-who", "yunsik");
+    if (typeof document !== "undefined" && document && "title" in document) {
+      var mt = (ROOT && ROOT.meta) || {};
+      document.title = (mt.title || "김윤식 ARCHIVE") + (mt.roman ? " · " + mt.roman : "");
+    }
+  }
+  function followOf(d){
+    var off = (d && d.official) || [];
+    for (var i = 0; i < off.length; i++) if (off[i].kind === "instagram") return { url: off[i].url, label: "인스타" };
+    return off.length ? { url: off[0].url, label: "공식" } : null;
+  }
+  function checkSvg(){
+    return '<span class="verified" title="공식 계정" aria-label="공식 계정"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span>';
+  }
+  /* 프로필 카드 한 장 — 누르는 전환 없이 그대로 보여 준다 */
+  function heroSoloHTML(){
+    var d = personData("yunsik");
+    var p = (d && d.profile) || {};
+    var follow = followOf(d);
+    var name = p.name || "김윤식";
+    var photo = p.photo || "assets/ys-avatar.jpg";
+    return '<div class="hcard front solo">' +
+      '<div class="hfull">' +
+        '<div class="hmain">' +
+          '<span class="hav"><img src="' + esc(photo) + '" alt="' + esc(name) + ' 프로필 사진"><i class="hheart" aria-hidden="true">♥</i></span>' +
+          '<span class="hbody">' +
+            '<span class="hname">' + esc(name) + checkSvg() + '</span>' +
+            '<span class="hrole">' + esc(p.role || "배우") + '</span>' +
+            '<span class="hintro">' + esc(p.intro || "") + '</span>' +
+          '</span>' +
+        '</div>' +
+        (follow ? '<div class="hfoot"><a class="pfollow" href="' + esc(safeUrl(follow.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(follow.label) + ' ↗</a></div>' : '') +
+      '</div>' +
+    '</div>';
+  }
+  function renderDeck(){
+    var host = $("herodeck");
+    if (!host) return;
+    host.innerHTML = heroSoloHTML();
+  }
+  function setPerson(who){ /* 단독 아카이브 — 배우 전환 없음 */ }
+
+  /* ---------- render: platform tabs ---------- */
+  function renderChips(){
+    var c = counts();
+    var vids = entries().filter(isVideo).length;
+    $("chips").innerHTML = GROUPS.map(function(g){
+      var n = c[g.id] || 0;
+      return '<button type="button" class="chip" data-platform="' + esc(g.id) + '" aria-pressed="' +
+        (state.platform === g.id ? "true" : "false") + '">' +
+        '<span class="em" aria-hidden="true">' + esc(g.emoji) + '</span>' + esc(g.label) +
+        '<span class="n">' + n + '</span></button>';
+    }).join("") +
+      '<button type="button" class="chip" data-videos="1" aria-pressed="' + (state.videosOnly ? "true" : "false") + '">' +
+      '<span class="em" aria-hidden="true">▶</span>영상<span class="n">' + vids + '</span></button>';
+  }
+
+  /* ---------- render: timeline ---------- */
+  /* 같은 날 올라온 기록은 한 장의 카드로 묶는다(사진첩 소장 사진은 그대로 단독 카드).
+     카드 안 썸네일은 가로로 슬라이드하고, 누르면 상세 모달이 열린다 */
+  function bundlePlatforms(items){
+    var out = [], seen = {};
+    items.forEach(function(e){
+      var p = platformOf(e.platform);
+      if (seen[p.id]) return;
+      seen[p.id] = 1;
+      out.push(p);
+    });
+    return out;
+  }
+  function bundleTitleOf(items){
+    for (var i = 0; i < items.length; i++) if (items[i].bundleTitle) return String(items[i].bundleTitle);
+    return String(items[0].title);
+  }
+  function bundleTimeText(items){
+    var times = items.map(function(e){ return e.time; }).filter(Boolean).sort();
+    var miss = items.filter(function(e){ return !e.time; }).length;
+    var t = !times.length ? "시간 미상" : (times.length === 1 ? times[0] : times[0] + "~" + times[times.length - 1]);
+    if (miss && times.length) t += " · 시각 미상 " + miss;
+    return t;
+  }
+  function dayUnits(items){
+    var many = items.filter(function(e){ return e.platform !== "fan"; });
+    var bundle = many.length > 1 ? { kind: "day", items: many } : null;
+    var units = [], placed = false;
+    items.forEach(function(e){
+      if (e.platform !== "fan"){
+        if (placed) return;
+        placed = true;
+        units.push(bundle || { kind: "one", e: e });
+        return;
+      }
+      units.push({ kind: "one", e: e });
+    });
+    return units;
+  }
+  function shotKeyOf(e, i){ return state.shotIdx ? state.shotIdx[e.id + "|" + i] : null; }
+  function shotAttr(k, label){
+    if (k === null || k === undefined || k === "") return "";
+    return ' data-shot="' + k + '" role="button" tabindex="0" aria-label="' + esc(label) + '"';
+  }
+  function bundleCell(e){
+    var p = platformOf(e.platform);
+    var t = thumbsOf(e);
+    if (!t.length){
+      return '<div class="simg ph first" style="color:' + esc(p.c || "#6D28D9") + '"' +
+        shotAttr(shotKeyOf(e, "ph"), e.title + " 상세 보기") + '>' +
+        platIcon(p.id) + picoHTML(p) + '</div>';
+    }
+    return t.map(function(src, i){
+      return '<div class="simg' + (i === 0 ? " first" : "") + '"' + shotAttr(shotKeyOf(e, i), e.title + " 사진 " + (i + 1) + " 상세 보기") + '>' +
+        '<img src="' + esc(src) + '" alt="' + esc(e.title) + ' 사진 ' + (i + 1) + '" loading="lazy" decoding="async">' +
+        picoHTML(p) +
+        (e.badge ? '<span class="pair">' + esc(e.badge) + '</span>' : '') +
+        (memoText(photoKey(e, i)) ? '<span class="pmemo" aria-label="사진 메모 있음">💬</span>' : '') +
+        '</div>';
+    }).join("");
+  }
+  function bundleHTML(items){
+    var plats = bundlePlatforms(items);
+    var memos = items.reduce(function(n, e){ return n + memoCountFor(e); }, 0);
+    return '<article class="card daybundle" data-bundlecard="' + esc(String(items[0].date)) + '">' +
+      '<div class="cardtop bhead">' +
+        plats.map(function(p){
+          return '<span class="cat" style="background:' + esc(p.soft || "#EEE") + ';color:' + esc(p.c || "#333") + '">' +
+            '<span aria-hidden="true">' + esc(p.emoji || "") + '</span>' + esc(p.label) + '</span>';
+        }).join("") +
+        '<span class="bcount">' + items.length + '건</span>' +
+        (function(){ for (var i = 0; i < items.length; i++) if (items[i].badge) return '<span class="bbadge">' + esc(items[i].badge) + '</span>'; return ''; })() +
+        (memos ? '<span class="bbadge">💬 ' + memos + '</span>' : '') +
+        (function(){ for (var i = 0; i < items.length; i++){ var e = items[i];
+          if (e.endDate && e.endDate !== e.date) return '<span class="tm period">' + (e.approx ? "≈" : "") + esc(shortDate(e.date)) + '~' + esc(shortDate(e.endDate)) + '</span>';
+          if (e.ongoing) return '<span class="tm period">' + (e.approx ? "≈" : "") + esc(shortDate(e.date)) + '~진행 중</span>'; }
+          return ''; })() +
+        '<span class="btime">' + esc(bundleTimeText(items)) + '</span>' +
+      '</div>' +
+      '<h3>' + esc(bundleTitleOf(items)) + '</h3>' +
+      '<div class="stripwrap"><div class="strip dstrip">' + items.map(bundleCell).join("") + '</div></div>' +
+      '</article>';
+  }
+
+  function timelineHTML(list){
+    var groups = [];
+    var byDate = {};
+    list.forEach(function(e){
+      var k = String(e.date);
+      if (!byDate[k]) { byDate[k] = []; groups.push(k); }
+      byDate[k].push(e);
+    });
+    return '<div class="timeline view-enter">' + groups.map(function(d){
+      var items = byDate[d];
+      return '<section class="tlrow" id="d-' + esc(d) + '" data-date="' + esc(d) + '">' +
+        '<div class="tlside">' +
+          '<span class="y">' + esc(yearOf(d)) + '</span>' +
+          '<span class="d">' + esc(shortDate(d)) + '</span>' +
+          '<span class="w">' + esc(weekdayOf(d)) + '\uC694\uC77C</span>' +
+        '</div>' +
+        '<div class="tlrail"><i class="bdot" aria-hidden="true"></i></div>' +
+        '<div class="tlmain">' + dayUnits(items).map(function(u){
+          return u.kind === "day" ? bundleHTML(u.items) : cardHTML(u.e);
+        }).join("") + '</div>' +
+      '</section>';
+    }).join("") + '</div>';
+  }
+
+  /* 타임라인 라이트박스용 사진 목록 (media 여부와 상관없이 썸네일이 있으면 포함,
+     썸네일이 없는 기록은 사진 없이 상세만 열 수 있게 자리를 잡아 둔다)
+     g = 넘길 범위(묶음은 하루 카드 단위, 단독 카드는 그 기록만) */
+  function tlShotsOf(list){
+    var manyByDate = {};
+    list.forEach(function(e){
+      if (e.platform === "fan") return;
+      manyByDate[e.date] = (manyByDate[e.date] || 0) + 1;
+    });
+    var shots = [];
+    list.forEach(function(e){
+      var g = (e.platform !== "fan" && manyByDate[e.date] > 1) ? ("b:" + e.date) : ("e:" + e.id);
+      var t = thumbsOf(e);
+      if (!t.length){ shots.push({ e: e, src: "", n: 0, i: 0, g: g }); return; }
+      t.forEach(function(src, i){ shots.push({ e: e, src: src, n: t.length, i: i, g: g }); });
+    });
+    return shots;
+  }
+
+  function cardHTML(e, isSub){
+    var p = platformOf(e.platform);
+    var catStyle = "background:" + esc(p.soft || "#EEE") + ";color:" + esc(p.c || "#333") + ";";
+    var links = linksOf(e).map(function(l){
+      return '<a class="linkbtn" href="' + esc(safeUrl(l.url)) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="ar" aria-hidden="true">↗</span>' + esc(l.label || "원문") + '</a>';
+    }).join("");
+    var tagList = tagsOf(e);
+    var tags = tagList.slice(0, 4).map(function(t){
+      return '<span class="tg">#' + esc(t) +
+        '<button type="button" class="tagdel" data-tagdel="' + esc(e.id) + '|' + esc(t) + '" aria-label="태그 삭제">×</button></span>';
+    }).join("") +
+      (tagList.length > 4 ? '<span class="tg">+' + (tagList.length - 4) + '</span>' : '') +
+      '<button type="button" class="tagadd" data-tagadd="' + esc(e.id) + '">+ 태그</button>';
+    var thumbs = thumbsOf(e);
+    var memoN = memoCountFor(e);
+    var memoBtn = '<button type="button" class="memobtn' + (memoN ? " on" : "") + '" data-memo="' + esc(e.id) +
+      '" aria-label="' + esc(e.title) + ' 수정 메모">💬 메모' + (memoN ? " " + memoN : "") + '</button>';
+    var strip = "";
+    if (thumbs.length){
+      var cells = thumbs.map(function(src, i){
+        var k = state.shotIdx ? state.shotIdx[e.id + "|" + i] : null;
+        var shotAttr = (k === null || k === undefined) ? "" : ' data-shot="' + k + '" role="button" tabindex="0" aria-label="' + esc(e.title) + ' 사진 ' + (i + 1) + ' 크게 보기"';
+        return '<div class="simg"' + shotAttr + '><img src="' + esc(src) + '" alt="' + esc(e.title) + ' 사진 ' + (i + 1) + '" loading="lazy">' +
+          (memoText(photoKey(e, i)) ? '<span class="pmemo" aria-label="사진 메모 있음">💬</span>' : '') + '</div>';
+      }).join("");
+      var badge = thumbs.length > 1 ? '<span class="morebadge" data-more="+' + (thumbs.length - 1) + '">+' + (thumbs.length - 1) + '</span>' : "";
+      strip = '<div class="stripwrap"><div class="strip" data-strip="' + esc(e.id) + '">' + cells + '</div>' + badge + '</div>';
+    }
+    return '<article class="card' + (isSub ? " sub" : "") + '" data-entry="' + esc(e.id) + '">' +
+      '<div class="cardtop">' +
+        '<span class="cat" style="' + catStyle + '"><span aria-hidden="true">' + esc(p.emoji || "") + '</span>' + esc(p.label) + '</span>' +
+        (e.badge ? '<span class="bbadge">' + esc(e.badge) + '</span>' : '') +
+        (isVideo(e) ? '<span class="vbadge">▶ 영상</span>' : '') +
+        ((e.endDate && e.endDate !== e.date)
+          ? '<span class="tm period">' + (e.approx ? "≈" : "") + esc(shortDate(e.date)) + '~' + esc(shortDate(e.endDate)) + '</span>'
+          : (e.ongoing
+            ? '<span class="tm period">' + (e.approx ? "≈" : "") + esc(shortDate(e.date)) + '~진행 중</span>'
+            : (e.time ? '<span class="tm">' + esc(e.time) + '</span>' : ''))) +
+      '</div>' +
+      '<h3>' + esc(e.title) + '</h3>' +
+      '<p class="sum">' + esc(e.summary) + '</p>' +
+      strip +
+      '<div class="tags">' + tags + '</div>' +
+      '<div class="links">' +
+        ((isVideo(e) && videoOpenUrl(e) !== "#") ? '<button type="button" class="linkbtn play" data-play="' + esc(e.id) + '"><span class="ar" aria-hidden="true">▶</span>영상 보기</button>' : '') +
+        memoBtn + links +
+      '</div>' +
+      '</article>';
+  }
+
+  /* ---------- render: gallery (기록의 모든 사진을 타일로) ---------- */
+  function shotsOf(list){
+    var shots = [];
+    list.forEach(function(e){
+      if (!e.media) return;
+      var thumbs = thumbsOf(e);
+      if (!thumbs.length){ shots.push({ e: e, src: "", n: 0, i: 0 }); return; }
+      thumbs.forEach(function(src, i){ shots.push({ e: e, src: src, n: thumbs.length, i: i }); });
+    });
+    return shots;
+  }
+
+  function galleryHTML(list){
+    var shots = shotsOf(list);
+    state.shots = shots;
+    if (!shots.length){
+      return emptyHTML("이 조건에는 사진·영상 기록이 없어요", "필터를 바꾸거나 검색어를 지워 보세요.");
+    }
+    return '<div class="gwall view-enter">' + shots.map(function(s, k){
+      var e = s.e;
+      var p = platformOf(e.platform);
+      var head = s.i === 0;
+      var overlay =
+        (head ? '<span class="pbadge"><i class="dot" style="background:' + esc(p.c) + '"></i>' + esc(p.label) + '</span>' : '') +
+        (head ? '<span class="gd">' + esc(String(e.date).replace(/-/g, ".")) + '</span>' : '') +
+        '<span class="kd" aria-hidden="true">' + (e.kind === "video" ? playIcon() : camIcon()) + '</span>' +
+        (isVideo(e) ? '<span class="vtag"><svg viewBox="0 0 24 24" fill="currentColor" style="width:8px;height:8px"><path d="M8 5.5v13l11-6.5z"/></svg>영상</span>' : '') +
+        (memoText(photoKey(e, s.i)) ? '<span class="gmemo" aria-label="메모 있음">💬</span>' : '');
+      if (!s.src){
+        var c = THUMB[e.platform] || ["#A78BFA", "#6D28D9"];
+        var grad = "background:linear-gradient(140deg," + c[0] + " " + (12 + (k * 7) % 30) + "%," + c[1] + " 92%);";
+        var first = linksOf(e)[0];
+        var href = first ? safeUrl(first.url) : "#";
+        return '<a class="gtile fallback" style="' + grad + '" href="' + esc(href) + '" target="_blank" rel="noopener noreferrer" aria-label="' + esc(e.title) + ' 원문 열기">' +
+          '<span class="big" aria-hidden="true">' + kindIcon(e.kind) + '</span>' + overlay +
+          (memoText(cardKey(e.id)) ? '<span class="gmemo" aria-label="메모 있음">💬</span>' : '') +
+        '</a>';
+      }
+      return '<button class="gtile" type="button" data-shot="' + k + '" aria-label="' + esc(e.title) + ' 크게 보기" title="' + esc(e.title) + '">' +
+        '<img src="' + esc(s.src) + '" alt="' + esc(e.title) + '" loading="lazy" decoding="async">' + overlay +
+      '</button>';
+    }).join("") + '</div>';
+  }
+
+  /* ---------- 상세 모달(라이트박스) ---------- */
+  /* 같은 날 카드 안에서는 그날 기록들 사이에서만 넘긴다 */
+  function lbRangeAt(k){
+    var shots = state.shots || [];
+    var s = shots[k];
+    if (!s || state.view !== "timeline" || !s.g) return [0, shots.length - 1];
+    var g = s.g, lo = k, hi = k;
+    while (lo - 1 >= 0 && shots[lo - 1].g === g) lo--;
+    while (hi + 1 < shots.length && shots[hi + 1].g === g) hi++;
+    return [lo, hi];
+  }
+  function renderLBDetail(e, s){
+    var p = platformOf(e.platform);
+    var pl = $("lbplat");
+    if (pl) pl.innerHTML = '<span class="pchip" style="background:' + esc(p.c || "#6D28D9") + '">' +
+      '<span class="pi">' + platIcon(p.id) + '</span>' + esc(p.label) + '</span>';
+    var meta = String(e.date).replace(/-/g, ".") + (e.time ? " " + e.time : "");
+    if (s && s.n) meta += " · 사진 " + (s.i + 1) + "/" + s.n;
+    if (isVideo(e)) meta += " · 영상";
+    if (e.badge) meta += " · " + e.badge;
+    if ($("lbcap")) $("lbcap").textContent = meta;
+    if ($("lbtitle")) $("lbtitle").textContent = e.title;
+    if ($("lbsum")) $("lbsum").textContent = e.summary || "";
+    var tags = tagsOf(e);
+    if ($("lbtags")) $("lbtags").innerHTML = tags.slice(0, 6).map(function(t){
+      return '<span>#' + esc(t) + '<button type="button" class="tagdel" data-tagdel="' + esc(e.id) + '|' + esc(t) +
+        '" aria-label="태그 삭제">×</button></span>';
+    }).join("") +
+      (tags.length > 6 ? '<span>+' + (tags.length - 6) + '</span>' : '') +
+      '<button type="button" class="tagadd" data-tagadd="' + esc(e.id) + '">+ 태그</button>';
+    var btns = "";
+    if (isVideo(e) && videoOpenUrl(e) !== "#")
+      btns += '<button type="button" class="linkbtn play" data-play="' + esc(e.id) + '"><span class="ar" aria-hidden="true">▶</span>영상 보기</button>';
+    btns += '<button type="button" class="linkbtn" data-memo="' + esc(e.id) + '">💬 메모</button>';
+    linksOf(e).forEach(function(l){
+      btns += '<a class="linkbtn" href="' + esc(safeUrl(l.url)) + '" target="_blank" rel="noopener noreferrer">' +
+        '<span class="ar" aria-hidden="true">↗</span>' + esc(l.label || "원문") + '</a>';
+    });
+    if ($("lblinks")) $("lblinks").innerHTML = btns;
+    if ($("lbdetail")) $("lbdetail").setAttribute("data-entry", e.id);
+  }
+  function refreshLB(){
+    if (typeof state.lb !== "number") return;
+    var s = (state.shots || [])[state.lb];
+    if (s) renderLBDetail(s.e, s);
+  }
+  function openLB(k){
+    var shots = state.shots || [];
+    if (!shots.length) return;
+    k = Number(k);
+    if (isNaN(k)) k = 0;
+    if (k < 0) k = 0;
+    if (k > shots.length - 1) k = shots.length - 1;
+    var s = shots[k];
+    if (!s) return;
+    state.lb = k;
+    state.lbRange = lbRangeAt(k);
+    var lb = $("lb");
+    if (!lb) return;
+    var frame = $("lbvid");
+    if (frame) { frame.hidden = true; frame.removeAttribute("src"); }
+    var img = $("lbimg"), ph = $("lbph");
+    if (s.src){
+      if (img) { img.hidden = false; img.src = s.src; img.alt = s.e.title; }
+      if (ph) ph.hidden = true;
+    } else {
+      if (img) { img.hidden = true; img.removeAttribute("src"); }
+      if (ph) ph.hidden = false;
+      if ($("lbphbig")) {
+        $("lbphbig").style.background = platformOf(s.e.platform).c || "#6D28D9";
+        $("lbphbig").innerHTML = platIcon(s.e.platform);
+      }
+      if ($("lbphtx")) $("lbphtx").textContent = (KIND_LABEL[s.e.kind] || "기록") + " · 사진은 없어요";
+    }
+    renderLBDetail(s.e, s);
+    state.lbmKey = null;
+    state.lbmLabel = "";
+    lb.hidden = false;
+    if (document.body) document.body.className = String(document.body.className || "") + " lb-open";
+    lbMemoSync();
+  }
+  function embedUrlOf(e){
+    if (!e) return "";
+    var v = firstVideo(e);
+    var raw = e.embed || (v && v.embed) || "";
+    if (!raw){
+      var src = e.videoUrl || (v && v.videoUrl) || "";
+      raw = src;
+    }
+    if (!raw) return "";
+    var u = safeUrl(raw);
+    if (u === "#") return "";
+    var m = /(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/.exec(u);
+    if (m) return "https://www.youtube.com/embed/" + m[1];
+    m = /drive\.google\.com\/file\/d\/([\w-]+)\//.exec(u);
+    if (m) return "https://drive.google.com/file/d/" + m[1] + "/preview";
+    return u;
+  }
+  function openVideo(e){
+    if (!e) return;
+    var lb = $("lb");
+    var frame = $("lbvid");
+    var img = $("lbimg");
+    if (!lb || !frame) return;
+    var url = embedUrlOf(e);
+    if (!url || /instagram\.com|xiaohongshu|rednote|x\.com\/|twitter\.com/i.test(url)){
+      // 임베드가 막히는 사이트(인스타·X·샤오홍슈 등)는 새 창으로 연다
+      var open = videoOpenUrl(e);
+      if (open && open !== "#" && typeof window !== "undefined" && window.open) window.open(open, "_blank", "noopener");
+      return;
+    }
+    var cur = (typeof state.lb === "number") ? (state.shots || [])[state.lb] : null;
+    if (!cur || cur.e !== e) state.lb = null;
+    if (img) { img.hidden = true; img.removeAttribute("src"); }
+    if ($("lbph")) $("lbph").hidden = true;
+    frame.hidden = false;
+    frame.setAttribute("src", url);
+    frame.setAttribute("allow", "autoplay; fullscreen; encrypted-media; picture-in-picture");
+    renderLBDetail(e, cur && cur.e === e ? cur : null);
+    state.lbmKey = cardKey(e.id);
+    state.lbmLabel = e.id + " · " + String(e.date).replace(/-/g, ".") + " · 영상";
+    lb.hidden = false;
+    if (document.body) document.body.className = String(document.body.className || "") + " lb-open";
+    lbMemoSync();
+  }
+  function closeLB(){
+    var lb = $("lb");
+    if (lb) lb.hidden = true;
+    var frame = $("lbvid");
+    if (frame) { frame.hidden = true; frame.removeAttribute("src"); }
+    var img = $("lbimg");
+    if (img) img.hidden = false;
+    if ($("lbph")) $("lbph").hidden = true;
+    var mem = $("lbmemo");
+    if (mem) mem.hidden = true;
+    state.lb = null;
+    state.lbRange = null;
+    state.lbmKey = null;
+    state.lbmLabel = "";
+    if (document.body) document.body.className = String(document.body.className || "").replace(/\s*lb-open/g, "");
+  }
+  function startTagInput(eid, btn){
+    if (!btn || !btn.parentNode || typeof document.createElement !== "function") return;
+    var inp = document.createElement("input");
+    inp.className = "taginput";
+    inp.setAttribute("placeholder", "태그 입력 후 Enter");
+    inp.setAttribute("data-taginput", eid);
+    btn.parentNode.replaceChild(inp, btn);
+    if (inp.focus) inp.focus();
+    function commit(){
+      var v = String(inp.value || "").replace(/^#/, "").trim();
+      if (!v) { render(); return; }
+      var ent = entries().filter(function(x){ return x.id === eid; })[0];
+      var base = tagStore[eid] ? tagStore[eid].slice() : (ent ? (ent.tags || []).slice() : []);
+      if (base.indexOf(v) === -1) base.push(v);
+      setTagOverride(eid, base);
+    }
+    inp.addEventListener("keydown", function(ev){
+      if (ev.key === "Enter") { if (ev.preventDefault) ev.preventDefault(); commit(); }
+      else if (ev.key === "Escape") render();
+    });
+    inp.addEventListener("blur", function(){ render(); });
+  }
+  function stepLB(d){
+    if (typeof state.lb !== "number") return;
+    var r = state.lbRange || [0, (state.shots || []).length - 1];
+    var n = state.lb + d;
+    if (n < r[0] || n > r[1]) return;
+    openLB(n);
+  }
+
+  function playIcon(){
+    return '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg>';
+  }
+  function camIcon(){
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="13" rx="2.6"/><circle cx="8" cy="10.2" r="1.4" fill="currentColor"/><path d="M4.6 17.2 10 12.4l3.4 3.4 2.4-2 3.6 3.4"/></svg>';
+  }
+
+  function kindIcon(kind){
+    var open = '<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">';
+    var st = ' stroke="#fff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"';
+    if (kind === "video"){
+      return open + '<circle cx="24" cy="24" r="19" fill="rgba(255,255,255,.16)"' + st + '/>' +
+        '<path d="M20 16.5v15l13-7.5z" fill="#fff"/></svg>';
+    }
+    if (kind === "event"){
+      return open + '<path d="M24 8.5l4.8 10 11 1.5-8 7.7 1.9 10.8L24 33.4 14.3 38.5l1.9-10.8-8-7.7 11-1.5z" fill="#fff" fill-opacity=".92"/></svg>';
+    }
+    if (kind === "photo"){
+      return open + '<rect x="6.5" y="11" width="35" height="26" rx="4" fill="rgba(255,255,255,.12)"' + st + '/>' +
+        '<circle cx="16.5" cy="19.5" r="2.8" fill="#fff"/>' +
+        '<path d="M10.5 33.5l8.5-9 6 6.4 5-4.6 7.5 7.2"' + st + '/></svg>';
+    }
+    return open + '<rect x="10" y="8" width="28" height="32" rx="3.5" fill="rgba(255,255,255,.12)"' + st + '/>' +
+      '<path d="M16 16.5h16M16 23h16M16 29.5h9"' + st + '/></svg>';
+  }
+
+  /* ---------- render: profile ---------- */
+  function profileHTML(){
+    var p = (DATA && DATA.profile) || {};
+    var off = (DATA && DATA.official) || [];
+    var sched = ((DATA && DATA.schedule) || []).slice().sort(function(a, b){
+      var ka = String(a.date) + " " + String(a.time || "00:00");
+      var kb = String(b.date) + " " + String(b.time || "00:00");
+      return ka < kb ? -1 : (ka > kb ? 1 : 0);
+    });
+    var thisYear = String(new Date().getFullYear());
+    var kindColor = { instagram: "#C13584", official: "#6D28D9", shop: "#0F766E", magazine: "#B45309" };
+
+    var head = '<div class="pcard view-enter">' +
+      '<div class="prow">' +
+        '<div class="pavatar" aria-hidden="true">' +
+          '<img src="' + esc(p.photo || "assets/ys-avatar.jpg") + '" alt="' + esc(p.name || "김윤식") + ' 프로필 사진">' +
+        '</div>' +
+        '<div>' +
+          '<h2 class="pname">' + esc(p.name || "김윤식") + '<small>' + esc(p.roman || "KIM YOON SIK") + '</small></h2>' +
+          '<p class="pmeta">' + (p.hanja ? esc(p.hanja) + ' · ' : '') + esc(p.birthday || "") + ' · ' + esc(p.based || "") + '</p>' +
+        '</div>' +
+      '</div>' +
+      '<div class="ptags">' + (p.tags || []).map(function(t){ return '<span>' + esc(t) + '</span>'; }).join("") + '</div>' +
+      '<ul class="plines">' + (p.lines || []).map(function(l){ return '<li>' + esc(l) + '</li>'; }).join("") + '</ul>' +
+      '<div class="pstats">' + (p.stats || []).map(function(s){
+        return '<div class="pstat"><b>' + esc(s.value) + '</b><span>' + esc(s.label) + '</span></div>';
+      }).join("") + '</div>' +
+    '</div>';
+
+    var links = '<div class="sect"><h2>공식 링크</h2><div class="line"></div></div>' +
+      '<div class="linklist">' + off.map(function(o){
+        return '<a class="olink" href="' + esc(safeUrl(o.url)) + '" target="_blank" rel="noopener noreferrer">' +
+          '<span class="em" aria-hidden="true"><i class="dot" style="width:9px;height:9px;background:' + esc(kindColor[o.kind] || "#8B5CF6") + '"></i></span>' +
+          '<span class="tx"><b>' + esc(o.label) + '</b><span>' + esc(o.handle || "") + '</span></span>' +
+          '<span class="go" aria-hidden="true">↗</span>' +
+        '</a>';
+      }).join("") + '</div>';
+
+    function sitemHTML(s){
+      var d = ddayText(s.date, (s.ongoing && !s.endDate) ? todayKST() : s.endDate);
+      var multi = s.endDate && s.endDate !== s.date;
+      var when = multi ? esc(shortDate(s.date)) + '~' + esc(shortDate(s.endDate))
+        : (s.ongoing ? esc(shortDate(s.date)) + '~' : (s.time ? esc(s.time) : ''));
+      if (s.approx) when = '≈' + when;
+      return '<div class="sitem">' +
+        '<div class="sdate"><b>' + esc(shortDate(s.date)) + '</b><span>' + esc(String(s.date).slice(0, 4) === thisYear ? weekdayOf(s.date) : String(s.date).slice(0, 4)) + '</span></div>' +
+        '<div class="sbody"><b>' + esc(s.title) + '</b><p>' + esc(s.note || "") + '</p>' +
+          '<div class="stags"><i>' + (isShootItem(s) ? "🎬 " : "") + esc(s.tag || "일정") + '</i>' + (when ? '<u>' + when + '</u>' : '') + '<span class="dday ' + d.cls + '">' + esc(d.text) + '</span></div>' +
+        '</div>' +
+      '</div>';
+    }
+    var todayS = todayKST();
+    var shoots = sched.filter(isShootItem).concat(entries().filter(function(e){ return e.platform === "shoot"; }).map(function(e){
+      return { date: e.date, endDate: e.endDate, ongoing: e.ongoing, approx: e.approx, title: e.title,
+               tag: "촬영", note: e.summary, time: "", entry: e.id, calLabel: e.calLabel };
+    })).sort(function(a, b){ return String(a.date) < String(b.date) ? -1 : (String(a.date) > String(b.date) ? 1 : 0); });
+    var upcoming = sched.filter(function(s){ return !isShootItem(s) && (s.endDate || s.date) >= todayS; });
+    var pastN = sched.filter(function(s){ return !isShootItem(s) && (s.endDate || s.date) < todayS; }).length;
+    var schedule = (shoots.length ? ('<div class="sect"><h2>🎬 촬영 일정</h2><div class="line"></div></div>' +
+      '<div class="sched">' + shoots.map(sitemHTML).join("") + '</div>') : '') +
+      '<div class="sect"><h2>다가오는 일정</h2><div class="line"></div></div>' +
+      '<div class="sched">' + upcoming.map(sitemHTML).join("") + '</div>' +
+      (pastN > 0 ? '<p class="snote">지난 일정 ' + pastN + '건은 위 미니 캘린더에서 날짜를 눌러 확인할 수 있어요.</p>' : '');
+
+    var back = '<div class="sect"><h2>이 아카이브</h2><div class="line"></div></div>' +
+      '<div class="card"><p class="sum">' + esc((DATA.meta && DATA.meta.note) || "") + '</p>' +
+      '<div class="links"><button class="linkbtn" type="button" id="go-timeline">타임라인으로</button></div></div>';
+
+    return head + links + schedule + back;
+  }
+
+  function emptyHTML(title, sub){
+    return '<div class="empty"><div class="big" aria-hidden="true"><svg viewBox="0 0 24 24" width="44" height="44" fill="#D8C8F8"><path d="M12 21s-7.5-4.6-9.6-9.1C1 8.4 3.1 4.7 6.7 4.7c2 0 3.6 1.1 4.5 2.6.2.3.6.3.8 0 .9-1.5 2.5-2.6 4.5-2.6 3.6 0 5.7 3.7 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></div>' +
+      '<p><b>' + esc(title) + '</b></p><p>' + esc(sub || "") + '</p>' +
+      '<button type="button" id="reset-filters">필터 초기화</button></div>';
+  }
+
+  /* ---------- render main ---------- */
+  function markView(){
+    if (document.body) document.body.setAttribute("data-view", state.view);
+  }
+
+  function render(){
+    if (!DATA){ return; }
+    markView();
+    renderDeck();
+    renderChips();
+    var list = filtered();
+    var total = entries().length;
+    var shown = list.length;
+    var info;
+    if (state.q.trim() || state.platform !== "all"){
+      info = '<b>' + shown + '</b>건 찾음 · 전체 <b>' + total + '</b>건';
+    } else {
+      info = '전체 <b>' + total + '</b>건 · 사진 <b>' + thumbCount(entries()) + '</b>건 · 링크 <b>' + linkTotal(entries()) + '</b>개';
+    }
+    $("info").innerHTML = info;
+    var cal = $("cal");
+    if (cal) {
+      cal.innerHTML = calHTML();
+      cal.hidden = state.view !== "timeline";
+    }
+    renderTagbar();
+    renderMemoBar();
+
+    var view = $("view");
+    state.shotIdx = {};
+    if (!list.length){
+      state.shots = [];
+      view.innerHTML = emptyHTML("조건에 맞는 기록이 없어요", "다른 키워드나 플랫폼으로 찾아보세요.");
+    } else if (state.view === "gallery"){
+      state.shots = shotsOf(list);
+      view.innerHTML = galleryHTML(list);
+    } else if (state.view === "profile"){
+      state.shots = [];
+      view.innerHTML = profileHTML();
+    } else {
+      state.shots = tlShotsOf(list);
+      state.shots.forEach(function(s, k){
+        state.shotIdx[s.src ? (s.e.id + "|" + s.i) : (s.e.id + "|ph")] = k;
+      });
+      view.innerHTML = timelineHTML(list);
+    }
+
+    var count = $("count");
+    count.innerHTML = '<b>' + total + '</b><span>기록 · 사진 ' + thumbCount(entries()) + '</span>';
+    $("updated").textContent = "마지막 갱신 " + ((DATA.meta && DATA.meta.updated) || "-") + " · 기록 기간 " +
+      ((DATA.meta && DATA.meta.periodStart) || "") + " ~ " + ((DATA.meta && DATA.meta.periodEnd) || "");
+
+    var reset = $("reset-filters");
+    if (reset) reset.addEventListener("click", resetFilters);
+    var goTl = $("go-timeline");
+    if (goTl) goTl.addEventListener("click", function(){ setView("timeline"); });
+  }
+
+  function resetFilters(){
+    state.q = "";
+    state.platform = "all";
+    state.videosOnly = false;
+    $("q").value = "";
+    $("qclear").hidden = true;
+    render();
+  }
+
+  /* ---------- events ---------- */
+  function setPlatform(id){
+    state.platform = id;
+    render();
+  }
+  function setSort(dir){
+    state.sort = dir;
+    $("sort-desc").setAttribute("aria-pressed", dir === "desc" ? "true" : "false");
+    $("sort-asc").setAttribute("aria-pressed", dir === "asc" ? "true" : "false");
+    render();
+  }
+  function setView(v){
+    state.view = v;
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(b){
+      b.setAttribute("aria-selected", b.getAttribute("data-view") === v ? "true" : "false");
+    });
+    render();
+    if (window.scrollTo) window.scrollTo({ top: 0, behavior: "smooth" });
+  }
+
+  function bind(){
+    var deck = $("herodeck");
+    if (deck) {
+      deck.addEventListener("click", function(ev){
+        var link = ev.target && ev.target.closest ? ev.target.closest(".pfollow") : null;
+        if (link) return;                     /* 공식 링크는 그대로 연다 */
+        var card = ev.target && ev.target.closest ? ev.target.closest("[data-who]") : null;
+        if (card) setPerson(card.getAttribute("data-who"));
+      });
+      deck.addEventListener("keydown", function(ev){
+        var key = ev && ev.key;
+        if (key !== "Enter" && key !== " " && key !== "Spacebar") return;
+        var card = ev.target && ev.target.closest ? ev.target.closest("[data-who]") : null;
+        if (!card) return;
+        if (ev.preventDefault) ev.preventDefault();
+        setPerson(card.getAttribute("data-who"));
+      });
+    }
+    $("chips").addEventListener("click", function(ev){
+      var btn = ev.target.closest ? ev.target.closest("[data-platform]") : null;
+      if (btn) { setPlatform(btn.getAttribute("data-platform")); return; }
+      var vb = ev.target.closest ? ev.target.closest("[data-videos]") : null;
+      if (vb) { state.videosOnly = !state.videosOnly; render(); }
+    });
+    var lbEl = $("view");
+    lbEl.addEventListener("click", function(ev){
+      var el = ev.target;
+      var addB = el && el.closest ? el.closest("[data-tagadd]") : null;
+      if (addB) { startTagInput(addB.getAttribute("data-tagadd"), addB); return; }
+      var delB = el && el.closest ? el.closest("[data-tagdel]") : null;
+      if (delB) {
+        deleteTagOf(delB.getAttribute("data-tagdel"));
+        return;
+      }
+      var mb = el && el.closest ? el.closest("[data-memo]") : null;
+      if (mb) { openMemoModal(mb.getAttribute("data-memo")); return; }
+      var pb = el && el.closest ? el.closest("[data-play]") : null;
+      if (pb) {
+        var pe = entries().filter(function(x){ return x.id === pb.getAttribute("data-play"); })[0];
+        if (pe) openVideo(pe);
+        return;
+      }
+      var t = el && el.closest ? el.closest("[data-shot]") : null;
+      if (t) openLB(t.getAttribute("data-shot"));
+    });
+    $("cal").addEventListener("click", function(ev){
+      var t = ev.target && ev.target.closest ? ev.target : null;
+      var tg = t && t.closest ? t.closest("[data-caltoggle]") : null;
+      if (tg) { state.calOpen = !state.calOpen; render(); return; }
+      var nav = t && t.closest ? t.closest("[data-calnav]") : null;
+      if (nav) { calShift(Number(nav.getAttribute("data-calnav"))); return; }
+      var closeB = t && t.closest ? t.closest("[data-calclose]") : null;
+      if (closeB) { state.calSel = null; render(); return; }
+      var goday = t && t.closest ? t.closest("[data-calgoday]") : null;
+      if (goday) { goToDate(goday.getAttribute("data-calgoday")); return; }
+      var cell = t && t.closest ? t.closest("[data-caldate]") : null;
+      if (cell) {
+        var ds = cell.getAttribute("data-caldate");
+        state.calSel = (state.calSel === ds) ? null : ds;
+        render();
+        if (state.calSel) {
+          var det = document.querySelector ? document.querySelector(".caldet") : null;
+          if (det && det.scrollIntoView) det.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        }
+      }
+    });
+    var tc = $("tagcopy");
+    if (tc) tc.addEventListener("click", copyTags);
+    if ($("memobox")) $("memobox").hidden = true;
+    if ($("copybox")) $("copybox").hidden = true;
+    if ($("lbmemo")) $("lbmemo").hidden = true;
+    var mbSave = $("lbmsave");
+    if (mbSave) mbSave.addEventListener("click", function(ev){ if (ev && ev.stopPropagation) ev.stopPropagation(); lbMemoSave(); });
+    var mbDel = $("lbmdel");
+    if (mbDel) mbDel.addEventListener("click", function(ev){ if (ev && ev.stopPropagation) ev.stopPropagation(); lbMemoDelete(); });
+    var mbText = $("lbmtext");
+    if (mbText) mbText.addEventListener("keydown", function(ev){
+      if (ev.key === "Enter") { if (ev.preventDefault) ev.preventDefault(); lbMemoSave(); }
+      else if (ev.key === "Escape" && ev.stopPropagation) ev.stopPropagation();
+    });
+    var mc = $("memocopy");
+    if (mc) mc.addEventListener("click", copyMemos);
+    var mcl = $("memoclear");
+    if (mcl) mcl.addEventListener("click", clearMemos);
+    var mbox = $("memobox");
+    if (mbox) mbox.addEventListener("click", function(ev){ if (ev.target === mbox) closeMemoModal(); });
+    if ($("memosave")) $("memosave").addEventListener("click", saveMemoModal);
+    if ($("memodel")) $("memodel").addEventListener("click", deleteMemoModal);
+    if ($("memoclose")) $("memoclose").addEventListener("click", closeMemoModal);
+    var cbox = $("copybox");
+    if (cbox) cbox.addEventListener("click", function(ev){ if (ev.target === cbox) cbox.hidden = true; });
+    if ($("copyclose")) $("copyclose").addEventListener("click", function(){ $("copybox").hidden = true; });
+    if ($("copydone")) $("copydone").addEventListener("click", function(){ $("copybox").hidden = true; });
+    if ($("copyselect")) $("copyselect").addEventListener("click", function(){ var t = $("copytext"); if (t && t.select) t.select(); });
+    var box = $("lb");
+    box.addEventListener("click", function(ev){
+      var el = ev.target;
+      var pb = el && el.closest ? el.closest("[data-play]") : null;
+      if (pb) {
+        var pe = entries().filter(function(x){ return x.id === pb.getAttribute("data-play"); })[0];
+        if (pe) openVideo(pe);
+        return;
+      }
+      var mb2 = el && el.closest ? el.closest("[data-memo]") : null;
+      if (mb2) { openMemoModal(mb2.getAttribute("data-memo")); return; }
+      var tdel = el && el.closest ? el.closest("[data-tagdel]") : null;
+      if (tdel) { deleteTagOf(tdel.getAttribute("data-tagdel")); return; }
+      var tadd = el && el.closest ? el.closest("[data-tagadd]") : null;
+      if (tadd) { startTagInput(tadd.getAttribute("data-tagadd"), tadd); return; }
+      if (ev.target === box) closeLB();
+    });
+    var tX = 0, tY = 0, tOn = false;
+    box.addEventListener("touchstart", function(ev){
+      if (!ev.touches || !ev.touches.length) return;
+      tOn = true; tX = ev.touches[0].clientX; tY = ev.touches[0].clientY;
+    }, { passive: true });
+    box.addEventListener("touchmove", function(ev){
+      if (!tOn || !ev.touches || !ev.touches.length) return;
+      var dx = ev.touches[0].clientX - tX, dy = ev.touches[0].clientY - tY;
+      if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 60) { tOn = false; stepLB(dx < 0 ? 1 : -1); }
+      else if (Math.abs(dy) > 90 && Math.abs(dy) > Math.abs(dx)) { tOn = false; closeLB(); }
+    }, { passive: true });
+    box.addEventListener("touchend", function(){ tOn = false; }, { passive: true });
+    $("lbclose").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); closeLB(); });
+    $("lbprev").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(-1); });
+    $("lbnext").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(1); });
+    document.addEventListener("keydown", function(ev){
+      var tg = ev.target;
+      if (tg && (tg.tagName === "INPUT" || tg.tagName === "TEXTAREA")) return;
+      var el = $("lb");
+      if (!el || el.hidden) return;
+      if (ev.key === "Escape") closeLB();
+      else if (ev.key === "ArrowLeft") stepLB(-1);
+      else if (ev.key === "ArrowRight") stepLB(1);
+    });
+    $("sort-desc").addEventListener("click", function(){ setSort("desc"); });
+    $("sort-asc").addEventListener("click", function(){ setSort("asc"); });
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(b){
+      b.addEventListener("click", function(){ setView(b.getAttribute("data-view")); });
+    });
+    var q = $("q");
+    var t = null;
+    q.addEventListener("input", function(){
+      $("qclear").hidden = !q.value;
+      if (t) clearTimeout(t);
+      t = setTimeout(function(){ state.q = q.value; render(); }, 130);
+    });
+    $("qclear").addEventListener("click", function(){
+      q.value = ""; state.q = ""; $("qclear").hidden = true; q.focus(); render();
+    });
+  }
+
+
+  /* ---------- 태그 편집(localStorage) ---------- */
+  var TAGKEY = "yunsik:tagOverrides";
+  var tagStore = loadTags();
+  function loadTags(){
+    try {
+      if (typeof localStorage === "undefined" || !localStorage) return {};
+      var raw = localStorage.getItem(TAGKEY);
+      return raw ? (JSON.parse(raw) || {}) : {};
+    } catch (e) { return {}; }
+  }
+  function saveTags(){
+    try {
+      if (typeof localStorage !== "undefined" && localStorage)
+        localStorage.setItem(TAGKEY, JSON.stringify(tagStore));
+    } catch (e) {}
+  }
+  function tagsOf(e){
+    var o = tagStore[e.id];
+    return o && o.length ? o.slice() : (e.tags || []).slice();
+  }
+  function setTagOverride(eid, list){
+    if (!eid) return;
+    tagStore[eid] = list;
+    saveTags();
+    renderTagbar();
+    render();
+    refreshLB();
+  }
+  function deleteTagOf(spec){
+    var parts = String(spec || "").split("|");
+    if (!parts[0] || !parts[1]) return;
+    var base = tagStore[parts[0]] ? tagStore[parts[0]].slice() : null;
+    if (!base) {
+      var ent = entries().filter(function(x){ return x.id === parts[0]; })[0];
+      base = ent ? (ent.tags || []).slice() : [];
+    }
+    setTagOverride(parts[0], base.filter(function(x){ return x !== parts[1]; }));
+  }
+  function renderTagbar(){
+    var bar = $("tagbar");
+    if (!bar) return;
+    var n = 0;
+    for (var k in tagStore) if (tagStore[k]) n++;
+    bar.hidden = n === 0;
+    var note = $("tagnote");
+    if (note) note.textContent = n ? (n + "개 기록의 태그를 고쳤어요 · 이 브라우저에만 저장됩니다") : "";
+  }
+  function copyTags(){
+    var json = JSON.stringify(tagStore, null, 1);
+    var note = $("tagnote");
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(json);
+        if (note) note.textContent = "복사했어요 · 태그 수정분 " + Object.keys(tagStore).length + "건";
+        return;
+      }
+    } catch (e) {}
+    if (note) note.textContent = json.length > 80 ? json.slice(0, 80) + "…" : json;
+  }
+
+  /* ---------- 수정 메모(localStorage) ---------- */
+  var MEMOKEY = "yunsik:memos";
+  var memoStore = loadMemos();
+  var clearArmedAt = 0;
+  function loadMemos(){
+    try {
+      if (typeof localStorage === "undefined" || !localStorage) return {};
+      var raw = localStorage.getItem(MEMOKEY);
+      var o = raw ? JSON.parse(raw) : null;
+      return (o && typeof o === "object") ? o : {};
+    } catch (e) { return {}; }
+  }
+  function saveMemos(){
+    try {
+      if (typeof localStorage !== "undefined" && localStorage)
+        localStorage.setItem(MEMOKEY, JSON.stringify(memoStore));
+    } catch (e) {}
+  }
+  function memoText(key){
+    var v = memoStore[key];
+    var t = (v && typeof v === "object") ? v.text : v;
+    return t ? String(t) : "";
+  }
+  function memoPut(key, text){
+    if (!key) return;
+    var t = String(text == null ? "" : text).trim();
+    if (t) memoStore[key] = { text: t, ts: (typeof Date !== "undefined" ? Date.now() : 0) };
+    else delete memoStore[key];
+    saveMemos();
+  }
+  function photoKey(e, i){ return "p:" + e.id + ":" + i; }
+  function cardKey(id){ return "c:" + id; }
+  function fileNameOf(src){
+    var s = String(src || "").split("?")[0];
+    var p = s.split("/");
+    return p.length ? p[p.length - 1] : "";
+  }
+  function memoCountFor(e){
+    var n = memoText(cardKey(e.id)) ? 1 : 0;
+    thumbsOf(e).forEach(function(src, i){ if (memoText(photoKey(e, i))) n++; });
+    return n;
+  }
+  function memoCountAll(){
+    var n = 0;
+    for (var k in memoStore) if (memoText(k)) n++;
+    return n;
+  }
+  function memoExportText(){
+    var lines = [], seen = {};
+    entries().forEach(function(e){
+      var c = memoText(cardKey(e.id));
+      if (c) {
+        lines.push("- [" + e.id + " | " + e.date + "] " + c);
+        seen[cardKey(e.id)] = 1;
+      }
+      thumbsOf(e).forEach(function(src, i){
+        var k = photoKey(e, i), t = memoText(k);
+        if (!t) return;
+        var f = fileNameOf(src);
+        lines.push("- [" + e.id + " | " + e.date + (f ? " | " + f : "") + "] " + t);
+        seen[k] = 1;
+      });
+    });
+    for (var k in memoStore){
+      if (seen[k] || !memoText(k)) continue;
+      var p = k.split(":");
+      lines.push("- [" + (p[1] || k) + " | -] " + memoText(k));
+    }
+    return lines.join("\n");
+  }
+  function memoToast(msg){
+    var c = $("memocount");
+    if (!c) return;
+    c.textContent = msg;
+    setTimeout(function(){ renderMemoBar(); }, 2200);
+  }
+  function renderMemoBar(){
+    var bar = $("memobar");
+    if (!bar) return;
+    var n = memoCountAll();
+    if (clearArmedAt && Date.now() - clearArmedAt > 4000) clearArmedAt = 0;
+    bar.hidden = n === 0;
+    var c = $("memocount");
+    if (c) c.textContent = "📋 수정 메모 " + n + "건";
+    var b = $("memoclear");
+    if (b && !clearArmedAt) b.textContent = "비우기";
+  }
+
+  /* 라이트박스 안 사진/영상 메모 */
+  function lbMemoSync(){
+    var panel = $("lbmemo");
+    if (!panel) return;
+    var s = (typeof state.lb === "number") ? (state.shots || [])[state.lb] : null;
+    var key = "", label = "";
+    if (s) {
+      key = photoKey(s.e, s.i);
+      var f = fileNameOf(s.src);
+      label = s.e.id + " · " + String(s.e.date).replace(/-/g, ".") + (f ? " · " + f : "") +
+        (s.n > 1 ? " · " + (s.i + 1) + "/" + s.n : "");
+    } else if (state.lbmKey) {
+      key = state.lbmKey;
+      label = state.lbmLabel || "기록 메모";
+    } else {
+      panel.hidden = true;
+      return;
+    }
+    panel.hidden = false;
+    state.lbmKey = key;
+    var t = memoText(key);
+    if ($("lbmtarget")) $("lbmtarget").textContent = label;
+    if ($("lbmtext")) $("lbmtext").value = t;
+    if ($("lbmdel")) $("lbmdel").hidden = !t;
+    if ($("lbmnote")) $("lbmnote").textContent = t ? "메모 저장됨" : "";
+  }
+  function lbMemoSave(){
+    if (!state.lbmKey) return;
+    var v = $("lbmtext") ? $("lbmtext").value : "";
+    memoPut(state.lbmKey, v);
+    render();
+    renderMemoBar();
+    lbMemoSync();
+    if ($("lbmdel")) $("lbmdel").hidden = !String(v).trim();
+    if ($("lbmnote")) $("lbmnote").textContent = String(v).trim() ? "저장했어요 ✓" : "메모를 지웠어요";
+  }
+  function lbMemoDelete(){
+    if (!state.lbmKey) return;
+    memoPut(state.lbmKey, "");
+    render();
+    renderMemoBar();
+    lbMemoSync();
+    if ($("lbmtext")) $("lbmtext").value = "";
+    if ($("lbmdel")) $("lbmdel").hidden = true;
+    if ($("lbmnote")) $("lbmnote").textContent = "메모를 지웠어요";
+  }
+
+  /* 카드 메모 모달 */
+  function openMemoModal(id){
+    var e = entries().filter(function(x){ return x.id === id; })[0];
+    if (!e) return;
+    state.memoEdit = id;
+    if ($("memotitle")) $("memotitle").textContent = String(e.date).replace(/-/g, ".") + " · " + e.title;
+    var t = memoText(cardKey(id));
+    if ($("memotext")) $("memotext").value = t;
+    if ($("memodel")) $("memodel").hidden = !t;
+    if ($("memonote")) $("memonote").textContent = t ? "저장된 메모를 고치거나 지울 수 있어요." : "이 기록에 메모를 남기면 목록에 💬 배지가 붙습니다.";
+    var box = $("memobox");
+    if (box) box.hidden = false;
+    if ($("memotext") && $("memotext").focus) $("memotext").focus();
+  }
+  function closeMemoModal(){
+    var b = $("memobox");
+    if (b) b.hidden = true;
+    state.memoEdit = null;
+  }
+  function saveMemoModal(){
+    if (!state.memoEdit) return;
+    memoPut(cardKey(state.memoEdit), $("memotext") ? $("memotext").value : "");
+    closeMemoModal();
+    render();
+    renderMemoBar();
+  }
+  function deleteMemoModal(){
+    if (!state.memoEdit) return;
+    memoPut(cardKey(state.memoEdit), "");
+    closeMemoModal();
+    render();
+    renderMemoBar();
+  }
+
+  /* 모아 복사 / 비우기 */
+  function showCopyBox(text){
+    var box = $("copybox");
+    if (!box) return;
+    if ($("copytext")) $("copytext").value = text;
+    box.hidden = false;
+  }
+  function copyMemos(){
+    var text = memoExportText();
+    if (!text) return;
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+        var p = navigator.clipboard.writeText(text);
+        if (p && p.then) {
+          p.then(function(){ memoToast("복사했어요 ✓"); }, function(){ showCopyBox(text); memoToast("복사 창을 열었어요"); });
+          return;
+        }
+        memoToast("복사했어요 ✓");
+        return;
+      }
+    } catch (e) {}
+    showCopyBox(text);
+    memoToast("복사 창을 열었어요");
+  }
+  function clearMemos(){
+    var b = $("memoclear");
+    var now = Date.now();
+    if (!clearArmedAt || now - clearArmedAt > 4000) {
+      clearArmedAt = now;
+      if (b) b.textContent = "정말 비울까요?";
+      return;
+    }
+    memoStore = {};
+    saveMemos();
+    clearArmedAt = 0;
+    if (b) b.textContent = "비우기";
+    render();
+    renderMemoBar();
+  }
+
+  /* ---------- 미니 캘린더 ---------- */
+  function dateNext(d){
+    var p = d.split("-");
+    var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + 1));
+    return dt.toISOString().slice(0, 10);
+  }
+  function calShort(e){
+    var t = String(e.title || "");
+    if (/출국/.test(t)) return "출국";
+    if (/입국|귀국/.test(t)) return "입국";
+    if (/팬미팅/.test(t)) return "팬미";
+    if (/팬사인회/.test(t)) return "팬싸";
+    if (/시사회/.test(t)) return "시사회";
+    if (/사진전|전시/.test(t)) return "사진전";
+    if (/쇼룸/.test(t)) return "쇼룸";
+    if (/LANVIN|라뱅/.test(t)) return "LANVIN";
+    if (/발렌티노|VALENTINO/i.test(t)) return "발렌티노";
+    if (/MWA|MMA|시상/.test(t)) return "시상식";
+    if (/패션위크|파리/.test(t)) return "파리PFW";
+    if (/웨이디안/.test(t)) return "웨이디안";
+    if (/촬영/.test(t)) return "촬영";
+    if (/화보|매거진/.test(t)) return "화보";
+    if (/행사/.test(t)) return "행사";
+    if (/라이브/.test(t)) return "라이브";
+    return "";
+  }
+  /* 촬영 일정인가 — tag가 '촬영'이거나 shoot: true */
+  function isShootItem(s){
+    if (!s) return false;
+    if (s.shoot === true) return true;
+    return String(s.tag || "") === "촬영";
+  }
+  function calDays(){
+    var days = {};
+    var trips = DATA.trips || [];
+    function cell(ds){
+      if (!days[ds]) days[ds] = { labels: [], trip: "", shoot: false };
+      return days[ds];
+    }
+    function addLab(ds, lab){
+      if (!lab) return;
+      var c = cell(ds);
+      if (c.labels.indexOf(lab) === -1) c.labels.push(lab);
+    }
+    function shootEndOf(s){
+      if (!s) return "";
+      if (s.endDate) return s.endDate;
+      return s.ongoing ? todayKST() : s.date;
+    }
+    function addShoot(ds, s){
+      var c = cell(ds);
+      var end = shootEndOf(s);
+      c.shoot = true;
+      /* 칸에는 그날 걸린 촬영 중 가장 최근에 시작한 것의 이름을 보여 준다 (예: 11월부터는 '썸') */
+      var lab = (s && (s.calLabel || "촬영")) || "촬영";
+      c.shootLabs = c.shootLabs || [];
+      var seen = false;
+      for (var z = 0; z < c.shootLabs.length; z++) if (c.shootLabs[z].lab === lab) seen = true;
+      if (!seen) c.shootLabs.push({ lab: lab, start: (s && s.date) || "" });
+      c.shootLabel = c.shootLabel || lab;
+      c.shootApprox = c.shootApprox || !!(s && s.approx);
+      c.shootOngoing = c.shootOngoing || !!(s && s.ongoing && !s.endDate);
+      if (s && s.date === ds) c.shootStart = true;
+      if (s && end === ds) c.shootEnd = true;
+      addLab(ds, c.shootLabel);
+    }
+    /* 일정이 있으면 그 일정의 짧은 이름(calLabel)이 칸의 대표 글자가 된다. */
+    (DATA.schedule || []).forEach(function(s){
+      var sd = s.date, ed = shootEndOf(s);
+      if (!sd) return;
+      var lab = s.calLabel || calShort({ title: s.title }) || String(s.tag || "");
+      while (sd <= ed) {
+        if (isShootItem(s)) addShoot(sd, s); else addLab(sd, lab);
+        sd = dateNext(sd);
+      }
+    });
+    entries().forEach(function(e){
+      if (e.noCal) return;   /* 지난 행사 비하인드처럼 달력에 올리지 않을 기록 */
+      if (e.platform === "shoot"){
+        /* 사진이 아직 없어도 촬영 기록만으로 기간을 칠한다 (진행 중이면 오늘까지) */
+        var d = e.date;
+        var end = shootEndOf(e);
+        while (d <= end) { addShoot(d, e); d = dateNext(d); }
+        return;
+      }
+      if (e.platform === "instagram" && !/인스타그램 업데이트|이너프컴퍼니 인스타그램/.test(e.title)) {
+        addLab(e.date, calShort(e));
+      } else if (e.platform !== "instagram") {
+        addLab(e.date, calShort(e));
+      }
+    });
+    trips.forEach(function(t){
+      var d = t.start;
+      while (d <= t.end) {
+        var c = days[d] || (days[d] = { labels: [], trip: "", shoot: false });
+        c.trip = t.label || t.place || "해외";
+        if (d === t.start) c.out = true;
+        if (d === t.end) c.back = true;
+        c.entry = t.entry || c.entry;
+        d = dateNext(d);
+      }
+    });
+    return days;
+  }
+  function calMonths(){
+    var all = entries().map(function(e){ return e.date; });
+    (DATA.trips || []).forEach(function(t){ all.push(t.start); all.push(t.end); });
+    (DATA.schedule || []).forEach(function(s){ if (s.date) all.push(s.date); if (s.endDate) all.push(s.endDate); });
+    if (!all.length) return [];
+    all.sort();
+    var a = all[0], b = all[all.length - 1];
+    var y = +a.slice(0, 4), m = +a.slice(5, 7), out = [];
+    var ey = +b.slice(0, 4), em = +b.slice(5, 7);
+    while (y < ey || (y === ey && m <= em)) {
+      out.push(y + "-" + (m < 10 ? "0" : "") + m);
+      m++; if (m > 12) { m = 1; y++; }
+    }
+    return out;
+  }
+  /* 브라우저 시간대와 무관하게 한국 시간 기준 오늘 날짜(YYYY-MM-DD) */
+  function todayKST(){
+    try {
+      return new Intl.DateTimeFormat("en-CA", {
+        timeZone: "Asia/Seoul", year: "numeric", month: "2-digit", day: "2-digit"
+      }).format(new Date());
+    } catch (err) {
+      var n = new Date(Date.now() + 9 * 3600000);
+      return n.getUTCFullYear() + "-" + (n.getUTCMonth() + 1 < 10 ? "0" : "") + (n.getUTCMonth() + 1) +
+        "-" + (n.getUTCDate() < 10 ? "0" : "") + n.getUTCDate();
+    }
+  }
+  function calHTML(){
+    var months = calMonths();
+    if (!months.length) return "";
+    if (!state.calMonth || months.indexOf(state.calMonth) === -1) {
+      var now = new Date();
+      var cm = now.getFullYear() + "-" + (now.getMonth() + 1 < 10 ? "0" : "") + (now.getMonth() + 1);
+      state.calMonth = months.indexOf(cm) !== -1 ? cm : months[months.length - 1];
+    }
+    var mi = months.indexOf(state.calMonth);
+    var y = +state.calMonth.slice(0, 4), m = +state.calMonth.slice(5, 7);
+    var first = new Date(Date.UTC(y, m - 1, 1));
+    var startWd = first.getUTCDay();
+    var lastDay = new Date(Date.UTC(y, m, 0)).getUTCDate();
+    var days = calDays();
+    var todayKST_ds = todayKST();
+    var cells = [];
+    for (var i = 0; i < startWd; i++) cells.push('<div class="calcell blank"></div>');
+    for (var d = 1; d <= lastDay; d++) {
+      var ds = y + "-" + (m < 10 ? "0" : "") + m + "-" + (d < 10 ? "0" : "") + d;
+      var info = days[ds];
+      var cls = "calcell";
+      var lab = "";
+      var io = "";
+      if (info) {
+        if (info.trip) { cls += " trip"; if (info.out) cls += " start"; if (info.back) cls += " end"; }
+        else if (info.shoot) {
+          cls += " shoot has";
+          if (info.shootStart) cls += " rstart";
+          if (info.shootEnd) cls += " rend";
+          if (info.shootApprox) cls += " approx";
+          if (info.shootOngoing) cls += " ongoing";
+        }
+        else cls += " has";
+        if (info.shoot) {
+          lab = info.shootLabel || "촬영";
+          if (info.shootLabs && info.shootLabs.length) {
+            var best = info.shootLabs[0];
+            for (var z2 = 1; z2 < info.shootLabs.length; z2++)
+              if (String(info.shootLabs[z2].start) >= String(best.start)) best = info.shootLabs[z2];
+            lab = best.lab;
+          }
+        }
+        else if (info.labels.length) lab = info.labels[0];
+        if (info.trip) lab = info.trip;
+        if (info.out) io = '<i class="io">출국</i>';
+        else if (info.back) io = '<i class="io">입국</i>';
+      }
+      if (state.calSel === ds) cls += " sel";
+      var isToday = ds === todayKST_ds;
+      if (isToday) cls += " today";
+      cells.push('<button type="button" class="' + cls + '" data-caldate="' + ds + '"' +
+        (isToday ? ' aria-current="date"' : '') +
+        ' aria-pressed="' + (state.calSel === ds ? 'true' : 'false') + '"' +
+        (info ? '' : ' tabindex="-1"') + '>' +
+        '<span class="dn">' + d + '</span>' +
+        (lab ? '<span class="' + (lab.length >= 6 ? 'ev long' : 'ev') + '">' + esc(lab) + '</span>' : '') + io + '</button>');
+    }
+    var wd = ['일', '월', '화', '수', '목', '금', '토'].map(function(w){
+      return '<div class="calwd">' + w + '</div>';
+    }).join("");
+    return '<div class="calhead">' +
+      '<span class="calmonth">' + y + '년 ' + m + '월</span>' +
+      '<span class="calnav">' +
+        '<button type="button" class="caltoggle" data-caltoggle="1">' + (state.calOpen ? '접기' : '펼치기') + '</button>' +
+        '<button type="button" data-calnav="-1" aria-label="이전 달">‹</button>' +
+        '<button type="button" data-calnav="1" aria-label="다음 달">›</button>' +
+      '</span></div>' +
+      '<div class="calgrid"' + (state.calOpen ? '' : ' style="display:none"') + '>' + wd + cells.join("") + '</div>' +
+      (state.calSel ? calDetailHTML(state.calSel) : '');
+  }
+  function calShift(d){
+    var months = calMonths();
+    var i = months.indexOf(state.calMonth);
+    i = Math.max(0, Math.min(months.length - 1, i + d));
+    state.calMonth = months[i];
+    state.calSel = null;
+    render();
+  }
+
+  /* ---------- 캘린더: 날짜 상세 ---------- */
+  function calScheduleOn(ds){
+    return (DATA.schedule || []).filter(function(s){
+      return s.date && ds >= s.date && ds <= (s.endDate || s.date);
+    }).sort(function(a, b){
+      var ka = String(a.time || "99:99"), kb = String(b.time || "99:99");
+      return ka < kb ? -1 : (ka > kb ? 1 : 0);
+    });
+  }
+  function calTripOn(ds){
+    var hit = null;
+    (DATA.trips || []).forEach(function(t){ if (ds >= t.start && ds <= t.end) hit = t; });
+    return hit;
+  }
+  function calRecordsOn(ds){
+    var today = todayKST();
+    return entries().filter(function(e){
+      if (e.date === ds) return true;
+      if (e.endDate && ds >= e.date && ds <= e.endDate) return true;
+      return !!(e.ongoing && !e.endDate && ds >= e.date && ds <= today);
+    }).sort(function(a, b){
+      var ka = String(a.time || "00:00"), kb = String(b.time || "00:00");
+      return ka > kb ? -1 : (ka < kb ? 1 : 0);
+    });
+  }
+  function calDayNo(start, ds){
+    var n = 1, d = start;
+    while (d < ds) { d = dateNext(d); n++; }
+    return n;
+  }
+  function calDetailHTML(ds){
+    if (!ds) return "";
+    var sched = calScheduleOn(ds);
+    var trip = calTripOn(ds);
+    var recs = calRecordsOn(ds);
+    var recsShow = recs.filter(function(e){ return e.platform !== "shoot"; });
+    var shootOn = recs.filter(function(e){ return e.platform === "shoot"; });
+    var rows = [];
+    if (trip) {
+      var total = calDayNo(trip.start, trip.end);
+      var nth = calDayNo(trip.start, ds);
+      var io = ds === trip.start ? "출국" : (ds === trip.end ? "입국" : nth + "일차");
+      var place = (trip.label && trip.place && trip.label !== trip.place && trip.label.indexOf(trip.place) === -1) ? trip.label + " · " + trip.place : (trip.label || trip.place || "해외");
+      rows.push('<div class="cdev"><span class="cdtime">여행</span><span class="cdbody">' +
+        '<span class="cdtitle">' + esc(place) + '</span>' +
+        '<span class="cdnote">' + esc(shortDate(trip.start)) + '~' + esc(shortDate(trip.end)) +
+          ' · ' + esc(io) + ' (총 ' + total + '일)</span></span></div>');
+    }
+    shootOn.forEach(function(e){
+      var end = e.endDate || (e.ongoing ? todayKST() : e.date);
+      var nth = (end !== e.date) ? ' · ' + calDayNo(e.date, end) + '일 중 ' + calDayNo(e.date, ds) + '일차' : '';
+      rows.push('<div class="cdev shootrow"><span class="cdtime">🎬</span><span class="cdbody">' +
+        '<span class="cdtitle">' + esc(e.title) + '</span>' +
+        '<span class="cdnote"><span class="cdtag shoot">촬영</span> ' + esc(shortDate(e.date)) + '~' +
+          (e.ongoing && !e.endDate ? "진행 중" : esc(shortDate(end))) +
+          (e.approx ? " · 보도 기준(≈)" : "") + esc(nth) + '</span></span></div>');
+    });
+    sched.forEach(function(s){
+      var multi = s.endDate && s.endDate !== s.date;
+      var shoot = isShootItem(s);
+      var note = (s.tag ? '<span class="cdtag' + (shoot ? " shoot" : "") + '">' + (shoot ? "🎬 " : "") + esc(s.tag) + '</span>' : '') +
+        (multi ? '<b class="cdrange">' + esc(shortDate(s.date)) + '~' + esc(shortDate(s.endDate)) + '</b> ' : '') +
+        esc(s.note || "");
+      rows.push('<div class="cdev"><span class="cdtime">' + (s.time ? esc(s.time) : "종일") + '</span><span class="cdbody">' +
+        '<span class="cdtitle">' + esc(s.title) + '</span>' +
+        (note ? '<span class="cdnote">' + note + '</span>' : '') + '</span></div>');
+    });
+    var rec;
+    if (recsShow.length) {
+      var lines = recsShow.slice(0, 3).map(function(e){
+        return '<span class="cdrl">· ' + esc(e.title) + '</span>';
+      }).join("");
+      rec = '<div class="cdrecs"><span class="cdtag">기록 ' + recsShow.length + '건</span>' + lines +
+        (recsShow.length > 3 ? '<span class="cdrl">· 외 ' + (recsShow.length - 3) + '건</span>' : '') + '</div>' +
+        '<button type="button" class="cdgo" data-calgoday="' + esc(ds) + '">타임라인에서 보기 ↓</button>';
+    } else if (shootOn.length) {
+      rec = '<button type="button" class="cdgo" data-calgoday="' + esc(ds) + '">촬영 카드 보기 ↓</button>';
+    } else if (trip && trip.entry) {
+      rec = '<button type="button" class="cdgo" data-calgoday="' + esc(ds) + '">여행 기록 보기 ↓</button>';
+    } else {
+      rec = '<span class="cdnone">이 날은 타임라인 기록이 아직 없어요</span>';
+    }
+    if (!sched.length && !trip && !shootOn.length) rows.push('<p class="cdempty">이 날은 등록된 일정이 없어요.</p>');
+    var head = '<div class="cdhead">' +
+      '<span class="cddate">' + esc(shortDate(ds)) + '</span>' +
+      '<span class="cdwd">' + esc(weekdayOf(ds)) + '요일</span>' +
+      (yearOf(ds) !== String(new Date().getFullYear()) ? '<span class="cdyr">' + esc(yearOf(ds)) + '</span>' : '') +
+      '<button type="button" class="cdclose" data-calclose="1" aria-label="일정 상세 닫기">닫기 ✕</button></div>';
+    return '<div class="caldet" data-caldet="' + esc(ds) + '" aria-live="polite" aria-label="' + esc(shortDate(ds)) + ' 일정 상세">' +
+      head + rows.join("") + rec + '</div>';
+  }
+
+  function goToDate(d){
+    if (!d) return;
+    var target = d;
+    if (!calRecordsOn(d).length) {
+      (DATA.trips || []).forEach(function(t){
+        if (d >= t.start && d <= t.end) target = t.entry || t.start;
+      });
+    }
+    state.view = "timeline";
+    state.q = "";
+    state.platform = "all";
+    var q = $("q"); if (q) q.value = "";
+    var qc = $("qclear"); if (qc) qc.hidden = true;
+    Array.prototype.forEach.call(document.querySelectorAll(".tab"), function(b){
+      b.setAttribute("aria-selected", b.getAttribute("data-view") === "timeline" ? "true" : "false");
+    });
+    render();
+    var el = $("d-" + target) || $("d-" + d);
+    if (!el) {
+      entries().forEach(function(e){
+        if (el) return;
+        if (e.endDate && d >= e.date && d <= e.endDate) el = $("d-" + e.date);
+        else if (e.ongoing && !e.endDate && d >= e.date) el = $("d-" + e.date);
+      });
+    }
+    if (!el) return;
+    if (el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (el.classList) {
+      el.classList.add("flash");
+      setTimeout(function(){ el.classList.remove("flash"); }, 1800);
+    }
+  }
+
+  /* ---------- boot ---------- */
+  function fallbackData(){
+    try { return JSON.parse($("boot-fallback").textContent); } catch (e){ return null; }
+  }
+  function boot(data){
+    if (!data || !data.entries){ data = fallbackData(); }
+    if (!data || !data.entries || !data.entries.length){
+      $("view").innerHTML = emptyHTML("기록을 불러오지 못했어요", "archive.json을 확인해 주세요.");
+      $("info").textContent = "데이터 없음";
+      return;
+    }
+    ROOT = data;
+    state.who = "yunsik";
+    applyPerson("yunsik");
+    bind();
+    render();
+  }
+
+  function start(){
+    var fb = fallbackData();
+    fetch("archive.json", { cache: "no-store" })
+      .then(function(r){ if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+      .then(function(d){ boot((d && d.entries && d.entries.length) ? d : fb); })
+      .catch(function(){ boot(fb); });
+  }
+
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
+</script>
+</body>
+</html>
