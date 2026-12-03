@@ -698,8 +698,11 @@
     h1{font-size:15.5px}
     h1 .thin{font-size:10.5px}
     .count span{font-size:9px}
-    .hright{gap:5px}
     .switch{font-size:9px;padding:3.5px 6px}
+  }
+  @media (max-width:480px){
+    /* 좁은 화면에서는 바로가기를 숫자 배지 위 모서리로 올려 제목과 겹치지 않게 한다 */
+    .hright{flex-direction:column;align-items:flex-end;gap:5px}
   }
 
   /* ===== 두 배우 겹침 카드 스위처 (2026-12-02) ===== */
