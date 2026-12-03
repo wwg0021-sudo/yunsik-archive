@@ -998,6 +998,13 @@
    "note": "상명아트센터 계당홀"
   },
   {
+   "date": "2027-01-16",
+   "title": "김윤식 팬미팅 IN BANGKOK",
+   "tag": "팬미팅",
+   "calLabel": "방콕팬미",
+   "note": "SiamPic Hall · 2027.01.16(토) · 세부 내용 추후 공지 (12-03 애닉이엔티 발표)"
+  },
+  {
    "date": "2027-05-18",
    "title": "생일",
    "tag": "생일",
@@ -7942,6 +7949,35 @@
    ],
    "thumbs": [],
    "thumb": ""
+  },
+  {
+   "id": "2026-12-03-insta-bangkok-fanmeeting",
+   "date": "2026-12-03",
+   "time": "17:30",
+   "platform": "instagram",
+   "kind": "news",
+   "media": true,
+   "title": "인스타 — 김윤식 방콕 팬미팅 발표 (2027.01.16 SAT · SiamPic Hall)",
+   "summary": "애닉이엔티(@anicent_official)가 @kimyoonsik_을 태그해 12-03 17:30 KST에 올린 공지 1장. ‘| 김윤식 KIM YOONSIK FANMEETING IN BANGKOK — 새해에는 방콕에서 만나요! 💙 See you in Bangkok this January! ✨ 📅 2027.01.16 (SAT) 📍 SiamPic Hall’이라며 내년 1월 16일(토) 방콕 팬미팅을 알렸고, 세부 내용은 추후 안내한다고 밝혔다. 포스터는 연한 하늘색 배경에 ‘KIM YOONSIK FANMEETING IN BANGKOK / 2027.01.16 / SiamPic Hall’과 ANIC ENT 로고만 얹은 단색 디자인이다. 해시태그 #김윤식 #KIMYOONSIK #KIMYOONSIKINBANGKOK #애닉이엔티 #ANICENT. 확인 시점(12-04 08:15 KST) 좋아요 584·댓글 383. 댓글은 중국 내지·홍콩·마카오 공연을 기다린다는 반응과 ‘한 달에 한 번 페이스가 좋다’는 반응이 많다.",
+   "tags": [
+    "인스타",
+    "팬미팅",
+    "방콕",
+    "애닉이엔티",
+    "2027"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문 (애닉이엔티, 12-03 17:30 KST)",
+     "url": "https://www.instagram.com/p/Dgerj-BhMvO/"
+    }
+   ],
+   "sourceUrl": "https://www.instagram.com/p/Dgerj-BhMvO/",
+   "thumbs": [
+    "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg"
+   ],
+   "thumb": "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg",
+   "sourceCount": 1
   },
   {
    "id": "2026-12-03-weibo-memories-on-stage",
