@@ -125,6 +125,68 @@ def inline_embed(e, i):
         r"instagram\.com|xiaohongshu|rednote|x\.com/|twitter\.com", u, re.I)
 
 
+
+
+GENERIC_TAGS = {"피드", "릴스", "영상", "소장", "드라이브", "저장분", "스토리",
+                "게시물", "사진", "쇼츠", "유튜브", "웨이보"}
+_PLABEL = {p["id"]: p["label"] for p in DATA["platforms"]}
+
+
+def entry_of(eid):
+    for e in ENTRIES:
+        if e["id"] == eid:
+            return e
+    return None
+
+
+def source_of(eid):
+    e = entry_of(eid) or {}
+    t = e.get("title") or ""
+    i = t.find(" — ")
+    if i > 0:
+        return t[:i].strip()
+    return _PLABEL.get(e.get("platform"), "")
+
+
+def short_title_of(eid):
+    e = entry_of(eid) or {}
+    t = e.get("title") or ""
+    i = t.find(" — ")
+    if i > 0 and i + 3 < len(t):
+        return t[i + 3:].strip()
+    return t
+
+
+def video_form(e, v):
+    d = v.get("dur")
+    if isinstance(d, (int, float)) and d > 0:
+        return "short" if d <= 60 else "long"
+    hay = " ".join(str(v.get(k) or "") for k in ("sourceUrl", "videoUrl", "embed", "name")) \
+        + " " + str(e.get("sourceUrl") or "")
+    if re.search(r"/shorts?/|/reels?/|shorts?[-_]", hay, re.I):
+        return "short"
+    return "long"
+
+
+def media_groups(rows):
+    g = {"쇼츠": 0, "롱폼": 0, "사진": 0}
+    for e in rows:
+        for i in range(len(tl(e))):
+            v = thumb_video(e, i)
+            if not v:
+                g["사진"] += 1
+            else:
+                g["쇼츠" if video_form(e, v) == "short" else "롱폼"] += 1
+    return {k: n for k, n in g.items() if n}
+
+
+def dgroups(html_text):
+    out = {}
+    for m in re.finditer(r'<b>([^<]+)</b><i>(\d+)</i>', html_text or ""):
+        out[m.group(1)] = int(m.group(2))
+    return out
+
+
 STREAM = stream_shots(ENTRIES)
 VID_STEP = -1
 for _n in range(len(STREAM) - 1):
@@ -485,6 +547,52 @@ if (VID_STEP_IDX >= 0){
 out.arrowPrev = String(__registry["lbprev"].innerHTML || "‹");
 out.arrowNext = String(__registry["lbnext"].innerHTML || "›");
 
+/* 13. 카드 겉면 · 게시물 상세 페이지 */
+out.cardSum = count(view.innerHTML, 'class="sum"');
+out.cardKw = count(view.innerHTML, 'class="kw"');
+out.cardSrc = count(view.innerHTML, 'class="src"');
+out.cardDetail = count(view.innerHTML, 'data-detail=');
+out.detailSpec = ((view.innerHTML.match(/data-detail="([^"]+)"/) || ["", ""])[1]);
+out.dpageOpen = null;
+if (out.detailSpec){
+  __registry["view"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-detail]" ? { getAttribute: function(){ return out.detailSpec; } } : null; } } });
+  out.dpageOpen = __registry["dpage"].hidden === false;
+  out.dwrap = String(__registry["dwrap"].innerHTML || "");
+  out.dbarMeta = String(__registry["dbarmeta"].textContent || "");
+  out.dtitle = String((out.dwrap.match(/<h1 class="dtitle">([^<]*)<\/h1>/) || ["",""])[1]);
+  out.dkw = count(out.dwrap, 'class="dkw"');
+  out.dlinks = count(out.dwrap, 'class="linkbtn');
+  out.detailMemo = count(out.dwrap, 'data-memo=');
+  var __dm = /data-shot="(\d+)"/.exec(out.dwrap);
+  out.detailShot = __dm ? Number(__dm[1]) : -1;
+  out.detailLbOpen = null;
+  if (out.detailShot >= 0){
+    __registry["dpage"]._h["click"]({ target: { closest: function(sel){
+      return sel === "[data-shot]" ? { getAttribute: function(){ return String(out.detailShot); } } : null; } } });
+    out.detailLbOpen = __registry["lb"].hidden === false;
+    out.detailLbEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+    out.detailLbPos = String(__registry["lbpos"].textContent || "");
+    __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+  }
+  __registry["dpage"]._h["click"]({ target: { closest: function(sel){
+    return sel === "[data-dclose]" ? { getAttribute: function(){ return "1"; } } : null; } } });
+  out.dpageClosed = __registry["dpage"].hidden === true;
+}
+out.oneSum = 0;
+out.oneSpec = ((view.innerHTML.match(/<article class="card" data-entry="([^"]+)">/) || ["",""])[1]);
+out.oneH3 = "";
+out.oneSrc = "";
+if (out.oneSpec){
+  var i0 = view.innerHTML.indexOf('data-entry="' + out.oneSpec + '"');
+  var s0 = view.innerHTML.lastIndexOf("<article", i0);
+  var s1 = view.innerHTML.indexOf("</article>", i0);
+  var one = view.innerHTML.slice(s0, s1);
+  out.oneSum = count(one, 'class="sum"');
+  out.oneH3 = html_unescape((one.match(/<h3>([^<]*)<\/h3>/) || ["",""])[1]);
+  out.oneSrc = html_unescape((one.match(/class="src">([^<]*)</) || ["",""])[1]);
+}
+
 JSON.stringify(out);
 """
 
@@ -662,6 +770,32 @@ if VID_STEP >= 0:
     check("영상 칸 순번", result["vStepPos"] == "%d / %s" % (VID_STEP + 1, format(_total, ",")), result["vStepPos"])
 else:
     check("영상→사진 경계를 찾음", False, VID_STEP)
+
+print()
+print("[8d] 카드 겉면 · 게시물 상세 페이지")
+_exp = expected_shape(ENTRIES)
+check("카드에 설명(sum) 0줄", result["cardSum"] == 0, result["cardSum"])
+check("단독 카드마다 출처명", result["cardSrc"] == _exp["units"] - _exp["bundles"],
+      "%s vs %s" % (result["cardSrc"], _exp["units"] - _exp["bundles"]))
+check("카드마다 메인 키워드 1개", result["cardKw"] == _exp["units"], "%s vs %s" % (result["cardKw"], _exp["units"]))
+check("카드 제목/헤더 클릭 영역", result["cardDetail"] == _exp["units"], "%s vs %s" % (result["cardDetail"], _exp["units"]))
+check("단독 카드 겉면 = 짧은 제목·출처", result["oneSum"] == 0 and result["oneH3"] == short_title_of(result["oneSpec"])
+      and result["oneSrc"] == source_of(result["oneSpec"]),
+      "%r / %r" % (result["oneH3"], result["oneSrc"]))
+check("상세 페이지 열림", result["dpageOpen"] is True)
+check("← 목록으로 뒤로가기", "← 목록으로" in HTML)
+check("상단 날짜·출처 바", result["dbarMeta"] != "" and "." in result["dbarMeta"], result["dbarMeta"])
+check("제목·메인 키워드·메모·출처", result["dtitle"] != "" and result["dkw"] == 1
+      and result["detailMemo"] == 1 and result["dlinks"] >= 2,
+      "title=%r kw=%s memo=%s links=%s" % (result["dtitle"], result["dkw"], result["detailMemo"], result["dlinks"]))
+_dspec = [e for e in ENTRIES if e["id"] in set((result["detailSpec"] or "").split(","))]
+check("상세 페이지 섹션 = 쇼츠/롱폼/사진(있는 것만)", dgroups(result["dwrap"]) == media_groups(_dspec),
+      "%r vs %r" % (dgroups(result["dwrap"]), media_groups(_dspec)))
+check("썸네일 클릭 → 전체화면 연속 스와이프",
+      result["detailLbOpen"] is True and result["detailLbPos"] != "",
+      "open=%s pos=%s" % (result["detailLbOpen"], result["detailLbPos"]))
+check("상세에서 연 썸네일이 그 기록", result["detailLbEntry"] in [e["id"] for e in _dspec], result["detailLbEntry"])
+check("목록으로 돌아가기", result["dpageClosed"] is True)
 
 print()
 print("[9] 수정 메모 — 저장 키 분리")
