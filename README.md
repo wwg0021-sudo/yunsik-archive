@@ -3,9 +3,9 @@
 배우 김윤식(KIM YOON SIK, `@kimyoonsik_`)의 공식 활동 기록과 **🎬 촬영 일정**을 모은 독립 페이지입니다.
 박시우 아카이브(`siwoo-archive`)와 화면 구조는 같지만 데이터·주소·저장 키가 완전히 분리돼 있습니다.
 
-> **배포 상태 (2026-12-03)**: 로컬 빌드·테스트 완료. GitHub 연결(`GH_TOKEN`)이 풀려 있어 **아직 푸시하지 않았습니다.**
-> 연결이 되면 `wwg0021-sudo/yunsik-archive` 저장소를 만들고 `main` 루트를 그대로 올리면
-> **`https://wwg0021-sudo.github.io/yunsik-archive/`** 로 열립니다. (빌드 단계 없음, `.nojekyll` 포함)
+> **배포 상태 (2026-12-03)**: GitHub Pages로 배포 — **`https://wwg0021-sudo.github.io/yunsik-archive/`**
+> `wwg0021-sudo/yunsik-archive`(public) `main` 루트를 그대로 서빙합니다. 빌드 단계 없음(`.nojekyll` 포함).
+> 기록을 고칠 때는 `archive.json` 수정 → `python3 build.py` → `python3 _test_logic.py` → 커밋·푸시 순서.
 
 ```
 /
