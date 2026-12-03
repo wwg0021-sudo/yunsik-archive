@@ -424,7 +424,9 @@ check("필터 초기화 후 전체 카드", result["afterReset"] == exp["units"]
 
 print()
 print("[3] 🎬 촬영 탭")
-check("촬영 기록 %d건만 카드로" % len(shoot_entries), result["shootCards"] == len(shoot_entries), result["shootCards"])
+_shoot_units = expected_shape(shoot_entries)["units"]
+check("촬영 기록 %d건은 카드 %d장(하루 묶음 반영)" % (len(shoot_entries), _shoot_units),
+      result["shootCards"] == _shoot_units, "%s vs %s" % (result["shootCards"], _shoot_units))
 check("촬영 카드에 🎬 표시", result["shootChipOn"] >= 1, result["shootChipOn"])
 check("촬영 카드 제목", any("화보" in t for t in result["shootTitles"]), result["shootTitles"])
 
@@ -646,9 +648,12 @@ _end_nov = min(_dt.date.fromisoformat(TODAY), _dt.date(2026, 11, 30))
 while _d <= _end_nov:
     _exp_nov.append(_d.isoformat())
     _d += _dt.timedelta(days=1)
-# 여행 중인 날은 달력 칸이 여행 라벨을 먼저 보여 준다(기존 규칙)
+_first = [e for e in DATA["entries"] if e["platform"] == "shoot" and "첫 촬영" in e["title"]]
+_first_end = (_first[0].get("endDate") or _first[0]["date"]) if _first else "2026-11-24"
+# 첫 촬영 회차(11/24~11/25)가 먼저 라벨을 가져가고, 그 뒤로 '썸'. 여행 중인 날은 여행 라벨이 먼저다.
 _exp_ssum = [d for d in _exp_nov
-             if not any(t["start"] <= d <= t["end"] for t in DATA.get("trips", []))]
+             if d > _first_end
+             and not any(t["start"] <= d <= t["end"] for t in DATA.get("trips", []))]
 check("50일의 썸 촬영 기간 = 11/24부터", _exp_nov and _exp_nov[0] == "2026-11-24", _exp_nov[:3])
 
 NOVFIX = r"""
@@ -679,13 +684,21 @@ var out={};
 for (var k=0;k<24;k++){ var mm=(__registry["cal"].innerHTML.match(/calmonth\">([^<]*)</)||["",""])[1]; if (mm.indexOf("11월")!==-1) break; calNav(-1); }
 out.month=(__registry["cal"].innerHTML.match(/calmonth\">([^<]*)</)||["",""])[1];
 function cellcls(ds){ return (__registry["cal"].innerHTML.match(new RegExp('<button type="button" class="([^"]*)" data-caldate="' + ds + '"'))||["_none_","_none_"])[1]; }
+function cellhtml(ds){ var s=__registry["cal"].innerHTML, i=s.indexOf('data-caldate="'+ds+'"'); if(i<0) return ""; var a=s.lastIndexOf("<button",i), b=s.indexOf("</button>",i); return s.slice(a,b+9); }
+function clickChip(id){ __registry["chips"]._h["click"]({ target:{ closest:function(sel){ return sel==="[data-platform]"?{ getAttribute:function(){ return id; } }:null; } } }); }
 out.cell02=cellcls("2026-11-02");
-out.cell23=cellcls("2026-11-23");
 out.cell24=cellcls("2026-11-24");
+out.c24=cellhtml("2026-11-24");
+out.c25=cellhtml("2026-11-25");
+out.c26=cellhtml("2026-11-26");
 out.ssumDays=[];
 var re=/<button type="button" class="[^"]*" data-caldate="([^"]*)"[\s\S]*?<\/button>/g, m2;
 while((m2=re.exec(__registry["cal"].innerHTML))){ if(m2[0].indexOf('class="ev">썸<')!==-1) out.ssumDays.push(m2[1]); }
 calCell("2026-11-24"); out.det24=__registry["cal"].innerHTML;
+calCell("2026-11-25"); out.det25=__registry["cal"].innerHTML;
+clickChip("shoot"); out.shootHtml=__registry["view"].innerHTML;
+clickChip("all"); out.tlFirst=count(__registry["view"].innerHTML,'class="tm period">11.24~11.25<');
+out.tlEmo=count(__registry["view"].innerHTML,'카카오톡 이모티콘 출시 · 락킹주 라이브');
 __tabs[2]._h["click"](); out.prof=__registry["view"].innerHTML;
 JSON.stringify(out);
 """
@@ -708,6 +721,47 @@ check("11/24 상세에 ≈11.24 없음", "≈11.24" not in _det)
 _prof = res4.get("prof") or ""
 check("프로필 촬영 일정 11.24~", "11.24~" in _prof and "≈11.24" not in _prof, _prof[:200])
 check("프로필에 11.01 촬영 일정 없음", "11.01~" not in _prof)
+
+# ---------- 11/24~11/25 첫 촬영 회차 (사용자가 직접 확인: 11-25 05:00 퇴근) ----------
+print()
+print("[14] 〈50일의 썸〉 첫 촬영 회차 — 11/24 ~ 11/25 05:00")
+check("첫 촬영 항목 1건", len(_first) == 1, len(_first))
+if _first:
+    _f = _first[0]
+    check("첫 촬영 date/endDate = 11-24~11-25",
+          _f["date"] == "2026-11-24" and _f.get("endDate") == "2026-11-25",
+          "%s~%s" % (_f["date"], _f.get("endDate")))
+    check("첫 촬영 calLabel", _f.get("calLabel") == "첫 촬영", _f.get("calLabel"))
+    check("첫 촬영 제목", _f["title"] == "JTBC 〈50일의 썸〉 첫 촬영", _f["title"])
+    check("summary 에 11-24 시작 · 11-25 05:00 퇴근",
+          "2026-11-24 첫 촬영 시작" in _f["summary"] and "2026-11-25 05:00 퇴근" in _f["summary"],
+          (_f["summary"] or "")[:80])
+    check("태그에 첫촬영", "첫촬영" in (_f.get("tags") or []), _f.get("tags"))
+    check("첫 촬영은 approx 아님", not _f.get("approx"), _f.get("approx"))
+check("11/24 칸 라벨 '첫 촬영'", "class=\"ev\">첫 촬영<" in (res4.get("c24") or ""), res4.get("c24"))
+check("11/25 칸 라벨 '첫 촬영'", "class=\"ev\">첫 촬영<" in (res4.get("c25") or ""), res4.get("c25"))
+check("11/26 칸 라벨 '썸'", "class=\"ev\">썸<" in (res4.get("c26") or ""), res4.get("c26"))
+check("11/25 칸 = 기간 끝(rend)", "rend" in (res4.get("c25") or ""), res4.get("c25"))
+check("11/24 상세에 11.24~11.25", "11.24~11.25" in (res4.get("det24") or ""), (res4.get("det24") or "")[:300])
+check("11/24 상세에 2일 중 1일차", "2일 중 1일차" in (res4.get("det24") or ""))
+check("11/25 상세에 2일 중 2일차", "2일 중 2일차" in (res4.get("det25") or ""))
+check("🎬 촬영 탭에 첫 촬영 카드", "JTBC 〈50일의 썸〉 첫 촬영" in (res4.get("shootHtml") or ""))
+check("타임라인 카드에 11.24~11.25 배지", res4.get("tlFirst") == 1, res4.get("tlFirst"))
+
+# ---------- 11/25 카카오톡 이모티콘 출시 (사용자 확인) ----------
+print()
+print("[15] 김윤식 카카오톡 이모티콘 출시 — 11/25")
+_emo = [e for e in DATA["entries"] if "이모티콘" in (e.get("title") or "")]
+check("이모티콘 항목 1건", len(_emo) == 1, len(_emo))
+if _emo:
+    _m = _emo[0]
+    check("이모티콘 날짜 = 2026-11-25", _m["date"] == "2026-11-25", _m["date"])
+    check("이모티콘 제목", _m["title"] == "김윤식 카카오톡 이모티콘 출시", _m["title"])
+    check("이모티콘 calLabel", _m.get("calLabel") == "이모티콘", _m.get("calLabel"))
+    check("이모티콘 링크 있음", bool(_m.get("links")), _m.get("links"))
+check("11/25 상세에 이모티콘 기록", "김윤식 카카오톡 이모티콘 출시" in (res4.get("det25") or ""), (res4.get("det25") or "")[:300])
+check("11/25 칸 라벨은 '첫 촬영' 유지(촬영 우선)", "class=\"ev\">첫 촬영<" in (res4.get("c25") or ""), res4.get("c25"))
+check("타임라인 11/25 묶음 카드에 이모티콘 출시", res4.get("tlEmo") == 1, res4.get("tlEmo"))
 
 print()
 if fails:
