@@ -881,6 +881,13 @@
    "calLabel": "Spes"
   },
   {
+   "date": "2026-11-26",
+   "time": "12:01",
+   "title": "데이즈드 무비 에디션 별책 커버 A·B·C 공개",
+   "tag": "화보",
+   "calLabel": "데이즈드"
+  },
+  {
    "date": "2026-11-27",
    "title": "팬미팅 멤버쉽 선예매 인증 기간 27일 18:00~30일 23:59",
    "tag": "예매",
@@ -1443,22 +1450,54 @@
    "time": "20:00",
    "platform": "official",
    "kind": "video",
-   "media": false,
-   "title": "락킹주(RockingZoo) 더우인 라이브 — 클렌징 세트·포토카드",
-   "summary": "11-25 20:00 KST(19:00 CST) 락킹주 더우인 라이브. 클렌징 세트와 포토카드 특전 구성을 함께 안내했다. 공식 웨이보가 11-23 라이브 예고와 링크를 먼저 올렸다.",
+   "media": true,
+   "title": "락킹주(RockingZoo) 더우인 라이브 — 클렌징 세트·새 굿즈",
+   "summary": "11-25 20:00 KST(19:00 CST) 락킹주 더우인 라이브. 브랜드 공식 웨이보가 11-23 10:00 라이브 공지('11.25晚19:00 「植」想见你'), 11-24 10:00 카운트다운, 11-25 13:00 '6시간 전' 알림, 15:34 Q&A 영상을 차례로 올렸다. 브랜드가 예고한 구성은 '净油焕亮卸妆礼盒'(피지·유분 케어)과 '养肤焕亮卸妆礼盒'(보습·진정) 두 가지 클렌징 기프트 세트, 브랜드 앰배서더 한정 세트, 새 굿즈였다. 김윤식은 11-25 05:00 JTBC 〈50일의 썸〉 첫 촬영을 마치고 퇴근한 뒤 같은 날 저녁 이 라이브에 나왔다(촬영 퇴근 시각은 사용자 확인). 20시에 시작해 1시간 안팎으로 진행된 것으로 팬 기록에 남아 있고, 팬이 올린 다시보기 영상과 캡처 보정 32장이 있다. 이어 11-26 00:00 KST(11-25 23:00 CST) 웨이보에는 '김/삼/식/식' 삼행시 인사를 올렸다.",
    "tags": [
     "락킹주",
     "더우인",
     "라이브",
-    "중국"
+    "중국",
+    "클렌징",
+    "굿즈"
    ],
    "links": [
     {
-     "label": "라이브 예고",
+     "label": "라이브 공지 (11-23 웨이보)",
      "url": "https://weibo.com/7333102698/5368355696674284"
+    },
+    {
+     "label": "카운트다운 (11-24 웨이보)",
+     "url": "https://weibo.com/7333102698/5368718084281829"
+    },
+    {
+     "label": "개시 6시간 전 알림 (11-25 웨이보)",
+     "url": "https://weibo.com/7333102698/5369125770627320"
+    },
+    {
+     "label": "Q&A 영상 (11-25 웨이보)",
+     "url": "https://weibo.com/7333102698/5369164556405754"
+    },
+    {
+     "label": "라이브 다시보기 (팬 업로드)",
+     "url": "https://youtu.be/Kcr621QZJTc"
+    },
+    {
+     "label": "캡처 보정 32장 (더쿠 스퀘어)",
+     "url": "https://theqoo.net/kimyoonsik/4418308374"
+    },
+    {
+     "label": "김윤식 웨이보 (11-25 23:00 CST)",
+     "url": "https://weibo.com/9118458188/Rt4cXuR6X"
     }
    ],
-   "thumb": ""
+   "thumb": "assets/2026-11-25-rockingzoo-live-1.jpg",
+   "thumbs": [
+    "assets/2026-11-25-rockingzoo-live-1.jpg",
+    "assets/2026-11-25-rockingzoo-live-2.jpg",
+    "assets/2026-11-25-rockingzoo-live-3.jpg",
+    "assets/2026-11-25-rockingzoo-live-4.jpg"
+   ]
   },
   {
    "id": "2026-11-25-kakaotalk-emoticon",
@@ -1482,6 +1521,64 @@
     }
    ],
    "thumb": ""
+  },
+  {
+   "id": "2026-11-26-dazed-movie-edition-cover",
+   "date": "2026-11-26",
+   "time": "12:01",
+   "platform": "official",
+   "kind": "photo",
+   "media": true,
+   "calLabel": "데이즈드",
+   "title": "데이즈드〈무비 에디션〉별책 커버 A·B·C 공개 — CHAPTER TWO",
+   "summary": "11-26 12:01~12:04 KST 데이즈드 코리아 공식 X·인스타그램이 2026 무비 에디션 별책(부록) 커버 3종을 차례로 공개했다. 표지 문구는 모두 'CHAPTER TWO'이고, A는 붉은 조명의 얼굴 클로즈업, B는 브라운 컬러 블록 니트, C는 흑백 옆얼굴이다. 세 장 모두 'Variations Vol. ∞' 스티커가 붙어 있다. 게시물마다 다른 인터뷰 문장을 실었다 — A '서늘한 눈빛으로 시선을 붙들더니 이내 달뜬 표정으로 행복을 이야기하는 사람', B '한 해를 돌아보며 김윤식은 올해가 시작이라 했다. 연기에 대한 9년 남짓의 짝사랑이 응답받은 해', C '걱정도 많이 하며 시작한 한 해였는데, 오히려 이렇게 행복해도 되나 싶을 만큼'. 크레디트는 photography 오성재 · fashion 정겨운 · text HAEZ · art PONY · hair 박성희 · makeup 최예나. 게시물은 '무비 에디션 별책은 프로필 링크에서 예약 구매'라고 안내했고 발매는 12-09다. 더쿠 김윤식 게시판에는 11:23 '데이즈드 부록 커버(사진 변경)' 스퀘어와 12:09 '데이즈드 코리아 공계' 스퀘어가 올라왔다.",
+   "tags": [
+    "데이즈드",
+    "무비 에디션",
+    "별책",
+    "커버",
+    "화보"
+   ],
+   "links": [
+    {
+     "label": "데이즈드 X — A 커버 (12:04)",
+     "url": "https://x.com/DazedKorea/status/2125787646228414830"
+    },
+    {
+     "label": "데이즈드 X — B 커버 (12:02)",
+     "url": "https://x.com/DazedKorea/status/2125787360185205219"
+    },
+    {
+     "label": "데이즈드 X — C 커버 (12:01)",
+     "url": "https://x.com/DazedKorea/status/2125787099639193621"
+    },
+    {
+     "label": "데이즈드 인스타그램 1",
+     "url": "https://www.instagram.com/p/DgMAjmdxmv_/"
+    },
+    {
+     "label": "데이즈드 인스타그램 2",
+     "url": "https://www.instagram.com/p/DgMCUwgtb2K/"
+    },
+    {
+     "label": "데이즈드 인스타그램 3",
+     "url": "https://www.instagram.com/p/DgMCb3MJA-b/"
+    },
+    {
+     "label": "김윤식 인스타그램 (11-26)",
+     "url": "https://www.instagram.com/p/DgMG3hBiEPU/"
+    },
+    {
+     "label": "더쿠 스퀘어 — 부록 커버 A·B·C",
+     "url": "https://theqoo.net/kimyoonsik/4418487812"
+    }
+   ],
+   "thumbs": [
+    "assets/2026-11-26-dazed-cover-a.jpg",
+    "assets/2026-11-26-dazed-cover-b.jpg",
+    "assets/2026-11-26-dazed-cover-c.jpg"
+   ],
+   "thumb": "assets/2026-11-26-dazed-cover-a.jpg"
   },
   {
    "id": "2026-11-27-icn-fan",

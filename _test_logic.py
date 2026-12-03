@@ -696,9 +696,14 @@ var re=/<button type="button" class="[^"]*" data-caldate="([^"]*)"[\s\S]*?<\/but
 while((m2=re.exec(__registry["cal"].innerHTML))){ if(m2[0].indexOf('class="ev">썸<')!==-1) out.ssumDays.push(m2[1]); }
 calCell("2026-11-24"); out.det24=__registry["cal"].innerHTML;
 calCell("2026-11-25"); out.det25=__registry["cal"].innerHTML;
+calCell("2026-11-26"); out.det26=__registry["cal"].innerHTML;
 clickChip("shoot"); out.shootHtml=__registry["view"].innerHTML;
 clickChip("all"); out.tlFirst=count(__registry["view"].innerHTML,'class="tm period">11.24~11.25<');
 out.tlEmo=count(__registry["view"].innerHTML,'카카오톡 이모티콘 출시 · 락킹주 라이브');
+out.tlLive=count(__registry["view"].innerHTML,'락킹주(RockingZoo) 더우인 라이브');
+out.tlDazed=count(__registry["view"].innerHTML,'데이즈드〈무비 에디션〉별책 커버');
+clickChip("official"); out.offHtml=__registry["view"].innerHTML;
+clickChip("all");
 __tabs[2]._h["click"](); out.prof=__registry["view"].innerHTML;
 JSON.stringify(out);
 """
@@ -762,6 +767,75 @@ if _emo:
 check("11/25 상세에 이모티콘 기록", "김윤식 카카오톡 이모티콘 출시" in (res4.get("det25") or ""), (res4.get("det25") or "")[:300])
 check("11/25 칸 라벨은 '첫 촬영' 유지(촬영 우선)", "class=\"ev\">첫 촬영<" in (res4.get("c25") or ""), res4.get("c25"))
 check("타임라인 11/25 묶음 카드에 이모티콘 출시", res4.get("tlEmo") == 1, res4.get("tlEmo"))
+
+# ---------- 11/25 락킹주(RockingZoo) 더우인 라이브 보강 ----------
+print()
+print("[16] 락킹주(RockingZoo) 더우인 라이브 — 11/25 20:00")
+_live = [e for e in DATA["entries"] if e["id"] == "2026-11-25-rockingzoo-live"]
+check("락킹주 라이브 항목 1건", len(_live) == 1, len(_live))
+if _live:
+    _l = _live[0]
+    check("락킹주 라이브 date/time = 11-25 20:00",
+          _l["date"] == "2026-11-25" and _l.get("time") == "20:00",
+          "%s %s" % (_l["date"], _l.get("time")))
+    check("락킹주 라이브 제목", _l["title"] == "락킹주(RockingZoo) 더우인 라이브 — 클렌징 세트·새 굿즈", _l["title"])
+    check("락킹주 라이브 사진 4장", len(_l.get("thumbs") or []) == 4, len(_l.get("thumbs") or []))
+    check("락킹주 라이브 갤러리 노출(media)", _l.get("media") is True, _l.get("media"))
+    check("락킹주 라이브 링크 7개", len(_l.get("links") or []) == 7, len(_l.get("links") or []))
+    check("summary 에 20:00·05:00 퇴근 맥락",
+          "20:00 KST" in _l["summary"] and "11-25 05:00" in _l["summary"] and "〈50일의 썸〉 첫 촬영" in _l["summary"],
+          (_l["summary"] or "")[:120])
+    check("summary 에 두 클렌징 세트",
+          "净油焕亮卸妆礼盒" in _l["summary"] and "养肤焕亮卸妆礼盒" in _l["summary"],
+          (_l["summary"] or "")[:160])
+    check("요약에 다시보기·캡처 보정 링크",
+          any("youtu.be" in l["url"] for l in _l["links"]) and
+          any("theqoo.net" in l["url"] for l in _l["links"]),
+          _l["links"])
+    check("요약에 '포토카드' 단정 없음", "포토카드" not in _l["title"] + _l["summary"])
+check("11/25 상세에 락킹주 라이브 기록",
+      "락킹주(RockingZoo) 더우인 라이브" in (res4.get("det25") or ""), (res4.get("det25") or "")[:300])
+check("타임라인에 락킹주 라이브 카드", (res4.get("tlLive") or 0) >= 1, res4.get("tlLive"))
+check("공식·X 탭에 락킹주 라이브 카드",
+      "락킹주(RockingZoo) 더우인 라이브" in (res4.get("offHtml") or ""), (res4.get("offHtml") or "")[:200])
+
+# ---------- 11/26 데이즈드〈무비 에디션〉별책 커버 A·B·C ----------
+print()
+print("[17] 데이즈드〈무비 에디션〉별책 커버 A·B·C — 11/26 12:01")
+_dz = [e for e in DATA["entries"] if e["id"] == "2026-11-26-dazed-movie-edition-cover"]
+check("데이즈드 커버 항목 1건", len(_dz) == 1, len(_dz))
+if _dz:
+    _c = _dz[0]
+    check("데이즈드 커버 date/time = 11-26 12:01",
+          _c["date"] == "2026-11-26" and _c.get("time") == "12:01",
+          "%s %s" % (_c["date"], _c.get("time")))
+    check("데이즈드 커버 platform = official", _c["platform"] == "official", _c["platform"])
+    check("데이즈드 커버 사진 A·B·C 3장", len(_c.get("thumbs") or []) == 3, len(_c.get("thumbs") or []))
+    check("A·B·C 사진 파일명",
+          (_c.get("thumbs") or []) == ["assets/2026-11-26-dazed-cover-a.jpg",
+                                       "assets/2026-11-26-dazed-cover-b.jpg",
+                                       "assets/2026-11-26-dazed-cover-c.jpg"],
+          _c.get("thumbs"))
+    check("데이즈드 커버 링크 8개(X 3·인스타 3·김윤식 인스타·더쿠)",
+          len(_c.get("links") or []) == 8, len(_c.get("links") or []))
+    check("summary 에 CHAPTER TWO·Variations·12-09",
+          "CHAPTER TWO" in _c["summary"] and "Variations Vol." in _c["summary"] and "12-09" in _c["summary"],
+          (_c["summary"] or "")[:160])
+    check("summary 에 크레디트(오성재·정겨운)",
+          "오성재" in _c["summary"] and "정겨운" in _c["summary"], (_c["summary"] or "")[:200])
+_dz_sched = [s for s in DATA["schedule"] if s["date"] == "2026-11-26" and s.get("calLabel") == "데이즈드"]
+check("일정에 11/26 데이즈드 커버 1건", len(_dz_sched) == 1, len(_dz_sched))
+if _dz_sched:
+    check("일정 제목", _dz_sched[0]["title"] == "데이즈드 무비 에디션 별책 커버 A·B·C 공개", _dz_sched[0]["title"])
+check("11/26 상세에 일정(12:01)",
+      "데이즈드 무비 에디션 별책 커버 A·B·C 공개" in (res4.get("det26") or "") and
+      "12:01" in (res4.get("det26") or ""), (res4.get("det26") or "")[:400])
+check("11/26 상세에 기록 카드",
+      "데이즈드〈무비 에디션〉별책 커버 A·B·C 공개" in (res4.get("det26") or ""), (res4.get("det26") or "")[:400])
+check("11/26 칸은 촬영 라벨 우선 유지", "class=\"ev\">썸<" in (res4.get("c26") or ""), res4.get("c26"))
+check("타임라인에 데이즈드 커버 카드", (res4.get("tlDazed") or 0) >= 1, res4.get("tlDazed"))
+check("공식·X 탭에 데이즈드 커버 카드",
+      "데이즈드〈무비 에디션〉별책 커버" in (res4.get("offHtml") or ""), (res4.get("offHtml") or "")[:200])
 
 print()
 if fails:
