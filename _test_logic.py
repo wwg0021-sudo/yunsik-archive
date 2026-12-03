@@ -87,6 +87,52 @@ import datetime as _dt
 TODAY = _dt.date.today().isoformat()
 
 
+# 화면(필터·정렬) 순서 그대로의 미디어 스트림 — index.html tlShotsOf() 와 같은 규칙
+def stream_shots(rows):
+    out = []
+    for e in sorted_rows(rows):
+        t = tl(e)
+        if not t:
+            out.append((e, 0))
+            continue
+        for i in range(len(t)):
+            out.append((e, i))
+    return out
+
+
+def thumb_video(e, i):
+    th = tl(e)
+    if i is None or i < 0 or i >= len(th):
+        return None
+    src = th[i]
+    for v in (e.get("videos") or []):
+        if v and (v.get("thumb") == src or v.get("poster") == src):
+            return v
+    if e.get("videos"):
+        return None
+    m = re.search(r"/youtube/([\w-]{6,})\.(?:jpe?g|png|webp)$", src, re.I)
+    if m:
+        return {"embed": "https://www.youtube.com/embed/" + m.group(1)}
+    return None
+
+
+def inline_embed(e, i):
+    v = thumb_video(e, i)
+    if not v:
+        return False
+    u = v.get("embed") or v.get("videoUrl") or ""
+    return bool(u) and not re.search(
+        r"instagram\.com|xiaohongshu|rednote|x\.com/|twitter\.com", u, re.I)
+
+
+STREAM = stream_shots(ENTRIES)
+VID_STEP = -1
+for _n in range(len(STREAM) - 1):
+    if inline_embed(*STREAM[_n]) and not inline_embed(*STREAM[_n + 1]):
+        VID_STEP = _n
+        break
+
+
 def _dn(d):
     return (_dt.date.fromisoformat(d) + _dt.timedelta(days=1)).isoformat()
 
@@ -389,8 +435,61 @@ if (out.pthumbShot >= 0){
   __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
 }
 
+/* 12. 전체화면 연속 스와이프 — 카드 경계를 넘는다 */
+function lbPos(){ return String(__registry["lbpos"].textContent || ""); }
+var __html = view.innerHTML;
+var __re = /data-shot="(\d+)"/g, __mm, __seq = [], __at = [];
+while ((__mm = __re.exec(__html))) { __seq.push(Number(__mm[1])); __at.push(__mm.index); }
+out.seqLen = __seq.length;
+out.seqSorted = (function(){ for (var i=1;i<__seq.length;i++) if (__seq[i] <= __seq[i-1]) return false; return true; })();
+out.firstShotIdx = __seq.length ? __seq[0] : -1;
+clickShot(out.firstShotIdx);
+out.posFirst = lbPos();
+out.totalText = out.posFirst.split(" / ")[1] || "";
+__registry["lbnext"]._h["click"]({ stopPropagation: function(){} });
+out.posSecond = lbPos();
+out.secondEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+__registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+
+/* 카드 경계를 사이에 둔 이웃 두 칸을 찾아 건너본다 */
+var __cross = -1;
+for (var ci = 0; ci + 1 < __seq.length; ci++){
+  if (__seq[ci+1] === __seq[ci] + 1 &&
+      __html.slice(__at[ci], __at[ci+1]).indexOf("</article>") !== -1) { __cross = __seq[ci]; break; }
+}
+out.crossFrom = __cross;
+if (__cross >= 0){
+  clickShot(__cross);
+  out.crossFromEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+  out.crossFromPos = lbPos();
+  __registry["lbnext"]._h["click"]({ stopPropagation: function(){} });
+  out.crossToEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+  out.crossToPos = lbPos();
+  __registry["lbprev"]._h["click"]({ stopPropagation: function(){} });
+  out.crossBackEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+  out.crossBackPos = lbPos();
+  __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+}
+
+/* 영상 재생 중 다음으로 — iframe 주소를 즉시 비운다 */
+if (VID_STEP_IDX >= 0){
+  clickShot(VID_STEP_IDX);
+  out.vStepFromSrc = String(__registry["lbvid"].attrs["src"] || "");
+  out.vStepPos = lbPos();
+  __registry["lbnext"]._h["click"]({ stopPropagation: function(){} });
+  out.vStepToSrc = String(__registry["lbvid"].attrs["src"] || "");
+  out.vStepToImg = __registry["lbimg"].hidden === false;
+  out.vStepToPh = __registry["lbph"].hidden === false;
+  __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+}
+out.arrowPrev = String(__registry["lbprev"].innerHTML || "‹");
+out.arrowNext = String(__registry["lbnext"].innerHTML || "›");
+
 JSON.stringify(out);
 """
+
+
+HARNESS = HARNESS.replace("VID_STEP_IDX", json.dumps(VID_STEP))
 
 
 def run(fallback_data):
@@ -399,7 +498,6 @@ def run(fallback_data):
     pre, post = HARNESS.split("/*BODY*/")
     ctx = quickjs.Context()
     return json.loads(ctx.eval(pre.replace("FALLBACK", fb) + APP + post + "\n/* end */\n"))
-
 
 result = run(DATA)
 
@@ -532,6 +630,38 @@ if result["pthumbShot"] >= 0:
           "%s / frame=%s" % (result["pImg"], result["pFrameShown"]))
 else:
     check("사진 썸네일 찾음", False, "no photo thumb")
+
+print()
+print("[8c] 전체화면 연속 스와이프 — 카드 경계를 넘는다")
+_total = len(STREAM)
+check("스트림 길이 = 전체 썸네일 칸 수", _total == sum(max(1, len(tl(e))) for e in ENTRIES), _total)
+check("data-shot 은 스트림 순서대로 증가", result["seqSorted"] is True)
+check("첫 칸은 스트림 0번", result["firstShotIdx"] == 0, result["firstShotIdx"])
+check("전체 순번 표기 '1 / %s'" % format(_total, ","), result["posFirst"] == "1 / " + format(_total, ","), result["posFirst"])
+check("옆으로 넘기면 '2 / %s'" % format(_total, ","), result["posSecond"] == "2 / " + format(_total, ","), result["posSecond"])
+check("카드 경계를 사이에 둔 이웃 두 칸을 찾음", result["crossFrom"] is not None and result["crossFrom"] >= 0, result["crossFrom"])
+if result.get("crossFrom", -1) >= 0:
+    _k = result["crossFrom"]
+    check("그 두 칸은 서로 다른 카드·기록",
+          result["crossFromEntry"] == STREAM[_k][0]["id"]
+          and result["crossToEntry"] == STREAM[_k + 1][0]["id"]
+          and result["crossFromEntry"] != result["crossToEntry"],
+          "%s → %s" % (result["crossFromEntry"], result["crossToEntry"]))
+    check("카드 마지막 사진에서 다음 카드 첫 칸으로",
+          result["crossToPos"] == "%d / %s" % (_k + 2, format(_total, ",")), result["crossToPos"])
+    check("뒤로 넘기면 원래 카드로 돌아온다",
+          result["crossBackEntry"] == result["crossFromEntry"]
+          and result["crossBackPos"] == "%d / %s" % (_k + 1, format(_total, ",")), result["crossBackPos"])
+check("좌우 화살표 버튼(‹ ›)", result["arrowPrev"] == "‹" and result["arrowNext"] == "›",
+      "%r / %r" % (result["arrowPrev"], result["arrowNext"]))
+if VID_STEP >= 0:
+    check("영상 칸에서 iframe 재생", result["vStepFromSrc"].startswith("https://"), result["vStepFromSrc"])
+    check("영상에서 다음 칸으로 넘기면 iframe.src 즉시 비움",
+          result["vStepToSrc"] == "" and (result["vStepToImg"] is True or result["vStepToPh"] is True),
+          "src=%r img=%s ph=%s" % (result["vStepToSrc"], result["vStepToImg"], result["vStepToPh"]))
+    check("영상 칸 순번", result["vStepPos"] == "%d / %s" % (VID_STEP + 1, format(_total, ",")), result["vStepPos"])
+else:
+    check("영상→사진 경계를 찾음", False, VID_STEP)
 
 print()
 print("[9] 수정 메모 — 저장 키 분리")
