@@ -682,10 +682,24 @@
   h1{font-size:17.5px;letter-spacing:-.6px;overflow:hidden;text-overflow:ellipsis}
   h1 .thin{font-size:12px;letter-spacing:.3px}
   .roman{font-size:9px;letter-spacing:1.1px}
+  /* 자매 아카이브(박시우) 바로가기 — 헤더 우측 구석의 작은 배지 */
+  .hright{display:flex;align-items:center;gap:6px;flex:none}
+  .switch{
+    flex:none;display:inline-flex;align-items:center;gap:2px;text-decoration:none;
+    font-size:10px;font-weight:800;letter-spacing:-.2px;color:var(--lilac-d);
+    background:#fff;border:1px solid var(--lilac-line);border-radius:11px;
+    padding:4px 8px;line-height:1.25;white-space:nowrap;box-shadow:var(--shadow);
+    -webkit-tap-highlight-color:transparent;transition:border-color .2s,color .2s,transform .15s;
+  }
+  .switch .arw{font-size:9.5px;font-weight:700;opacity:.7}
+  .switch:hover,.switch:focus-visible{border-color:var(--lilac);color:var(--lilac-dd)}
+  .switch:active{transform:scale(.97)}
   @media (max-width:380px){
     h1{font-size:15.5px}
     h1 .thin{font-size:10.5px}
     .count span{font-size:9px}
+    .hright{gap:5px}
+    .switch{font-size:9px;padding:3.5px 6px}
   }
 
   /* ===== 두 배우 겹침 카드 스위처 (2026-12-02) ===== */
@@ -817,7 +831,10 @@
         <p class="roman">KIM YOON SIK · OFFICIAL LOG</p>
       </div>
     </div>
-    <div class="count" id="count"><b>—</b><span>아카이브</span></div>
+    <div class="hright">
+      <a class="switch" href="https://wwg0021-sudo.github.io/siwoo-archive/" aria-label="박시우 아카이브로 이동">시우 아카이브 <span class="arw" aria-hidden="true">↗</span></a>
+      <div class="count" id="count"><b>—</b><span>아카이브</span></div>
+    </div>
   </header>
 
   <section class="hero-deck" id="herodeck" aria-label="김윤식 프로필"></section>
