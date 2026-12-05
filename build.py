@@ -24,6 +24,7 @@ BLOCK = re.compile(
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 URL = re.compile(r"^https?://")
 TIME = re.compile(r"^\d{2}:\d{2}$")
+PLATFORMS = ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"]
 
 
 def fail(msg):
@@ -45,12 +46,15 @@ def load():
     pids = [p.get("id") for p in data["platforms"]]
     if len(pids) != len(set(pids)):
         fail("platforms id 중복: %r" % pids)
+    for need in PLATFORMS:
+        if need not in pids:
+            fail("platforms 에 %s 가 없습니다: %r" % (need, pids))
+    if pids[:len(PLATFORMS)] != PLATFORMS:
+        fail("platforms 순서: %s 순서로 두세요" % "·".join(PLATFORMS))
     for p in data["platforms"]:
         for k in ("id", "label", "emoji"):
             if not p.get(k):
                 fail("platforms 항목에 %s 없음: %r" % (k, p))
-    if "shoot" not in pids:
-        fail("platforms 에 shoot(🎬 촬영) 이 없습니다")
 
     ids = [e.get("id") for e in data["entries"]]
     if len(ids) != len(set(ids)):
@@ -62,13 +66,25 @@ def load():
         for k in ("id", "date", "platform", "title"):
             if not e.get(k):
                 fail("entries 항목에 %s 없음: %r" % (k, e.get("id")))
-        # 인스타 원문 캡션이 없는 게시물은 summary 가 빈 문자열일 수 있다 (키는 있어야 함)
-        if "summary" not in e:
-            fail("entries 항목에 summary 키 없음: %r" % e.get("id"))
+        # 원문 캡션이 없는 게시물은 caption 이 빈 문자열일 수 있다 (키는 있어야 함)
+        if "caption" not in e:
+            fail("entries 항목에 caption 키 없음: %r" % e.get("id"))
+        if not isinstance(e["caption"], str):
+            fail("caption 은 문자열이어야 합니다(없으면 \"\"): %s" % e["id"])
+        tags = e.get("tags")
+        if not isinstance(tags, list) or len(tags) != 1 or not str(tags[0]).strip():
+            fail("tags 는 대표 태그 1개만: %s → %r" % (e["id"], tags))
         if not DATE.match(e["date"]):
             fail("날짜 형식 오류(%s): %r" % (e["id"], e["date"]))
         if e["platform"] not in pids:
             fail("알 수 없는 platform(%s): %s" % (e["id"], e["platform"]))
+        for k in ("author", "handle"):
+            if k in e and (not isinstance(e[k], str) or not e[k].strip()):
+                fail("%s 는 계정 이름 문자열이어야 합니다: %s" % (k, e["id"]))
+        if e["platform"] in ("anicent", "promo") and not e.get("author"):
+            fail("애닉이엔티·홍보 기록에는 author(계정 이름)가 필요합니다: %s" % e["id"])
+        if e["platform"] in ("instagram", "xiaohongshu") and e.get("author"):
+            fail("인스타·샤오홍슈는 윤식 본인 계정만 — author 를 두지 않습니다: %s" % e["id"])
         if e.get("time") and not TIME.match(e["time"]):
             fail("time 형식 오류(%s): %r" % (e["id"], e["time"]))
         if e.get("endDate"):
@@ -84,6 +100,9 @@ def load():
                 fail("링크 label 없음(%s)" % e["id"])
             if not URL.match(str(l.get("url", ""))):
                 fail("링크 주소 오류(%s): %r" % (e["id"], l.get("url")))
+        for l in e.get("links") or []:
+            if l.get("url") and not l.get("url").startswith("http"):
+                fail("링크 주소 오류(%s): %r" % (e["id"], l.get("url")))
         thumbs = list(e.get("thumbs") or [])
         if e.get("thumb") and e["thumb"] not in thumbs:
             thumbs.append(e["thumb"])
@@ -94,6 +113,29 @@ def load():
                 missing.append("%s → %s" % (e["id"], t))
     if missing:
         fail("assets 에 없는 사진 %d개:\n  " % len(missing) + "\n  ".join(missing[:10]))
+
+    # 전신샷(착장 비교) 목록 — looks 의 shot 은 entries 의 thumbs 안에 있어야 한다
+    if "looks" in data:
+        looks = data["looks"]
+        if not isinstance(looks, list) or not looks:
+            fail("looks 는 비어 있지 않은 배열이어야 합니다")
+        by_id = {e["id"]: e for e in data["entries"]}
+        seen = []
+        for it in looks:
+            for k in ("shot", "id", "date"):
+                if not it.get(k):
+                    fail("looks 항목에 %s 가 없습니다: %r" % (k, it))
+            e = by_id.get(it["id"])
+            if not e:
+                fail("looks 의 id 를 찾을 수 없습니다: %s" % it["id"])
+            if it["shot"] not in (e.get("thumbs") or []):
+                fail("looks shot 이 기록 %s 의 사진이 아닙니다: %s" % (it["id"], it["shot"]))
+            if it["date"] != e["date"]:
+                fail("looks 날짜가 기록과 다릅니다(%s): %s vs %s" % (it["id"], it["date"], e["date"]))
+            seen.append(it["shot"])
+        dup = sorted({s for s in seen if seen.count(s) > 1})
+        if dup:
+            fail("looks 에 같은 사진이 여러 번 들어 있습니다: %r" % dup[:3])
 
     for s in data["schedule"]:
         for k in ("date", "title"):
@@ -108,6 +150,11 @@ def load():
                 fail("schedule endDate 가 date 보다 빠릅니다: %r" % s)
         if s.get("time") and not TIME.match(str(s["time"])):
             fail("schedule time 형식 오류: %r" % s["time"])
+        if "calLabel" in s:
+            if not isinstance(s["calLabel"], str) or not s["calLabel"].strip():
+                fail("schedule calLabel 이 비었습니다: %r" % s.get("date"))
+            if len(s["calLabel"]) > 6:
+                fail("schedule calLabel 은 6자 이내(%s): %r" % (s["date"], s["calLabel"]))
 
     p = data["profile"]
     photo = p.get("photo")
@@ -144,14 +191,15 @@ def main():
     links = sum(len(e.get("links", [])) for e in data["entries"])
     thumbs = sum(len(e.get("thumbs") or ([] if not e.get("thumb") else [e["thumb"]])) for e in data["entries"])
     dates = [e["date"] for e in data["entries"]]
-    shoots = [e for e in data["entries"] if e["platform"] == "shoot"]
-    shoot_days = [s for s in data["schedule"] if s.get("shoot") or s.get("tag") == "촬영"]
+    counts = {}
+    for e in data["entries"]:
+        counts[e["platform"]] = counts.get(e["platform"], 0) + 1
     print(
-        "archive.json OK — 기록 %d건 · 사진 %d장 · 링크 %d개 · 일정 %d건(촬영 %d) · "
-        "촬영 기록 %d건 · 기간 %s ~ %s"
-        % (len(data["entries"]), thumbs, links, len(data["schedule"]), len(shoot_days),
-           len(shoots), min(dates), max(dates))
+        "archive.json OK — 기록 %d건 · 사진 %d장 · 링크 %d개 · 일정 %d건 · 전신샷 %d착장 · 기간 %s ~ %s"
+        % (len(data["entries"]), thumbs, links, len(data["schedule"]), len(data.get("looks") or []),
+           min(dates), max(dates))
     )
+    print("  " + " · ".join("%s %d" % (k, counts.get(k, 0)) for k in PLATFORMS))
 
 
 if __name__ == "__main__":

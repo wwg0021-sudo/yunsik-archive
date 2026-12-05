@@ -4,11 +4,11 @@
   "title": "김윤식 ARCHIVE",
   "roman": "KIM YOON SIK",
   "handle": "@kimyoonsik_",
-  "subtitle": "2019년 8월 ~ 2027년 6월, 인스타그램 기록과 공식 활동·일정",
+  "subtitle": "2019-08-30 ~ 2026-12-09, 게시물 기록과 모아 둔 사진",
   "updated": "2026-12-05",
   "periodStart": "2019-08-30",
-  "periodEnd": "2027-06-26",
-  "note": "김윤식의 공식 인스타그램·소속사·중국 브랜드 채널과 보도에 실제로 올라온 기록을 모았습니다. 일정은 yoonsiksiwookr.github.io의 일정 데이터(구글 시트 연동)에서 김윤식·공동 일정을 그대로 가져왔고, 2026-12-19 단독 팬미팅 <반가워요! 김윤식입니다>처럼 확인된 일정을 더했습니다. 촬영 일정은 확인된 것만 '🎬 촬영'으로 기록하며, 확인되지 않은 촬영은 추측해서 넣지 않습니다. 현장 사진이나 비하인드가 나오면 같은 카드에 사진을 붙이면 됩니다. 2026-12-03에는 팬 카톡방 〈안고독한 김윤식〉 내보내기 zip(2026-09-19~12-03)에서 사진 540장·영상 65편을 추려 날짜별 카드로 붙였습니다. 이 자료는 방에서 공유된 것만 담긴 것이라 공식 자료와는 출처가 다르고, 대화에 오간 사진 전부가 들어 있지는 않습니다. 2026-12-03에는 팬 채널 〈윤식아 놀자〉(YouTube)의 김윤식 영상 410편(영상 125편·쇼츠 285편)을 날짜별 카드로 더했습니다. 이 채널은 팬이 모은 것이어서 공식 계정 자료와는 출처가 다르며, 카드 날짜는 영상 제목에 적힌 내용 날짜를 쓰고 업로드일은 하루이틀 다를 수 있습니다. 사용자가 직접 확인해 알려준 개별 촬영 회차는 날짜·시간을 그대로 적고, 작품명이 확실치 않으면 제목에 (추정)을 붙입니다. 2026-12-03에는 김윤식 웨이보에 올라온 6분 11초 영상 〈MEMORIES ON STAGE〉(커버 기준 2026.08.09~11.28 무대 기록)를 Drive '윤식/영상'에 올리고 원문·영상 카드로 붙였습니다. 2026-12-05에는 김윤식 인스타그램(@kimyoonsik_) 158개 게시물 중 1차로 확인한 39건에서 윤식 본인이 나온 사진만 옮겨 담았습니다. 글은 원문 캡션 그대로이며, 사진은 Drive '윤식/인스타그램/{연도}' 폴더에 원본을 함께 두었습니다."
+  "periodEnd": "2026-12-09",
+  "note": "김윤식 본인 계정(인스타 @kimyoonsik_)·소속사 애닉이엔티·홍보(잡지·브랜드·매체)·유튜브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다."
  },
  "platforms": [
   {
@@ -19,11 +19,25 @@
    "soft": "#FCE9F3"
   },
   {
-   "id": "official",
-   "label": "공식·X",
-   "emoji": "💜",
-   "c": "#6D28D9",
-   "soft": "#F0E8FE"
+   "id": "xiaohongshu",
+   "label": "샤오홍슈",
+   "emoji": "📕",
+   "c": "#D92B3F",
+   "soft": "#FDE9EC"
+  },
+  {
+   "id": "anicent",
+   "label": "애닉이엔티",
+   "emoji": "🏢",
+   "c": "#4338CA",
+   "soft": "#E9EAFE"
+  },
+  {
+   "id": "promo",
+   "label": "홍보",
+   "emoji": "📢",
+   "c": "#EA580C",
+   "soft": "#FFF1E6"
   },
   {
    "id": "youtube",
@@ -33,23 +47,16 @@
    "soft": "#FDEEE5"
   },
   {
-   "id": "xiaohongshu",
-   "label": "샤오홍슈",
-   "emoji": "📕",
-   "c": "#D92B3F",
-   "soft": "#FDE9EC"
-  },
-  {
-   "id": "press",
-   "label": "기사·행사",
-   "emoji": "📰",
-   "c": "#0369A1",
-   "soft": "#E6F3FB"
+   "id": "live",
+   "label": "라이브",
+   "emoji": "🔴",
+   "c": "#DC2626",
+   "soft": "#FDECEC"
   },
   {
    "id": "fan",
-   "label": "사진첩",
-   "emoji": "📷",
+   "label": "팬캠",
+   "emoji": "🎥",
    "c": "#0F766E",
    "soft": "#E6F7F4"
   },
@@ -57,8 +64,15 @@
    "id": "shoot",
    "label": "촬영",
    "emoji": "🎬",
-   "c": "#B45309",
-   "soft": "#FEF1DF"
+   "c": "#7C3AED",
+   "soft": "#F1EAFE"
+  },
+  {
+   "id": "press",
+   "label": "기사",
+   "emoji": "📰",
+   "c": "#0369A1",
+   "soft": "#E6F3FB"
   }
  ],
  "profile": {
@@ -98,7 +112,6 @@
    }
   ],
   "role": "배우 · ANIC ENT",
-  "intro": "공식 SNS·보도만 모은 기록",
   "photo": "assets/ys-avatar.jpg"
  },
  "official": [
@@ -1019,17 +1032,438 @@
  ],
  "entries": [
   {
-   "date": "2026-07-04",
-   "platform": "youtube",
+   "id": "2019-08-30-insta-B1xzS8BHQJu",
+   "date": "2019-08-30",
+   "platform": "instagram",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 7/4 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/4 김윤식 영상 1편. 주제: 인스타 라이브, 검사실의 제안.",
+   "title": "인스타 — 8/30",
+   "caption": "#더콜2#mnet #tvn",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "인스타 라이브",
-    "검사실의 제안"
+    "더콜2#mnet"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B1xzS8BHQJu/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2019-08-30_B1xzS8BHQJu_01.jpg"
+   ],
+   "thumb": "assets/insta/2019-08-30_B1xzS8BHQJu_01.jpg",
+   "videos": [
+    {
+     "name": "2019-08-30_B1xzS8BHQJu_01",
+     "thumb": "assets/insta/2019-08-30_B1xzS8BHQJu_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1iAbDoNl7GLsMvlW3B0sgXFnt8BIH62nV/view",
+     "embed": "https://drive.google.com/file/d/1iAbDoNl7GLsMvlW3B0sgXFnt8BIH62nV/preview"
+    }
+   ]
+  },
+  {
+   "id": "2019-09-10-insta-B2OVZkiH26a",
+   "date": "2019-09-10",
+   "platform": "instagram",
+   "kind": "video",
+   "title": "인스타 — 9/10",
+   "caption": "MEMORY of JANUARY",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B2OVZkiH26a/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2019-09-10_B2OVZkiH26a_01.jpg"
+   ],
+   "thumb": "assets/insta/2019-09-10_B2OVZkiH26a_01.jpg",
+   "videos": [
+    {
+     "name": "2019-09-10_B2OVZkiH26a_01",
+     "thumb": "assets/insta/2019-09-10_B2OVZkiH26a_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1NQF9gXNyLIvKcTvtsnTKkQ0kt252seJS/view",
+     "embed": "https://drive.google.com/file/d/1NQF9gXNyLIvKcTvtsnTKkQ0kt252seJS/preview"
+    }
+   ]
+  },
+  {
+   "id": "2019-09-17-insta-B2g32D-prcv",
+   "date": "2019-09-17",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 9/17",
+   "caption": "#vogue",
+   "tags": [
+    "vogue"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B2g32D-prcv/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2019-09-17_B2g32D-prcv_01.jpg"
+   ],
+   "thumb": "assets/insta/2019-09-17_B2g32D-prcv_01.jpg"
+  },
+  {
+   "id": "2019-10-16-insta-B3rm0ikp20p",
+   "date": "2019-10-16",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/16",
+   "caption": "✈️",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B3rm0ikp20p/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2019-10-16_B3rm0ikp20p_01.jpg"
+   ],
+   "thumb": "assets/insta/2019-10-16_B3rm0ikp20p_01.jpg"
+  },
+  {
+   "id": "2020-01-11-insta-B7LjU8shk8v",
+   "date": "2020-01-11",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 1/11",
+   "caption": "",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B7LjU8shk8v/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2020-01-11_B7LjU8shk8v_01.jpg"
+   ],
+   "thumb": "assets/insta/2020-01-11_B7LjU8shk8v_01.jpg"
+  },
+  {
+   "id": "2020-01-31-insta-B8AdC1QBvid",
+   "date": "2020-01-31",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 1/31",
+   "caption": "VOGUE",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B8AdC1QBvid/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2020-01-31_B8AdC1QBvid_01.jpg"
+   ],
+   "thumb": "assets/insta/2020-01-31_B8AdC1QBvid_01.jpg"
+  },
+  {
+   "id": "2020-04-07-insta-B-rW_6ejluS",
+   "date": "2020-04-07",
+   "platform": "instagram",
+   "kind": "video",
+   "title": "인스타 — 4/7",
+   "caption": "👋",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/B-rW_6ejluS/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2020-04-07_B-rW_6ejluS_01.jpg"
+   ],
+   "thumb": "assets/insta/2020-04-07_B-rW_6ejluS_01.jpg",
+   "videos": [
+    {
+     "name": "2020-04-07_B-rW_6ejluS_01",
+     "thumb": "assets/insta/2020-04-07_B-rW_6ejluS_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1wzkK_t-WM_6qTUHN8QXbWVAw3U1kQLU5/view",
+     "embed": "https://drive.google.com/file/d/1wzkK_t-WM_6qTUHN8QXbWVAw3U1kQLU5/preview"
+    }
+   ]
+  },
+  {
+   "id": "2021-01-15-insta-CKDwxF5jfAx",
+   "date": "2021-01-15",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 1/15",
+   "caption": "",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CKDwxF5jfAx/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-01-15_CKDwxF5jfAx_01.jpg"
+   ],
+   "thumb": "assets/insta/2021-01-15_CKDwxF5jfAx_01.jpg"
+  },
+  {
+   "id": "2021-07-08-insta-CREYXrgNdxp",
+   "date": "2021-07-08",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 7/8",
+   "caption": "안녕하세요 윤도건입니다😊\n\n약 한달간 정말 많은 분들께서 카페와 회사를 통해 많은 선물과 편지를 전해 주셨습니다..❤️ \n\n정말 과분한 사랑에 감사하기도하고 죄송한 마음도 큰거같습니다^^ \n\n한분한분 선물 인증을 해드리고싶었지만..(흑흑) 그러지 못한점은 정말 죄송합니다😭 하지만 정성들여 준비하신 선물과, 편지, 마음까지(❤️) 깊이 감사하고있습니다>< \n\n더 좋은 모습보여드릴수있는 배우 되도록 노력하겠습니다! 감사합니다❤️",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CREYXrgNdxp/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-07-08_CREYXrgNdxp_01.jpg",
+    "assets/insta/2021-07-08_CREYXrgNdxp_02.jpg"
+   ],
+   "thumb": "assets/insta/2021-07-08_CREYXrgNdxp_01.jpg"
+  },
+  {
+   "id": "2021-07-13-insta-CRRbgmKNVO4",
+   "date": "2021-07-13",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 7/13",
+   "caption": "",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CRRbgmKNVO4/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-07-13_CRRbgmKNVO4_01.jpg"
+   ],
+   "thumb": "assets/insta/2021-07-13_CRRbgmKNVO4_01.jpg"
+  },
+  {
+   "id": "2021-07-16-insta-CRZAA07gBK2",
+   "date": "2021-07-16",
+   "platform": "instagram",
+   "kind": "video",
+   "title": "인스타 — 7/16",
+   "caption": "교감중 \n\n일방적인",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CRZAA07gBK2/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-07-16_CRZAA07gBK2_01.jpg"
+   ],
+   "thumb": "assets/insta/2021-07-16_CRZAA07gBK2_01.jpg",
+   "videos": [
+    {
+     "name": "2021-07-16_CRZAA07gBK2_01",
+     "thumb": "assets/insta/2021-07-16_CRZAA07gBK2_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1QNQWPPdZtpFKKcqzHcEK0oudiTI9qry5/view",
+     "embed": "https://drive.google.com/file/d/1QNQWPPdZtpFKKcqzHcEK0oudiTI9qry5/preview"
+    }
+   ]
+  },
+  {
+   "id": "2021-08-26-insta-CTCfSDEFguu",
+   "date": "2021-08-26",
+   "platform": "instagram",
+   "kind": "video",
+   "title": "인스타 — 8/26",
+   "caption": "👋\n#슬기로운의사생활시즌2",
+   "tags": [
+    "슬기로운의사생활시즌2"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CTCfSDEFguu/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg"
+   ],
+   "thumb": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
+   "videos": [
+    {
+     "name": "2021-08-26_CTCfSDEFguu_01",
+     "thumb": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/121PtveVwcIwXMgK9ksMdFaGcdpftxj2B/view",
+     "embed": "https://drive.google.com/file/d/121PtveVwcIwXMgK9ksMdFaGcdpftxj2B/preview"
+    },
+    {
+     "name": "2021-08-26_CTCfSDEFguu_02",
+     "thumb": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1SvxwQOhmbK4xgKebBvUPzFTJPIQLRTKZ/view",
+     "embed": "https://drive.google.com/file/d/1SvxwQOhmbK4xgKebBvUPzFTJPIQLRTKZ/preview"
+    }
+   ]
+  },
+  {
+   "id": "2021-10-14-insta-CVAyMJpPpe0",
+   "date": "2021-10-14",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/14",
+   "caption": "",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CVAyMJpPpe0/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-10-14_CVAyMJpPpe0_01.jpg",
+    "assets/insta/2021-10-14_CVAyMJpPpe0_02.jpg"
+   ],
+   "thumb": "assets/insta/2021-10-14_CVAyMJpPpe0_01.jpg"
+  },
+  {
+   "id": "2021-11-12-insta-CWKWyziPWeS",
+   "date": "2021-11-12",
+   "platform": "instagram",
+   "kind": "video",
+   "title": "인스타 — 11/12",
+   "caption": "U+디즈니👍\n#디즈니",
+   "tags": [
+    "디즈니"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CWKWyziPWeS/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-11-12_CWKWyziPWeS_01.jpg",
+    "assets/insta/2021-11-12_CWKWyziPWeS_02.jpg"
+   ],
+   "thumb": "assets/insta/2021-11-12_CWKWyziPWeS_01.jpg",
+   "videos": [
+    {
+     "name": "2021-11-12_CWKWyziPWeS_01",
+     "thumb": "assets/insta/2021-11-12_CWKWyziPWeS_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1PORtDn7sEn0UAvmVDYbatP8LB4YoT1iV/view",
+     "embed": "https://drive.google.com/file/d/1PORtDn7sEn0UAvmVDYbatP8LB4YoT1iV/preview"
+    }
+   ]
+  },
+  {
+   "id": "2021-11-26-insta-CWu4fwUAh1G",
+   "date": "2021-11-26",
+   "platform": "instagram",
+   "kind": "video",
+   "title": "인스타 — 11/26",
+   "caption": "댄싱머신",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CWu4fwUAh1G/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-11-26_CWu4fwUAh1G_01.jpg"
+   ],
+   "thumb": "assets/insta/2021-11-26_CWu4fwUAh1G_01.jpg",
+   "videos": [
+    {
+     "name": "2021-11-26_CWu4fwUAh1G_01",
+     "thumb": "assets/insta/2021-11-26_CWu4fwUAh1G_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1he2DKfENwozdgijLCPP60DWCh0MepKsz/view",
+     "embed": "https://drive.google.com/file/d/1he2DKfENwozdgijLCPP60DWCh0MepKsz/preview"
+    }
+   ]
+  },
+  {
+   "id": "2021-12-02-insta-CW-ktjwPD8t",
+   "date": "2021-12-02",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 12/2",
+   "caption": "오늘도 9시 볼륨를높여요🔥\n#볼륨을높여요 #kbs",
+   "tags": [
+    "볼륨을높여요"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CW-ktjwPD8t/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-12-02_CW-ktjwPD8t_01.jpg"
+   ],
+   "thumb": "assets/insta/2021-12-02_CW-ktjwPD8t_01.jpg"
+  },
+  {
+   "id": "2021-12-25-insta-CX50RunvFpe",
+   "date": "2021-12-25",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 12/25",
+   "caption": "국을 주미😆",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/CX50RunvFpe/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2021-12-25_CX50RunvFpe_01.jpg",
+    "assets/insta/2021-12-25_CX50RunvFpe_02.jpg",
+    "assets/insta/2021-12-25_CX50RunvFpe_03.jpg"
+   ],
+   "thumb": "assets/insta/2021-12-25_CX50RunvFpe_01.jpg"
+  },
+  {
+   "id": "2026-07-04-live-drnACHeSHds",
+   "date": "2026-07-04",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 7/4 인스타그램 라이브 IG Live",
+   "caption": "",
+   "tags": [
+    "인스타 라이브"
    ],
    "links": [
     {
@@ -1040,27 +1474,17 @@
    "thumbs": [
     "assets/youtube/drnACHeSHds.jpg"
    ],
-   "thumb": "assets/youtube/drnACHeSHds.jpg",
-   "sourceCount": 1,
-   "id": "2026-07-04-youtube",
-   "time": null
+   "thumb": "assets/youtube/drnACHeSHds.jpg"
   },
   {
    "id": "2026-07-05-netflix-halmae-shoot",
    "date": "2026-07-05",
-   "ongoing": true,
-   "approx": true,
    "platform": "shoot",
    "kind": "event",
-   "media": false,
-   "calLabel": "할매",
    "title": "넷플릭스 〈할매〉 촬영",
-   "summary": "넷플릭스 시리즈 〈할매〉 제작 촬영이 2026-07-05 크랭크인해 이어지고 있다. 김윤식은 청화그룹 행동대 2팀 부팀장 김수겸 역으로 합류가 10-21 보도됐다. 11-05 보도는 '촬영을 마친', 11-20 보도는 '촬영에 한창'으로 갈려 정확한 종료 시점은 확인되지 않았다. 김윤식의 개인 촬영일도 비공개라, 달력에는 제작 촬영 기간을 보도 기준(≈)으로 오늘까지 이어 칠한다.",
+   "caption": "",
    "tags": [
-    "촬영",
-    "할매",
-    "넷플릭스",
-    "김수겸"
+    "할매"
    ],
    "links": [
     {
@@ -1077,20 +1501,17 @@
     }
    ],
    "thumbs": [],
-   "thumb": ""
+   "thumb": null
   },
   {
+   "id": "2026-07-12-live-J_qGr357bZE",
    "date": "2026-07-12",
-   "platform": "youtube",
+   "platform": "live",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 7/12 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/12 김윤식 영상 1편. 주제: 인스타 라이브, 검사실의 제안.",
+   "title": "라이브 — 7/12 인스타그램 라이브 IG Live",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "인스타 라이브",
-    "검사실의 제안"
+    "인스타 라이브"
    ],
    "links": [
     {
@@ -1101,23 +1522,17 @@
    "thumbs": [
     "assets/youtube/J_qGr357bZE.jpg"
    ],
-   "thumb": "assets/youtube/J_qGr357bZE.jpg",
-   "sourceCount": 1,
-   "id": "2026-07-12-youtube",
-   "time": null
+   "thumb": "assets/youtube/J_qGr357bZE.jpg"
   },
   {
+   "id": "2026-07-18-youtube",
    "date": "2026-07-18",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/18 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/18 김윤식 영상 1편. 주제: LOADING U, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "LOADING U",
-    "검사실의 제안"
+    "LOADING U"
    ],
    "links": [
     {
@@ -1128,25 +1543,18 @@
    "thumbs": [
     "assets/youtube/szHQgb2EV3A.jpg"
    ],
-   "thumb": "assets/youtube/szHQgb2EV3A.jpg",
-   "sourceCount": 1,
-   "id": "2026-07-18-youtube",
-   "time": null
+   "thumb": "assets/youtube/szHQgb2EV3A.jpg"
   },
   {
    "id": "2026-07-22-figaro-shoot",
    "date": "2026-07-22",
    "platform": "shoot",
    "kind": "event",
-   "media": false,
    "title": "화보 마담 피가로 촬영",
-   "summary": "공동 일정 시트에 '화보 피가로 촬영'으로 잡혀 있던 날. 박시우·김윤식 두 사람 일정으로 기록돼 있고, 아직 현장 사진은 공개되지 않았다. 사진·비하인드가 풀리면 이 카드에 그대로 붙인다.",
+   "caption": "",
    "tags": [
-    "촬영",
-    "화보",
-    "피가로"
+    "화보"
    ],
-   "shoot": true,
    "links": [
     {
      "label": "일정 원문 (yoonsiksiwookr)",
@@ -1154,52 +1562,59 @@
     }
    ],
    "thumbs": [],
-   "thumb": ""
+   "thumb": null
   },
   {
+   "id": "2026-07-22-live-wghqU2gbavA",
    "date": "2026-07-22",
-   "platform": "youtube",
+   "platform": "live",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 7/22 (영상 1편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/22 김윤식 영상 2편. 주제: 프롬 라이브, 검사실의 제안. 이날 일정: 화보 피가로 촬영.",
+   "title": "라이브 — 7/22 프롬 라이브 Fromm Live",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "프롬 라이브",
-    "검사실의 제안"
+    "프롬 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 260722 프롬 라이브 Fromm Live ",
      "url": "https://www.youtube.com/watch?v=wghqU2gbavA"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/wghqU2gbavA.jpg"
+   ],
+   "thumb": "assets/youtube/wghqU2gbavA.jpg"
+  },
+  {
+   "id": "2026-07-22-youtube",
+   "date": "2026-07-22",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 7/22 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 김윤식을 설명하세요.\" 귀여운 사람 💕 \" - #김윤식 #검사실의제안 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/3mDz7hs9RYI"
     }
    ],
    "thumbs": [
-    "assets/youtube/wghqU2gbavA.jpg",
     "assets/youtube/3mDz7hs9RYI.jpg"
    ],
-   "thumb": "assets/youtube/wghqU2gbavA.jpg",
-   "sourceCount": 2,
-   "id": "2026-07-22-youtube",
-   "time": null
+   "thumb": "assets/youtube/3mDz7hs9RYI.jpg"
   },
   {
+   "id": "2026-07-23-youtube",
    "date": "2026-07-23",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/23 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/23 김윤식 영상 3편. 주제: 검사실의 제안, LOADING U.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "LOADING U"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1220,23 +1635,17 @@
     "assets/youtube/gVgT1fFnSeA.jpg",
     "assets/youtube/sKkso9H8qF0.jpg"
    ],
-   "thumb": "assets/youtube/h6Q0sIJTIeg.jpg",
-   "sourceCount": 3,
-   "id": "2026-07-23-youtube",
-   "time": null
+   "thumb": "assets/youtube/h6Q0sIJTIeg.jpg"
   },
   {
+   "id": "2026-07-24-youtube",
    "date": "2026-07-24",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/24 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/24 김윤식 영상 3편. 주제: Snack Paper, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Snack Paper",
-    "검사실의 제안"
+    "Snack Paper"
    ],
    "links": [
     {
@@ -1257,23 +1666,17 @@
     "assets/youtube/jiNFTnOXey4.jpg",
     "assets/youtube/vzx2B4jfmRs.jpg"
    ],
-   "thumb": "assets/youtube/0qhNi9xblk0.jpg",
-   "sourceCount": 3,
-   "id": "2026-07-24-youtube",
-   "time": null
+   "thumb": "assets/youtube/0qhNi9xblk0.jpg"
   },
   {
+   "id": "2026-07-25-youtube",
    "date": "2026-07-25",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/25 (영상 3편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/25 김윤식 영상 6편. 주제: Snack Paper, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Snack Paper",
-    "검사실의 제안"
+    "Snack Paper"
    ],
    "links": [
     {
@@ -1306,23 +1709,17 @@
     "assets/youtube/4Mv5dJDgibk.jpg",
     "assets/youtube/ktINH5aWNAc.jpg"
    ],
-   "thumb": "assets/youtube/C7sOs-8vQ8o.jpg",
-   "sourceCount": 6,
-   "id": "2026-07-25-youtube",
-   "time": null
+   "thumb": "assets/youtube/C7sOs-8vQ8o.jpg"
   },
   {
+   "id": "2026-07-26-youtube",
    "date": "2026-07-26",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/26 (영상 4편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/26 김윤식 영상 6편. 주제: Snack Paper, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Snack Paper",
-    "검사실의 제안"
+    "Snack Paper"
    ],
    "links": [
     {
@@ -1355,29 +1752,40 @@
     "assets/youtube/h8Mc-QTJA40.jpg",
     "assets/youtube/uWg5BMkpF5o.jpg"
    ],
-   "thumb": "assets/youtube/p2iqcO_R2HY.jpg",
-   "sourceCount": 6,
-   "id": "2026-07-26-youtube",
-   "time": null
+   "thumb": "assets/youtube/p2iqcO_R2HY.jpg"
   },
   {
+   "id": "2026-07-27-live-l82rLdKtFqc",
    "date": "2026-07-27",
-   "platform": "youtube",
+   "platform": "live",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 7/27 (영상 1편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/27 김윤식 영상 4편. 주제: 인스타 라이브, 검사실의 제안.",
+   "title": "라이브 — 7/27 인스타그램 라이브 IG Live",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "인스타 라이브",
-    "검사실의 제안"
+    "인스타 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 260727 인스타그램 라이브 IG Live - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=l82rLdKtFqc"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/l82rLdKtFqc.jpg"
+   ],
+   "thumb": "assets/youtube/l82rLdKtFqc.jpg"
+  },
+  {
+   "id": "2026-07-27-youtube",
+   "date": "2026-07-27",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 7/27 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 260727 인스타그램 ( instagram ) 🧸 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/ZpsgCIwLVd0"
@@ -1392,24 +1800,19 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/l82rLdKtFqc.jpg",
     "assets/youtube/ZpsgCIwLVd0.jpg",
     "assets/youtube/-TpkuUeK5pM.jpg"
    ],
-   "thumb": "assets/youtube/l82rLdKtFqc.jpg",
-   "sourceCount": 4,
-   "id": "2026-07-27-youtube",
-   "time": null
+   "thumb": "assets/youtube/ZpsgCIwLVd0.jpg"
   },
   {
+   "id": "2026-07-28-youtube",
    "date": "2026-07-28",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/28 (영상 1편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/28 김윤식 영상 2편.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -1426,23 +1829,17 @@
     "assets/youtube/cbLjlvtKszc.jpg",
     "assets/youtube/8NRRQS-Ra9U.jpg"
    ],
-   "thumb": "assets/youtube/cbLjlvtKszc.jpg",
-   "sourceCount": 2,
-   "id": "2026-07-28-youtube",
-   "time": null
+   "thumb": "assets/youtube/cbLjlvtKszc.jpg"
   },
   {
+   "id": "2026-07-29-youtube",
    "date": "2026-07-29",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/29 (영상 1편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/29 김윤식 영상 2편. 주제: LOADING U, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "LOADING U",
-    "검사실의 제안"
+    "LOADING U"
    ],
    "links": [
     {
@@ -1458,23 +1855,17 @@
     "assets/youtube/nl4BQcGS58I.jpg",
     "assets/youtube/80tg0-3T--4.jpg"
    ],
-   "thumb": "assets/youtube/nl4BQcGS58I.jpg",
-   "sourceCount": 2,
-   "id": "2026-07-29-youtube",
-   "time": null
+   "thumb": "assets/youtube/nl4BQcGS58I.jpg"
   },
   {
+   "id": "2026-07-30-youtube",
    "date": "2026-07-30",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/30 (영상 2편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/30 김윤식 영상 5편. 주제: 검사실의 제안, Snack Paper.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Snack Paper"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1503,23 +1894,17 @@
     "assets/youtube/1NGytYLnx4M.jpg",
     "assets/youtube/djlQGZEvoWQ.jpg"
    ],
-   "thumb": "assets/youtube/jWKL8ylS5Lc.jpg",
-   "sourceCount": 5,
-   "id": "2026-07-30-youtube",
-   "time": null
+   "thumb": "assets/youtube/jWKL8ylS5Lc.jpg"
   },
   {
+   "id": "2026-07-31-youtube",
    "date": "2026-07-31",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 7/31 (영상 1편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 7/31 김윤식 영상 4편. 주제: 검사실의 제안, Snack Paper.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Snack Paper"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1544,21 +1929,16 @@
     "assets/youtube/SVLi69wtEvU.jpg",
     "assets/youtube/bH0Bk6jdRug.jpg"
    ],
-   "thumb": "assets/youtube/lbEq4dPoeDc.jpg",
-   "sourceCount": 4,
-   "id": "2026-07-31-youtube",
-   "time": null
+   "thumb": "assets/youtube/lbEq4dPoeDc.jpg"
   },
   {
+   "id": "2026-08-01-youtube",
    "date": "2026-08-01",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/1 (쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/1 김윤식 영상 2편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -1575,23 +1955,17 @@
     "assets/youtube/3WByVZVIJP4.jpg",
     "assets/youtube/zzmOAaY_aiM.jpg"
    ],
-   "thumb": "assets/youtube/3WByVZVIJP4.jpg",
-   "sourceCount": 2,
-   "id": "2026-08-01-youtube",
-   "time": null
+   "thumb": "assets/youtube/3WByVZVIJP4.jpg"
   },
   {
+   "id": "2026-08-02-youtube",
    "date": "2026-08-02",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/2 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/2 김윤식 영상 3편. 주제: 검사실의 제안, Madame Figaro.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Madame Figaro"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1612,25 +1986,17 @@
     "assets/youtube/E9RqdYRwNzc.jpg",
     "assets/youtube/rTeWX8KZJJU.jpg"
    ],
-   "thumb": "assets/youtube/YZuuc-EmcVE.jpg",
-   "sourceCount": 3,
-   "id": "2026-08-02-youtube",
-   "time": null
+   "thumb": "assets/youtube/YZuuc-EmcVE.jpg"
   },
   {
+   "id": "2026-08-03-youtube",
    "date": "2026-08-03",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/3 (영상 1편 · 쇼츠 7편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/3 김윤식 영상 8편. 주제: 검사실의 제안, 绿色出行交通卡, Madame Figaro, Snack Paper.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "绿色出行交通卡",
-    "Madame Figaro",
-    "Snack Paper"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1671,25 +2037,17 @@
     "assets/youtube/2R_OFt_6WPE.jpg",
     "assets/youtube/r1VjyOS18No.jpg"
    ],
-   "thumb": "assets/youtube/iQOdQJS9rBg.jpg",
-   "sourceCount": 8,
-   "id": "2026-08-03-youtube",
-   "time": null
+   "thumb": "assets/youtube/iQOdQJS9rBg.jpg"
   },
   {
+   "id": "2026-08-04-youtube",
    "date": "2026-08-04",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/4 (영상 4편 · 쇼츠 9편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/4 김윤식 영상 13편. 주제: 검사실의 제안, Madame Figaro, 绿色出行交通卡, Snack Paper.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Madame Figaro",
-    "绿色出行交通卡",
-    "Snack Paper"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1750,25 +2108,17 @@
     "assets/youtube/sP0XPiQBzf0.jpg",
     "assets/youtube/FsQz244zxf4.jpg"
    ],
-   "thumb": "assets/youtube/nwyE8IED6zM.jpg",
-   "sourceCount": 13,
-   "id": "2026-08-04-youtube",
-   "time": null
+   "thumb": "assets/youtube/nwyE8IED6zM.jpg"
   },
   {
+   "id": "2026-08-05-youtube",
    "date": "2026-08-05",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/5 (영상 2편 · 쇼츠 11편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/5 김윤식 영상 13편. 주제: 绿色出行交通卡, 검사실의 제안, MooeKiss, Madame Figaro.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "绿色出行交通卡",
-    "검사실의 제안",
-    "MooeKiss",
-    "Madame Figaro"
+    "绿色出行交通卡"
    ],
    "links": [
     {
@@ -1829,25 +2179,17 @@
     "assets/youtube/TlJX3Yhme7I.jpg",
     "assets/youtube/RpL2nw4ceeo.jpg"
    ],
-   "thumb": "assets/youtube/Y4OMYTRBuDQ.jpg",
-   "sourceCount": 13,
-   "id": "2026-08-05-youtube",
-   "time": null
+   "thumb": "assets/youtube/Y4OMYTRBuDQ.jpg"
   },
   {
+   "id": "2026-08-06-youtube",
    "date": "2026-08-06",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/6 (영상 2편 · 쇼츠 8편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/6 김윤식 영상 10편. 주제: MooeKiss, 도우인 라이브, 绿色出行交通卡, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "MooeKiss",
-    "도우인 라이브",
-    "绿色出行交通卡",
-    "검사실의 제안"
+    "MooeKiss"
    ],
    "links": [
     {
@@ -1896,23 +2238,17 @@
     "assets/youtube/0R0F0YBrUMA.jpg",
     "assets/youtube/JRPbo3d0psA.jpg"
    ],
-   "thumb": "assets/youtube/UtbGhnUFfS0.jpg",
-   "sourceCount": 10,
-   "id": "2026-08-06-youtube",
-   "time": null
+   "thumb": "assets/youtube/UtbGhnUFfS0.jpg"
   },
   {
+   "id": "2026-08-07-youtube",
    "date": "2026-08-07",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/7 (영상 2편 · 쇼츠 8편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/7 김윤식 영상 10편. 주제: 검사실의 제안, 绿色出行交通卡.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "绿色出行交通卡"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -1961,24 +2297,17 @@
     "assets/youtube/Rpz-yXLfKf4.jpg",
     "assets/youtube/3IPJhvJPKhE.jpg"
    ],
-   "thumb": "assets/youtube/3178IXhvMJs.jpg",
-   "sourceCount": 10,
-   "id": "2026-08-07-youtube",
-   "time": null
+   "thumb": "assets/youtube/3178IXhvMJs.jpg"
   },
   {
+   "id": "2026-08-08-youtube",
    "date": "2026-08-08",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/8 (쇼츠 4편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/8 김윤식 영상 4편. 주제: 검사실의 제안, 도우인 라이브, MooeKiss.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "도우인 라이브",
-    "MooeKiss"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2003,21 +2332,16 @@
     "assets/youtube/Mb9yIHtGpiQ.jpg",
     "assets/youtube/jfeVihsWPgE.jpg"
    ],
-   "thumb": "assets/youtube/8WktkuN0k0c.jpg",
-   "sourceCount": 4,
-   "id": "2026-08-08-youtube",
-   "time": null
+   "thumb": "assets/youtube/8WktkuN0k0c.jpg"
   },
   {
+   "id": "2026-08-09-youtube",
    "date": "2026-08-09",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/9 (영상 3편 · 쇼츠 4편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/9 김윤식 영상 7편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -2055,23 +2379,17 @@
     "assets/youtube/SR9FXGpUpOk.jpg",
     "assets/youtube/rniarjGaPwM.jpg"
    ],
-   "thumb": "assets/youtube/ubi9Qf3ih08.jpg",
-   "sourceCount": 7,
-   "id": "2026-08-09-youtube",
-   "time": null
+   "thumb": "assets/youtube/ubi9Qf3ih08.jpg"
   },
   {
+   "id": "2026-08-10-youtube",
    "date": "2026-08-10",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/10 (영상 1편 · 쇼츠 5편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/10 김윤식 영상 6편. 주제: 검사실의 제안, 绿色出行交通卡.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "绿色出行交通卡"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2104,23 +2422,17 @@
     "assets/youtube/8GUSO4NbKcE.jpg",
     "assets/youtube/9ZNGZp1rFtw.jpg"
    ],
-   "thumb": "assets/youtube/xIoBiZrWFAQ.jpg",
-   "sourceCount": 6,
-   "id": "2026-08-10-youtube",
-   "time": null
+   "thumb": "assets/youtube/xIoBiZrWFAQ.jpg"
   },
   {
+   "id": "2026-08-11-youtube",
    "date": "2026-08-11",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/11 (쇼츠 5편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/11 김윤식 영상 5편. 주제: 팬미팅, MooeKiss.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "팬미팅",
-    "MooeKiss"
+    "팬미팅"
    ],
    "links": [
     {
@@ -2149,21 +2461,16 @@
     "assets/youtube/JmJybhcZwTU.jpg",
     "assets/youtube/K_EIcr8PSsU.jpg"
    ],
-   "thumb": "assets/youtube/-z1dkFQfjxg.jpg",
-   "sourceCount": 5,
-   "id": "2026-08-11-youtube",
-   "time": null
+   "thumb": "assets/youtube/-z1dkFQfjxg.jpg"
   },
   {
+   "id": "2026-08-12-youtube",
    "date": "2026-08-12",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/12 (쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/12 김윤식 영상 2편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -2180,23 +2487,17 @@
     "assets/youtube/KZDM1V0FYgQ.jpg",
     "assets/youtube/xOAT4RuJciA.jpg"
    ],
-   "thumb": "assets/youtube/KZDM1V0FYgQ.jpg",
-   "sourceCount": 2,
-   "id": "2026-08-12-youtube",
-   "time": null
+   "thumb": "assets/youtube/KZDM1V0FYgQ.jpg"
   },
   {
+   "id": "2026-08-13-youtube",
    "date": "2026-08-13",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/13 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/13 김윤식 영상 3편. 주제: 검사실의 제안, 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "팬미팅"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2217,23 +2518,17 @@
     "assets/youtube/-pCV9Yyjtiw.jpg",
     "assets/youtube/Kh7pJ518_IY.jpg"
    ],
-   "thumb": "assets/youtube/YF-Y_GJ9ldc.jpg",
-   "sourceCount": 3,
-   "id": "2026-08-13-youtube",
-   "time": null
+   "thumb": "assets/youtube/YF-Y_GJ9ldc.jpg"
   },
   {
+   "id": "2026-08-14-youtube",
    "date": "2026-08-14",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/14 (영상 3편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/14 김윤식 영상 5편. 주제: 브이로그, 绿色出行交通卡.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "브이로그",
-    "绿色出行交通卡"
+    "브이로그"
    ],
    "links": [
     {
@@ -2262,23 +2557,17 @@
     "assets/youtube/Smn33X7r4uY.jpg",
     "assets/youtube/JTZexzkU_48.jpg"
    ],
-   "thumb": "assets/youtube/5ms9uXRA1m4.jpg",
-   "sourceCount": 5,
-   "id": "2026-08-14-youtube",
-   "time": null
+   "thumb": "assets/youtube/5ms9uXRA1m4.jpg"
   },
   {
+   "id": "2026-08-15-youtube",
    "date": "2026-08-15",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/15 (쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/15 김윤식 영상 3편. 주제: 브이로그, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "브이로그",
-    "검사실의 제안"
+    "브이로그"
    ],
    "links": [
     {
@@ -2299,21 +2588,16 @@
     "assets/youtube/3JhQrEHP7TQ.jpg",
     "assets/youtube/E-vRLmqGQck.jpg"
    ],
-   "thumb": "assets/youtube/K9MmDtc92YM.jpg",
-   "sourceCount": 3,
-   "id": "2026-08-15-youtube",
-   "time": null
+   "thumb": "assets/youtube/K9MmDtc92YM.jpg"
   },
   {
+   "id": "2026-08-16-youtube",
    "date": "2026-08-16",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/16 (쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/16 김윤식 영상 2편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -2330,30 +2614,40 @@
     "assets/youtube/CQC7b3awHGI.jpg",
     "assets/youtube/CwIyLaCMvoo.jpg"
    ],
-   "thumb": "assets/youtube/CQC7b3awHGI.jpg",
-   "sourceCount": 2,
-   "id": "2026-08-16-youtube",
-   "time": null
+   "thumb": "assets/youtube/CQC7b3awHGI.jpg"
   },
   {
+   "id": "2026-08-17-live-Ipcx4gzTUHg",
    "date": "2026-08-17",
-   "platform": "youtube",
+   "platform": "live",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 8/17 (영상 1편 · 쇼츠 6편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/17 김윤식 영상 7편. 주제: 검사실의 제안, 인스타 라이브, SEROVA.",
+   "title": "라이브 — 8/17 인스타그램 라이브 IG Live",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "인스타 라이브",
-    "SEROVA"
+    "인스타 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 260817 인스타그램 라이브 IG Live - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=Ipcx4gzTUHg"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Ipcx4gzTUHg.jpg"
+   ],
+   "thumb": "assets/youtube/Ipcx4gzTUHg.jpg"
+  },
+  {
+   "id": "2026-08-17-youtube",
+   "date": "2026-08-17",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 8/17 (쇼츠 6편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 고급 입맛 공주님을 위해서 열심히 일해야죠 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecuto",
      "url": "https://www.youtube.com/shorts/G1hKEcXDRTM"
@@ -2380,25 +2674,19 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/Ipcx4gzTUHg.jpg",
     "assets/youtube/G1hKEcXDRTM.jpg",
     "assets/youtube/IZ2G3MTiwQ4.jpg"
    ],
-   "thumb": "assets/youtube/Ipcx4gzTUHg.jpg",
-   "sourceCount": 7,
-   "id": "2026-08-17-youtube",
-   "time": null
+   "thumb": "assets/youtube/G1hKEcXDRTM.jpg"
   },
   {
+   "id": "2026-08-18-youtube",
    "date": "2026-08-18",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/18 (쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/18 김윤식 영상 3편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -2420,25 +2708,17 @@
     "assets/youtube/P3OkMx0RtXc.jpg",
     "assets/youtube/xCteLbb9zJ0.jpg"
    ],
-   "thumb": "assets/youtube/G3BbA-5qras.jpg",
-   "sourceCount": 3,
-   "id": "2026-08-18-youtube",
-   "time": null
+   "thumb": "assets/youtube/G3BbA-5qras.jpg"
   },
   {
+   "id": "2026-08-19-youtube",
    "date": "2026-08-19",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/19 (영상 2편 · 쇼츠 5편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/19 김윤식 영상 7편. 주제: Snack Paper, 검사실의 제안, ROCKING ZOO, Spes 诗裴丝.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Snack Paper",
-    "검사실의 제안",
-    "ROCKING ZOO",
-    "Spes 诗裴丝"
+    "Snack Paper"
    ],
    "links": [
     {
@@ -2475,21 +2755,16 @@
     "assets/youtube/dYG2N1wRT14.jpg",
     "assets/youtube/8ioEBAoENNE.jpg"
    ],
-   "thumb": "assets/youtube/M3L8SJsVYnk.jpg",
-   "sourceCount": 7,
-   "id": "2026-08-19-youtube",
-   "time": null
+   "thumb": "assets/youtube/M3L8SJsVYnk.jpg"
   },
   {
+   "id": "2026-08-20-youtube",
    "date": "2026-08-20",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/20 (쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/20 김윤식 영상 2편. 주제: ROCKING ZOO.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "ROCKING ZOO"
    ],
    "links": [
@@ -2506,24 +2781,17 @@
     "assets/youtube/d6WYnUaLabI.jpg",
     "assets/youtube/q7Nle3PAM34.jpg"
    ],
-   "thumb": "assets/youtube/d6WYnUaLabI.jpg",
-   "sourceCount": 2,
-   "id": "2026-08-20-youtube",
-   "time": null
+   "thumb": "assets/youtube/d6WYnUaLabI.jpg"
   },
   {
+   "id": "2026-08-21-youtube",
    "date": "2026-08-21",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/21 (쇼츠 8편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/21 김윤식 영상 8편. 주제: 검사실의 제안, ROCKING ZOO, SUPER ELLE.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "ROCKING ZOO",
-    "SUPER ELLE"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2564,23 +2832,17 @@
     "assets/youtube/7Y8Q1jU5YZ4.jpg",
     "assets/youtube/99Gucp21diM.jpg"
    ],
-   "thumb": "assets/youtube/4yAEHq1pJyc.jpg",
-   "sourceCount": 8,
-   "id": "2026-08-21-youtube",
-   "time": null
+   "thumb": "assets/youtube/4yAEHq1pJyc.jpg"
   },
   {
+   "id": "2026-08-22-youtube",
    "date": "2026-08-22",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/22 (영상 3편 · 쇼츠 10편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/22 김윤식 영상 13편. 주제: 검사실의 제안, 팬미팅. 이날 일정: 14:00 검사실의 제안 서울 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "팬미팅"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2641,25 +2903,17 @@
     "assets/youtube/rOiJfppk3sk.jpg",
     "assets/youtube/UEixnMqcY18.jpg"
    ],
-   "thumb": "assets/youtube/ANyJVuHUL9o.jpg",
-   "sourceCount": 13,
-   "id": "2026-08-22-youtube",
-   "time": null
+   "thumb": "assets/youtube/ANyJVuHUL9o.jpg"
   },
   {
+   "id": "2026-08-23-youtube",
    "date": "2026-08-23",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/23 (영상 4편 · 쇼츠 9편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/23 김윤식 영상 13편. 주제: 검사실의 제안, Spes 诗裴丝, SEROVA, SUPER ELLE.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Spes 诗裴丝",
-    "SEROVA",
-    "SUPER ELLE"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2720,25 +2974,17 @@
     "assets/youtube/spbrgsBkeI0.jpg",
     "assets/youtube/i67WdaOAlF0.jpg"
    ],
-   "thumb": "assets/youtube/IlOSUk6YVdg.jpg",
-   "sourceCount": 13,
-   "id": "2026-08-23-youtube",
-   "time": null
+   "thumb": "assets/youtube/IlOSUk6YVdg.jpg"
   },
   {
+   "id": "2026-08-24-youtube",
    "date": "2026-08-24",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/24 (영상 3편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/24 김윤식 영상 6편. 주제: 검사실의 제안, 팬미팅, SUPER ELLE, SEROVA.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "팬미팅",
-    "SUPER ELLE",
-    "SEROVA"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2771,24 +3017,17 @@
     "assets/youtube/6xc4793L1po.jpg",
     "assets/youtube/NDR6KWuZi6o.jpg"
    ],
-   "thumb": "assets/youtube/B976sBK8XvQ.jpg",
-   "sourceCount": 6,
-   "id": "2026-08-24-youtube",
-   "time": null
+   "thumb": "assets/youtube/B976sBK8XvQ.jpg"
   },
   {
+   "id": "2026-08-25-youtube",
    "date": "2026-08-25",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/25 (영상 1편 · 쇼츠 7편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/25 김윤식 영상 8편. 주제: 검사실의 제안, Spes 诗裴丝, 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Spes 诗裴丝",
-    "팬미팅"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2829,24 +3068,17 @@
     "assets/youtube/9pGEnmcm-ww.jpg",
     "assets/youtube/G3gOil2aM34.jpg"
    ],
-   "thumb": "assets/youtube/iehe9O_-gIg.jpg",
-   "sourceCount": 8,
-   "id": "2026-08-25-youtube",
-   "time": null
+   "thumb": "assets/youtube/iehe9O_-gIg.jpg"
   },
   {
+   "id": "2026-08-26-youtube",
    "date": "2026-08-26",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/26 (쇼츠 6편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/26 김윤식 영상 6편. 주제: Spes 诗裴丝, 검사실의 제안, SUPER ELLE.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Spes 诗裴丝",
-    "검사실의 제안",
-    "SUPER ELLE"
+    "Spes 诗裴丝"
    ],
    "links": [
     {
@@ -2879,24 +3111,17 @@
     "assets/youtube/v5mBtm8NHEM.jpg",
     "assets/youtube/Ldy2ZE3ZQOc.jpg"
    ],
-   "thumb": "assets/youtube/_cAXJdIuvbM.jpg",
-   "sourceCount": 6,
-   "id": "2026-08-26-youtube",
-   "time": null
+   "thumb": "assets/youtube/_cAXJdIuvbM.jpg"
   },
   {
+   "id": "2026-08-27-youtube",
    "date": "2026-08-27",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/27 (영상 3편 · 쇼츠 5편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/27 김윤식 영상 8편. 주제: 검사실의 제안, Snack Paper, Spes 诗裴丝.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Snack Paper",
-    "Spes 诗裴丝"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -2937,25 +3162,17 @@
     "assets/youtube/hWeT-J7P96E.jpg",
     "assets/youtube/DZpuNlBOdxI.jpg"
    ],
-   "thumb": "assets/youtube/tgzGrEH1vZ0.jpg",
-   "sourceCount": 8,
-   "id": "2026-08-27-youtube",
-   "time": null
+   "thumb": "assets/youtube/tgzGrEH1vZ0.jpg"
   },
   {
+   "id": "2026-08-28-youtube",
    "date": "2026-08-28",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/28 (영상 3편 · 쇼츠 7편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/28 김윤식 영상 10편. 주제: 검사실의 제안, 브이로그, Spes 诗裴丝, LEECN莉肯.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "브이로그",
-    "Spes 诗裴丝",
-    "LEECN莉肯"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3004,24 +3221,17 @@
     "assets/youtube/nM_CnShO2VU.jpg",
     "assets/youtube/IQ0YOY80_ds.jpg"
    ],
-   "thumb": "assets/youtube/cws_v5PV23k.jpg",
-   "sourceCount": 10,
-   "id": "2026-08-28-youtube",
-   "time": null
+   "thumb": "assets/youtube/cws_v5PV23k.jpg"
   },
   {
+   "id": "2026-08-29-youtube",
    "date": "2026-08-29",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/29 (영상 6편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/29 김윤식 영상 8편. 주제: 검사실의 제안, Snack Paper, 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "Snack Paper",
-    "팬미팅"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3062,25 +3272,17 @@
     "assets/youtube/798jAZ3jPFo.jpg",
     "assets/youtube/Vc1O2RzQ4b8.jpg"
    ],
-   "thumb": "assets/youtube/Gby3jw_JYpI.jpg",
-   "sourceCount": 8,
-   "id": "2026-08-29-youtube",
-   "time": null
+   "thumb": "assets/youtube/Gby3jw_JYpI.jpg"
   },
   {
+   "id": "2026-08-30-youtube",
    "date": "2026-08-30",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/30 (영상 5편 · 쇼츠 8편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/30 김윤식 영상 13편. 주제: 검사실의 제안, LEECN莉肯, PowerCircles, 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "LEECN莉肯",
-    "PowerCircles",
-    "팬미팅"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3141,24 +3343,17 @@
     "assets/youtube/bFP-1rJIAxw.jpg",
     "assets/youtube/yrMhOAd9LQI.jpg"
    ],
-   "thumb": "assets/youtube/ARSod5DBgXE.jpg",
-   "sourceCount": 13,
-   "id": "2026-08-30-youtube",
-   "time": null
+   "thumb": "assets/youtube/ARSod5DBgXE.jpg"
   },
   {
+   "id": "2026-08-31-youtube",
    "date": "2026-08-31",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 8/31 (영상 2편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 8/31 김윤식 영상 5편. 주제: 검사실의 제안, PowerCircles, 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "PowerCircles",
-    "팬미팅"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3187,21 +3382,16 @@
     "assets/youtube/FLydYh0At60.jpg",
     "assets/youtube/0UpGm9ul854.jpg"
    ],
-   "thumb": "assets/youtube/Bbv6bAJcrAQ.jpg",
-   "sourceCount": 5,
-   "id": "2026-08-31-youtube",
-   "time": null
+   "thumb": "assets/youtube/Bbv6bAJcrAQ.jpg"
   },
   {
+   "id": "2026-09-01-youtube",
    "date": "2026-09-01",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/1 (쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/1 김윤식 영상 3편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -3223,24 +3413,17 @@
     "assets/youtube/nREn8oZnw40.jpg",
     "assets/youtube/yT16SodyvVs.jpg"
    ],
-   "thumb": "assets/youtube/_saZJQ-tuso.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-01-youtube",
-   "time": null
+   "thumb": "assets/youtube/_saZJQ-tuso.jpg"
   },
   {
+   "id": "2026-09-02-youtube",
    "date": "2026-09-02",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/2 (영상 1편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/2 김윤식 영상 4편. 주제: PowerCircles, MARIE DALGAR, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "PowerCircles",
-    "MARIE DALGAR",
-    "검사실의 제안"
+    "PowerCircles"
    ],
    "links": [
     {
@@ -3265,23 +3448,17 @@
     "assets/youtube/wXfJ4wm4t3o.jpg",
     "assets/youtube/5vxOJyELx0U.jpg"
    ],
-   "thumb": "assets/youtube/8QJDL2hlI68.jpg",
-   "sourceCount": 4,
-   "id": "2026-09-02-youtube",
-   "time": null
+   "thumb": "assets/youtube/8QJDL2hlI68.jpg"
   },
   {
+   "id": "2026-09-03-youtube",
    "date": "2026-09-03",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/3 (영상 1편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/3 김윤식 영상 4편. 주제: 검사실의 제안, 브이로그.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "브이로그"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3306,21 +3483,16 @@
     "assets/youtube/Pd5H7ER65Jk.jpg",
     "assets/youtube/l0DRn3P-9QI.jpg"
    ],
-   "thumb": "assets/youtube/ShX6ubwflwE.jpg",
-   "sourceCount": 4,
-   "id": "2026-09-03-youtube",
-   "time": null
+   "thumb": "assets/youtube/ShX6ubwflwE.jpg"
   },
   {
+   "id": "2026-09-04-youtube",
    "date": "2026-09-04",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/4 (쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/4 김윤식 영상 3편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -3342,21 +3514,16 @@
     "assets/youtube/Vi2K5WdRUw0.jpg",
     "assets/youtube/vIx_a90HGYM.jpg"
    ],
-   "thumb": "assets/youtube/IjXYytqX4-M.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-04-youtube",
-   "time": null
+   "thumb": "assets/youtube/IjXYytqX4-M.jpg"
   },
   {
+   "id": "2026-09-05-youtube",
    "date": "2026-09-05",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/5 (쇼츠 4편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/5 김윤식 영상 4편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -3382,24 +3549,17 @@
     "assets/youtube/tjLFml520yI.jpg",
     "assets/youtube/33hvf2P0Pfc.jpg"
    ],
-   "thumb": "assets/youtube/OMtuKCnhBQo.jpg",
-   "sourceCount": 4,
-   "id": "2026-09-05-youtube",
-   "time": null
+   "thumb": "assets/youtube/OMtuKCnhBQo.jpg"
   },
   {
+   "id": "2026-09-06-youtube",
    "date": "2026-09-06",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/6 (영상 4편 · 쇼츠 5편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/6 김윤식 영상 9편. 주제: 검사실의 제안, MARIE DALGAR, Snack Paper.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "MARIE DALGAR",
-    "Snack Paper"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3444,23 +3604,17 @@
     "assets/youtube/LhVCoR2I9lA.jpg",
     "assets/youtube/08CPjEjlAbY.jpg"
    ],
-   "thumb": "assets/youtube/6feNwCs_NuM.jpg",
-   "sourceCount": 9,
-   "id": "2026-09-06-youtube",
-   "time": null
+   "thumb": "assets/youtube/6feNwCs_NuM.jpg"
   },
   {
+   "id": "2026-09-07-youtube",
    "date": "2026-09-07",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/7 (영상 2편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/7 김윤식 영상 5편. 주제: LEECN莉肯, MARIE DALGAR.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "LEECN莉肯",
-    "MARIE DALGAR"
+    "LEECN莉肯"
    ],
    "links": [
     {
@@ -3489,21 +3643,16 @@
     "assets/youtube/lgYGI69LLfI.jpg",
     "assets/youtube/tY0ddZjbuEM.jpg"
    ],
-   "thumb": "assets/youtube/eUW_EAXd8_U.jpg",
-   "sourceCount": 5,
-   "id": "2026-09-07-youtube",
-   "time": null
+   "thumb": "assets/youtube/eUW_EAXd8_U.jpg"
   },
   {
+   "id": "2026-09-08-youtube",
    "date": "2026-09-08",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/8 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/8 김윤식 영상 3편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -3525,20 +3674,16 @@
     "assets/youtube/0L8J-EjfZhA.jpg",
     "assets/youtube/MK3j9YYDJFg.jpg"
    ],
-   "thumb": "assets/youtube/U2rDgVv0iYA.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-08-youtube",
-   "time": null
+   "thumb": "assets/youtube/U2rDgVv0iYA.jpg"
   },
   {
+   "id": "2026-09-09-youtube",
    "date": "2026-09-09",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/9 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/9 김윤식 영상 1편.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -3550,29 +3695,40 @@
    "thumbs": [
     "assets/youtube/LgJouVC53ts.jpg"
    ],
-   "thumb": "assets/youtube/LgJouVC53ts.jpg",
-   "sourceCount": 1,
-   "id": "2026-09-09-youtube",
-   "time": null
+   "thumb": "assets/youtube/LgJouVC53ts.jpg"
   },
   {
+   "id": "2026-09-10-live-_SxlSSG_WQU",
    "date": "2026-09-10",
-   "platform": "youtube",
+   "platform": "live",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 9/10 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/10 김윤식 영상 3편. 주제: 인스타 라이브, 검사실의 제안.",
+   "title": "라이브 — 9/10 인스타그램 라이브 IG Live",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "인스타 라이브",
-    "검사실의 제안"
+    "인스타 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 260910 인스타그램 라이브 IG Live - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=_SxlSSG_WQU"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/_SxlSSG_WQU.jpg"
+   ],
+   "thumb": "assets/youtube/_SxlSSG_WQU.jpg"
+  },
+  {
+   "id": "2026-09-10-youtube",
+   "date": "2026-09-10",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 9/10 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] anicent_official 인스타그램 260910 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/-6XuYCxiZ-M"
@@ -3583,37 +3739,46 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/_SxlSSG_WQU.jpg",
     "assets/youtube/-6XuYCxiZ-M.jpg",
     "assets/youtube/CxH2mXA_kbM.jpg"
    ],
-   "thumb": "assets/youtube/_SxlSSG_WQU.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-10-youtube",
-   "time": null
+   "thumb": "assets/youtube/-6XuYCxiZ-M.jpg"
   },
   {
+   "id": "2026-09-12-live-VR9hyjG_giY",
+   "date": "2026-09-12",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 9/12 인스타그램 라이브 IG Live",
+   "caption": "",
+   "tags": [
+    "인스타 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] 260912 인스타그램 라이브 IG Live  - #김윤식 #박시우 #검사실의제안 #the",
+     "url": "https://www.youtube.com/watch?v=VR9hyjG_giY"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/VR9hyjG_giY.jpg"
+   ],
+   "thumb": "assets/youtube/VR9hyjG_giY.jpg"
+  },
+  {
+   "id": "2026-09-12-youtube",
    "date": "2026-09-12",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 9/12 (영상 3편 · 쇼츠 4편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/12 김윤식 영상 7편. 주제: 검사실의 제안, 브이로그, 인스타 라이브.",
+   "title": "유튜브 — 9/12 (영상 2편 · 쇼츠 4편)",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "브이로그",
-    "인스타 라이브"
+    "검사실의 제안"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] Yoonsik’s vlog in Hongkong 260912 逛遍市區所有路燈🌌✨ - #김윤식 #k",
      "url": "https://www.youtube.com/watch?v=IAty5-22xRE"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] 260912 인스타그램 라이브 IG Live  - #김윤식 #박시우 #검사실의제안 #the",
-     "url": "https://www.youtube.com/watch?v=VR9hyjG_giY"
     },
     {
      "label": "유튜브 · [박시우]  Ongredients 비하인드 웨이보 260912 - #박시우 #ParkSiWoo",
@@ -3638,26 +3803,19 @@
    ],
    "thumbs": [
     "assets/youtube/IAty5-22xRE.jpg",
-    "assets/youtube/VR9hyjG_giY.jpg",
     "assets/youtube/Iv0LwgwEPtE.jpg"
    ],
-   "thumb": "assets/youtube/IAty5-22xRE.jpg",
-   "sourceCount": 7,
-   "id": "2026-09-12-youtube",
-   "time": null
+   "thumb": "assets/youtube/IAty5-22xRE.jpg"
   },
   {
+   "id": "2026-09-13-youtube",
    "date": "2026-09-13",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/13 (영상 1편 · 쇼츠 7편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/13 김윤식 영상 8편. 주제: 검사실의 제안, 도우인 라이브.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "검사실의 제안",
-    "도우인 라이브"
+    "검사실의 제안"
    ],
    "links": [
     {
@@ -3698,22 +3856,17 @@
     "assets/youtube/Kvgb1K7k8eA.jpg",
     "assets/youtube/Mv0k9kz6Xxw.jpg"
    ],
-   "thumb": "assets/youtube/Scjt1hWxQ5Y.jpg",
-   "sourceCount": 8,
-   "id": "2026-09-13-youtube",
-   "time": null
+   "thumb": "assets/youtube/Scjt1hWxQ5Y.jpg"
   },
   {
+   "id": "2026-09-14-youtube",
    "date": "2026-09-14",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/14 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/14 김윤식 영상 1편. 주제: 도우인 라이브.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "도우인 라이브"
+    "윤식아 놀자"
    ],
    "links": [
     {
@@ -3724,21 +3877,16 @@
    "thumbs": [
     "assets/youtube/YxfoEjqbVkY.jpg"
    ],
-   "thumb": "assets/youtube/YxfoEjqbVkY.jpg",
-   "sourceCount": 1,
-   "id": "2026-09-14-youtube",
-   "time": null
+   "thumb": "assets/youtube/YxfoEjqbVkY.jpg"
   },
   {
+   "id": "2026-09-15-youtube",
    "date": "2026-09-15",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/15 (쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/15 김윤식 영상 3편. 주제: Jmoon 极萌.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "Jmoon 极萌"
    ],
    "links": [
@@ -3760,21 +3908,16 @@
     "assets/youtube/oy-P6vUQ5xc.jpg",
     "assets/youtube/sGbAop2ciyU.jpg"
    ],
-   "thumb": "assets/youtube/ieyXIGfIajw.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-15-youtube",
-   "time": null
+   "thumb": "assets/youtube/ieyXIGfIajw.jpg"
   },
   {
+   "id": "2026-09-16-youtube",
    "date": "2026-09-16",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/16 (영상 1편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/16 김윤식 영상 2편. 주제: Jmoon 极萌.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "Jmoon 极萌"
    ],
    "links": [
@@ -3791,21 +3934,16 @@
     "assets/youtube/RVTFeMJ70aA.jpg",
     "assets/youtube/Sfl0HrunPok.jpg"
    ],
-   "thumb": "assets/youtube/RVTFeMJ70aA.jpg",
-   "sourceCount": 2,
-   "id": "2026-09-16-youtube",
-   "time": null
+   "thumb": "assets/youtube/RVTFeMJ70aA.jpg"
   },
   {
+   "id": "2026-09-17-youtube",
    "date": "2026-09-17",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/17 (영상 2편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/17 김윤식 영상 5편. 주제: Jmoon 极萌.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "Jmoon 极萌"
    ],
    "links": [
@@ -3835,23 +3973,17 @@
     "assets/youtube/DDhPpYtvqZA.jpg",
     "assets/youtube/r7Q20_5z4uE.jpg"
    ],
-   "thumb": "assets/youtube/2K-ThBvm0fc.jpg",
-   "sourceCount": 5,
-   "id": "2026-09-17-youtube",
-   "time": null
+   "thumb": "assets/youtube/2K-ThBvm0fc.jpg"
   },
   {
+   "id": "2026-09-18-youtube",
    "date": "2026-09-18",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/18 (쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/18 김윤식 영상 2편. 주제: 브이로그, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "브이로그",
-    "검사실의 제안"
+    "브이로그"
    ],
    "links": [
     {
@@ -3867,47 +3999,16 @@
     "assets/youtube/aagcPdreo1k.jpg",
     "assets/youtube/nGxZ2jH6oZ0.jpg"
    ],
-   "thumb": "assets/youtube/aagcPdreo1k.jpg",
-   "sourceCount": 2,
-   "id": "2026-09-18-youtube",
-   "time": null
+   "thumb": "assets/youtube/aagcPdreo1k.jpg"
   },
   {
-   "id": "2026-09-19-chat-photos",
-   "date": "2026-09-19",
-   "platform": "fan",
-   "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 9/19 (1장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-19 올라온 사진 1장. Aarye(安野屋) 광고 페이지 캡처 1장. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
-   "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "Aarye",
-    "캡처"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "time": "21:57",
-   "thumbs": [
-    "assets/chat/20260919_215754_1.jpg"
-   ],
-   "thumb": "assets/chat/20260919_215754_1.jpg"
-  },
-  {
+   "id": "2026-09-19-youtube",
    "date": "2026-09-19",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/19 (쇼츠 4편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/19 김윤식 영상 4편. 주제: Aarye 安野屋.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "Aarye 安野屋"
    ],
    "links": [
@@ -3933,25 +4034,70 @@
     "assets/youtube/NyKVFgAjf0w.jpg",
     "assets/youtube/G-lQawF9OUs.jpg"
    ],
-   "thumb": "assets/youtube/GXqPKldIKUI.jpg",
-   "sourceCount": 4,
-   "id": "2026-09-19-youtube",
-   "time": null
+   "thumb": "assets/youtube/GXqPKldIKUI.jpg"
+  },
+  {
+   "id": "2026-09-19-chat-photos",
+   "date": "2026-09-19",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/19 (1장)",
+   "caption": "",
+   "tags": [
+    "Aarye"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260919_215754_1.jpg"
+   ],
+   "thumb": "assets/chat/20260919_215754_1.jpg",
+   "time": "21:57"
+  },
+  {
+   "id": "2026-09-20-youtube",
+   "date": "2026-09-20",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 9/20 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "Jmoon 极萌"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Aarye 安野屋 샤오홍슈 260920 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/An5_ZLrWS-Q"
+    },
+    {
+     "label": "유튜브 · [김윤식] Jmoon极萌 샤오홍슈 Yoon-sik's video call 📞 260920 - #김윤식 #ki",
+     "url": "https://www.youtube.com/shorts/DLFpU8icePM"
+    },
+    {
+     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260920 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/92aQiw_JfQY"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/An5_ZLrWS-Q.jpg",
+    "assets/youtube/DLFpU8icePM.jpg",
+    "assets/youtube/92aQiw_JfQY.jpg"
+   ],
+   "thumb": "assets/youtube/An5_ZLrWS-Q.jpg"
   },
   {
    "id": "2026-09-20-aarye-ambassador",
    "date": "2026-09-20",
-   "time": "10:05",
-   "platform": "official",
+   "platform": "promo",
    "kind": "news",
-   "media": true,
    "title": "Aarye(安野屋) 첫 브랜드 앰배서더 공개",
-   "summary": "2026-09-20 뷰티 브랜드 Aarye(安野屋, 한국 팬덤은 ‘안우예’)가 김윤식을 첫 브랜드 앰배서더로 공개했다. 웨이보 글은 ‘清冽的果香在静谧中缓缓流淌… 很高兴成为 @Aarye安野屋 品牌大使! 「允」你香甜，「植」手可及’이라고 전했다. 핸드크림·립 제품 화보와 굿즈 포카까지 이어졌다.",
+   "caption": "清冽的果香在静谧中缓缓流淌… 很高兴成为 @Aarye安野屋 品牌大使! 「允」你香甜，「植」手可及",
    "tags": [
-    "Aarye",
-    "안우예",
-    "앰배서더",
-    "화보"
+    "Aarye"
    ],
    "links": [
     {
@@ -3964,21 +4110,20 @@
     "assets/ys-aarye-2.jpg",
     "assets/ys-aarye-3.jpg"
    ],
-   "thumb": "assets/ys-aarye-1.jpg"
+   "thumb": "assets/ys-aarye-1.jpg",
+   "time": "10:05",
+   "author": "Aarye(安野屋)",
+   "handle": "웨이보 @Aarye安野屋"
   },
   {
    "id": "2026-09-20-chat-photos",
    "date": "2026-09-20",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/20 (26장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-20 올라온 사진 26장. Aarye 앰배서더 화보·제품 티저 컷이 대부분. 흰 톤 화보와 제품을 든 컷, 브랜드 로고가 들어간 이미지가 이어진다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "Aarye",
-    "화보"
+    "Aarye"
    ],
    "links": [
     {
@@ -3986,7 +4131,6 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "11:21",
    "thumbs": [
     "assets/chat/20260920_112123_2.jpg",
     "assets/chat/20260920_112123_3.jpg",
@@ -4015,85 +4159,18 @@
     "assets/chat/20260920_144529_29.jpg",
     "assets/chat/20260920_144529_9.jpg"
    ],
-   "thumb": "assets/chat/20260920_112123_2.jpg"
+   "thumb": "assets/chat/20260920_112123_2.jpg",
+   "time": "11:21"
   },
   {
-   "date": "2026-09-20",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 9/20 (쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/20 김윤식 영상 3편. 주제: Jmoon 极萌, Aarye 安野屋. 이날 일정: Aarye(安野屋) 브랜드 앰배서더 공개.",
-   "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Jmoon 极萌",
-    "Aarye 安野屋"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] Aarye 安野屋 샤오홍슈 260920 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/An5_ZLrWS-Q"
-    },
-    {
-     "label": "유튜브 · [김윤식] Jmoon极萌 샤오홍슈 Yoon-sik's video call 📞 260920 - #김윤식 #ki",
-     "url": "https://www.youtube.com/shorts/DLFpU8icePM"
-    },
-    {
-     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260920 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/92aQiw_JfQY"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/An5_ZLrWS-Q.jpg",
-    "assets/youtube/DLFpU8icePM.jpg",
-    "assets/youtube/92aQiw_JfQY.jpg"
-   ],
-   "thumb": "assets/youtube/An5_ZLrWS-Q.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-20-youtube",
-   "time": null
-  },
-  {
-   "id": "2026-09-21-chat-photos",
-   "date": "2026-09-21",
-   "platform": "fan",
-   "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 9/21 (2장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-21 올라온 사진 2장. 잡지 표지로 보이는 화보 컷 1장과 앱 화면 캡처 1장. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
-   "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "캡처"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "time": "19:39",
-   "thumbs": [
-    "assets/chat/20260921_193938_30.jpg",
-    "assets/chat/20260921_193938_31.jpg"
-   ],
-   "thumb": "assets/chat/20260921_193938_30.jpg"
-  },
-  {
+   "id": "2026-09-21-youtube",
    "date": "2026-09-21",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/21 (영상 1편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/21 김윤식 영상 4편. 주제: Jmoon 极萌, Aarye 安野屋, MARIE DALGAR.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Jmoon 极萌",
-    "Aarye 安野屋",
-    "MARIE DALGAR"
+    "Jmoon 极萌"
    ],
    "links": [
     {
@@ -4118,25 +4195,40 @@
     "assets/youtube/UfqzYqfbrgc.jpg",
     "assets/youtube/tkPdjO0Xg8Y.jpg"
    ],
-   "thumb": "assets/youtube/-hgYfqNUq2s.jpg",
-   "sourceCount": 4,
-   "id": "2026-09-21-youtube",
-   "time": null
+   "thumb": "assets/youtube/-hgYfqNUq2s.jpg"
+  },
+  {
+   "id": "2026-09-21-chat-photos",
+   "date": "2026-09-21",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/21 (2장)",
+   "caption": "",
+   "tags": [
+    "화보"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260921_193938_30.jpg",
+    "assets/chat/20260921_193938_31.jpg"
+   ],
+   "thumb": "assets/chat/20260921_193938_30.jpg",
+   "time": "19:39"
   },
   {
    "id": "2026-09-22-chat-photos",
    "date": "2026-09-22",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/22 (16장) + 영상 7편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-22 올라온 사진 16장. 중국 브랜드 공지·번역 캡처(‘檢察官是具’ 문구, MARIE DALGAR 티저)와 제품 라인업 이미지. 영상은 무대·행사 영상 7편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "MARIE DALGAR",
-    "공지",
-    "캡처"
+    "MARIE DALGAR"
    ],
    "links": [
     {
@@ -4176,7 +4268,6 @@
      "url": "https://drive.google.com/file/d/1h0Gv15kjOu9Xv7lsNDyI_WKaxcLiSesM/view"
     }
    ],
-   "time": "14:45",
    "thumbs": [
     "assets/chat/20260922_151806_33.jpg",
     "assets/chat/20260922_183500_34.jpg",
@@ -4203,6 +4294,7 @@
     "assets/chat/thumbs/20260922_213423_54.jpg"
    ],
    "thumb": "assets/chat/20260922_151806_33.jpg",
+   "time": "14:45",
    "videos": [
     {
      "name": "20260922_144516_32",
@@ -4253,15 +4345,10 @@
    "date": "2026-09-23",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/23 (27장) + 영상 5편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-23 올라온 사진 27장. 스레드·인스타 번역 캡처와 셀카·무대·화보 컷이 섞여 있다. 영상은 무대·화보 영상 5편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "번역",
-    "무대",
-    "화보"
+    "번역"
    ],
    "links": [
     {
@@ -4293,7 +4380,6 @@
      "url": "https://drive.google.com/file/d/139jblxkC2q4-5vQswxGQxxKE8KGxwhwB/view"
     }
    ],
-   "time": "07:42",
    "thumbs": [
     "assets/chat/20260923_074243_55.jpg",
     "assets/chat/20260923_152418_56.jpg",
@@ -4329,6 +4415,7 @@
     "assets/chat/thumbs/20260923_215802_85.jpg"
    ],
    "thumb": "assets/chat/20260923_074243_55.jpg",
+   "time": "07:42",
    "videos": [
     {
      "name": "20260923_154925_61",
@@ -4363,64 +4450,13 @@
    ]
   },
   {
-   "id": "2026-09-24-chat-photos",
-   "date": "2026-09-24",
-   "platform": "fan",
-   "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 9/24 (24장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-24 올라온 사진 24장. 흰 배경 스튜디오 화보 컷이 중심이고 인스타 게시물 캡처가 섞여 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
-   "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "스튜디오"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "time": "00:34",
-   "thumbs": [
-    "assets/chat/20260924_003402_100.jpg",
-    "assets/chat/20260924_003402_88.jpg",
-    "assets/chat/20260924_003402_89.jpg",
-    "assets/chat/20260924_003402_90.jpg",
-    "assets/chat/20260924_003402_91.jpg",
-    "assets/chat/20260924_003402_92.jpg",
-    "assets/chat/20260924_003402_93.jpg",
-    "assets/chat/20260924_003402_94.jpg",
-    "assets/chat/20260924_003402_95.jpg",
-    "assets/chat/20260924_003402_96.jpg",
-    "assets/chat/20260924_003402_97.jpg",
-    "assets/chat/20260924_003402_98.jpg",
-    "assets/chat/20260924_003402_99.jpg",
-    "assets/chat/20260924_024514_101.jpg",
-    "assets/chat/20260924_072245_102.jpg",
-    "assets/chat/20260924_072246_103.jpg",
-    "assets/chat/20260924_111707_104.jpg",
-    "assets/chat/20260924_111707_105.jpg",
-    "assets/chat/20260924_111707_106.jpg",
-    "assets/chat/20260924_183551_107.jpg",
-    "assets/chat/20260924_183551_108.jpg",
-    "assets/chat/20260924_183551_109.jpg",
-    "assets/chat/20260924_183551_110.jpg",
-    "assets/chat/20260924_225809_111.jpg"
-   ],
-   "thumb": "assets/chat/20260924_003402_100.jpg"
-  },
-  {
+   "id": "2026-09-24-youtube",
    "date": "2026-09-24",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/24 (쇼츠 5편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/24 김윤식 영상 5편. 주제: Aarye 安野屋.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "Aarye 安野屋"
    ],
    "links": [
@@ -4450,24 +4486,62 @@
     "assets/youtube/FvAK4kglM1Y.jpg",
     "assets/youtube/V3pXhOIT4Mc.jpg"
    ],
-   "thumb": "assets/youtube/9vtrs48aKbQ.jpg",
-   "sourceCount": 5,
-   "id": "2026-09-24-youtube",
-   "time": null
+   "thumb": "assets/youtube/9vtrs48aKbQ.jpg"
+  },
+  {
+   "id": "2026-09-24-chat-photos",
+   "date": "2026-09-24",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/24 (24장)",
+   "caption": "",
+   "tags": [
+    "화보"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260924_003402_100.jpg",
+    "assets/chat/20260924_003402_88.jpg",
+    "assets/chat/20260924_003402_89.jpg",
+    "assets/chat/20260924_003402_90.jpg",
+    "assets/chat/20260924_003402_91.jpg",
+    "assets/chat/20260924_003402_92.jpg",
+    "assets/chat/20260924_003402_93.jpg",
+    "assets/chat/20260924_003402_94.jpg",
+    "assets/chat/20260924_003402_95.jpg",
+    "assets/chat/20260924_003402_96.jpg",
+    "assets/chat/20260924_003402_97.jpg",
+    "assets/chat/20260924_003402_98.jpg",
+    "assets/chat/20260924_003402_99.jpg",
+    "assets/chat/20260924_024514_101.jpg",
+    "assets/chat/20260924_072245_102.jpg",
+    "assets/chat/20260924_072246_103.jpg",
+    "assets/chat/20260924_111707_104.jpg",
+    "assets/chat/20260924_111707_105.jpg",
+    "assets/chat/20260924_111707_106.jpg",
+    "assets/chat/20260924_183551_107.jpg",
+    "assets/chat/20260924_183551_108.jpg",
+    "assets/chat/20260924_183551_109.jpg",
+    "assets/chat/20260924_183551_110.jpg",
+    "assets/chat/20260924_225809_111.jpg"
+   ],
+   "thumb": "assets/chat/20260924_003402_100.jpg",
+   "time": "00:34"
   },
   {
    "id": "2026-09-25-chat-photos",
    "date": "2026-09-25",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/25 (34장) + 영상 5편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-25 올라온 사진 34장. 흰 셔츠 스튜디오 컷과 무대·팬미팅 현장 사진. 영상은 무대 영상 5편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "무대"
+    "화보"
    ],
    "links": [
     {
@@ -4499,7 +4573,6 @@
      "url": "https://drive.google.com/file/d/14pAhp1xegBLAMwbuCbFpIhea3wiz18Ew/view"
     }
    ],
-   "time": "09:28",
    "thumbs": [
     "assets/chat/20260925_123615_117.jpg",
     "assets/chat/20260925_123615_118.jpg",
@@ -4542,6 +4615,7 @@
     "assets/chat/thumbs/20260925_123336_116.jpg"
    ],
    "thumb": "assets/chat/20260925_123615_117.jpg",
+   "time": "09:28",
    "videos": [
     {
      "name": "20260925_092840_112",
@@ -4580,15 +4654,10 @@
    "date": "2026-09-26",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/26 (82장) + 영상 5편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-26 올라온 사진 82장. 이 날이 가장 많다. 흰 슈트 무대 사진, SANSHI 제품 컷, 팬미팅·포토부스 현장 사진이 한꺼번에 올라왔다. 영상은 무대·행사 영상 5편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "무대",
-    "팬미팅",
-    "SANSHI"
+    "무대"
    ],
    "links": [
     {
@@ -4620,7 +4689,6 @@
      "url": "https://drive.google.com/file/d/19A2LCxYTid5aTKVWyYuychqqjW3uNN-q/view"
     }
    ],
-   "time": "09:40",
    "thumbs": [
     "assets/chat/20260926_094044_151.jpg",
     "assets/chat/20260926_110833_152.jpg",
@@ -4711,6 +4779,7 @@
     "assets/chat/thumbs/20260926_205224_247.jpg"
    ],
    "thumb": "assets/chat/20260926_094044_151.jpg",
+   "time": "09:40",
    "videos": [
     {
      "name": "20260926_122822_166",
@@ -4749,14 +4818,10 @@
    "date": "2026-09-27",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/27 (11장) + 영상 3편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-27 올라온 사진 11장. 팬미팅 후기 번역 캡처와 영상 캡처, 손글씨 편지 사진. 영상은 영상 3편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "팬미팅",
-    "후기"
+    "팬미팅"
    ],
    "links": [
     {
@@ -4780,7 +4845,6 @@
      "url": "https://drive.google.com/file/d/170izN1zgsbqyIE7Pvbf5Vcu4ysTI2-Lm/view"
     }
    ],
-   "time": "00:29",
    "thumbs": [
     "assets/chat/20260927_002900_255.jpg",
     "assets/chat/20260927_002905_256.jpg",
@@ -4798,6 +4862,7 @@
     "assets/chat/thumbs/20260927_233019_268.jpg"
    ],
    "thumb": "assets/chat/20260927_002900_255.jpg",
+   "time": "00:29",
    "videos": [
     {
      "name": "20260927_170639_259",
@@ -4824,14 +4889,10 @@
    "date": "2026-09-28",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/28 (3장) + 영상 2편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-28 올라온 사진 3장. 셔츠 차림 인터뷰·화보 컷. 영상은 영상 2편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "인터뷰"
+    "화보"
    ],
    "links": [
     {
@@ -4851,7 +4912,6 @@
      "url": "https://drive.google.com/file/d/1VqeeS5NdysUJqtPXT27h6A9_zzCABCun/view"
     }
    ],
-   "time": "09:05",
    "thumbs": [
     "assets/chat/20260928_090538_269.jpg",
     "assets/chat/20260928_090538_270.jpg",
@@ -4860,6 +4920,7 @@
     "assets/chat/thumbs/20260928_143153_273.jpg"
    ],
    "thumb": "assets/chat/20260928_090538_269.jpg",
+   "time": "09:05",
    "videos": [
     {
      "name": "20260928_091804_272",
@@ -4876,18 +4937,45 @@
    ]
   },
   {
+   "id": "2026-09-29-youtube",
+   "date": "2026-09-29",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 9/29 (영상 1편 · 쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "Jmoon 极萌"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260929 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=w8xk1BljSZY"
+    },
+    {
+     "label": "유튜브 · 내가 느낀 윤식이 첫인상과 현인상 차이 🐶 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/GOEIYKczz6s"
+    },
+    {
+     "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260929 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/xujlxKB5Kfg"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/w8xk1BljSZY.jpg",
+    "assets/youtube/GOEIYKczz6s.jpg",
+    "assets/youtube/xujlxKB5Kfg.jpg"
+   ],
+   "thumb": "assets/youtube/w8xk1BljSZY.jpg"
+  },
+  {
    "id": "2026-09-29-chat-photos",
    "date": "2026-09-29",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 9/29 (33장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-29 올라온 사진 33장. MARIE DALGAR 라이브 화면과 핑크 셔츠 화보 컷, 고양이 사진. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "MARIE DALGAR",
-    "라이브"
+    "MARIE DALGAR"
    ],
    "links": [
     {
@@ -4895,7 +4983,6 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "05:50",
    "thumbs": [
     "assets/chat/20260929_055009_274.jpg",
     "assets/chat/20260929_055009_275.jpg",
@@ -4931,80 +5018,17 @@
     "assets/chat/20260929_232728_307.jpg",
     "assets/chat/20260929_232728_308.jpg"
    ],
-   "thumb": "assets/chat/20260929_055009_274.jpg"
+   "thumb": "assets/chat/20260929_055009_274.jpg",
+   "time": "05:50"
   },
   {
-   "date": "2026-09-29",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 9/29 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/29 김윤식 영상 3편. 주제: Jmoon 极萌, MARIE DALGAR.",
-   "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "Jmoon 极萌",
-    "MARIE DALGAR"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260929 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=w8xk1BljSZY"
-    },
-    {
-     "label": "유튜브 · 내가 느낀 윤식이 첫인상과 현인상 차이 🐶 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/GOEIYKczz6s"
-    },
-    {
-     "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260929 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/xujlxKB5Kfg"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/w8xk1BljSZY.jpg",
-    "assets/youtube/GOEIYKczz6s.jpg",
-    "assets/youtube/xujlxKB5Kfg.jpg"
-   ],
-   "thumb": "assets/youtube/w8xk1BljSZY.jpg",
-   "sourceCount": 3,
-   "id": "2026-09-29-youtube",
-   "time": null
-  },
-  {
-   "id": "2026-09-30-chat-photos",
-   "date": "2026-09-30",
-   "platform": "fan",
-   "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 9/30 (1장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 9-30 올라온 사진 1장. 얼굴 클로즈업 1장. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
-   "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "time": "00:43",
-   "thumbs": [
-    "assets/chat/20260930_004300_309.jpg"
-   ],
-   "thumb": "assets/chat/20260930_004300_309.jpg"
-  },
-  {
+   "id": "2026-09-30-youtube",
    "date": "2026-09-30",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 9/30 (쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 9/30 김윤식 영상 2편. 주제: 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "검사실의 제안"
    ],
    "links": [
@@ -5021,24 +5045,39 @@
     "assets/youtube/0_k8uJN_d3Y.jpg",
     "assets/youtube/0v7vFMcwNk0.jpg"
    ],
-   "thumb": "assets/youtube/0_k8uJN_d3Y.jpg",
-   "sourceCount": 2,
-   "id": "2026-09-30-youtube",
-   "time": null
+   "thumb": "assets/youtube/0_k8uJN_d3Y.jpg"
+  },
+  {
+   "id": "2026-09-30-chat-photos",
+   "date": "2026-09-30",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/30 (1장)",
+   "caption": "",
+   "tags": [
+    "화보"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260930_004300_309.jpg"
+   ],
+   "thumb": "assets/chat/20260930_004300_309.jpg",
+   "time": "00:43"
   },
   {
    "id": "2026-10-01-chat-photos",
    "date": "2026-10-01",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/1 (27장) + 영상 2편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-1 올라온 사진 27장. 공항 출국·도착 현장 사진과 공항 전광판, 인스타 캡처. 영상은 영상 2편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "공항",
-    "출국"
+    "공항"
    ],
    "links": [
     {
@@ -5058,7 +5097,6 @@
      "url": "https://drive.google.com/file/d/1FTBQkZ4pDPnKhjAH1ael2hDXDUP2eQNP/view"
     }
    ],
-   "time": "02:13",
    "thumbs": [
     "assets/chat/20261001_021343_310.jpg",
     "assets/chat/20261001_021343_311.jpg",
@@ -5091,6 +5129,7 @@
     "assets/chat/thumbs/20261001_161204_322.jpg"
    ],
    "thumb": "assets/chat/20261001_021343_310.jpg",
+   "time": "02:13",
    "videos": [
     {
      "name": "20261001_071055_315",
@@ -5107,49 +5146,14 @@
    ]
   },
   {
-   "id": "2026-10-02-chat-photos",
-   "date": "2026-10-02",
-   "platform": "fan",
-   "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 10/2 (7장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-2 올라온 사진 7장. 공항·야외에서 찍힌 사진(선글라스, 하늘 배경). 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
-   "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "공항",
-    "야외"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "time": "10:14",
-   "thumbs": [
-    "assets/chat/20261002_101441_341.jpg",
-    "assets/chat/20261002_134741_342.jpg",
-    "assets/chat/20261002_134741_343.jpg",
-    "assets/chat/20261002_134741_344.jpg",
-    "assets/chat/20261002_153717_345.jpg",
-    "assets/chat/20261002_200113_346.jpg",
-    "assets/chat/20261002_221853_347.jpg"
-   ],
-   "thumb": "assets/chat/20261002_101441_341.jpg"
-  },
-  {
+   "id": "2026-10-02-youtube",
    "date": "2026-10-02",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/2 (영상 1편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/2 김윤식 영상 3편. 주제: SANSHI 三式, NYLON.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "SANSHI 三式",
-    "NYLON"
+    "SANSHI 三式"
    ],
    "links": [
     {
@@ -5170,21 +5174,66 @@
     "assets/youtube/vNgSTXRgu4M.jpg",
     "assets/youtube/kEogvZmtM9o.jpg"
    ],
-   "thumb": "assets/youtube/HZuANkKR3fc.jpg",
-   "sourceCount": 3,
-   "id": "2026-10-02-youtube",
-   "time": null
+   "thumb": "assets/youtube/HZuANkKR3fc.jpg"
+  },
+  {
+   "id": "2026-10-02-chat-photos",
+   "date": "2026-10-02",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 10/2 (7장)",
+   "caption": "",
+   "tags": [
+    "공항"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20261002_101441_341.jpg",
+    "assets/chat/20261002_134741_342.jpg",
+    "assets/chat/20261002_134741_343.jpg",
+    "assets/chat/20261002_134741_344.jpg",
+    "assets/chat/20261002_153717_345.jpg",
+    "assets/chat/20261002_200113_346.jpg",
+    "assets/chat/20261002_221853_347.jpg"
+   ],
+   "thumb": "assets/chat/20261002_101441_341.jpg",
+   "time": "10:14"
+  },
+  {
+   "id": "2026-10-03-insta-DeBvJnHCOCF",
+   "date": "2026-10-03",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/3",
+   "caption": "@yohjiyamamotoofficial\n🖤",
+   "tags": [
+    "yohjiyamamotoofficial"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeBvJnHCOCF/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg"
   },
   {
    "id": "2026-10-03-chat-photos",
    "date": "2026-10-03",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/3 (16장) + 영상 9편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-3 올라온 사진 16장. 영상은 공항·무대 영상 9편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
     "안고독한 김윤식"
    ],
    "links": [
@@ -5233,7 +5282,6 @@
      "url": "https://drive.google.com/file/d/1GIj8HDY73Ugfn9vrjKhXysWntbK2degq/view"
     }
    ],
-   "time": "03:03",
    "thumbs": [
     "assets/chat/20261003_030332_348.jpg",
     "assets/chat/20261003_030332_349.jpg",
@@ -5262,6 +5310,7 @@
     "assets/chat/thumbs/20261003_212717_372.jpg"
    ],
    "thumb": "assets/chat/20261003_030332_348.jpg",
+   "time": "03:03",
    "videos": [
     {
      "name": "20261003_033124_355",
@@ -5320,24 +5369,59 @@
    ]
   },
   {
+   "id": "2026-10-04-insta-DeEhzrMiAae",
    "date": "2026-10-04",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 10/4 (영상 2편 · 쇼츠 4편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/4 김윤식 영상 6편. 주제: 샤오홍슈 라이브, NYLON, SANSHI 三式. 이날 일정: 17:30 LACOSTE SS27.",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/4",
+   "caption": "@lacoste\n🐊",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "샤오홍슈 라이브",
-    "NYLON",
-    "SANSHI 三式"
+    "lacoste"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeEhzrMiAae/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-04_DeEhzrMiAae_01.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-04_DeEhzrMiAae_01.jpg"
+  },
+  {
+   "id": "2026-10-04-live-6tkMINbij0c",
+   "date": "2026-10-04",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 10/4 NYLON尼龙 샤오홍슈 라이브 ( Xiaohongshu Live ) LACOSTE 🐊 Paris",
+   "caption": "",
+   "tags": [
+    "샤오홍슈 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] NYLON尼龙 샤오홍슈 라이브 ( Xiaohongshu Live ) LACOSTE 🐊  Paris",
      "url": "https://www.youtube.com/watch?v=6tkMINbij0c"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/6tkMINbij0c.jpg"
+   ],
+   "thumb": "assets/youtube/6tkMINbij0c.jpg"
+  },
+  {
+   "id": "2026-10-04-youtube",
+   "date": "2026-10-04",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 10/4 (영상 1편 · 쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] SANSHI三式 티저 공개 (3) 261004 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=UBwlLQi5NOY"
@@ -5360,25 +5444,19 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/6tkMINbij0c.jpg",
     "assets/youtube/UBwlLQi5NOY.jpg",
     "assets/youtube/1d3toGIEp08.jpg"
    ],
-   "thumb": "assets/youtube/6tkMINbij0c.jpg",
-   "sourceCount": 6,
-   "id": "2026-10-04-youtube",
-   "time": null
+   "thumb": "assets/youtube/UBwlLQi5NOY.jpg"
   },
   {
    "id": "2026-10-05-chat-videos",
    "date": "2026-10-05",
    "platform": "fan",
    "kind": "video",
-   "media": true,
    "title": "카톡방 영상 — 10/5 (2편)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-5 올라온 영상 2편. 영상은 고양이·야외 영상 2편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
     "안고독한 김윤식"
    ],
    "links": [
@@ -5395,12 +5473,12 @@
      "url": "https://drive.google.com/file/d/1SGyCKQkLgrz1WDbq4M_MsxRExV1qcr28/view"
     }
    ],
-   "time": "19:08",
    "thumbs": [
     "assets/chat/thumbs/20261005_190852_373.jpg",
     "assets/chat/thumbs/20261005_233107_374.jpg"
    ],
    "thumb": "assets/chat/thumbs/20261005_190852_373.jpg",
+   "time": "19:08",
    "videos": [
     {
      "name": "20261005_190852_373",
@@ -5417,18 +5495,71 @@
    ]
   },
   {
+   "id": "2026-10-06-insta-DeJaK_Ok8W1",
+   "date": "2026-10-06",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/6",
+   "caption": "🖤",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeJaK_Ok8W1/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_01.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-06_DeJaK_Ok8W1_01.jpg"
+  },
+  {
+   "id": "2026-10-06-youtube",
+   "date": "2026-10-06",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 10/6 (영상 1편 · 쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "SEROVA"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식,박시우] SEROVA  웨이보 261006 - #김윤식 #박시우 #검사실의제안 #theprosecu",
+     "url": "https://www.youtube.com/watch?v=4viYhLdnoDU"
+    },
+    {
+     "label": "유튜브 · [김윤식] yoonsik in Paris🥐 웨이보 261006 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/0TldX1ns8gY"
+    },
+    {
+     "label": "유튜브 · [김윤식] nylonchina 인스타그램 261006 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/JmmwCDIloGE"
+    },
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 261006 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/sh4-Org7j-w"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/4viYhLdnoDU.jpg",
+    "assets/youtube/0TldX1ns8gY.jpg",
+    "assets/youtube/JmmwCDIloGE.jpg"
+   ],
+   "thumb": "assets/youtube/4viYhLdnoDU.jpg"
+  },
+  {
    "id": "2026-10-06-chat-photos",
    "date": "2026-10-06",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/6 (28장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-6 올라온 사진 28장. 공항에서 찍힌 갈색 재킷 차림 사진과 팬 영상 캡처. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "공항",
-    "팬캠"
+    "공항"
    ],
    "links": [
     {
@@ -5436,7 +5567,6 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "02:55",
    "thumbs": [
     "assets/chat/20261006_025513_375.jpg",
     "assets/chat/20261006_025513_376.jpg",
@@ -5467,86 +5597,39 @@
     "assets/chat/20261006_195641_401.jpg",
     "assets/chat/20261006_195641_402.jpg"
    ],
-   "thumb": "assets/chat/20261006_025513_375.jpg"
+   "thumb": "assets/chat/20261006_025513_375.jpg",
+   "time": "02:55"
   },
   {
-   "date": "2026-10-06",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 10/6 (영상 1편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/6 김윤식 영상 4편. 주제: SEROVA, 검사실의 제안, LEECN莉肯.",
-   "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "SEROVA",
-    "검사실의 제안",
-    "LEECN莉肯"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식,박시우] SEROVA  웨이보 261006 - #김윤식 #박시우 #검사실의제안 #theprosecu",
-     "url": "https://www.youtube.com/watch?v=4viYhLdnoDU"
-    },
-    {
-     "label": "유튜브 · [김윤식] yoonsik in Paris🥐 웨이보 261006 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/0TldX1ns8gY"
-    },
-    {
-     "label": "유튜브 · [김윤식] nylonchina 인스타그램 261006 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/JmmwCDIloGE"
-    },
-    {
-     "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 261006 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/sh4-Org7j-w"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/4viYhLdnoDU.jpg",
-    "assets/youtube/0TldX1ns8gY.jpg",
-    "assets/youtube/JmmwCDIloGE.jpg"
-   ],
-   "thumb": "assets/youtube/4viYhLdnoDU.jpg",
-   "sourceCount": 4,
-   "id": "2026-10-06-youtube",
-   "time": null
-  },
-  {
-   "id": "2026-10-07-chat-photos",
+   "id": "2026-10-07-insta-DeOI9Hvky-j",
    "date": "2026-10-07",
-   "platform": "fan",
+   "platform": "instagram",
    "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 10/7 (3장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-7 올라온 사진 3장. 인스타 댓글 캡처, 거리 풍경, 장문 번역 캡처. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "title": "인스타 — 10/7",
+   "caption": "☔️",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "캡처"
+    "김윤식"
    ],
    "links": [
     {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeOI9Hvky-j/"
     }
    ],
-   "time": "00:06",
    "thumbs": [
-    "assets/chat/20261007_000637_403.jpg",
-    "assets/chat/20261007_002340_404.jpg",
-    "assets/chat/20261007_173557_405.jpg"
+    "assets/insta/2026-10-07_DeOI9Hvky-j_01.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_02.jpg"
    ],
-   "thumb": "assets/chat/20261007_000637_403.jpg"
+   "thumb": "assets/insta/2026-10-07_DeOI9Hvky-j_01.jpg"
   },
   {
+   "id": "2026-10-07-youtube",
    "date": "2026-10-07",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/7 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/7 김윤식 영상 1편.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -5558,24 +5641,63 @@
    "thumbs": [
     "assets/youtube/aj67hJTHySE.jpg"
    ],
-   "thumb": "assets/youtube/aj67hJTHySE.jpg",
-   "sourceCount": 1,
-   "id": "2026-10-07-youtube",
-   "time": null
+   "thumb": "assets/youtube/aj67hJTHySE.jpg"
+  },
+  {
+   "id": "2026-10-07-chat-photos",
+   "date": "2026-10-07",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 10/7 (3장)",
+   "caption": "",
+   "tags": [
+    "안고독한 김윤식"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20261007_000637_403.jpg",
+    "assets/chat/20261007_002340_404.jpg",
+    "assets/chat/20261007_173557_405.jpg"
+   ],
+   "thumb": "assets/chat/20261007_000637_403.jpg",
+   "time": "00:06"
+  },
+  {
+   "id": "2026-10-08-insta-DePSf3Lk-wu",
+   "date": "2026-10-08",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/8",
+   "caption": "만나서 반가웠어요🩵",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DePSf3Lk-wu/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg"
   },
   {
    "id": "2026-10-08-chat-photos",
    "date": "2026-10-08",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/8 (11장) + 영상 1편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-8 올라온 사진 11장. 모자를 쓴 행사·팬사인회 현장 사진, 노란 티셔츠 차림, 대형 서명 포스터. 영상은 영상 1편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "행사",
-    "팬사인회"
+    "행사"
    ],
    "links": [
     {
@@ -5591,7 +5713,6 @@
      "url": "https://drive.google.com/file/d/1qdDDuXuHSgRZARRVg33_1zoUZ1J__WV9/view"
     }
    ],
-   "time": "11:18",
    "thumbs": [
     "assets/chat/20261008_111821_406.jpg",
     "assets/chat/20261008_115719_407.jpg",
@@ -5607,6 +5728,7 @@
     "assets/chat/thumbs/20261008_231503_417.jpg"
    ],
    "thumb": "assets/chat/20261008_111821_406.jpg",
+   "time": "11:18",
    "videos": [
     {
      "name": "20261008_231503_417",
@@ -5621,14 +5743,10 @@
    "date": "2026-10-09",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/9 (4장) + 영상 3편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-9 올라온 사진 4장. 폴라로이드·포토카드 실물 사진과 전시 테이블 컷. 영상은 영상 3편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "폴라로이드",
-    "전시"
+    "폴라로이드"
    ],
    "links": [
     {
@@ -5652,7 +5770,6 @@
      "url": "https://drive.google.com/file/d/1nMakKXsj1VH9Vnn15XM8mcEGuLu5Etd6/view"
     }
    ],
-   "time": "01:26",
    "thumbs": [
     "assets/chat/20261009_113340_421.jpg",
     "assets/chat/20261009_185353_422.jpg",
@@ -5663,6 +5780,7 @@
     "assets/chat/thumbs/20261009_100651_420.jpg"
    ],
    "thumb": "assets/chat/20261009_113340_421.jpg",
+   "time": "01:26",
    "videos": [
     {
      "name": "20261009_012614_418",
@@ -5689,14 +5807,10 @@
    "date": "2026-10-10",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/10 (14장) + 영상 2편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-10 올라온 사진 14장. 밤 야외에서 찍은 검정 코트 화보, 잡지 표지로 보이는 이미지, 팬 영상 캡처. 영상은 영상 2편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "야외"
+    "화보"
    ],
    "links": [
     {
@@ -5716,7 +5830,6 @@
      "url": "https://drive.google.com/file/d/1sVdi_IhqaRZfmlC3d5qwRL-vLUBh4aSM/view"
     }
    ],
-   "time": "11:17",
    "thumbs": [
     "assets/chat/20261010_114603_427.jpg",
     "assets/chat/20261010_114603_428.jpg",
@@ -5736,6 +5849,7 @@
     "assets/chat/thumbs/20261010_111843_426.jpg"
    ],
    "thumb": "assets/chat/20261010_114603_427.jpg",
+   "time": "11:17",
    "videos": [
     {
      "name": "20261010_111755_425",
@@ -5752,17 +5866,35 @@
    ]
   },
   {
+   "id": "2026-10-11-insta-DeWJuiMk1ft",
+   "date": "2026-10-11",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/11",
+   "caption": "거울샷 최종본✋",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeWJuiMk1ft/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg"
+  },
+  {
    "id": "2026-10-11-chat-photos",
    "date": "2026-10-11",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/11 (18장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-11 올라온 사진 18장. 손그림이 들어간 팬사인회 공지 캡처와 행사 안내 이미지. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "공지",
     "팬사인회"
    ],
    "links": [
@@ -5771,7 +5903,6 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "18:27",
    "thumbs": [
     "assets/chat/20261011_182723_441.jpg",
     "assets/chat/20261011_184554_442.jpg",
@@ -5792,21 +5923,18 @@
     "assets/chat/20261011_205005_457.jpg",
     "assets/chat/20261011_235034_458.jpg"
    ],
-   "thumb": "assets/chat/20261011_182723_441.jpg"
+   "thumb": "assets/chat/20261011_182723_441.jpg",
+   "time": "18:27"
   },
   {
    "id": "2026-10-12-chat-photos",
    "date": "2026-10-12",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/12 (25장) + 영상 2편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-12 올라온 사진 25장. 흑백 클로즈업과 꽃다발을 든 컷, 무대 영상 캡처. 영상은 영상 2편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "무대"
+    "화보"
    ],
    "links": [
     {
@@ -5826,7 +5954,6 @@
      "url": "https://drive.google.com/file/d/1vCS5Dp0SIX25AsRClijF2xZ8tZJ_Zs29/view"
     }
    ],
-   "time": "01:58",
    "thumbs": [
     "assets/chat/20261012_015801_459.jpg",
     "assets/chat/20261012_015956_460.jpg",
@@ -5857,6 +5984,7 @@
     "assets/chat/thumbs/20261012_155111_477.jpg"
    ],
    "thumb": "assets/chat/20261012_015801_459.jpg",
+   "time": "01:58",
    "videos": [
     {
      "name": "20261012_153129_476",
@@ -5873,18 +6001,35 @@
    ]
   },
   {
+   "id": "2026-10-13-youtube",
+   "date": "2026-10-13",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 10/13 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "브이로그"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Yoonsik’s vlog in SHANGHAI&CHANGSHA 261013 上海、长沙回忆合集.z",
+     "url": "https://www.youtube.com/watch?v=Fhc59UDrYRg"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Fhc59UDrYRg.jpg"
+   ],
+   "thumb": "assets/youtube/Fhc59UDrYRg.jpg"
+  },
+  {
    "id": "2026-10-13-chat-photos",
    "date": "2026-10-13",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/13 (17장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-13 올라온 사진 17장. 화보 준비 컷, 고양이 사진, 증명사진 2장. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "증명사진"
+    "화보"
    ],
    "links": [
     {
@@ -5892,7 +6037,6 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "00:12",
    "thumbs": [
     "assets/chat/20261013_001245_486.jpg",
     "assets/chat/20261013_154035_487.jpg",
@@ -5912,47 +6056,18 @@
     "assets/chat/20261013_215341_505.jpg",
     "assets/chat/20261013_231253_506.jpg"
    ],
-   "thumb": "assets/chat/20261013_001245_486.jpg"
-  },
-  {
-   "date": "2026-10-13",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 10/13 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/13 김윤식 영상 1편. 주제: 브이로그. 이날 일정: 11:30 freiol 제품소개 · 14:14 freiol 현장 꽃 장식 영상 1 · 15:00 freiol 김윤식 상품 소개 영상 2 · 16:20 freiol 브랜드 상품 소개 영상 2.",
-   "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "브이로그"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] Yoonsik’s vlog in SHANGHAI&CHANGSHA 261013 上海、长沙回忆合集.z",
-     "url": "https://www.youtube.com/watch?v=Fhc59UDrYRg"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/Fhc59UDrYRg.jpg"
-   ],
-   "thumb": "assets/youtube/Fhc59UDrYRg.jpg",
-   "sourceCount": 1,
-   "id": "2026-10-13-youtube",
-   "time": null
+   "thumb": "assets/chat/20261013_001245_486.jpg",
+   "time": "00:12"
   },
   {
    "id": "2026-10-14-chat-photos",
    "date": "2026-10-14",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/14 (6장) + 영상 1편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-14 올라온 사진 6장. 다른 배우들과 함께 찍은 단체 사진과 NOTICE 공지 캡처. 영상은 영상 1편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "단체",
-    "공지"
+    "단체"
    ],
    "links": [
     {
@@ -5968,7 +6083,6 @@
      "url": "https://drive.google.com/file/d/1i1LO_wEpemdqKduHjTTwE0m7RlwI_EKS/view"
     }
    ],
-   "time": "10:45",
    "thumbs": [
     "assets/chat/20261014_104533_507.jpg",
     "assets/chat/20261014_114021_508.jpg",
@@ -5979,6 +6093,7 @@
     "assets/chat/thumbs/20261014_114943_509.jpg"
    ],
    "thumb": "assets/chat/20261014_104533_507.jpg",
+   "time": "10:45",
    "videos": [
     {
      "name": "20261014_114943_509",
@@ -5993,14 +6108,10 @@
    "date": "2026-10-15",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/15 (20장) + 영상 2편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-15 올라온 사진 20장. 브랜드 포스터로 보이는 이미지와 침대에서 찍은 화보 컷. 영상은 영상 2편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "브랜드"
+    "화보"
    ],
    "links": [
     {
@@ -6020,7 +6131,6 @@
      "url": "https://drive.google.com/file/d/1zwMSSWlxzMaopCAArr4gsgFhvRaK9yWS/view"
     }
    ],
-   "time": "12:18",
    "thumbs": [
     "assets/chat/20261015_121858_514.jpg",
     "assets/chat/20261015_121858_515.jpg",
@@ -6046,6 +6156,7 @@
     "assets/chat/thumbs/20261015_182034_536.jpg"
    ],
    "thumb": "assets/chat/20261015_121858_514.jpg",
+   "time": "12:18",
    "videos": [
     {
      "name": "20261015_175601_524",
@@ -6066,14 +6177,10 @@
    "date": "2026-10-16",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/16 (34장) + 영상 1편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-16 올라온 사진 34장. 침대·거울 셀프촬영 컷, 팬 영상 캡처, 강아지 사진. 영상은 영상 1편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "셀프촬영"
+    "화보"
    ],
    "links": [
     {
@@ -6089,7 +6196,6 @@
      "url": "https://drive.google.com/file/d/1zNAJR0M692MSQkeii4yEVzxW4Oz6Av_t/view"
     }
    ],
-   "time": "00:23",
    "thumbs": [
     "assets/chat/20261016_002329_537.jpg",
     "assets/chat/20261016_121217_538.jpg",
@@ -6128,6 +6234,7 @@
     "assets/chat/thumbs/20261016_151112_542.jpg"
    ],
    "thumb": "assets/chat/20261016_002329_537.jpg",
+   "time": "00:23",
    "videos": [
     {
      "name": "20261016_151112_542",
@@ -6142,14 +6249,10 @@
    "date": "2026-10-17",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 10/17 (25장) + 영상 4편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-17 올라온 사진 25장. 화보 컷과 야외 모임(캠핑·바비큐) 사진, 공항 도착 컷. 영상은 공항·행사 영상 4편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "화보",
-    "여행"
+    "화보"
    ],
    "links": [
     {
@@ -6177,7 +6280,6 @@
      "url": "https://drive.google.com/file/d/1rBrz_EwJ3Rz2DQU9N5qQ1LHQHXwermos/view"
     }
    ],
-   "time": "03:12",
    "thumbs": [
     "assets/chat/20261017_031227_575.jpg",
     "assets/chat/20261017_090704_576.jpg",
@@ -6210,6 +6312,7 @@
     "assets/chat/thumbs/20261017_223042_604.jpg"
    ],
    "thumb": "assets/chat/20261017_031227_575.jpg",
+   "time": "03:12",
    "videos": [
     {
      "name": "20261017_142030_594",
@@ -6238,15 +6341,35 @@
    ]
   },
   {
+   "id": "2026-10-18-insta-DeqL3jOmb5D",
+   "date": "2026-10-18",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/18",
+   "caption": "🍀",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeqL3jOmb5D/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg"
+  },
+  {
    "id": "2026-10-18-chat-videos",
    "date": "2026-10-18",
    "platform": "fan",
    "kind": "video",
-   "media": true,
    "title": "카톡방 영상 — 10/18 (1편)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 10-18 올라온 영상 1편. 영상은 도시 전경 영상 1편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
     "안고독한 김윤식"
    ],
    "links": [
@@ -6259,11 +6382,11 @@
      "url": "https://drive.google.com/file/d/1mEv3nsQ6Y12vhNh5W25C2lvWSFV425YE/view"
     }
    ],
-   "time": "11:15",
    "thumbs": [
     "assets/chat/thumbs/20261018_111530_605.jpg"
    ],
    "thumb": "assets/chat/thumbs/20261018_111530_605.jpg",
+   "time": "11:15",
    "videos": [
     {
      "name": "20261018_111530_605",
@@ -6274,43 +6397,35 @@
    ]
   },
   {
-   "id": "2026-10-19-nylon-october",
+   "id": "2026-10-19-insta-Deq2fESGQI8",
    "date": "2026-10-19",
-   "time": "14:00",
-   "platform": "press",
+   "platform": "instagram",
    "kind": "photo",
-   "media": true,
-   "title": "NYLON 10월호 커버·화보 6종 공개",
-   "summary": "10-19 14:00 NYLON 10월호 판매와 함께 A·B형 화보가 차례로 공개됐다. 같은 날 챕터 영상 3편과 촬영 현장·자기소개 영상까지 이어졌고, 야외 로케이션 커버컷과 실내 화보를 함께 실었다.",
+   "title": "인스타 — 10/19",
+   "caption": "@nylonchina\n🏰",
    "tags": [
-    "NYLON",
-    "화보",
-    "10월호",
-    "커버"
+    "nylonchina"
    ],
    "links": [
     {
-     "label": "NYLON 코리아",
-     "url": "https://www.instagram.com/nylonkorea/"
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/Deq2fESGQI8/"
     }
    ],
    "thumbs": [
-    "assets/ys-nylon-cover.jpg",
-    "assets/ys-nylon-1.jpg",
-    "assets/ys-nylon-2.jpg"
+    "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_02.jpg"
    ],
-   "thumb": "assets/ys-nylon-cover.jpg"
+   "thumb": "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg"
   },
   {
+   "id": "2026-10-19-youtube",
    "date": "2026-10-19",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/19 (영상 1편 · 쇼츠 7편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/19 김윤식 영상 8편. 주제: NYLON. 이날 일정: 14:00 NYLON A형 화보 공개 · 14:18 NYLON B형 화보 공개 · 14:40 NYLON 10월호 챕터1 영상 공개 · 15:18 NYLON 10월호 챕터2 영상 공개 외 5건.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "NYLON"
    ],
    "links": [
@@ -6352,31 +6467,64 @@
     "assets/youtube/1LfZsQfuwq4.jpg",
     "assets/youtube/rYeSgm-NqcQ.jpg"
    ],
-   "thumb": "assets/youtube/e5JcymQYbS4.jpg",
-   "sourceCount": 8,
-   "id": "2026-10-19-youtube",
-   "time": null
+   "thumb": "assets/youtube/e5JcymQYbS4.jpg"
   },
   {
-   "date": "2026-10-20",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 10/20 (영상 4편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/20 김윤식 영상 5편. 주제: 绿色出行交通卡, 프롬 라이브, NYLON, 브이로그. 이날 일정: 09:22 NYLON 브이로그 영상 · 11:24 녹색동행카드 펜던트 사진 공개 · 15:00 녹색동행카드 영상 공개.",
+   "id": "2026-10-19-nylon-october",
+   "date": "2026-10-19",
+   "platform": "press",
+   "kind": "photo",
+   "title": "NYLON 10월호 커버·화보 6종 공개",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "绿色出行交通卡",
-    "프롬 라이브",
-    "NYLON",
-    "브이로그"
+    "NYLON"
+   ],
+   "links": [
+    {
+     "label": "NYLON 코리아",
+     "url": "https://www.instagram.com/nylonkorea/"
+    }
+   ],
+   "thumbs": [
+    "assets/ys-nylon-cover.jpg",
+    "assets/ys-nylon-1.jpg",
+    "assets/ys-nylon-2.jpg"
+   ],
+   "thumb": "assets/ys-nylon-cover.jpg",
+   "time": "14:00"
+  },
+  {
+   "id": "2026-10-20-live-hYZvpak0ucI",
+   "date": "2026-10-20",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 10/20 프롬 라이브 Fromm Live",
+   "caption": "",
+   "tags": [
+    "프롬 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 261020 프롬 라이브 Fromm Live ",
      "url": "https://www.youtube.com/watch?v=hYZvpak0ucI"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/hYZvpak0ucI.jpg"
+   ],
+   "thumb": "assets/youtube/hYZvpak0ucI.jpg"
+  },
+  {
+   "id": "2026-10-20-youtube",
+   "date": "2026-10-20",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 10/20 (영상 3편 · 쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "绿色出行交通卡"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] NYLON 파리 패션위크 VLOG (1) 261020 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=9By6vy8JmoU"
@@ -6395,29 +6543,20 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/hYZvpak0ucI.jpg",
     "assets/youtube/9By6vy8JmoU.jpg",
     "assets/youtube/j6ELDnF-5_c.jpg"
    ],
-   "thumb": "assets/youtube/hYZvpak0ucI.jpg",
-   "sourceCount": 5,
-   "id": "2026-10-20-youtube",
-   "time": null
+   "thumb": "assets/youtube/9By6vy8JmoU.jpg"
   },
   {
+   "id": "2026-10-21-youtube",
    "date": "2026-10-21",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/21 (영상 3편 · 쇼츠 3편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/21 김윤식 영상 6편. 주제: 绿色出行交通卡, 팬미팅, 검사실의 제안, NYLON. 이날 일정: 11:00 녹색동행카드 굿즈 사양 공개 · 15:00 녹색동행교통카드 비하인드영상 · 17:00 녹색동행카드 비하인드영상2 · 넷플릭스 \"할매\" 합류소식.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "绿色出行交通卡",
-    "팬미팅",
-    "검사실의 제안",
-    "NYLON"
+    "绿色出行交通卡"
    ],
    "links": [
     {
@@ -6450,21 +6589,16 @@
     "assets/youtube/dNiMHFBniCQ.jpg",
     "assets/youtube/6o_35tYblPY.jpg"
    ],
-   "thumb": "assets/youtube/j7jijsG_5U0.jpg",
-   "sourceCount": 6,
-   "id": "2026-10-21-youtube",
-   "time": null
+   "thumb": "assets/youtube/j7jijsG_5U0.jpg"
   },
   {
+   "id": "2026-10-22-youtube",
    "date": "2026-10-22",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/22 (영상 2편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/22 김윤식 영상 3편. 주제: 绿色出行交通卡. 이날 일정: 11:00 녹색동행카드 기념펜던트 교통카드 발표 · 11:00 LEECN 오픈 예고 홍보 포스터 공개 · 14:00 방콕 팬미팅 인사 영상 · 15:00 녹색동행카드 비하인드 영상 외 2건.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "绿色出行交通卡"
    ],
    "links": [
@@ -6486,21 +6620,16 @@
     "assets/youtube/WX7IbDMNQIs.jpg",
     "assets/youtube/dLa41iIXQZI.jpg"
    ],
-   "thumb": "assets/youtube/itmoXzwajxU.jpg",
-   "sourceCount": 3,
-   "id": "2026-10-22-youtube",
-   "time": null
+   "thumb": "assets/youtube/itmoXzwajxU.jpg"
   },
   {
+   "id": "2026-10-23-youtube",
    "date": "2026-10-23",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/23 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/23 김윤식 영상 1편. 주제: LEECN莉肯. 이날 일정: 11:00 LEECN 향수 감정·감별 이벤트 예열 포스터 공개 · 11:05 LEECN 예열 영상 공개.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "LEECN莉肯"
    ],
    "links": [
@@ -6512,21 +6641,38 @@
    "thumbs": [
     "assets/youtube/cHvRdbcoUOM.jpg"
    ],
-   "thumb": "assets/youtube/cHvRdbcoUOM.jpg",
-   "sourceCount": 1,
-   "id": "2026-10-23-youtube",
-   "time": null
+   "thumb": "assets/youtube/cHvRdbcoUOM.jpg"
   },
   {
+   "id": "2026-10-25-insta-De6qp7XmSkE",
+   "date": "2026-10-25",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/25",
+   "caption": "나일론 비하인드",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/De6qp7XmSkE/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg",
+    "assets/insta/2026-10-25_De6qp7XmSkE_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg"
+  },
+  {
+   "id": "2026-10-25-youtube",
    "date": "2026-10-25",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/25 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/25 김윤식 영상 1편. 주제: LEECN莉肯. 이날 일정: 11:00 LEECN 공식 홍보 영상 공개 판매 방식 안내 포스터 및 판매 링크 오픈 · 14:14 LEECN 비하인드 영상 공개 · 20:56 LEECN 굿즈 예약 판매 링크 안내 · 21:05 LEECN Redemption 향수 영상.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "LEECN莉肯"
    ],
    "links": [
@@ -6538,29 +6684,62 @@
    "thumbs": [
     "assets/youtube/KImoxVGJltA.jpg"
    ],
-   "thumb": "assets/youtube/KImoxVGJltA.jpg",
-   "sourceCount": 1,
-   "id": "2026-10-25-youtube",
-   "time": null
+   "thumb": "assets/youtube/KImoxVGJltA.jpg"
   },
   {
+   "id": "2026-10-26-insta-De_FMaVGbQS",
    "date": "2026-10-26",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 10/26 (영상 2편 · 쇼츠 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/26 김윤식 영상 4편. 주제: 프롬 라이브, LEECN莉肯. 이날 일정: 18:20 LEECN 촬영 비하인드.",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/26",
+   "caption": "🙌",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "프롬 라이브",
-    "LEECN莉肯"
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/De_FMaVGbQS/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-26_De_FMaVGbQS_01.jpg",
+    "assets/insta/2026-10-26_De_FMaVGbQS_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-26_De_FMaVGbQS_01.jpg"
+  },
+  {
+   "id": "2026-10-26-live-avjt_EoWZTo",
+   "date": "2026-10-26",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 10/26 프롬 라이브 Fromm Live",
+   "caption": "",
+   "tags": [
+    "프롬 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 261026 프롬 라이브 Fromm Live ",
      "url": "https://www.youtube.com/watch?v=avjt_EoWZTo"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/avjt_EoWZTo.jpg"
+   ],
+   "thumb": "assets/youtube/avjt_EoWZTo.jpg"
+  },
+  {
+   "id": "2026-10-26-youtube",
+   "date": "2026-10-26",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 10/26 (영상 1편 · 쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "LEECN莉肯"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] LEECN莉肯 261026 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=PfTMUTtzpFs"
@@ -6575,24 +6754,41 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/avjt_EoWZTo.jpg",
     "assets/youtube/PfTMUTtzpFs.jpg",
     "assets/youtube/6t80DC-ibDQ.jpg"
    ],
-   "thumb": "assets/youtube/avjt_EoWZTo.jpg",
-   "sourceCount": 4,
-   "id": "2026-10-26-youtube",
-   "time": null
+   "thumb": "assets/youtube/PfTMUTtzpFs.jpg"
   },
   {
+   "id": "2026-10-29-insta-DfE4-sXGW3X",
+   "date": "2026-10-29",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/29",
+   "caption": "Leecn 비하인드",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DfE4-sXGW3X/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg",
+    "assets/insta/2026-10-29_DfE4-sXGW3X_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg"
+  },
+  {
+   "id": "2026-10-29-youtube",
    "date": "2026-10-29",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/29 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/29 김윤식 영상 1편. 이날 일정: 19:00 프라이웰 freiol 한정판 선물세트 구매링크 안내.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6604,20 +6800,60 @@
    "thumbs": [
     "assets/youtube/Lv0DbsDHppg.jpg"
    ],
-   "thumb": "assets/youtube/Lv0DbsDHppg.jpg",
-   "sourceCount": 1,
-   "id": "2026-10-29-youtube",
-   "time": null
+   "thumb": "assets/youtube/Lv0DbsDHppg.jpg"
   },
   {
+   "id": "2026-10-30-insta-DfHBC_fmXlK",
+   "date": "2026-10-30",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/30",
+   "caption": "🌦️",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DfHBC_fmXlK/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-30_DfHBC_fmXlK_01.jpg",
+    "assets/insta/2026-10-30_DfHBC_fmXlK_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-30_DfHBC_fmXlK_01.jpg"
+  },
+  {
+   "id": "2026-10-30-insta-DfJWpI4GaGh",
+   "date": "2026-10-30",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/30",
+   "caption": "in Bangkok 🇹🇭 곧 만나요!",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DfJWpI4GaGh/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-30_DfJWpI4GaGh_01.jpg",
+    "assets/insta/2026-10-30_DfJWpI4GaGh_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-30_DfJWpI4GaGh_01.jpg"
+  },
+  {
+   "id": "2026-10-31-youtube",
    "date": "2026-10-31",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 10/31 (영상 1편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 10/31 김윤식 영상 2편. 이날 일정: 15:00 방콕 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6634,20 +6870,37 @@
     "assets/youtube/QZwC8oI8oUM.jpg",
     "assets/youtube/RacmTaV15gw.jpg"
    ],
-   "thumb": "assets/youtube/QZwC8oI8oUM.jpg",
-   "sourceCount": 2,
-   "id": "2026-10-31-youtube",
-   "time": null
+   "thumb": "assets/youtube/QZwC8oI8oUM.jpg"
   },
   {
+   "id": "2026-11-01-insta-DfOtDVJm7Bb",
+   "date": "2026-11-01",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/1",
+   "caption": "닝보🌷",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DfOtDVJm7Bb/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg"
+  },
+  {
+   "id": "2026-11-01-youtube",
    "date": "2026-11-01",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/1 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/1 김윤식 영상 1편. 이날 일정: 11:00 프라이웰 freiol 한정판 선물세트 판매 시작 · 13:00 LEECN 신청 안내 홍보 포스터 · freiol 오프라인 행사.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6659,20 +6912,16 @@
    "thumbs": [
     "assets/youtube/tcgH5sO4uaw.jpg"
    ],
-   "thumb": "assets/youtube/tcgH5sO4uaw.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-01-youtube",
-   "time": null
+   "thumb": "assets/youtube/tcgH5sO4uaw.jpg"
   },
   {
+   "id": "2026-11-02-youtube",
    "date": "2026-11-02",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/2 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/2 김윤식 영상 1편. 이날 일정: 중국-한국 이동.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6684,21 +6933,16 @@
    "thumbs": [
     "assets/youtube/WuBDRPCAfaw.jpg"
    ],
-   "thumb": "assets/youtube/WuBDRPCAfaw.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-02-youtube",
-   "time": null
+   "thumb": "assets/youtube/WuBDRPCAfaw.jpg"
   },
   {
+   "id": "2026-11-04-youtube",
    "date": "2026-11-04",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/4 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/4 김윤식 영상 1편. 주제: 브이로그. 이날 일정: 14:24 파리 패션위크 브이로그 · 틱장애 아동 지원을 위한 기부👏👍.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "브이로그"
    ],
    "links": [
@@ -6710,20 +6954,16 @@
    "thumbs": [
     "assets/youtube/1eZ8ctZ5meU.jpg"
    ],
-   "thumb": "assets/youtube/1eZ8ctZ5meU.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-04-youtube",
-   "time": null
+   "thumb": "assets/youtube/1eZ8ctZ5meU.jpg"
   },
   {
+   "id": "2026-11-06-youtube",
    "date": "2026-11-06",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/6 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/6 김윤식 영상 1편.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6735,21 +6975,16 @@
    "thumbs": [
     "assets/youtube/ho0Ze7atZqc.jpg"
    ],
-   "thumb": "assets/youtube/ho0Ze7atZqc.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-06-youtube",
-   "time": null
+   "thumb": "assets/youtube/ho0Ze7atZqc.jpg"
   },
   {
+   "id": "2026-11-08-youtube",
    "date": "2026-11-08",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/8 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/8 김윤식 영상 1편. 주제: 브이로그. 이날 일정: 18:57 마카오 팬미팅 브이로그.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "브이로그"
    ],
    "links": [
@@ -6761,25 +6996,17 @@
    "thumbs": [
     "assets/youtube/TmVmTNeAUBc.jpg"
    ],
-   "thumb": "assets/youtube/TmVmTNeAUBc.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-08-youtube",
-   "time": null
+   "thumb": "assets/youtube/TmVmTNeAUBc.jpg"
   },
   {
    "id": "2026-11-10-sg-preorder",
    "date": "2026-11-10",
-   "time": "15:00",
-   "platform": "official",
+   "platform": "promo",
    "kind": "news",
-   "media": true,
    "title": "2027 시즌그리팅 〈IN BETWEEN〉 예약 판매 시작",
-   "summary": "프롬 스토어에서 11-10 15:00 KST 예약 판매를 시작했다. 프롬 스토어 X 공지는 ‘KIM YOON SIK 2027 SEASON’S GREETINGS [IN BETWEEN] — 2026.11.10 15:00 (KST) COMING SOON’이었고, 이후 11-25 15시 이후 대면 팬사인회 당첨자가 발표됐다.",
+   "caption": "KIM YOON SIK 2027 SEASON’S GREETINGS [IN BETWEEN] — 2026.11.10 15:00 (KST) COMING SOON",
    "tags": [
-    "시즌그리팅",
-    "IN BETWEEN",
-    "프롬",
-    "예약판매"
+    "시즌그리팅"
    ],
    "links": [
     {
@@ -6794,20 +7021,20 @@
    "thumbs": [
     "assets/ys-sg-poster.jpg"
    ],
-   "thumb": "assets/ys-sg-poster.jpg"
+   "thumb": "assets/ys-sg-poster.jpg",
+   "time": "15:00",
+   "author": "프롬(Fromm)",
+   "handle": "X @fromm"
   },
   {
+   "id": "2026-11-11-youtube",
    "date": "2026-11-11",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/11 (영상 2편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/11 김윤식 영상 2편. 주제: 팬미팅, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "팬미팅",
-    "검사실의 제안"
+    "팬미팅"
    ],
    "links": [
     {
@@ -6823,20 +7050,16 @@
     "assets/youtube/JR-rm4ynHOs.jpg",
     "assets/youtube/P4_BRM1zmdA.jpg"
    ],
-   "thumb": "assets/youtube/JR-rm4ynHOs.jpg",
-   "sourceCount": 2,
-   "id": "2026-11-11-youtube",
-   "time": null
+   "thumb": "assets/youtube/JR-rm4ynHOs.jpg"
   },
   {
+   "id": "2026-11-13-youtube",
    "date": "2026-11-13",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/13 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/13 김윤식 영상 1편.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6848,20 +7071,38 @@
    "thumbs": [
     "assets/youtube/XEdHo22XDAY.jpg"
    ],
-   "thumb": "assets/youtube/XEdHo22XDAY.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-13-youtube",
-   "time": null
+   "thumb": "assets/youtube/XEdHo22XDAY.jpg"
   },
   {
+   "id": "2026-11-14-insta-DfuXlfuGU02",
+   "date": "2026-11-14",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/14",
+   "caption": "당일치기✈️",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DfuXlfuGU02/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg"
+  },
+  {
+   "id": "2026-11-14-youtube",
    "date": "2026-11-14",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/14 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/14 김윤식 영상 1편. 이날 일정: 김포-상하이 출국 · LEEKN 이벤트 · 상하이-김포 입국.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -6873,21 +7114,16 @@
    "thumbs": [
     "assets/youtube/jU7PmnhINF0.jpg"
    ],
-   "thumb": "assets/youtube/jU7PmnhINF0.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-14-youtube",
-   "time": null
+   "thumb": "assets/youtube/jU7PmnhINF0.jpg"
   },
   {
+   "id": "2026-11-15-youtube",
    "date": "2026-11-15",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/15 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/15 김윤식 영상 1편. 주제: 브이로그.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
     "브이로그"
    ],
    "links": [
@@ -6899,24 +7135,17 @@
    "thumbs": [
     "assets/youtube/5SJ_77GPJ6A.jpg"
    ],
-   "thumb": "assets/youtube/5SJ_77GPJ6A.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-15-youtube",
-   "time": null
+   "thumb": "assets/youtube/5SJ_77GPJ6A.jpg"
   },
   {
+   "id": "2026-11-16-youtube",
    "date": "2026-11-16",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/16 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/16 김윤식 영상 1편. 주제: 브이로그, 팬미팅, 검사실의 제안.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "브이로그",
-    "팬미팅",
-    "검사실의 제안"
+    "브이로그"
    ],
    "links": [
     {
@@ -6927,57 +7156,59 @@
    "thumbs": [
     "assets/youtube/rXz-BWfOjgA.jpg"
    ],
-   "thumb": "assets/youtube/rXz-BWfOjgA.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-16-youtube",
-   "time": null
+   "thumb": "assets/youtube/rXz-BWfOjgA.jpg"
   },
   {
+   "id": "2026-11-17-live-p1GoJMW62A8",
    "date": "2026-11-17",
-   "platform": "youtube",
+   "platform": "live",
    "kind": "video",
-   "media": true,
-   "title": "유튜브 — 11/17 (영상 1편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/17 김윤식 영상 2편. 주제: 인스타 라이브, 검사실의 제안.",
+   "title": "라이브 — 11/17 인스타그램 라이브 IG Live",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "인스타 라이브",
-    "검사실의 제안"
+    "인스타 라이브"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 261117 인스타그램 라이브 IG Live - #김윤식 #kimyoonsik (with 지렁이)",
      "url": "https://www.youtube.com/watch?v=p1GoJMW62A8"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/p1GoJMW62A8.jpg"
+   ],
+   "thumb": "assets/youtube/p1GoJMW62A8.jpg"
+  },
+  {
+   "id": "2026-11-17-youtube",
+   "date": "2026-11-17",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 11/17 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식/박시우] 金允植 & 朴時宇 FINAL IN MACAU - #김윤식 #박시우 #검사실의제안 #thep",
      "url": "https://www.youtube.com/shorts/db46QeUlMdk"
     }
    ],
    "thumbs": [
-    "assets/youtube/p1GoJMW62A8.jpg",
     "assets/youtube/db46QeUlMdk.jpg"
    ],
-   "thumb": "assets/youtube/p1GoJMW62A8.jpg",
-   "sourceCount": 2,
-   "id": "2026-11-17-youtube",
-   "time": null
+   "thumb": "assets/youtube/db46QeUlMdk.jpg"
   },
   {
    "id": "2026-11-18-baeksang-video",
    "date": "2026-11-18",
-   "time": "21:00",
-   "platform": "instagram",
+   "platform": "promo",
    "kind": "video",
-   "media": true,
    "title": "백상예술대상 공식 인스타 — 김윤식 영상통화",
-   "summary": "백상예술대상 공식 인스타그램(@baeksang.official)이 11-18 저녁 올린 출첵 영상. ‘뚜두두두- 김윤식에게서 영상통화가 왔습니다’라는 캡션으로 안정형·불안형 남자친구 콘셉트를 소개하며 JTBC 〈50일의 썸〉을 언급했다. 확인 시점 좋아요 2만 2천·댓글 5,275.",
+   "caption": "뚜두두두- 김윤식에게서 영상통화가 왔습니다",
    "tags": [
-    "백상예술대상",
-    "50일의 썸",
-    "영상",
-    "인스타그램"
+    "백상예술대상"
    ],
    "links": [
     {
@@ -6988,22 +7219,20 @@
    "thumbs": [
     "assets/ys-baeksang.jpg"
    ],
-   "thumb": "assets/ys-baeksang.jpg"
+   "thumb": "assets/ys-baeksang.jpg",
+   "time": "21:00",
+   "author": "백상예술대상",
+   "handle": "인스타 @baeksang.official"
   },
   {
    "id": "2026-11-19-sg-teaser-reel",
    "date": "2026-11-19",
-   "time": "18:30",
-   "platform": "instagram",
+   "platform": "anicent",
    "kind": "video",
-   "media": true,
    "title": "2027 시즌그리팅 [IN BETWEEN] 티저 릴스",
-   "summary": "소속사 애닉이엔티(@anicent_official)가 18:25~18:30경 올린 티저 릴스. 캡션은 ‘IN BETWEEN, KIM YOON SIK 2027 SEASON’S GREETINGS — 10초, 아니 10년을 세어도 All I want is you’다. 11-10 15:00 프롬 스토어에서 예약 판매를 시작했다.",
+   "caption": "IN BETWEEN, KIM YOON SIK 2027 SEASON’S GREETINGS — 10초, 아니 10년을 세어도 All I want is you",
    "tags": [
-    "시즌그리팅",
-    "IN BETWEEN",
-    "티저",
-    "애닉"
+    "시즌그리팅"
    ],
    "links": [
     {
@@ -7019,22 +7248,42 @@
     "assets/ys-sg-teaser.jpg",
     "assets/ys-sg-poster.jpg"
    ],
-   "thumb": "assets/ys-sg-teaser.jpg"
+   "thumb": "assets/ys-sg-teaser.jpg",
+   "time": "18:30",
+   "author": "애닉이엔티",
+   "handle": "인스타 @anicent_official"
+  },
+  {
+   "id": "2026-11-20-insta-Df_dOhMmSWD",
+   "date": "2026-11-20",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/20",
+   "caption": "Hẹn gặp lại ngay nhé!",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/Df_dOhMmSWD/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg"
   },
   {
    "id": "2026-11-20-hochiminh-departure",
    "date": "2026-11-20",
-   "time": "17:40",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "호찌민 출국 — MTN STAR·디스패치 4K 영상",
-   "summary": "11-20 17:40 KST 인천공항에서 박시우와 함께 호찌민 팬미팅 차 출국했다. MTN STAR 최재현 기자의 직캠 2편과 디스패치 4K 출국 영상이 같은 날 밤 올라왔다. 11-21 15:00 호아빈극장에서 〈검사실의 제안〉 팬미팅이 열렸다.",
+   "caption": "",
    "tags": [
-    "출국",
-    "호찌민",
-    "MTN STAR",
-    "디스패치"
+    "출국"
    ],
    "links": [
     {
@@ -7054,18 +7303,17 @@
     "assets/ys-mtn-1.jpg",
     "assets/ys-dispatch.jpg"
    ],
-   "thumb": "assets/ys-mtn-1.jpg"
+   "thumb": "assets/ys-mtn-1.jpg",
+   "time": "17:40"
   },
   {
    "id": "2026-11-21-chat-videos",
    "date": "2026-11-21",
    "platform": "fan",
    "kind": "video",
-   "media": true,
    "title": "카톡방 영상 — 11/21 (1편)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 11-21 올라온 영상 1편. 영상은 호찌민 팬미팅 인사 영상 1편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
     "안고독한 김윤식"
    ],
    "links": [
@@ -7078,11 +7326,11 @@
      "url": "https://drive.google.com/file/d/1hBCqzcOZSun9w9nqHZ3tF6lDIhQsjQKE/view"
     }
    ],
-   "time": "15:04",
    "thumbs": [
     "assets/chat/thumbs/20261121_150433_606.jpg"
    ],
    "thumb": "assets/chat/thumbs/20261121_150433_606.jpg",
+   "time": "15:04",
    "videos": [
     {
      "name": "20261121_150433_606",
@@ -7095,15 +7343,11 @@
   {
    "id": "2026-11-21-happy-reel",
    "date": "2026-11-21",
-   "time": "17:19",
    "platform": "instagram",
    "kind": "video",
-   "media": true,
    "title": "「너라서 행복해🎁」 릴스",
-   "summary": "김윤식 공식 인스타그램(@kimyoonsik_)에 11-21 올라온 릴스. 무대에서 노래하는 모습과 짧은 영상, 캡션은 ‘너라서 행복해🎁’다. 올라오자마자 원본 영상까지 받아 두었다.",
+   "caption": "김윤식 공식 인스타그램(@kimyoonsik_)에 11-21 올라온 릴스. 무대에서 노래하는 모습과 짧은 영상, 캡션은 ‘너라서 행복해🎁’다. 올라오자마자 원본 영상까지 받아 두었다.",
    "tags": [
-    "릴스",
-    "인스타그램",
     "너라서 행복해"
    ],
    "links": [
@@ -7115,26 +7359,18 @@
    "thumbs": [
     "assets/ys-happy.jpg"
    ],
-   "thumb": "assets/ys-happy.jpg"
+   "thumb": "assets/ys-happy.jpg",
+   "time": "17:19"
   },
   {
    "id": "2026-11-21-x-applewood-couple",
    "date": "2026-11-21",
-   "time": "20:10",
-   "platform": "official",
-   "bundleTitle": "호치민 팬미팅 · 〈THE PROSECUTOR'S PROPOSAL〉",
-   "badge": "👥 커플",
+   "platform": "promo",
    "kind": "photo",
-   "media": true,
    "title": "애플우드 공식 X — 호찌민 팬미팅 커플 고화질 20장",
-   "summary": "소속사 애플우드(@applewood_kr)가 12-02 20:10 KST에 호찌민 팬미팅 현장 사진 20장을 올렸다. 11-21 호아빈극장 〈검사실의 제안〉 팬미팅에서 김윤식·박시우가 나란히 선 무대·게임 코너·하이터치 장면을 4096px 원본으로 담았고, 캡션은 베트남어로 '사건은 끝났지만 기억은 남는다, 호찌민 고마워'라는 인사다. 두 배우 타임라인에 같은 기록으로 넣고 👥 커플 표기를 붙였다.",
+   "caption": "",
    "tags": [
-    "X",
-    "애플우드",
-    "커플",
-    "호찌민",
-    "팬미팅",
-    "고화질"
+    "애플우드"
    ],
    "links": [
     {
@@ -7142,7 +7378,6 @@
      "url": "https://x.com/applewood_kr/status/2128084261789958182"
     }
    ],
-   "sourceUrl": "https://x.com/applewood_kr/status/2128084261789958182",
    "thumbs": [
     "assets/2026-11-21-x-couple-01.jpg",
     "assets/2026-11-21-x-couple-02.jpg",
@@ -7165,25 +7400,22 @@
     "assets/2026-11-21-x-couple-19.jpg",
     "assets/2026-11-21-x-couple-20.jpg"
    ],
-   "thumb": "assets/2026-11-21-x-couple-01.jpg"
+   "thumb": "assets/2026-11-21-x-couple-01.jpg",
+   "time": "20:10",
+   "sourceUrl": "https://x.com/applewood_kr/status/2128084261789958182",
+   "badge": "👥 커플",
+   "author": "애플우드",
+   "handle": "X @applewood_kr"
   },
   {
    "id": "2026-11-21-x-applewood-yunsik",
    "date": "2026-11-21",
-   "time": "20:30",
-   "platform": "official",
-   "bundleTitle": "호치민 팬미팅 · 〈THE PROSECUTOR'S PROPOSAL〉",
+   "platform": "promo",
    "kind": "photo",
-   "media": true,
    "title": "애플우드 공식 X — 김윤식 호찌민 팬미팅 고화질 10장",
-   "summary": "애플우드(@applewood_kr)가 12-02 20:30 KST에 김윤식 단독 컷 10장을 올렸다. 11-21 호찌민 팬미팅 무대의 김윤식을 4096px 원본으로 담았고, 캡션은 '판결이 내려졌다, 김윤식은 우리 마음을 설레게 한 죄'라는 베트남어 문구로 시작한다. 같은 날 올라온 커플 20장·박시우 10장과 짝을 이루는 세트다.",
+   "caption": "",
    "tags": [
-    "X",
-    "애플우드",
-    "김윤식",
-    "호찌민",
-    "팬미팅",
-    "고화질"
+    "애플우드"
    ],
    "links": [
     {
@@ -7191,7 +7423,6 @@
      "url": "https://x.com/applewood_kr/status/2128089298708619577"
     }
    ],
-   "sourceUrl": "https://x.com/applewood_kr/status/2128089298708619577",
    "thumbs": [
     "assets/2026-11-21-x-yunsik-01.jpg",
     "assets/2026-11-21-x-yunsik-02.jpg",
@@ -7204,21 +7435,43 @@
     "assets/2026-11-21-x-yunsik-09.jpg",
     "assets/2026-11-21-x-yunsik-10.jpg"
    ],
-   "thumb": "assets/2026-11-21-x-yunsik-01.jpg"
+   "thumb": "assets/2026-11-21-x-yunsik-01.jpg",
+   "time": "20:30",
+   "sourceUrl": "https://x.com/applewood_kr/status/2128089298708619577",
+   "author": "애플우드",
+   "handle": "X @applewood_kr"
+  },
+  {
+   "id": "2026-11-22-insta-DgEl_9vGedz",
+   "date": "2026-11-22",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/22",
+   "caption": "SANSHI 비하인드☕️🍰",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgEl_9vGedz/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg"
   },
   {
    "id": "2026-11-22-chat-photos",
    "date": "2026-11-22",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 11/22 (8장) + 영상 4편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 11-22 올라온 사진 8장. SANSHI 화보와 기부·굿즈 공지 캡처, 행사장 사진. 영상은 행사장 영상 4편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "SANSHI",
-    "공지"
+    "SANSHI"
    ],
    "links": [
     {
@@ -7246,7 +7499,6 @@
      "url": "https://drive.google.com/file/d/19GFA4tKcF2bea8wjxoXUbA_oo7YztqCW/view"
     }
    ],
-   "time": "07:07",
    "thumbs": [
     "assets/chat/20261122_111744_609.jpg",
     "assets/chat/20261122_111744_610.jpg",
@@ -7262,6 +7514,7 @@
     "assets/chat/thumbs/20261122_142608_618.jpg"
    ],
    "thumb": "assets/chat/20261122_111744_609.jpg",
+   "time": "07:07",
    "videos": [
     {
      "name": "20261122_070719_607",
@@ -7290,19 +7543,82 @@
    ]
   },
   {
+   "id": "2026-11-23-insta-DgFAdoRhfqD",
+   "date": "2026-11-23",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/23",
+   "caption": "| 김윤식\n\n김윤식 배우의 첫 단독 팬미팅 👋\n2026 김윤식 팬미팅 <반가워요! 김윤식입니다>\n\n올겨울, 김윤식 배우가 여러분께 반가운 인사를 건넵니다.\n첫 단독 팬미팅에서 만나요🩵\n\n📅 12.19(토) 오후 3시 / 오후 7시\n📍 연세대학교 백주년기념관 콘서트홀\n\n예매 일정과 자세한 내용은 티켓링크에서 확인해 주세요.\n\n#김윤식 #KIMYOONSIK #반가워요김윤식입니다 \n#애닉이엔티 #ANICENT",
+   "tags": [
+    "KIMYOONSIK"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgFAdoRhfqD/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-23_DgFAdoRhfqD_01.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-23_DgFAdoRhfqD_01.jpg"
+  },
+  {
+   "id": "2026-11-23-live-r2So_QAeo4I",
+   "date": "2026-11-23",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 11/23 SANSHI 三式 도우인 라이브 (抖音 Douyin Live)",
+   "caption": "",
+   "tags": [
+    "도우인 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] SANSHI 三式 도우인 라이브 (抖音 Douyin Live)  261123 - #김윤식 #kim",
+     "url": "https://www.youtube.com/watch?v=r2So_QAeo4I"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/r2So_QAeo4I.jpg"
+   ],
+   "thumb": "assets/youtube/r2So_QAeo4I.jpg"
+  },
+  {
+   "id": "2026-11-23-youtube",
+   "date": "2026-11-23",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 11/23 (영상 1편 · 쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "SANSHI 三式"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] SANSHI 三式 비하인드 공개 261123 -  #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=xC3CIyDzYqo"
+    },
+    {
+     "label": "유튜브 · [김윤식] ' 要记住这样的我멋진 내 모습 꼭 기억해 줘 🤔🤣 ' 샤오홍슈 261123 - #김윤식 #kimy",
+     "url": "https://www.youtube.com/shorts/K-9TO2G6vpc"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/xC3CIyDzYqo.jpg",
+    "assets/youtube/K-9TO2G6vpc.jpg"
+   ],
+   "thumb": "assets/youtube/xC3CIyDzYqo.jpg"
+  },
+  {
    "id": "2026-11-23-sanshi-lucky-cafe",
    "date": "2026-11-23",
-   "time": "21:00",
-   "platform": "official",
+   "platform": "live",
    "kind": "event",
-   "media": true,
    "title": "SANSHI 三式 ‘LUCKY CAFÉ’ 라이브 — 점장 콘셉트",
-   "summary": "11-23 21:00 KST(20:00 CST) 삼식(SANSHI) 웨이보 라이브. ‘幸运咖啡馆 LUCKY CAFÉ’ 오픈에 맞춰 점장 콘셉트 화보와 Q&A를 연속 공개했고, 11-22부터 2.0 예약 판매도 시작했다.",
+   "caption": "",
    "tags": [
-    "SANSHI",
-    "삼식",
-    "라이브",
-    "중국"
+    "SANSHI"
    ],
    "links": [
     {
@@ -7319,60 +7635,20 @@
     "assets/ys-sanshi-2.jpg",
     "assets/ys-sanshi-3.jpg"
    ],
-   "thumb": "assets/ys-sanshi-1.jpg"
-  },
-  {
-   "date": "2026-11-23",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 11/23 (영상 2편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/23 김윤식 영상 3편. 주제: SANSHI 三式, 도우인 라이브. 이날 일정: 11:00 RockingZoo 라이브 예고 공지 · 13:00 SANSHI 三式 준비과정 하이라이트 · 21:00 SANSHI 三式 라이브.",
-   "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "SANSHI 三式",
-    "도우인 라이브"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] SANSHI 三式 도우인 라이브 (抖音 Douyin Live)  261123 - #김윤식 #kim",
-     "url": "https://www.youtube.com/watch?v=r2So_QAeo4I"
-    },
-    {
-     "label": "유튜브 · [김윤식] SANSHI 三式 비하인드 공개 261123 -  #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=xC3CIyDzYqo"
-    },
-    {
-     "label": "유튜브 · [김윤식] ' 要记住这样的我멋진 내 모습 꼭 기억해 줘 🤔🤣 ' 샤오홍슈 261123 - #김윤식 #kimy",
-     "url": "https://www.youtube.com/shorts/K-9TO2G6vpc"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/r2So_QAeo4I.jpg",
-    "assets/youtube/xC3CIyDzYqo.jpg",
-    "assets/youtube/K-9TO2G6vpc.jpg"
-   ],
-   "thumb": "assets/youtube/r2So_QAeo4I.jpg",
-   "sourceCount": 3,
-   "id": "2026-11-23-youtube",
-   "time": null
+   "thumb": "assets/ys-sanshi-1.jpg",
+   "time": "21:00",
+   "author": "SANSHI 三式",
+   "handle": "웨이보 @SANSHI三式"
   },
   {
    "id": "2026-11-01-jtbc-fifty-days-shoot",
    "date": "2026-11-24",
-   "ongoing": true,
    "platform": "shoot",
    "kind": "event",
-   "media": false,
-   "calLabel": "썸",
    "title": "JTBC 〈50일의 썸〉 촬영",
-   "summary": "JTBC 〈50일의 썸〉(40분 8부작, 2027년 방송 목표) 촬영이 2026-11-24 첫 촬영을 시작으로 이어지고 있다. 김윤식은 신세기 디지털 홍대점 점장 양지훈 역. 첫 촬영일 11-24는 사용자가 직접 확인해 알려준 확정 날짜이고, 종료일은 아직 비공개라 오늘까지 이어 붙인다. 확인된 회차(11-24~11-25 첫 촬영, 12-02~12-03)는 따로 기록했다.",
+   "caption": "",
    "tags": [
-    "촬영",
-    "50일의 썸",
-    "JTBC",
-    "양지훈"
+    "50일의 썸"
    ],
    "links": [
     {
@@ -7389,24 +7665,17 @@
     }
    ],
    "thumbs": [],
-   "thumb": ""
+   "thumb": null
   },
   {
    "id": "2026-11-24-jtbc-fifty-days-first-shoot",
    "date": "2026-11-24",
-   "endDate": "2026-11-25",
    "platform": "shoot",
    "kind": "event",
-   "media": false,
-   "calLabel": "첫 촬영",
    "title": "JTBC 〈50일의 썸〉 첫 촬영",
-   "summary": "2026-11-24 첫 촬영 시작 ~ 2026-11-25 05:00 퇴근 (사용자 기록 확인). JTBC 〈50일의 썸〉(40분 8부작, 2027년 방송 목표) 첫 촬영 회차로, 김윤식은 신세기 디지털 홍대점 점장 양지훈 역이다. 현장에서 확인한 시작일과 퇴근 시각을 그대로 적었고, 11-25 05:00은 철야 촬영이 끝난 시각이다.",
+   "caption": "",
    "tags": [
-    "촬영",
-    "50일의 썸",
-    "JTBC",
-    "첫촬영",
-    "양지훈"
+    "50일의 썸"
    ],
    "links": [
     {
@@ -7415,22 +7684,41 @@
     }
    ],
    "thumbs": [],
-   "thumb": ""
+   "thumb": null,
+   "endDate": "2026-11-25"
+  },
+  {
+   "id": "2026-11-25-insta-DgMG3hBiEPU",
+   "date": "2026-11-25",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/25",
+   "caption": "@dazedkorea",
+   "tags": [
+    "dazedkorea"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgMG3hBiEPU/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-25_DgMG3hBiEPU_01.jpg",
+    "assets/insta/2026-11-25_DgMG3hBiEPU_02.jpg",
+    "assets/insta/2026-11-25_DgMG3hBiEPU_03.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-25_DgMG3hBiEPU_01.jpg"
   },
   {
    "id": "2026-11-25-kakaotalk-emoticon",
    "date": "2026-11-25",
-   "platform": "official",
+   "platform": "promo",
    "kind": "news",
-   "media": false,
-   "calLabel": "이모티콘",
-   "bundleTitle": "카카오톡 이모티콘 출시 · 락킹주 라이브",
    "title": "김윤식 카카오톡 이모티콘 출시",
-   "summary": "2026-11-25 김윤식 카카오톡 이모티콘 출시. 사용자가 직접 확인해 알려준 기록이고, 이모티콘 이름·구성·가격은 아직 확인하지 못해 적지 않았다. 카카오톡 이모티콘샵에서 내려받을 수 있다.",
+   "caption": "",
    "tags": [
-    "이모티콘",
-    "카카오톡",
-    "발매"
+    "이모티콘"
    ],
    "links": [
     {
@@ -7438,24 +7726,20 @@
      "url": "https://e.kakao.com/"
     }
    ],
-   "thumb": ""
+   "thumbs": [],
+   "thumb": null,
+   "author": "카카오 이모티콘샵",
+   "handle": "카카오톡"
   },
   {
    "id": "2026-11-25-rockingzoo-live",
    "date": "2026-11-25",
-   "time": "20:00",
-   "platform": "official",
+   "platform": "live",
    "kind": "video",
-   "media": true,
    "title": "락킹주(RockingZoo) 더우인 라이브 — 클렌징 세트·새 굿즈",
-   "summary": "11-25 20:00 KST(19:00 CST) 락킹주 더우인 라이브. 브랜드 공식 웨이보가 11-23 10:00 라이브 공지('11.25晚19:00 「植」想见你'), 11-24 10:00 카운트다운, 11-25 13:00 '6시간 전' 알림, 15:34 Q&A 영상을 차례로 올렸다. 브랜드가 예고한 구성은 '净油焕亮卸妆礼盒'(피지·유분 케어)과 '养肤焕亮卸妆礼盒'(보습·진정) 두 가지 클렌징 기프트 세트, 브랜드 앰배서더 한정 세트, 새 굿즈였다. 김윤식은 11-25 05:00 JTBC 〈50일의 썸〉 첫 촬영을 마치고 퇴근한 뒤 같은 날 저녁 이 라이브에 나왔다(촬영 퇴근 시각은 사용자 확인). 20시에 시작해 1시간 안팎으로 진행된 것으로 팬 기록에 남아 있고, 팬이 올린 다시보기 영상과 캡처 보정 32장이 있다. 이어 11-26 00:00 KST(11-25 23:00 CST) 웨이보에는 '김/삼/식/식' 삼행시 인사를 올렸다.",
+   "caption": "",
    "tags": [
-    "락킹주",
-    "더우인",
-    "라이브",
-    "중국",
-    "클렌징",
-    "굿즈"
+    "락킹주"
    ],
    "links": [
     {
@@ -7487,30 +7771,70 @@
      "url": "https://weibo.com/9118458188/Rt4cXuR6X"
     }
    ],
-   "thumb": "assets/2026-11-25-rockingzoo-live-1.jpg",
    "thumbs": [
     "assets/2026-11-25-rockingzoo-live-1.jpg",
     "assets/2026-11-25-rockingzoo-live-2.jpg",
     "assets/2026-11-25-rockingzoo-live-3.jpg",
     "assets/2026-11-25-rockingzoo-live-4.jpg"
-   ]
+   ],
+   "thumb": "assets/2026-11-25-rockingzoo-live-1.jpg",
+   "time": "20:00",
+   "author": "RockingZoo",
+   "handle": "더우인 @ROCKINGZOO"
+  },
+  {
+   "id": "2026-11-26-insta-DgO0jQLkwLF",
+   "date": "2026-11-26",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/26",
+   "caption": "@dazedkorea\n🔪",
+   "tags": [
+    "dazedkorea"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgO0jQLkwLF/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg",
+    "assets/insta/2026-11-26_DgO0jQLkwLF_02.jpg",
+    "assets/insta/2026-11-26_DgO0jQLkwLF_03.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg"
+  },
+  {
+   "id": "2026-11-26-live-Ywz1zWXW1eg",
+   "date": "2026-11-26",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 11/26 ROCKINGZOO 도우인 라이브 하이라이트",
+   "caption": "",
+   "tags": [
+    "도우인 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] ROCKINGZOO 도우인 라이브 하이라이트 261126  - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=Ywz1zWXW1eg"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Ywz1zWXW1eg.jpg"
+   ],
+   "thumb": "assets/youtube/Ywz1zWXW1eg.jpg"
   },
   {
    "id": "2026-11-26-dazed-movie-edition-cover",
    "date": "2026-11-26",
-   "time": "12:01",
-   "platform": "official",
+   "platform": "promo",
    "kind": "photo",
-   "media": true,
-   "calLabel": "데이즈드",
    "title": "데이즈드〈무비 에디션〉별책 커버 A·B·C 공개 — CHAPTER TWO",
-   "summary": "11-26 12:01~12:04 KST 데이즈드 코리아 공식 X·인스타그램이 2026 무비 에디션 별책(부록) 커버 3종을 차례로 공개했다. 표지 문구는 모두 'CHAPTER TWO'이고, A는 붉은 조명의 얼굴 클로즈업, B는 브라운 컬러 블록 니트, C는 흑백 옆얼굴이다. 세 장 모두 'Variations Vol. ∞' 스티커가 붙어 있다. 게시물마다 다른 인터뷰 문장을 실었다 — A '서늘한 눈빛으로 시선을 붙들더니 이내 달뜬 표정으로 행복을 이야기하는 사람', B '한 해를 돌아보며 김윤식은 올해가 시작이라 했다. 연기에 대한 9년 남짓의 짝사랑이 응답받은 해', C '걱정도 많이 하며 시작한 한 해였는데, 오히려 이렇게 행복해도 되나 싶을 만큼'. 크레디트는 photography 오성재 · fashion 정겨운 · text HAEZ · art PONY · hair 박성희 · makeup 최예나. 게시물은 '무비 에디션 별책은 프로필 링크에서 예약 구매'라고 안내했고 발매는 12-09다. 더쿠 김윤식 게시판에는 11:23 '데이즈드 부록 커버(사진 변경)' 스퀘어와 12:09 '데이즈드 코리아 공계' 스퀘어가 올라왔다.",
+   "caption": "",
    "tags": [
-    "데이즈드",
-    "무비 에디션",
-    "별책",
-    "커버",
-    "화보"
+    "데이즈드"
    ],
    "links": [
     {
@@ -7551,49 +7875,49 @@
     "assets/2026-11-26-dazed-cover-b.jpg",
     "assets/2026-11-26-dazed-cover-c.jpg"
    ],
-   "thumb": "assets/2026-11-26-dazed-cover-a.jpg"
+   "thumb": "assets/2026-11-26-dazed-cover-a.jpg",
+   "time": "12:01",
+   "author": "데이즈드",
+   "handle": "X @dazedkorea"
   },
   {
-   "date": "2026-11-26",
-   "platform": "youtube",
-   "kind": "video",
-   "media": true,
-   "title": "유튜브 — 11/26 (영상 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/26 김윤식 영상 1편. 주제: 도우인 라이브, ROCKING ZOO. 이날 일정: 12:01 데이즈드 무비 에디션 별책 커버 A·B·C 공개.",
+   "id": "2026-11-27-icn-fan",
+   "date": "2026-11-27",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "인천공항 출국 — 마카오 피날레 가는 길",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "도우인 라이브",
-    "ROCKING ZOO"
+    "공항"
    ],
    "links": [
     {
-     "label": "유튜브 · [김윤식] ROCKINGZOO 도우인 라이브 하이라이트 261126  - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=Ywz1zWXW1eg"
+     "label": "현장 사진 1",
+     "url": "https://x.com/Wsshhuuaa/status/2126170007512154443"
+    },
+    {
+     "label": "현장 사진 2",
+     "url": "https://x.com/o3o_ikham/status/2126183587443847515"
     }
    ],
    "thumbs": [
-    "assets/youtube/Ywz1zWXW1eg.jpg"
+    "assets/ys-airport-1.jpg",
+    "assets/ys-airport-2.jpg",
+    "assets/ys-airport-3.jpg",
+    "assets/ys-airport-4.jpg"
    ],
-   "thumb": "assets/youtube/Ywz1zWXW1eg.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-26-youtube",
-   "time": null
+   "thumb": "assets/ys-airport-1.jpg",
+   "time": "09:30"
   },
   {
    "id": "2026-11-27-chat-photos",
    "date": "2026-11-27",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 11/27 (7장) + 영상 3편",
-   "summary": "카톡방 〈안고독한 김윤식〉에 11-27 올라온 사진 7장. 인천공항 출국길(갈색 코트)과 공항 밖 차량 앞 컷, 마스크 쓴 채 인사하는 영상. 영상은 공항 인사 영상 3편이고 Drive '윤식/영상'에서 원본으로 볼 수 있다. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진·영상 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "공항",
-    "출국",
-    "마카오"
+    "공항"
    ],
    "links": [
     {
@@ -7617,7 +7941,6 @@
      "url": "https://drive.google.com/file/d/1XwT9_gP4HDwKVXRxbTQQXIEQcCFe36a5/view"
     }
    ],
-   "time": "14:14",
    "thumbs": [
     "assets/chat/20261127_142040_621.jpg",
     "assets/chat/20261127_142040_622.jpg",
@@ -7631,6 +7954,7 @@
     "assets/chat/thumbs/20261127_142046_628.jpg"
    ],
    "thumb": "assets/chat/20261127_142040_621.jpg",
+   "time": "14:14",
    "videos": [
     {
      "name": "20261127_141452_619",
@@ -7653,110 +7977,43 @@
    ]
   },
   {
-   "id": "2026-11-27-icn-fan",
-   "date": "2026-11-27",
-   "time": "09:30",
-   "platform": "fan",
-   "kind": "photo",
-   "media": true,
-   "title": "인천공항 출국 — 마카오 피날레 가는 길",
-   "summary": "11-27 오전 인천공항 출국길. 갈색 코트에 검은 가방, 손 흔들어 인사하는 컷까지 현장 팬캠 4장을 저장해 두었다. 같은 날 박시우도 함께 출국했다.",
-   "tags": [
-    "공항",
-    "출국",
-    "팬캠",
-    "마카오"
-   ],
-   "links": [
-    {
-     "label": "현장 사진 1",
-     "url": "https://x.com/Wsshhuuaa/status/2126170007512154443"
-    },
-    {
-     "label": "현장 사진 2",
-     "url": "https://x.com/o3o_ikham/status/2126183587443847515"
-    }
-   ],
-   "thumbs": [
-    "assets/ys-airport-1.jpg",
-    "assets/ys-airport-2.jpg",
-    "assets/ys-airport-3.jpg",
-    "assets/ys-airport-4.jpg"
-   ],
-   "thumb": "assets/ys-airport-1.jpg"
-  },
-  {
-   "id": "2026-11-28-chat-photos",
+   "id": "2026-11-28-insta-DgSj65Gk5T4",
    "date": "2026-11-28",
-   "platform": "fan",
+   "platform": "instagram",
    "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 11/28 (7장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 11-28 올라온 사진 7장. 마카오 피날레 무대 사진(모자·마이크)과 무대 세팅 컷. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "title": "인스타 — 11/28",
+   "caption": "🩵🩵🩵🩵🩵🩵🩵🩵🩵🩵",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "마카오",
-    "피날레",
-    "무대"
+    "김윤식"
    ],
    "links": [
     {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "time": "16:17",
-   "thumbs": [
-    "assets/chat/20261128_161715_629.jpg",
-    "assets/chat/20261128_161715_630.jpg",
-    "assets/chat/20261128_161715_631.jpg",
-    "assets/chat/20261128_222908_632.jpg",
-    "assets/chat/20261128_223828_633.jpg",
-    "assets/chat/20261128_223828_634.jpg",
-    "assets/chat/20261128_223828_635.jpg"
-   ],
-   "thumb": "assets/chat/20261128_161715_629.jpg"
-  },
-  {
-   "id": "2026-11-28-macau-finale",
-   "date": "2026-11-28",
-   "time": "15:00",
-   "platform": "press",
-   "kind": "event",
-   "media": true,
-   "title": "〈검사실의 제안〉 마카오 피날레 팬미팅",
-   "summary": "11-28 15:00 KST(현지 14:00) 마카오 피셔먼즈 워프 컨벤션 센터에서 ‘FINAL IN MACAU 最終場’ 팬미팅을 열었다. 8월 마카오에서 시작해 방콕·호찌민을 거쳐 다시 마카오로 돌아온 아시아 투어의 마지막 무대다. 11-27 인천공항 출국길과 마카오 현장 컷을 함께 모았다. 카톡방 기록으로는 11-29 오전 마카오를 떠나 점심 무렵 인천에 도착한 것으로 확인돼, 투어 일정은 11-27~11-29로 확정했다.",
-   "tags": [
-    "팬미팅",
-    "마카오",
-    "피날레",
-    "검사실의 제안"
-   ],
-   "links": [
-    {
-     "label": "공식 안내",
-     "url": "https://x.com/salmonent666/status/2120683001608634663"
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgSj65Gk5T4/"
     }
    ],
    "thumbs": [
-    "assets/ys-macau-1.jpg",
-    "assets/ys-macau-2.jpg"
+    "assets/insta/2026-11-28_DgSj65Gk5T4_01.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_02.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_03.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_04.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_05.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_06.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_07.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_08.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_10.jpg"
    ],
-   "thumb": "assets/ys-macau-1.jpg"
+   "thumb": "assets/insta/2026-11-28_DgSj65Gk5T4_01.jpg"
   },
   {
+   "id": "2026-11-28-youtube",
    "date": "2026-11-28",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/28 (영상 4편 · 쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/28 김윤식 영상 5편. 주제: 팬미팅, 검사실의 제안. 이날 일정: 15:00 검사실의 제안 팬미팅.",
+   "caption": "",
    "tags": [
-    "유튜브",
-    "윤식아 놀자",
-    "팬미팅",
-    "검사실의 제안"
+    "팬미팅"
    ],
    "links": [
     {
@@ -7785,24 +8042,40 @@
     "assets/youtube/U4sDl_OMX00.jpg",
     "assets/youtube/-OnWGygaHIw.jpg"
    ],
-   "thumb": "assets/youtube/oPLzhziiEZE.jpg",
-   "sourceCount": 5,
-   "id": "2026-11-28-youtube",
-   "time": null
+   "thumb": "assets/youtube/oPLzhziiEZE.jpg"
   },
   {
-   "id": "2026-11-29-chat-photos",
-   "date": "2026-11-29",
+   "id": "2026-11-28-macau-finale",
+   "date": "2026-11-28",
+   "platform": "press",
+   "kind": "event",
+   "title": "〈검사실의 제안〉 마카오 피날레 팬미팅",
+   "caption": "",
+   "tags": [
+    "팬미팅"
+   ],
+   "links": [
+    {
+     "label": "공식 안내",
+     "url": "https://x.com/salmonent666/status/2120683001608634663"
+    }
+   ],
+   "thumbs": [
+    "assets/ys-macau-1.jpg",
+    "assets/ys-macau-2.jpg"
+   ],
+   "thumb": "assets/ys-macau-1.jpg",
+   "time": "15:00"
+  },
+  {
+   "id": "2026-11-28-chat-photos",
+   "date": "2026-11-28",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
-   "title": "카톡방 사진 — 11/29 (1장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 11-29 올라온 사진 1장. 악보를 찍은 사진 1장(피날레 무대 준비로 보임). 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "title": "카톡방 사진 — 11/28 (7장)",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
-    "마카오",
-    "무대"
+    "마카오"
    ],
    "links": [
     {
@@ -7810,21 +8083,26 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "14:55",
    "thumbs": [
-    "assets/chat/20261129_145528_636.jpg"
+    "assets/chat/20261128_161715_629.jpg",
+    "assets/chat/20261128_161715_630.jpg",
+    "assets/chat/20261128_161715_631.jpg",
+    "assets/chat/20261128_222908_632.jpg",
+    "assets/chat/20261128_223828_633.jpg",
+    "assets/chat/20261128_223828_634.jpg",
+    "assets/chat/20261128_223828_635.jpg"
    ],
-   "thumb": "assets/chat/20261129_145528_636.jpg"
+   "thumb": "assets/chat/20261128_161715_629.jpg",
+   "time": "16:17"
   },
   {
+   "id": "2026-11-29-youtube",
    "date": "2026-11-29",
    "platform": "youtube",
    "kind": "video",
-   "media": true,
    "title": "유튜브 — 11/29 (쇼츠 1편)",
-   "summary": "팬 채널 〈윤식아 놀자〉의 11/29 김윤식 영상 1편. 이날 일정: 마카오-인천 입국.",
+   "caption": "",
    "tags": [
-    "유튜브",
     "윤식아 놀자"
    ],
    "links": [
@@ -7836,22 +8114,38 @@
    "thumbs": [
     "assets/youtube/dQQPNdBe6uw.jpg"
    ],
-   "thumb": "assets/youtube/dQQPNdBe6uw.jpg",
-   "sourceCount": 1,
-   "id": "2026-11-29-youtube",
-   "time": null
+   "thumb": "assets/youtube/dQQPNdBe6uw.jpg"
+  },
+  {
+   "id": "2026-11-29-chat-photos",
+   "date": "2026-11-29",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 11/29 (1장)",
+   "caption": "",
+   "tags": [
+    "마카오"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20261129_145528_636.jpg"
+   ],
+   "thumb": "assets/chat/20261129_145528_636.jpg",
+   "time": "14:55"
   },
   {
    "id": "2026-11-30-chat-photos",
    "date": "2026-11-30",
    "platform": "fan",
    "kind": "photo",
-   "media": true,
    "title": "카톡방 사진 — 11/30 (2장)",
-   "summary": "카톡방 〈안고독한 김윤식〉에 11-30 올라온 사진 2장. 두 사람이 함께 찍은 폴라로이드 3장을 찍은 사진. 사진 원본은 Drive '윤식/사진' 폴더에 올려 두었다. 카톡 내보내기 zip에서 추린 것이라 그날 대화에 오간 사진 전부는 아닐 수 있다.",
+   "caption": "",
    "tags": [
-    "카톡방",
-    "안고독한 김윤식",
     "폴라로이드"
    ],
    "links": [
@@ -7860,27 +8154,22 @@
      "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
     }
    ],
-   "time": "06:16",
    "thumbs": [
     "assets/chat/20261130_061650_637.jpg",
     "assets/chat/20261130_061650_638.jpg"
    ],
-   "thumb": "assets/chat/20261130_061650_637.jpg"
+   "thumb": "assets/chat/20261130_061650_637.jpg",
+   "time": "06:16"
   },
   {
    "id": "2026-11-30-dazed-psycho-reel",
    "date": "2026-11-30",
-   "time": "18:30",
-   "platform": "instagram",
+   "platform": "promo",
    "kind": "video",
-   "media": true,
    "title": "데이즈드 코리아 릴스 — ‘김윤식이 사이코가 된다면’",
-   "summary": "데이즈드 코리아가 올린 즉흥연기 릴스. 캡션은 ‘POV. 김윤식이 사이코가 된다면 — 김윤식의 즉흥 연기로 엿보는 〈데이즈드〉 무비 에디션 부록 콘셉트 스포일러!’이다. 확인 시점 좋아요 9,565·댓글 1,448. 12-09 발매되는 무비 에디션 부록 콘셉트를 미리 보여주는 영상.",
+   "caption": "POV. 김윤식이 사이코가 된다면 — 김윤식의 즉흥 연기로 엿보는 〈데이즈드〉 무비 에디션 부록 콘셉트 스포일러!",
    "tags": [
-    "릴스",
-    "데이즈드",
-    "무비 에디션",
-    "즉흥연기"
+    "데이즈드"
    ],
    "links": [
     {
@@ -7891,22 +8180,20 @@
    "thumbs": [
     "assets/ys-dazed-psycho.jpg"
    ],
-   "thumb": "assets/ys-dazed-psycho.jpg"
+   "thumb": "assets/ys-dazed-psycho.jpg",
+   "time": "18:30",
+   "author": "데이즈드 코리아",
+   "handle": "인스타 @dazedkorea"
   },
   {
    "id": "2026-12-01-dazed-movie-reel",
    "date": "2026-12-01",
-   "time": "18:14",
-   "platform": "instagram",
+   "platform": "promo",
    "kind": "video",
-   "media": true,
    "title": "데이즈드 코리아 — 이모지 퀴즈 릴스 & 사인 폴라로이드 이벤트",
-   "summary": "데이즈드 코리아(@dazedkorea)가 올린 ‘이모지 퀴즈 with 김윤식’ 릴스. 캡션은 ‘음악 감상이 취미라는 김윤식을 위해 준비한 이모지 노래 제목 퀴즈. 풀버전을 포함한 사인 폴라로이드 이벤트는 〈데이즈드〉 유튜브에서’이다. 확인 시점 좋아요 1만 2천·댓글 1,121. 12-09 나오는 2026 무비 에디션 홍보 릴스로, 유튜브에 풀버전이 함께 올라왔다.",
+   "caption": "음악 감상이 취미라는 김윤식을 위해 준비한 이모지 노래 제목 퀴즈. 풀버전을 포함한 사인 폴라로이드 이벤트는 〈데이즈드〉 유튜브에서",
    "tags": [
-    "릴스",
-    "데이즈드",
-    "무비 에디션",
-    "유튜브"
+    "데이즈드"
    ],
    "links": [
     {
@@ -7922,649 +8209,18 @@
     "assets/ys-dazed-ig.jpg",
     "assets/ys-dazed-yt.jpg"
    ],
-   "thumb": "assets/ys-dazed-ig.jpg"
-  },
-  {
-   "id": "2026-12-02-jtbc-fifty-days-shoot-ep",
-   "date": "2026-12-02",
-   "endDate": "2026-12-03",
-   "time": "15:00",
-   "platform": "shoot",
-   "kind": "event",
-   "media": false,
-   "calLabel": "썸 촬영",
-   "title": "JTBC 〈50일의 썸〉 촬영 (추정)",
-   "summary": "12/2 15:00 출발 ~ 12/3 새벽 촬영 종료 (작품명: 50일의 썸 추정). 현장에서 직접 확인해 알려준 회차로, 작품명만 추정이고 날짜·출발 시간은 확인된 값이다.",
-   "tags": [
-    "촬영",
-    "50일의 썸",
-    "JTBC",
-    "양지훈"
-   ],
-   "links": [
-    {
-     "label": "〈50일의 썸〉 작품 정보 (캐스팅맵)",
-     "url": "https://castingmap.co.kr/casting-board/40"
-    }
-   ],
-   "thumbs": [],
-   "thumb": ""
-  },
-  {
-   "id": "2026-12-03-insta-bangkok-fanmeeting",
-   "date": "2026-12-03",
-   "time": "17:30",
-   "platform": "instagram",
-   "kind": "news",
-   "media": true,
-   "title": "인스타 — 김윤식 방콕 팬미팅 발표 (2027.01.16 SAT · SiamPic Hall)",
-   "summary": "애닉이엔티(@anicent_official)가 @kimyoonsik_을 태그해 12-03 17:30 KST에 올린 공지 1장. ‘| 김윤식 KIM YOONSIK FANMEETING IN BANGKOK — 새해에는 방콕에서 만나요! 💙 See you in Bangkok this January! ✨ 📅 2027.01.16 (SAT) 📍 SiamPic Hall’이라며 내년 1월 16일(토) 방콕 팬미팅을 알렸고, 세부 내용은 추후 안내한다고 밝혔다. 포스터는 연한 하늘색 배경에 ‘KIM YOONSIK FANMEETING IN BANGKOK / 2027.01.16 / SiamPic Hall’과 ANIC ENT 로고만 얹은 단색 디자인이다. 해시태그 #김윤식 #KIMYOONSIK #KIMYOONSIKINBANGKOK #애닉이엔티 #ANICENT. 확인 시점(12-04 08:15 KST) 좋아요 584·댓글 383. 댓글은 중국 내지·홍콩·마카오 공연을 기다린다는 반응과 ‘한 달에 한 번 페이스가 좋다’는 반응이 많다.",
-   "tags": [
-    "인스타",
-    "팬미팅",
-    "방콕",
-    "애닉이엔티",
-    "2027"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문 (애닉이엔티, 12-03 17:30 KST)",
-     "url": "https://www.instagram.com/p/Dgerj-BhMvO/"
-    }
-   ],
-   "sourceUrl": "https://www.instagram.com/p/Dgerj-BhMvO/",
-   "thumbs": [
-    "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg"
-   ],
-   "thumb": "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-12-03-weibo-memories-on-stage",
-   "date": "2026-12-03",
-   "time": "20:46",
-   "platform": "official",
-   "kind": "video",
-   "media": true,
-   "title": "웨이보 — ‘MEMORIES ON STAGE’ 6분 11초 무대 기록 영상 (2026.08.09~11.28)",
-   "summary": "12-03 20:46 KST(19:46 CST) 김윤식 웨이보(微博视频号)에 올린 6분 11초 세로 영상(720×1280). 본문은 ‘MEMORIES ON STAGE 🎤’와 해시태그 #允植yoonzip# #植得一见#. 영상 커버에 ‘MEMORIES ON STAGE — KIM YOONSIK 2026.08.09-2026.11.28’이 적혀 있어 8-09~11-28 무대·팬미팅 장면을 모은 하이라이트로 보인다. 흰 티·파란 셔츠 차림의 무대 인사, 피아노 연주, 이동 중 셀카 같은 장면이 이어진다. 사진 첨부는 없고 영상 1편이며, 게시 18분 뒤(21:04 기준) 재게시 1,298·댓글 1,815·좋아요 1.1만·재생 3만. 댓글은 12-19 서울 팬미팅과 단독 팬미팅을 기대하는 반응이 대부분이다. 원본 영상은 Drive '윤식/영상' 폴더에 올려 두었다.",
-   "tags": [
-    "웨이보",
-    "MEMORIES ON STAGE",
-    "무대",
-    "팬미팅",
-    "영상"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (김윤식, 12-03 19:46 CST)",
-     "url": "https://m.weibo.cn/status/5372127198061881"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    },
-    {
-     "label": "영상 · 20261203_204636_weibo_MEMORIES-ON-STAGE.mp4",
-     "url": "https://drive.google.com/file/d/1P8XYXlOoAQb7QG-6h4vGoZ0Kclz_8URU/view"
-    }
-   ],
-   "thumbs": [
-    "assets/2026-12-03-weibo-memories-on-stage.jpg"
-   ],
-   "thumb": "assets/2026-12-03-weibo-memories-on-stage.jpg",
-   "videos": [
-    {
-     "name": "20261203_204636_weibo_MEMORIES-ON-STAGE",
-     "thumb": "assets/2026-12-03-weibo-memories-on-stage.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1P8XYXlOoAQb7QG-6h4vGoZ0Kclz_8URU/view",
-     "embed": "https://drive.google.com/file/d/1P8XYXlOoAQb7QG-6h4vGoZ0Kclz_8URU/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-04-xhs-eternal-night-teaser",
-   "date": "2026-12-04",
-   "time": "19:58",
-   "platform": "xiaohongshu",
-   "kind": "video",
-   "media": true,
-   "title": "샤오홍슈(rednote) — 단편영화 〈영원의 밤(永恒之夜)〉 예고편 공개 (김윤식·임솔지 주연)",
-   "summary": "12-04 19:58 KST(18:58 베이징) 단편영화 〈영원의 밤〉(永恒之夜, Eternal Night)의 각본·연출을 맡은 이준(小李浚_) 감독이 샤오홍슈(rednote)에 31초 예고편을 올렸다. 본문은 '유학 중 직접 각본·연출한 졸업 단편영화'라며 한 줄 줄거리로 '지질학자와 신비한 남자가 산림 밀경(秘境)에서 보내는 밤의 기연'을 소개하고, 영화제 이력(제10회 중한청년몽향마이크로영화제 입선 · 제5회 세계유목영화제 입선 · 제9회 금호청년영화주간 단편 부문 2등상·신예 사운드디자인 영예)과 '이달 공개 예정'을 알렸다. 예고편은 1718×720(24fps, 31.55초)이고 첫 크레딧이 한국어 '주연 임솔지 김윤식 / 시나리오·감독 이준'이다. 자막은 '인간과 별은 같은 원소로 이루어져 있다 · human, like stars, are made of the same elements'에서 '在漫长的时空中 · slowly shaped over vast time,'로 이어지고, 김윤식은 밤 숲·캠핑 장면에 등장한다. 게시 3시간 뒤 기준 좋아요 2.1천 · 저장 299 · 댓글 319 · 공유 410. 원본 영상은 Drive '윤식/영상'에 올렸다.",
-   "tags": [
-    "샤오홍슈",
-    "영원의 밤",
-    "단편영화",
-    "이준",
-    "예고편",
-    "영상"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (小李浚_, 12-04 19:58 KST)",
-     "url": "http://xhslink.com/o/4i8HCTe2c53"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    },
-    {
-     "label": "영상 · 20261204_195822_xhs_ETERNAL-NIGHT-teaser.mp4",
-     "url": "https://drive.google.com/file/d/1vebaxDaP5GA6yUAUL9d6CWQml2UZQuwU/view"
-    }
-   ],
-   "thumbs": [
-    "assets/2026-12-04-xhs-eternal-night-teaser.jpg"
-   ],
-   "thumb": "assets/2026-12-04-xhs-eternal-night-teaser.jpg",
-   "videos": [
-    {
-     "name": "20261204_195822_xhs_ETERNAL-NIGHT-teaser",
-     "thumb": "assets/2026-12-04-xhs-eternal-night-teaser.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1vebaxDaP5GA6yUAUL9d6CWQml2UZQuwU/view",
-     "embed": "https://drive.google.com/file/d/1vebaxDaP5GA6yUAUL9d6CWQml2UZQuwU/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-dazed-movie-edition",
-   "date": "2026-12-09",
-   "platform": "press",
-   "kind": "news",
-   "media": true,
-   "title": "데이즈드 코리아 2026 무비 에디션 — 김윤식 부록 A·B·C",
-   "summary": "12-09 발매. 김윤식 부록은 A(레드 클로즈업)·B(니트)·C(흑백) 3종이고 권당 2만 원, 할인가로는 약 1만 9천 원이다. 알라딘·교보 등 온라인 서점에서 예약 판매하며, 부록 B는 D형으로 12-10 출고된다. 데이즈드가 공개한 커버컷을 함께 모았다.",
-   "tags": [
-    "데이즈드",
-    "무비 에디션",
-    "부록",
-    "발매"
-   ],
-   "links": [
-    {
-     "label": "데이즈드 코리아",
-     "url": "https://www.instagram.com/dazedkorea/"
-    },
-    {
-     "label": "무비 에디션 릴스",
-     "url": "https://www.instagram.com/reel/DgWtUgsBCUV/"
-    }
-   ],
-   "thumbs": [
-    "assets/ys-dazed-cover-1.jpg",
-    "assets/ys-dazed-cover-2.jpg",
-    "assets/ys-dazed-cover-3.jpg"
-   ],
-   "thumb": "assets/ys-dazed-cover-1.jpg"
-  },
-  {
-   "id": "2020-04-07-insta-B-rW_6ejluS",
-   "date": "2020-04-07",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 4/7",
-   "summary": "👋",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B-rW_6ejluS/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2020-04-07_B-rW_6ejluS_01.jpg"
-   ],
-   "thumb": "assets/insta/2020-04-07_B-rW_6ejluS_01.jpg",
-   "videos": [
-    {
-     "name": "2020-04-07_B-rW_6ejluS_01",
-     "thumb": "assets/insta/2020-04-07_B-rW_6ejluS_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1wzkK_t-WM_6qTUHN8QXbWVAw3U1kQLU5/view",
-     "embed": "https://drive.google.com/file/d/1wzkK_t-WM_6qTUHN8QXbWVAw3U1kQLU5/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2019-08-30-insta-B1xzS8BHQJu",
-   "date": "2019-08-30",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 8/30",
-   "summary": "#더콜2#mnet #tvn",
-   "tags": [
-    "더콜2#mnet",
-    "tvn"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B1xzS8BHQJu/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2019-08-30_B1xzS8BHQJu_01.jpg"
-   ],
-   "thumb": "assets/insta/2019-08-30_B1xzS8BHQJu_01.jpg",
-   "videos": [
-    {
-     "name": "2019-08-30_B1xzS8BHQJu_01",
-     "thumb": "assets/insta/2019-08-30_B1xzS8BHQJu_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1iAbDoNl7GLsMvlW3B0sgXFnt8BIH62nV/view",
-     "embed": "https://drive.google.com/file/d/1iAbDoNl7GLsMvlW3B0sgXFnt8BIH62nV/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2019-09-10-insta-B2OVZkiH26a",
-   "date": "2019-09-10",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 9/10",
-   "summary": "MEMORY of JANUARY",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B2OVZkiH26a/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2019-09-10_B2OVZkiH26a_01.jpg"
-   ],
-   "thumb": "assets/insta/2019-09-10_B2OVZkiH26a_01.jpg",
-   "videos": [
-    {
-     "name": "2019-09-10_B2OVZkiH26a_01",
-     "thumb": "assets/insta/2019-09-10_B2OVZkiH26a_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1NQF9gXNyLIvKcTvtsnTKkQ0kt252seJS/view",
-     "embed": "https://drive.google.com/file/d/1NQF9gXNyLIvKcTvtsnTKkQ0kt252seJS/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2019-09-17-insta-B2g32D-prcv",
-   "date": "2019-09-17",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 9/17",
-   "summary": "#vogue",
-   "tags": [
-    "vogue"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B2g32D-prcv/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2019-09-17_B2g32D-prcv_01.jpg"
-   ],
-   "thumb": "assets/insta/2019-09-17_B2g32D-prcv_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2019-10-16-insta-B3rm0ikp20p",
-   "date": "2019-10-16",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/16",
-   "summary": "✈️",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B3rm0ikp20p/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2019-10-16_B3rm0ikp20p_01.jpg"
-   ],
-   "thumb": "assets/insta/2019-10-16_B3rm0ikp20p_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2020-01-11-insta-B7LjU8shk8v",
-   "date": "2020-01-11",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 1/11",
-   "summary": "",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B7LjU8shk8v/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2020-01-11_B7LjU8shk8v_01.jpg"
-   ],
-   "thumb": "assets/insta/2020-01-11_B7LjU8shk8v_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2020-01-31-insta-B8AdC1QBvid",
-   "date": "2020-01-31",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 1/31",
-   "summary": "VOGUE",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/B8AdC1QBvid/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2020-01-31_B8AdC1QBvid_01.jpg"
-   ],
-   "thumb": "assets/insta/2020-01-31_B8AdC1QBvid_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-01-15-insta-CKDwxF5jfAx",
-   "date": "2021-01-15",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 1/15",
-   "summary": "",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CKDwxF5jfAx/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-01-15_CKDwxF5jfAx_01.jpg"
-   ],
-   "thumb": "assets/insta/2021-01-15_CKDwxF5jfAx_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-07-08-insta-CREYXrgNdxp",
-   "date": "2021-07-08",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 7/8",
-   "summary": "안녕하세요 윤도건입니다😊\n\n약 한달간 정말 많은 분들께서 카페와 회사를 통해 많은 선물과 편지를 전해 주셨습니다..❤️ \n\n정말 과분한 사랑에 감사하기도하고 죄송한 마음도 큰거같습니다^^ \n\n한분한분 선물 인증을 해드리고싶었지만..(흑흑) 그러지 못한점은 정말 죄송합니다😭 하지만 정성들여 준비하신 선물과, 편지, 마음까지(❤️) 깊이 감사하고있습니다>< \n\n더 좋은 모습보여드릴수있는 배우 되도록 노력하겠습니다! 감사합니다❤️",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CREYXrgNdxp/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-07-08_CREYXrgNdxp_01.jpg",
-    "assets/insta/2021-07-08_CREYXrgNdxp_02.jpg"
-   ],
-   "thumb": "assets/insta/2021-07-08_CREYXrgNdxp_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-07-13-insta-CRRbgmKNVO4",
-   "date": "2021-07-13",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 7/13",
-   "summary": "",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CRRbgmKNVO4/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-07-13_CRRbgmKNVO4_01.jpg"
-   ],
-   "thumb": "assets/insta/2021-07-13_CRRbgmKNVO4_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-07-16-insta-CRZAA07gBK2",
-   "date": "2021-07-16",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 7/16",
-   "summary": "교감중 \n\n일방적인",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CRZAA07gBK2/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-07-16_CRZAA07gBK2_01.jpg"
-   ],
-   "thumb": "assets/insta/2021-07-16_CRZAA07gBK2_01.jpg",
-   "videos": [
-    {
-     "name": "2021-07-16_CRZAA07gBK2_01",
-     "thumb": "assets/insta/2021-07-16_CRZAA07gBK2_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1QNQWPPdZtpFKKcqzHcEK0oudiTI9qry5/view",
-     "embed": "https://drive.google.com/file/d/1QNQWPPdZtpFKKcqzHcEK0oudiTI9qry5/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-08-26-insta-CTCfSDEFguu",
-   "date": "2021-08-26",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 8/26",
-   "summary": "👋\n#슬기로운의사생활시즌2",
-   "tags": [
-    "슬기로운의사생활시즌2"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CTCfSDEFguu/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg"
-   ],
-   "thumb": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
-   "videos": [
-    {
-     "name": "2021-08-26_CTCfSDEFguu_01",
-     "thumb": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/121PtveVwcIwXMgK9ksMdFaGcdpftxj2B/view",
-     "embed": "https://drive.google.com/file/d/121PtveVwcIwXMgK9ksMdFaGcdpftxj2B/preview"
-    },
-    {
-     "name": "2021-08-26_CTCfSDEFguu_02",
-     "thumb": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1SvxwQOhmbK4xgKebBvUPzFTJPIQLRTKZ/view",
-     "embed": "https://drive.google.com/file/d/1SvxwQOhmbK4xgKebBvUPzFTJPIQLRTKZ/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-10-14-insta-CVAyMJpPpe0",
-   "date": "2021-10-14",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/14",
-   "summary": "",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CVAyMJpPpe0/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-10-14_CVAyMJpPpe0_01.jpg",
-    "assets/insta/2021-10-14_CVAyMJpPpe0_02.jpg"
-   ],
-   "thumb": "assets/insta/2021-10-14_CVAyMJpPpe0_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-11-12-insta-CWKWyziPWeS",
-   "date": "2021-11-12",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 11/12",
-   "summary": "U+디즈니👍\n#디즈니",
-   "tags": [
-    "디즈니"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CWKWyziPWeS/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-11-12_CWKWyziPWeS_01.jpg",
-    "assets/insta/2021-11-12_CWKWyziPWeS_02.jpg"
-   ],
-   "thumb": "assets/insta/2021-11-12_CWKWyziPWeS_01.jpg",
-   "videos": [
-    {
-     "name": "2021-11-12_CWKWyziPWeS_01",
-     "thumb": "assets/insta/2021-11-12_CWKWyziPWeS_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1PORtDn7sEn0UAvmVDYbatP8LB4YoT1iV/view",
-     "embed": "https://drive.google.com/file/d/1PORtDn7sEn0UAvmVDYbatP8LB4YoT1iV/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-11-26-insta-CWu4fwUAh1G",
-   "date": "2021-11-26",
-   "platform": "instagram",
-   "kind": "video",
-   "media": true,
-   "title": "인스타 — 11/26",
-   "summary": "댄싱머신",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CWu4fwUAh1G/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-11-26_CWu4fwUAh1G_01.jpg"
-   ],
-   "thumb": "assets/insta/2021-11-26_CWu4fwUAh1G_01.jpg",
-   "videos": [
-    {
-     "name": "2021-11-26_CWu4fwUAh1G_01",
-     "thumb": "assets/insta/2021-11-26_CWu4fwUAh1G_01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1he2DKfENwozdgijLCPP60DWCh0MepKsz/view",
-     "embed": "https://drive.google.com/file/d/1he2DKfENwozdgijLCPP60DWCh0MepKsz/preview"
-    }
-   ],
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-12-02-insta-CW-ktjwPD8t",
-   "date": "2021-12-02",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 12/2",
-   "summary": "오늘도 9시 볼륨를높여요🔥\n#볼륨을높여요 #kbs",
-   "tags": [
-    "볼륨을높여요",
-    "kbs"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CW-ktjwPD8t/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-12-02_CW-ktjwPD8t_01.jpg"
-   ],
-   "thumb": "assets/insta/2021-12-02_CW-ktjwPD8t_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2021-12-25-insta-CX50RunvFpe",
-   "date": "2021-12-25",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 12/25",
-   "summary": "국을 주미😆",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/CX50RunvFpe/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2021-12-25_CX50RunvFpe_01.jpg",
-    "assets/insta/2021-12-25_CX50RunvFpe_02.jpg",
-    "assets/insta/2021-12-25_CX50RunvFpe_03.jpg"
-   ],
-   "thumb": "assets/insta/2021-12-25_CX50RunvFpe_01.jpg",
-   "sourceCount": 1
+   "thumb": "assets/ys-dazed-ig.jpg",
+   "time": "18:14",
+   "author": "데이즈드 코리아",
+   "handle": "인스타 @dazedkorea"
   },
   {
    "id": "2026-12-02-insta-DgcvbUGE2fn",
    "date": "2026-12-02",
    "platform": "instagram",
    "kind": "photo",
-   "media": true,
    "title": "인스타 — 12/2",
-   "summary": "⛱️☃️🥊",
+   "caption": "⛱️☃️🥊",
    "tags": [
     "김윤식"
    ],
@@ -8590,523 +8246,160 @@
     "assets/insta/2026-12-02_DgcvbUGE2fn_13.jpg",
     "assets/insta/2026-12-02_DgcvbUGE2fn_14.jpg"
    ],
-   "thumb": "assets/insta/2026-12-02_DgcvbUGE2fn_01.jpg",
-   "sourceCount": 1
+   "thumb": "assets/insta/2026-12-02_DgcvbUGE2fn_01.jpg"
   },
   {
-   "id": "2026-11-28-insta-DgSj65Gk5T4",
-   "date": "2026-11-28",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/28",
-   "summary": "🩵🩵🩵🩵🩵🩵🩵🩵🩵🩵",
+   "id": "2026-12-02-jtbc-fifty-days-shoot-ep",
+   "date": "2026-12-02",
+   "platform": "shoot",
+   "kind": "event",
+   "title": "JTBC 〈50일의 썸〉 촬영 (추정)",
+   "caption": "",
    "tags": [
-    "김윤식"
+    "50일의 썸"
    ],
    "links": [
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgSj65Gk5T4/"
+     "label": "〈50일의 썸〉 작품 정보 (캐스팅맵)",
+     "url": "https://castingmap.co.kr/casting-board/40"
     }
    ],
-   "thumbs": [
-    "assets/insta/2026-11-28_DgSj65Gk5T4_01.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_02.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_03.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_04.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_05.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_06.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_07.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_08.jpg",
-    "assets/insta/2026-11-28_DgSj65Gk5T4_10.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-28_DgSj65Gk5T4_01.jpg",
-   "sourceCount": 1
+   "thumbs": [],
+   "thumb": null,
+   "time": "15:00",
+   "endDate": "2026-12-03"
   },
   {
-   "id": "2026-11-26-insta-DgO0jQLkwLF",
-   "date": "2026-11-26",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/26",
-   "summary": "@dazedkorea\n🔪",
+   "id": "2026-12-03-insta-bangkok-fanmeeting",
+   "date": "2026-12-03",
+   "platform": "anicent",
+   "kind": "news",
+   "title": "인스타 — 김윤식 방콕 팬미팅 발표 (2027.01.16 SAT · SiamPic Hall)",
+   "caption": "| 김윤식 KIM YOONSIK FANMEETING IN BANGKOK — 새해에는 방콕에서 만나요! 💙 See you in Bangkok this January! ✨ 📅 2027.01.16 (SAT) 📍 SiamPic Hall",
    "tags": [
-    "dazedkorea"
+    "팬미팅"
    ],
    "links": [
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgO0jQLkwLF/"
+     "label": "인스타 원문 (애닉이엔티, 12-03 17:30 KST)",
+     "url": "https://www.instagram.com/p/Dgerj-BhMvO/"
     }
    ],
    "thumbs": [
-    "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg",
-    "assets/insta/2026-11-26_DgO0jQLkwLF_02.jpg",
-    "assets/insta/2026-11-26_DgO0jQLkwLF_03.jpg"
+    "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg"
    ],
-   "thumb": "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg",
-   "sourceCount": 1
+   "thumb": "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg",
+   "time": "17:30",
+   "sourceUrl": "https://www.instagram.com/p/Dgerj-BhMvO/",
+   "author": "애닉이엔티",
+   "handle": "인스타 @anicent_official"
   },
   {
-   "id": "2026-11-25-insta-DgMG3hBiEPU",
-   "date": "2026-11-25",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/25",
-   "summary": "@dazedkorea",
+   "id": "2026-12-03-weibo-memories-on-stage",
+   "date": "2026-12-03",
+   "platform": "promo",
+   "kind": "video",
+   "title": "웨이보 — ‘MEMORIES ON STAGE’ 6분 11초 무대 기록 영상 (2026.08.09~11.28)",
+   "caption": "MEMORIES ON STAGE 🎤\n#允植yoonzip# #植得一见#",
    "tags": [
-    "dazedkorea"
+    "MEMORIES ON STAGE"
    ],
    "links": [
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgMG3hBiEPU/"
+     "label": "웨이보 원문 (김윤식, 12-03 19:46 CST)",
+     "url": "https://m.weibo.cn/status/5372127198061881"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    },
+    {
+     "label": "영상 · 20261203_204636_weibo_MEMORIES-ON-STAGE.mp4",
+     "url": "https://drive.google.com/file/d/1P8XYXlOoAQb7QG-6h4vGoZ0Kclz_8URU/view"
     }
    ],
    "thumbs": [
-    "assets/insta/2026-11-25_DgMG3hBiEPU_01.jpg",
-    "assets/insta/2026-11-25_DgMG3hBiEPU_02.jpg",
-    "assets/insta/2026-11-25_DgMG3hBiEPU_03.jpg"
+    "assets/2026-12-03-weibo-memories-on-stage.jpg"
    ],
-   "thumb": "assets/insta/2026-11-25_DgMG3hBiEPU_01.jpg",
-   "sourceCount": 1
+   "thumb": "assets/2026-12-03-weibo-memories-on-stage.jpg",
+   "time": "20:46",
+   "videos": [
+    {
+     "name": "20261203_204636_weibo_MEMORIES-ON-STAGE",
+     "thumb": "assets/2026-12-03-weibo-memories-on-stage.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1P8XYXlOoAQb7QG-6h4vGoZ0Kclz_8URU/view",
+     "embed": "https://drive.google.com/file/d/1P8XYXlOoAQb7QG-6h4vGoZ0Kclz_8URU/preview"
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_"
   },
   {
-   "id": "2026-11-23-insta-DgFAdoRhfqD",
-   "date": "2026-11-23",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/23",
-   "summary": "| 김윤식\n\n김윤식 배우의 첫 단독 팬미팅 👋\n2026 김윤식 팬미팅 <반가워요! 김윤식입니다>\n\n올겨울, 김윤식 배우가 여러분께 반가운 인사를 건넵니다.\n첫 단독 팬미팅에서 만나요🩵\n\n📅 12.19(토) 오후 3시 / 오후 7시\n📍 연세대학교 백주년기념관 콘서트홀\n\n예매 일정과 자세한 내용은 티켓링크에서 확인해 주세요.\n\n#김윤식 #KIMYOONSIK #반가워요김윤식입니다 \n#애닉이엔티 #ANICENT",
+   "id": "2026-12-04-xhs-eternal-night-teaser",
+   "date": "2026-12-04",
+   "platform": "promo",
+   "kind": "video",
+   "title": "샤오홍슈(rednote) — 단편영화 〈영원의 밤(永恒之夜)〉 예고편 공개 (김윤식·임솔지 주연)",
+   "caption": "",
    "tags": [
-    "김윤식",
-    "KIMYOONSIK",
-    "반가워요김윤식입니다",
-    "애닉이엔티",
-    "ANICENT"
+    "영원의 밤"
    ],
    "links": [
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgFAdoRhfqD/"
+     "label": "샤오홍슈 원문 (小李浚_, 12-04 19:58 KST)",
+     "url": "http://xhslink.com/o/4i8HCTe2c53"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    },
+    {
+     "label": "영상 · 20261204_195822_xhs_ETERNAL-NIGHT-teaser.mp4",
+     "url": "https://drive.google.com/file/d/1vebaxDaP5GA6yUAUL9d6CWQml2UZQuwU/view"
     }
    ],
    "thumbs": [
-    "assets/insta/2026-11-23_DgFAdoRhfqD_01.jpg"
+    "assets/2026-12-04-xhs-eternal-night-teaser.jpg"
    ],
-   "thumb": "assets/insta/2026-11-23_DgFAdoRhfqD_01.jpg",
-   "sourceCount": 1
+   "thumb": "assets/2026-12-04-xhs-eternal-night-teaser.jpg",
+   "time": "19:58",
+   "videos": [
+    {
+     "name": "20261204_195822_xhs_ETERNAL-NIGHT-teaser",
+     "thumb": "assets/2026-12-04-xhs-eternal-night-teaser.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1vebaxDaP5GA6yUAUL9d6CWQml2UZQuwU/view",
+     "embed": "https://drive.google.com/file/d/1vebaxDaP5GA6yUAUL9d6CWQml2UZQuwU/preview"
+    }
+   ],
+   "author": "이준 (小李浚_)",
+   "handle": "샤오홍슈 @小李浚_"
   },
   {
-   "id": "2026-11-22-insta-DgEl_9vGedz",
-   "date": "2026-11-22",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/22",
-   "summary": "SANSHI 비하인드☕️🍰",
+   "id": "2026-12-09-dazed-movie-edition",
+   "date": "2026-12-09",
+   "platform": "press",
+   "kind": "news",
+   "title": "데이즈드 코리아 2026 무비 에디션 — 김윤식 부록 A·B·C",
+   "caption": "",
    "tags": [
-    "김윤식"
+    "데이즈드"
    ],
    "links": [
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgEl_9vGedz/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
-    "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-11-14-insta-DfuXlfuGU02",
-   "date": "2026-11-14",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/14",
-   "summary": "당일치기✈️",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
+     "label": "데이즈드 코리아",
+     "url": "https://www.instagram.com/dazedkorea/"
+    },
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DfuXlfuGU02/"
+     "label": "무비 에디션 릴스",
+     "url": "https://www.instagram.com/reel/DgWtUgsBCUV/"
     }
    ],
    "thumbs": [
-    "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg",
-    "assets/insta/2026-11-14_DfuXlfuGU02_02.jpg"
+    "assets/ys-dazed-cover-1.jpg",
+    "assets/ys-dazed-cover-2.jpg",
+    "assets/ys-dazed-cover-3.jpg"
    ],
-   "thumb": "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-11-20-insta-Df_dOhMmSWD",
-   "date": "2026-11-20",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/20",
-   "summary": "Hẹn gặp lại ngay nhé!",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/Df_dOhMmSWD/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg",
-    "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-11-01-insta-DfOtDVJm7Bb",
-   "date": "2026-11-01",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 11/1",
-   "summary": "닝보🌷",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DfOtDVJm7Bb/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-30-insta-DfJWpI4GaGh",
-   "date": "2026-10-30",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/30",
-   "summary": "in Bangkok 🇹🇭 곧 만나요!",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DfJWpI4GaGh/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-30_DfJWpI4GaGh_01.jpg",
-    "assets/insta/2026-10-30_DfJWpI4GaGh_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-30_DfJWpI4GaGh_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-30-insta-DfHBC_fmXlK",
-   "date": "2026-10-30",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/30",
-   "summary": "🌦️",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DfHBC_fmXlK/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-30_DfHBC_fmXlK_01.jpg",
-    "assets/insta/2026-10-30_DfHBC_fmXlK_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-30_DfHBC_fmXlK_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-29-insta-DfE4-sXGW3X",
-   "date": "2026-10-29",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/29",
-   "summary": "Leecn 비하인드",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DfE4-sXGW3X/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg",
-    "assets/insta/2026-10-29_DfE4-sXGW3X_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-18-insta-DeqL3jOmb5D",
-   "date": "2026-10-18",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/18",
-   "summary": "🍀",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeqL3jOmb5D/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg",
-    "assets/insta/2026-10-18_DeqL3jOmb5D_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-19-insta-Deq2fESGQI8",
-   "date": "2026-10-19",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/19",
-   "summary": "@nylonchina\n🏰",
-   "tags": [
-    "nylonchina"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/Deq2fESGQI8/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg",
-    "assets/insta/2026-10-19_Deq2fESGQI8_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-26-insta-De_FMaVGbQS",
-   "date": "2026-10-26",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/26",
-   "summary": "🙌",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/De_FMaVGbQS/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-26_De_FMaVGbQS_01.jpg",
-    "assets/insta/2026-10-26_De_FMaVGbQS_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-26_De_FMaVGbQS_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-11-insta-DeWJuiMk1ft",
-   "date": "2026-10-11",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/11",
-   "summary": "거울샷 최종본✋",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeWJuiMk1ft/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg",
-    "assets/insta/2026-10-11_DeWJuiMk1ft_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-08-insta-DePSf3Lk-wu",
-   "date": "2026-10-08",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/8",
-   "summary": "만나서 반가웠어요🩵",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DePSf3Lk-wu/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
-    "assets/insta/2026-10-08_DePSf3Lk-wu_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-07-insta-DeOI9Hvky-j",
-   "date": "2026-10-07",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/7",
-   "summary": "☔️",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeOI9Hvky-j/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-07_DeOI9Hvky-j_01.jpg",
-    "assets/insta/2026-10-07_DeOI9Hvky-j_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-07_DeOI9Hvky-j_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-06-insta-DeJaK_Ok8W1",
-   "date": "2026-10-06",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/6",
-   "summary": "🖤",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeJaK_Ok8W1/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-06_DeJaK_Ok8W1_01.jpg",
-    "assets/insta/2026-10-06_DeJaK_Ok8W1_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-06_DeJaK_Ok8W1_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-04-insta-DeEhzrMiAae",
-   "date": "2026-10-04",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/4",
-   "summary": "@lacoste\n🐊",
-   "tags": [
-    "lacoste"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeEhzrMiAae/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-04_DeEhzrMiAae_01.jpg",
-    "assets/insta/2026-10-04_DeEhzrMiAae_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-04_DeEhzrMiAae_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-03-insta-DeBvJnHCOCF",
-   "date": "2026-10-03",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/3",
-   "summary": "@yohjiyamamotoofficial\n🖤",
-   "tags": [
-    "yohjiyamamotoofficial"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeBvJnHCOCF/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
-    "assets/insta/2026-10-03_DeBvJnHCOCF_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
-   "sourceCount": 1
-  },
-  {
-   "id": "2026-10-25-insta-De6qp7XmSkE",
-   "date": "2026-10-25",
-   "platform": "instagram",
-   "kind": "photo",
-   "media": true,
-   "title": "인스타 — 10/25",
-   "summary": "나일론 비하인드",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/De6qp7XmSkE/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg",
-    "assets/insta/2026-10-25_De6qp7XmSkE_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg",
-   "sourceCount": 1
+   "thumb": "assets/ys-dazed-cover-1.jpg"
   }
  ],
  "trips": [
@@ -9140,6 +8433,173 @@
    "place": "마카오",
    "label": "마카오피날레",
    "note": "카톡방 확인 — 11-29 오전 마카오발 비행기로 귀국"
+  }
+ ],
+ "looks": [
+  {
+   "shot": "assets/insta/2019-10-16_B3rm0ikp20p_01.jpg",
+   "id": "2019-10-16-insta-B3rm0ikp20p",
+   "date": "2019-10-16"
+  },
+  {
+   "shot": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
+   "id": "2021-08-26-insta-CTCfSDEFguu",
+   "date": "2021-08-26"
+  },
+  {
+   "shot": "assets/insta/2021-10-14_CVAyMJpPpe0_02.jpg",
+   "id": "2021-10-14-insta-CVAyMJpPpe0",
+   "date": "2021-10-14"
+  },
+  {
+   "shot": "assets/chat/thumbs/20260922_212125_46.jpg",
+   "id": "2026-09-22-chat-photos",
+   "date": "2026-09-22"
+  },
+  {
+   "shot": "assets/chat/20260922_203834_39.jpg",
+   "id": "2026-09-22-chat-photos",
+   "date": "2026-09-22"
+  },
+  {
+   "shot": "assets/youtube/tkPdjO0Xg8Y.jpg",
+   "id": "2026-09-21-youtube",
+   "date": "2026-09-21"
+  },
+  {
+   "shot": "assets/chat/20260925_123615_119.jpg",
+   "id": "2026-09-25-chat-photos",
+   "date": "2026-09-25"
+  },
+  {
+   "shot": "assets/chat/20260925_124554_138.jpg",
+   "id": "2026-09-25-chat-photos",
+   "date": "2026-09-25"
+  },
+  {
+   "shot": "assets/chat/20260926_125656_227.jpg",
+   "id": "2026-09-26-chat-photos",
+   "date": "2026-09-26"
+  },
+  {
+   "shot": "assets/chat/20260927_211302_263.jpg",
+   "id": "2026-09-27-chat-photos",
+   "date": "2026-09-27"
+  },
+  {
+   "shot": "assets/chat/thumbs/20260928_091804_272.jpg",
+   "id": "2026-09-28-chat-photos",
+   "date": "2026-09-28"
+  },
+  {
+   "shot": "assets/chat/20260929_113406_283.jpg",
+   "id": "2026-09-29-chat-photos",
+   "date": "2026-09-29"
+  },
+  {
+   "shot": "assets/chat/20260929_131104_290.jpg",
+   "id": "2026-09-29-chat-photos",
+   "date": "2026-09-29"
+  },
+  {
+   "shot": "assets/chat/20261001_071033_314.jpg",
+   "id": "2026-10-01-chat-photos",
+   "date": "2026-10-01"
+  },
+  {
+   "shot": "assets/chat/20261001_235308_332.jpg",
+   "id": "2026-10-01-chat-photos",
+   "date": "2026-10-01"
+  },
+  {
+   "shot": "assets/chat/20261003_134246_367.jpg",
+   "id": "2026-10-03-chat-photos",
+   "date": "2026-10-03"
+  },
+  {
+   "shot": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
+   "id": "2026-10-03-insta-DeBvJnHCOCF",
+   "date": "2026-10-03"
+  },
+  {
+   "shot": "assets/chat/20261006_160742_387.jpg",
+   "id": "2026-10-06-chat-photos",
+   "date": "2026-10-06"
+  },
+  {
+   "shot": "assets/chat/20261006_195632_392.jpg",
+   "id": "2026-10-06-chat-photos",
+   "date": "2026-10-06"
+  },
+  {
+   "shot": "assets/insta/2026-10-07_DeOI9Hvky-j_02.jpg",
+   "id": "2026-10-07-insta-DeOI9Hvky-j",
+   "date": "2026-10-07"
+  },
+  {
+   "shot": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
+   "id": "2026-10-08-insta-DePSf3Lk-wu",
+   "date": "2026-10-08"
+  },
+  {
+   "shot": "assets/chat/20261011_195235_448.jpg",
+   "id": "2026-10-11-chat-photos",
+   "date": "2026-10-11"
+  },
+  {
+   "shot": "assets/chat/20261011_195235_449.jpg",
+   "id": "2026-10-11-chat-photos",
+   "date": "2026-10-11"
+  },
+  {
+   "shot": "assets/chat/20261011_195235_454.jpg",
+   "id": "2026-10-11-chat-photos",
+   "date": "2026-10-11"
+  },
+  {
+   "shot": "assets/chat/20261016_173515_549.jpg",
+   "id": "2026-10-16-chat-photos",
+   "date": "2026-10-16"
+  },
+  {
+   "shot": "assets/chat/20261017_142753_598.jpg",
+   "id": "2026-10-17-chat-photos",
+   "date": "2026-10-17"
+  },
+  {
+   "shot": "assets/youtube/6t80DC-ibDQ.jpg",
+   "id": "2026-10-26-youtube",
+   "date": "2026-10-26"
+  },
+  {
+   "shot": "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg",
+   "id": "2026-11-14-insta-DfuXlfuGU02",
+   "date": "2026-11-14"
+  },
+  {
+   "shot": "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg",
+   "id": "2026-11-20-insta-Df_dOhMmSWD",
+   "date": "2026-11-20"
+  },
+  {
+   "shot": "assets/chat/thumbs/20261121_150433_606.jpg",
+   "id": "2026-11-21-chat-videos",
+   "date": "2026-11-21"
+  },
+  {
+   "shot": "assets/chat/20261127_142040_621.jpg",
+   "id": "2026-11-27-chat-photos",
+   "date": "2026-11-27"
+  },
+  {
+   "shot": "assets/chat/20261127_142040_626.jpg",
+   "id": "2026-11-27-chat-photos",
+   "date": "2026-11-27"
+  },
+  {
+   "shot": "assets/2026-12-03-weibo-memories-on-stage.jpg",
+   "id": "2026-12-03-weibo-memories-on-stage",
+   "date": "2026-12-03"
   }
  ]
 }
