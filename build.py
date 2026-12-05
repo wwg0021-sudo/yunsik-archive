@@ -59,9 +59,12 @@ def load():
 
     missing = []
     for e in data["entries"]:
-        for k in ("id", "date", "platform", "title", "summary"):
+        for k in ("id", "date", "platform", "title"):
             if not e.get(k):
                 fail("entries 항목에 %s 없음: %r" % (k, e.get("id")))
+        # 인스타 원문 캡션이 없는 게시물은 summary 가 빈 문자열일 수 있다 (키는 있어야 함)
+        if "summary" not in e:
+            fail("entries 항목에 summary 키 없음: %r" % e.get("id"))
         if not DATE.match(e["date"]):
             fail("날짜 형식 오류(%s): %r" % (e["id"], e["date"]))
         if e["platform"] not in pids:

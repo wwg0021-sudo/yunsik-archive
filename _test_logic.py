@@ -461,8 +461,13 @@ clickChip("all");
 out.allCards = countCards(view.innerHTML);
 
 /* 4. 미니 캘린더 — 2026년 7월 촬영 */
-for (var k = 0; k < 12; k++) calNav(-1);          /* 가장 이른 달까지 */
-out.calFirstMonth = (__registry["cal"].innerHTML.match(/calmonth">([^<]*)</) || ["",""])[1];
+function calMonthText(){ var mm = __registry["cal"].innerHTML.match(/calmonth">([^<]*)</); return mm ? mm[1] : ""; }
+var _g = 0, _prev = "";
+do { _prev = calMonthText(); calNav(-1); _g++; } while (calMonthText() !== _prev && _g < 400);   /* 가장 이른 달까지 */
+out.calFirstMonth = calMonthText();
+_g = 0;
+while (calMonthText() !== "2026년 7월" && _g < 400) { calNav(1); _g++; }                         /* 7월 촬영 확인용 */
+
 out.calShootCells = count(__registry["cal"].innerHTML, "calcell shoot");
 out.calShootLabel = count(__registry["cal"].innerHTML, 'class="ev">촬영<');
 calCell("2026-07-22");
@@ -822,7 +827,9 @@ check("촬영 카드 제목", any("화보" in t for t in result["shootTitles"]),
 
 print()
 print("[4] 미니 캘린더 — 촬영")
-check("가장 이른 달 = 2026년 7월", result["calFirstMonth"] == "2026년 7월", result["calFirstMonth"])
+_first_date = min(e["date"] for e in ENTRIES)
+_first_month = "%s년 %d월" % (_first_date[:4], int(_first_date[5:7]))
+check("가장 이른 달 = %s" % _first_month, result["calFirstMonth"] == _first_month, result["calFirstMonth"])
 _jul = shoot_days_in(DATA, "2026-07")
 check("7월 촬영 칸 %d개(할매 7/5~·피가로 7/22)" % len(_jul), result["calShootCells"] == len(_jul), result["calShootCells"])
 check("칸 라벨 '촬영'", result["calShootLabel"] >= 1, result["calShootLabel"])
