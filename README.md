@@ -56,6 +56,7 @@
 | `platform` | 위 9개 중 하나 — `instagram` `xiaohongshu` `anicent` `promo` `youtube` `live` `fan` `shoot` `press` |
 | `title` | 화면·검색에 쓰는 한 줄 이름. `출처 — 내용` 꼴이면 기사 카드가 앞뒤를 나눠 쓴다 |
 | `caption` | **원문 캡션만.** 없으면 `""` (AI가 쓴 설명은 넣지 않는다) |
+| `captionKo` | 중국어·영어 원문의 **한국어 번역** (선택). 있으면 상세·크게 보기에서 원문 **아래**에 `한국어 번역` 블록으로 표시된다. 원문 `caption` 은 그대로 두고 지우지 않는다 |
 | `tags` | **대표 태그 1개**만 |
 | `author`, `handle` | 글쓴이가 윤식 본인이 아닐 때만 (`anicent`·`promo`는 필수) |
 | `links` | 원문 링크 1개 이상 (필수) |

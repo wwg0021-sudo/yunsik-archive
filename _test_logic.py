@@ -214,6 +214,8 @@ function postInfo(){
     dotsHtml: String(__registry["postdots"].innerHTML || ""),
     cap: String(__registry["postcap"].textContent || ""),
     capHidden: __registry["postcap"].hidden === true,
+    capKo: String(__registry["postcapko"].textContent || ""),
+    capKoHidden: __registry["postcapko"].hidden === true,
     tags: String(__registry["posttags"].innerHTML || ""),
     meta: String(__registry["postmeta"].textContent || ""),
     links: String(__registry["postlinks"].innerHTML || ""),
@@ -245,6 +247,13 @@ out.capPost = postInfo();
 __registry["post"]._h["click"](fake("[data-pclose]", "1"));
 openPost(NOCAP_ID);
 out.nocapPost = postInfo();
+__registry["post"]._h["click"](fake("[data-pclose]", "1"));
+
+openPost(KO_ID);
+out.koPost = postInfo();
+__registry["post"]._h["click"](fake("[data-pclose]", "1"));
+openPost(NOKO_ID);
+out.nokoPost = postInfo();
 __registry["post"]._h["click"](fake("[data-pclose]", "1"));
 
 openPost(AUTHOR_ID);
@@ -415,6 +424,8 @@ multi = [e for e in MEDIA if 1 < len(tl(e)) <= 12][0]
 single = [e for e in MEDIA if len(tl(e)) == 1][0]
 cap_post = [e for e in MEDIA if e["caption"].strip()][0]
 nocap_post = [e for e in MEDIA if not e["caption"].strip()][0]
+ko_post = [e for e in MEDIA if (e.get("captionKo") or "").strip()][0]
+noko_post = [e for e in MEDIA if e["caption"].strip() and not (e.get("captionKo") or "").strip()][0]
 author_post = [e for e in MEDIA if e.get("author")][0]
 first_feed = max(FEED, key=lambda e: (e["date"], e.get("time") or ""))
 
@@ -427,6 +438,8 @@ harness = harness.replace("MULTI_ID", json.dumps(multi["id"]))
 harness = harness.replace("SINGLE_ID", json.dumps(single["id"]))
 harness = harness.replace("NOCAP_ID", json.dumps(nocap_post["id"]))
 harness = harness.replace("CAP_ID", json.dumps(cap_post["id"]))
+harness = harness.replace("NOKO_ID", json.dumps(noko_post["id"]))
+harness = harness.replace("KO_ID", json.dumps(ko_post["id"]))
 harness = harness.replace("AUTHOR_ID", json.dumps(author_post["id"]))
 harness = harness.replace("FIRST_ID", json.dumps(first_feed["id"]))
 
@@ -451,6 +464,10 @@ check("플랫폼 라벨 = 인스타·샤오홍슈·애닉이엔티·홍보·유�
       [PLABEL[p] for p in PIDS])
 check("모든 기록 tags 는 1개", all(len(e["tags"]) == 1 for e in ALL))
 check("caption 키는 모두 있고 문자열", all(isinstance(e["caption"], str) for e in ALL))
+check("captionKo 는 원문이 있는 게시물에만",
+      all(isinstance(e["captionKo"], str) and e["captionKo"].strip() and e["caption"].strip()
+          for e in ALL if "captionKo" in e))
+check("captionKo 는 원문과 다름", all(e["captionKo"].strip() != e["caption"].strip() for e in ALL if "captionKo" in e))
 check("AI 요약(summary) 필드 없음", all("summary" not in e for e in ALL))
 check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL, "instagram")),
       all(not e.get("author") for e in plat_list(ALL, "instagram")))
@@ -535,6 +552,13 @@ check("원문 캡션이 있는 게시물은 그대로", result["capPost"]["cap"]
       result["capPost"]["capHidden"] is False, result["capPost"]["cap"][:40])
 check("원문 캡션 없는 게시물은 비움", result["nocapPost"]["cap"] == "" and result["nocapPost"]["capHidden"] is True,
       repr(result["nocapPost"]["cap"])[:40])
+check("번역 있는 게시물 — 원문 그대로 + 아래에 한국어 번역",
+      result["koPost"]["cap"] == ko_post["caption"] and result["koPost"]["capHidden"] is False and
+      result["koPost"]["capKo"] == ko_post["captionKo"] and result["koPost"]["capKoHidden"] is False,
+      result["koPost"]["capKo"][:50])
+check("번역 없는 게시물 — 번역 블록 숨김",
+      result["nokoPost"]["capKo"] == "" and result["nokoPost"]["capKoHidden"] is True,
+      repr(result["nokoPost"]["capKo"])[:40])
 check("다른 계정 게시물은 글쓴이 표시", result["authorPost"]["name"] == author_post["author"],
       "%r vs %r" % (result["authorPost"]["name"], author_post["author"]))
 check("태그 버튼", mu["tags"].count('data-kw="') >= 1, mu["tags"][:60])
@@ -574,7 +598,8 @@ check("과거순 첫 게시물", result["ascFirst"] == oldest_feed["id"], result
 check("정렬 토글 상태", result["ascPressed"] == "true/false", result["ascPressed"])
 check("최신순 복귀", result["descFirst"] == first_feed["id"], result["descFirst"])
 q_hits = [e for e in FEED
-          if "마카오" in " ".join([e["title"], e["caption"], e["date"], " ".join(e["tags"]), PLABEL[e["platform"]]])]
+          if "마카오" in " ".join([e["title"], e["caption"], e.get("captionKo") or "", e["date"],
+                                   " ".join(e["tags"]), PLABEL[e["platform"]]])]
 check("'마카오' 결과 %d개" % len(q_hits), result["searchTiles"] == len(q_hits),
       "%s vs %s" % (result["searchTiles"], len(q_hits)))
 check("빈 결과 안내", result["emptyShown"] is True)

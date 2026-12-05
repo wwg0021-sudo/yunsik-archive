@@ -71,6 +71,15 @@ def load():
             fail("entries 항목에 caption 키 없음: %r" % e.get("id"))
         if not isinstance(e["caption"], str):
             fail("caption 은 문자열이어야 합니다(없으면 \"\"): %s" % e["id"])
+        # 중국어·영어 원문 아래에 붙는 한국어 번역 (있으면 원문은 그대로 둔다)
+        if "captionKo" in e:
+            ko = e["captionKo"]
+            if not isinstance(ko, str) or not ko.strip():
+                fail("captionKo 는 비어 있지 않은 문자열이어야 합니다: %s" % e["id"])
+            if not e["caption"].strip():
+                fail("captionKo 가 있는데 원문 caption 이 비었습니다: %s" % e["id"])
+            if ko.strip() == e["caption"].strip():
+                fail("captionKo 가 원문과 같습니다(번역이 아님): %s" % e["id"])
         tags = e.get("tags")
         if not isinstance(tags, list) or len(tags) != 1 or not str(tags[0]).strip():
             fail("tags 는 대표 태그 1개만: %s → %r" % (e["id"], tags))
