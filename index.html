@@ -1233,7 +1233,7 @@
   .pcapko{margin:9px 0 0;padding:8px 11px;border-radius:0 9px 9px 0;border-left:3px solid var(--lilac);
     background:var(--lilac-soft);font-size:12.4px;line-height:1.7;color:var(--ink);
     white-space:pre-wrap;word-break:keep-all}
-  .pcapko::before{content:"한국어 번역";display:block;margin-bottom:3px;font-size:9.4px;font-weight:800;
+  .pcapko .k{display:block;margin-bottom:3px;font-size:9.4px;font-weight:800;
     letter-spacing:.5px;color:var(--lilac-d);opacity:.88}
   .pcapko[hidden]{display:none}
   .lbdetail .lbsum.ko{margin-top:6px;padding-left:7px;border-left:2px solid rgba(255,255,255,.34);
@@ -1919,6 +1919,8 @@
   function closePost(){
     var box = $("post");
     if (box) box.hidden = true;
+    if ($("postcapko")){ $("postcapko").innerHTML = ""; $("postcapko").hidden = true; }
+    if ($("lbsumko")){ $("lbsumko").textContent = ""; $("lbsumko").hidden = true; }
     state.post = null;
     if (document.body) document.body.className = String(document.body.className || "").replace(/\s*post-open/g, "");
     render();
@@ -1970,7 +1972,7 @@
     }
     var capKo = String(e.captionKo || "");
     if ($("postcapko")){
-      $("postcapko").textContent = capKo;
+      $("postcapko").innerHTML = capKo ? '<b class="k">한국어 번역</b>' + esc(capKo) : "";
       $("postcapko").hidden = !capKo;
     }
     if ($("posttags")){

@@ -214,7 +214,7 @@ function postInfo(){
     dotsHtml: String(__registry["postdots"].innerHTML || ""),
     cap: String(__registry["postcap"].textContent || ""),
     capHidden: __registry["postcap"].hidden === true,
-    capKo: String(__registry["postcapko"].textContent || ""),
+    capKoHtml: String(__registry["postcapko"].innerHTML || ""),
     capKoHidden: __registry["postcapko"].hidden === true,
     tags: String(__registry["posttags"].innerHTML || ""),
     meta: String(__registry["postmeta"].textContent || ""),
@@ -554,11 +554,12 @@ check("원문 캡션 없는 게시물은 비움", result["nocapPost"]["cap"] == 
       repr(result["nocapPost"]["cap"])[:40])
 check("번역 있는 게시물 — 원문 그대로 + 아래에 한국어 번역",
       result["koPost"]["cap"] == ko_post["caption"] and result["koPost"]["capHidden"] is False and
-      result["koPost"]["capKo"] == ko_post["captionKo"] and result["koPost"]["capKoHidden"] is False,
-      result["koPost"]["capKo"][:50])
+      ko_post["captionKo"] in result["koPost"]["capKoHtml"] and "한국어 번역" in result["koPost"]["capKoHtml"] and
+      result["koPost"]["capKoHidden"] is False,
+      result["koPost"]["capKoHtml"][:60])
 check("번역 없는 게시물 — 번역 블록 숨김",
-      result["nokoPost"]["capKo"] == "" and result["nokoPost"]["capKoHidden"] is True,
-      repr(result["nokoPost"]["capKo"])[:40])
+      result["nokoPost"]["capKoHtml"] == "" and result["nokoPost"]["capKoHidden"] is True,
+      repr(result["nokoPost"]["capKoHtml"])[:40])
 check("다른 계정 게시물은 글쓴이 표시", result["authorPost"]["name"] == author_post["author"],
       "%r vs %r" % (result["authorPost"]["name"], author_post["author"]))
 check("태그 버튼", mu["tags"].count('data-kw="') >= 1, mu["tags"][:60])
