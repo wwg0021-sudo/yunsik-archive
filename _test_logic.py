@@ -456,7 +456,7 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 252건", len(ALL) == 252, len(ALL))
+check("기록 264건", len(ALL) == 264, len(ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"], PIDS)
 check("플랫폼 라벨 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",

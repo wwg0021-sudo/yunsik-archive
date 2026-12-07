@@ -2624,6 +2624,40 @@
    "thumb": "assets/youtube/jWKL8ylS5Lc.jpg"
   },
   {
+   "id": "2026-07-31-loading-u-cover",
+   "date": "2026-07-31",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "LOADING MAGAZINE 2026.07 커버 화보 (8장)",
+   "caption": "",
+   "tags": [
+    "LOADING U"
+   ],
+   "author": "LOADING MAGAZINE",
+   "handle": "표지 화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4298487547"
+    },
+    {
+     "label": "Drive 화보 폴더 — LOADING U 2026.07",
+     "url": "https://drive.google.com/drive/folders/1DTtJOQeZ7f1kfT3MB8hdnBdEvBuP0AMF"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/loadingu_01.jpg",
+    "assets/mag/loadingu_02.jpg",
+    "assets/mag/loadingu_03.jpg",
+    "assets/mag/loadingu_04.jpg",
+    "assets/mag/loadingu_05.jpg",
+    "assets/mag/loadingu_06.jpg",
+    "assets/mag/loadingu_07.jpg",
+    "assets/mag/loadingu_08.jpg"
+   ],
+   "thumb": "assets/mag/loadingu_01.jpg"
+  },
+  {
    "id": "2026-07-31-youtube",
    "date": "2026-07-31",
    "platform": "youtube",
@@ -2716,6 +2750,40 @@
    "thumb": "assets/youtube/YZuuc-EmcVE.jpg"
   },
   {
+   "id": "2026-08-03-loading-u-behind",
+   "date": "2026-08-03",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "LOADING MAGAZINE — 비하인드 컷 (8장)",
+   "caption": "",
+   "tags": [
+    "LOADING U"
+   ],
+   "author": "LOADING MAGAZINE",
+   "handle": "비하인드 컷 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4301392750"
+    },
+    {
+     "label": "Drive 화보 폴더 — LOADING U 2026.07",
+     "url": "https://drive.google.com/drive/folders/1DTtJOQeZ7f1kfT3MB8hdnBdEvBuP0AMF"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/loadingu_bh_01.jpg",
+    "assets/mag/loadingu_bh_02.jpg",
+    "assets/mag/loadingu_bh_03.jpg",
+    "assets/mag/loadingu_bh_04.jpg",
+    "assets/mag/loadingu_bh_05.jpg",
+    "assets/mag/loadingu_bh_06.jpg",
+    "assets/mag/loadingu_bh_07.jpg",
+    "assets/mag/loadingu_bh_08.jpg"
+   ],
+   "thumb": "assets/mag/loadingu_bh_01.jpg"
+  },
+  {
    "id": "2026-08-03-youtube",
    "date": "2026-08-03",
    "platform": "youtube",
@@ -2765,6 +2833,86 @@
     "assets/youtube/r1VjyOS18No.jpg"
    ],
    "thumb": "assets/youtube/iQOdQJS9rBg.jpg"
+  },
+  {
+   "id": "2026-08-04-figaro-hommes-1",
+   "date": "2026-08-04",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "마담 피가로 오뜨 — 인스타그램 화보 1 (12장)",
+   "caption": "",
+   "tags": [
+    "피가로"
+   ],
+   "author": "Madame Figaro Hommes",
+   "handle": "인스타 화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4302371337"
+    },
+    {
+     "label": "Drive 화보 폴더 — 피가로 2026.08",
+     "url": "https://drive.google.com/drive/folders/1A_zb61IcXKVAl_K93Z3K_66wVWfB1ba7"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/figaro1_01.jpg",
+    "assets/mag/figaro1_02.jpg",
+    "assets/mag/figaro1_03.jpg",
+    "assets/mag/figaro1_04.jpg",
+    "assets/mag/figaro1_05.jpg",
+    "assets/mag/figaro1_06.jpg",
+    "assets/mag/figaro1_07.jpg",
+    "assets/mag/figaro1_08.jpg",
+    "assets/mag/figaro1_09.jpg",
+    "assets/mag/figaro1_10.jpg",
+    "assets/mag/figaro1_11.jpg",
+    "assets/mag/figaro1_12.jpg"
+   ],
+   "thumb": "assets/mag/figaro1_01.jpg"
+  },
+  {
+   "id": "2026-08-04-figaro-hommes-2",
+   "date": "2026-08-04",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "마담 피가로 오뜨 — 인스타그램 화보 2 (16장)",
+   "caption": "",
+   "tags": [
+    "피가로"
+   ],
+   "author": "Madame Figaro Hommes",
+   "handle": "인스타 화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4302405948"
+    },
+    {
+     "label": "Drive 화보 폴더 — 피가로 2026.08",
+     "url": "https://drive.google.com/drive/folders/1A_zb61IcXKVAl_K93Z3K_66wVWfB1ba7"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/figaro2_01.jpg",
+    "assets/mag/figaro2_02.jpg",
+    "assets/mag/figaro2_03.jpg",
+    "assets/mag/figaro2_04.jpg",
+    "assets/mag/figaro2_05.jpg",
+    "assets/mag/figaro2_06.jpg",
+    "assets/mag/figaro2_07.jpg",
+    "assets/mag/figaro2_08.jpg",
+    "assets/mag/figaro2_09.jpg",
+    "assets/mag/figaro2_10.jpg",
+    "assets/mag/figaro2_11.jpg",
+    "assets/mag/figaro2_12.jpg",
+    "assets/mag/figaro2_13.jpg",
+    "assets/mag/figaro2_14.jpg",
+    "assets/mag/figaro2_15.jpg",
+    "assets/mag/figaro2_16.jpg"
+   ],
+   "thumb": "assets/mag/figaro2_01.jpg"
   },
   {
    "id": "2026-08-04-youtube",
@@ -3827,6 +3975,56 @@
    "thumb": "assets/youtube/IlOSUk6YVdg.jpg"
   },
   {
+   "id": "2026-08-24-super-elle",
+   "date": "2026-08-24",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "SUPER ELLE 2026.09 — 사진작가 공개 화보 (로고·무로고 24장)",
+   "caption": "",
+   "tags": [
+    "슈퍼엘르"
+   ],
+   "author": "SUPER ELLE",
+   "handle": "사진작가 공개 컷 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4323770440"
+    },
+    {
+     "label": "Drive 화보 폴더 — SUPER ELLE 2026.09",
+     "url": "https://drive.google.com/drive/folders/1GvuankK6mU9-SuOxu5Pc4WWmFz6R7D7V"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/elle_01.jpg",
+    "assets/mag/elle_02.jpg",
+    "assets/mag/elle_03.jpg",
+    "assets/mag/elle_04.jpg",
+    "assets/mag/elle_05.jpg",
+    "assets/mag/elle_06.jpg",
+    "assets/mag/elle_07.jpg",
+    "assets/mag/elle_08.jpg",
+    "assets/mag/elle_09.jpg",
+    "assets/mag/elle_10.jpg",
+    "assets/mag/elle_11.jpg",
+    "assets/mag/elle_12.jpg",
+    "assets/mag/elle_13.jpg",
+    "assets/mag/elle_14.jpg",
+    "assets/mag/elle_15.jpg",
+    "assets/mag/elle_16.jpg",
+    "assets/mag/elle_17.jpg",
+    "assets/mag/elle_18.jpg",
+    "assets/mag/elle_19.jpg",
+    "assets/mag/elle_20.jpg",
+    "assets/mag/elle_21.jpg",
+    "assets/mag/elle_22.jpg",
+    "assets/mag/elle_23.jpg",
+    "assets/mag/elle_24.jpg"
+   ],
+   "thumb": "assets/mag/elle_01.jpg"
+  },
+  {
    "id": "2026-08-24-youtube",
    "date": "2026-08-24",
    "platform": "youtube",
@@ -4182,6 +4380,48 @@
      "embed": "https://drive.google.com/file/d/1S7UmYEmyGD7w3z6PH9SIfnaolyMLWpjI/preview"
     }
    ]
+  },
+  {
+   "id": "2026-08-30-powercircles",
+   "date": "2026-08-30",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "势界 POWERCIRCLES 2026.09 — 화보 컷 (16장)",
+   "caption": "",
+   "tags": [
+    "POWERCIRCLES"
+   ],
+   "author": "势界 POWERCIRCLES",
+   "handle": "화보 원본 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4330036903"
+    },
+    {
+     "label": "Drive 화보 폴더 — POWERCIRCLES 2026.09",
+     "url": "https://drive.google.com/drive/folders/1H81ACDwqzkVVSCpMtJj1VZQiZOcS3qFv"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/powercircles_01.jpg",
+    "assets/mag/powercircles_02.jpg",
+    "assets/mag/powercircles_03.jpg",
+    "assets/mag/powercircles_04.jpg",
+    "assets/mag/powercircles_05.jpg",
+    "assets/mag/powercircles_06.jpg",
+    "assets/mag/powercircles_07.jpg",
+    "assets/mag/powercircles_08.jpg",
+    "assets/mag/powercircles_09.jpg",
+    "assets/mag/powercircles_10.jpg",
+    "assets/mag/powercircles_11.jpg",
+    "assets/mag/powercircles_12.jpg",
+    "assets/mag/powercircles_13.jpg",
+    "assets/mag/powercircles_14.jpg",
+    "assets/mag/powercircles_15.jpg",
+    "assets/mag/powercircles_16.jpg"
+   ],
+   "thumb": "assets/mag/powercircles_01.jpg"
   },
   {
    "id": "2026-08-30-youtube",
@@ -6244,6 +6484,41 @@
    "thumb": "assets/youtube/F0os5Bic5yY.jpg"
   },
   {
+   "id": "2026-10-03-nylon-web1",
+   "date": "2026-10-03",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "NYLON尼龙 — 웨이보 웹화보 (9장)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "author": "NYLON尼龙 (나일론 차이나)",
+   "handle": "웨이보 @NYLON_CHINA (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4363621227"
+    },
+    {
+     "label": "Drive 화보 폴더 — NYLON CHINA 2026.10",
+     "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/nylon_web1_01.jpg",
+    "assets/mag/nylon_web1_02.jpg",
+    "assets/mag/nylon_web1_03.jpg",
+    "assets/mag/nylon_web1_04.jpg",
+    "assets/mag/nylon_web1_05.jpg",
+    "assets/mag/nylon_web1_06.jpg",
+    "assets/mag/nylon_web1_07.jpg",
+    "assets/mag/nylon_web1_08.jpg",
+    "assets/mag/nylon_web1_09.jpg"
+   ],
+   "thumb": "assets/mag/nylon_web1_01.jpg"
+  },
+  {
    "id": "2026-10-03-chat-photos",
    "date": "2026-10-03",
    "platform": "fan",
@@ -6427,6 +6702,54 @@
     "assets/youtube/6tkMINbij0c.jpg"
    ],
    "thumb": "assets/youtube/6tkMINbij0c.jpg"
+  },
+  {
+   "id": "2026-10-04-nylon-web2",
+   "date": "2026-10-04",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "NYLON尼龙 — 샤오홍슈 웹화보 (18장)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "author": "NYLON尼龙 (나일론 차이나)",
+   "handle": "샤오홍슈 웹화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4364702231"
+    },
+    {
+     "label": "Drive 화보 폴더 — NYLON CHINA 2026.10",
+     "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
+    },
+    {
+     "label": "샤오홍슈 원문",
+     "url": "http://xhslink.com/o/4anaDk8zE48"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/nylon_web2_01.jpg",
+    "assets/mag/nylon_web2_02.jpg",
+    "assets/mag/nylon_web2_03.jpg",
+    "assets/mag/nylon_web2_04.jpg",
+    "assets/mag/nylon_web2_05.jpg",
+    "assets/mag/nylon_web2_06.jpg",
+    "assets/mag/nylon_web2_07.jpg",
+    "assets/mag/nylon_web2_08.jpg",
+    "assets/mag/nylon_web2_09.jpg",
+    "assets/mag/nylon_web2_10.jpg",
+    "assets/mag/nylon_web2_11.jpg",
+    "assets/mag/nylon_web2_12.jpg",
+    "assets/mag/nylon_web2_13.jpg",
+    "assets/mag/nylon_web2_14.jpg",
+    "assets/mag/nylon_web2_15.jpg",
+    "assets/mag/nylon_web2_16.jpg",
+    "assets/mag/nylon_web2_17.jpg",
+    "assets/mag/nylon_web2_18.jpg"
+   ],
+   "thumb": "assets/mag/nylon_web2_01.jpg"
   },
   {
    "id": "2026-10-04-youtube",
@@ -6726,6 +7049,50 @@
     "assets/youtube/9yrPw0KCrJ8.jpg"
    ],
    "thumb": "assets/youtube/9yrPw0KCrJ8.jpg"
+  },
+  {
+   "id": "2026-10-08-nylon-web3",
+   "date": "2026-10-08",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "NYLON尼龙 — 웨이보·샤오홍슈 웹화보 (18장)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "author": "NYLON尼龙 (나일론 차이나)",
+   "handle": "웨이보·샤오홍슈 화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4369406404"
+    },
+    {
+     "label": "Drive 화보 폴더 — NYLON CHINA 2026.10",
+     "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/nylon_web3_01.jpg",
+    "assets/mag/nylon_web3_02.jpg",
+    "assets/mag/nylon_web3_03.jpg",
+    "assets/mag/nylon_web3_04.jpg",
+    "assets/mag/nylon_web3_05.jpg",
+    "assets/mag/nylon_web3_06.jpg",
+    "assets/mag/nylon_web3_07.jpg",
+    "assets/mag/nylon_web3_08.jpg",
+    "assets/mag/nylon_web3_09.jpg",
+    "assets/mag/nylon_web3_10.jpg",
+    "assets/mag/nylon_web3_11.jpg",
+    "assets/mag/nylon_web3_12.jpg",
+    "assets/mag/nylon_web3_13.jpg",
+    "assets/mag/nylon_web3_14.jpg",
+    "assets/mag/nylon_web3_15.jpg",
+    "assets/mag/nylon_web3_16.jpg",
+    "assets/mag/nylon_web3_17.jpg",
+    "assets/mag/nylon_web3_18.jpg"
+   ],
+   "thumb": "assets/mag/nylon_web3_01.jpg"
   },
   {
    "id": "2026-10-08-chat-photos",
@@ -7496,6 +7863,128 @@
     "assets/insta/2026-10-19_Deq2fESGQI8_02.jpg"
    ],
    "thumb": "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg"
+  },
+  {
+   "id": "2026-10-19-nylon-cover-a",
+   "date": "2026-10-19",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "NYLON尼龙 10월호 커버스토리 — 화보 A (13장)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "author": "NYLON尼龙 (나일론 차이나)",
+   "handle": "웨이보·샤오홍슈 화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4380286610"
+    },
+    {
+     "label": "Drive 화보 폴더 — NYLON CHINA 2026.10",
+     "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/nylonA_01.jpg",
+    "assets/mag/nylonA_02.jpg",
+    "assets/mag/nylonA_03.jpg",
+    "assets/mag/nylonA_04.jpg",
+    "assets/mag/nylonA_05.jpg",
+    "assets/mag/nylonA_06.jpg",
+    "assets/mag/nylonA_07.jpg",
+    "assets/mag/nylonA_08.jpg",
+    "assets/mag/nylonA_09.jpg",
+    "assets/mag/nylonA_10.jpg",
+    "assets/mag/nylonA_11.jpg",
+    "assets/mag/nylonA_12.jpg",
+    "assets/mag/nylonA_13.jpg"
+   ],
+   "thumb": "assets/mag/nylonA_01.jpg"
+  },
+  {
+   "id": "2026-10-19-nylon-cover-b",
+   "date": "2026-10-19",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "NYLON尼龙 10월호 커버스토리 — 화보 B (13장)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "author": "NYLON尼龙 (나일론 차이나)",
+   "handle": "웨이보·샤오홍슈 화보 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4380308558"
+    },
+    {
+     "label": "Drive 화보 폴더 — NYLON CHINA 2026.10",
+     "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/nylonB_01.jpg",
+    "assets/mag/nylonB_02.jpg",
+    "assets/mag/nylonB_03.jpg",
+    "assets/mag/nylonB_04.jpg",
+    "assets/mag/nylonB_05.jpg",
+    "assets/mag/nylonB_06.jpg",
+    "assets/mag/nylonB_07.jpg",
+    "assets/mag/nylonB_08.jpg",
+    "assets/mag/nylonB_09.jpg",
+    "assets/mag/nylonB_10.jpg",
+    "assets/mag/nylonB_11.jpg",
+    "assets/mag/nylonB_12.jpg",
+    "assets/mag/nylonB_13.jpg"
+   ],
+   "thumb": "assets/mag/nylonB_01.jpg"
+  },
+  {
+   "id": "2026-10-19-nylon-interview",
+   "date": "2026-10-19",
+   "platform": "promo",
+   "kind": "photo",
+   "title": "NYLON尼龙 10월호 커버스토리 — 인터뷰 화보 (14장)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "author": "NYLON尼龙 (나일론 차이나)",
+   "handle": "웨이보·샤오홍슈 인터뷰 (더쿠 경유)",
+   "links": [
+    {
+     "label": "더쿠 원문 (수집 글)",
+     "url": "https://theqoo.net/kimyoonsik/4380748020"
+    },
+    {
+     "label": "Drive 화보 폴더 — NYLON CHINA 2026.10",
+     "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
+    },
+    {
+     "label": "샤오홍슈 원문",
+     "url": "http://xhslink.com/o/5TeAQEa74gt"
+    }
+   ],
+   "thumbs": [
+    "assets/mag/nylon_interview_01.jpg",
+    "assets/mag/nylon_interview_02.jpg",
+    "assets/mag/nylon_interview_03.jpg",
+    "assets/mag/nylon_interview_04.jpg",
+    "assets/mag/nylon_interview_05.jpg",
+    "assets/mag/nylon_interview_06.jpg",
+    "assets/mag/nylon_interview_07.jpg",
+    "assets/mag/nylon_interview_08.jpg",
+    "assets/mag/nylon_interview_09.jpg",
+    "assets/mag/nylon_interview_10.jpg",
+    "assets/mag/nylon_interview_11.jpg",
+    "assets/mag/nylon_interview_12.jpg",
+    "assets/mag/nylon_interview_13.jpg",
+    "assets/mag/nylon_interview_14.jpg"
+   ],
+   "thumb": "assets/mag/nylon_interview_01.jpg"
   },
   {
    "id": "2026-10-19-youtube",
