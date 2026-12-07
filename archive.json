@@ -8,7 +8,7 @@
   "updated": "2026-12-07",
   "periodStart": "2019-08-30",
   "periodEnd": "2026-12-09",
-  "note": "김윤식 본인 계정(인스타 @kimyoonsik_)·소속사 애닉이엔티·홍보(잡지·브랜드·매체)·유튜브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. '유튜브'에는 2022 한국가스공사 유튜브 콘텐츠 '구석구석'(김윤식 진행) 공개 8편도 함께 들어 있습니다."
+  "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·홍보(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘홍보’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다."
  },
  "platforms": [
   {
@@ -24,6 +24,13 @@
    "emoji": "📕",
    "c": "#D92B3F",
    "soft": "#FDE9EC"
+  },
+  {
+   "id": "weibo",
+   "label": "웨이보",
+   "emoji": "💬",
+   "c": "#E6162D",
+   "soft": "#FDE8EA"
   },
   {
    "id": "anicent",
@@ -45,6 +52,20 @@
    "emoji": "▶️",
    "c": "#B45309",
    "soft": "#FDEEE5"
+  },
+  {
+   "id": "magazine",
+   "label": "잡지",
+   "emoji": "📖",
+   "c": "#6D28D9",
+   "soft": "#F3E8FF"
+  },
+  {
+   "id": "fanmeeting",
+   "label": "팬미팅",
+   "emoji": "🎤",
+   "c": "#DB2777",
+   "soft": "#FCE7F3"
   },
   {
    "id": "live",
@@ -3406,7 +3427,7 @@
   {
    "id": "2026-07-18-youtube",
    "date": "2026-07-18",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
    "title": "유튜브 — 7/18 (영상 1편)",
    "caption": "",
@@ -3422,7 +3443,9 @@
    "thumbs": [
     "assets/youtube/szHQgb2EV3A.jpg"
    ],
-   "thumb": "assets/youtube/szHQgb2EV3A.jpg"
+   "thumb": "assets/youtube/szHQgb2EV3A.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
   },
   {
    "id": "2026-07-20-xhs-6a5e072d",
@@ -3506,7 +3529,7 @@
   {
    "id": "2026-07-22-youtube",
    "date": "2026-07-22",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 7/22 (쇼츠 1편)",
    "caption": "",
@@ -3525,20 +3548,39 @@
    "thumb": "assets/youtube/3mDz7hs9RYI.jpg"
   },
   {
-   "id": "2026-07-23-youtube",
+   "id": "2026-07-23-youtube-mag",
    "date": "2026-07-23",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 7/23 (영상 1편 · 쇼츠 2편)",
+   "title": "유튜브 — 7/23 (영상 1편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "LOADING U"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식/박시우] 260723 LOADING U Magazine Weibo",
      "url": "https://www.youtube.com/watch?v=h6Q0sIJTIeg"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/h6Q0sIJTIeg.jpg"
+   ],
+   "thumb": "assets/youtube/h6Q0sIJTIeg.jpg"
+  },
+  {
+   "id": "2026-07-23-youtube",
+   "date": "2026-07-23",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 7/23 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 검사실의 제안 10회  짧은 리뷰 (가지마 ㅠㅠ)  - #검사실의제안 #theprosecutorspropos",
      "url": "https://www.youtube.com/shorts/gVgT1fFnSeA"
@@ -3549,18 +3591,17 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/h6Q0sIJTIeg.jpg",
     "assets/youtube/gVgT1fFnSeA.jpg",
     "assets/youtube/sKkso9H8qF0.jpg"
    ],
-   "thumb": "assets/youtube/h6Q0sIJTIeg.jpg"
+   "thumb": "assets/youtube/gVgT1fFnSeA.jpg"
   },
   {
-   "id": "2026-07-24-youtube",
+   "id": "2026-07-24-youtube-mag",
    "date": "2026-07-24",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 7/24 (영상 1편 · 쇼츠 2편)",
+   "title": "유튜브 — 7/24 (영상 1편)",
    "caption": "",
    "tags": [
     "Snack Paper"
@@ -3569,7 +3610,26 @@
     {
      "label": "유튜브 · [김윤식/박시우] SnackPaper 💚 (1)",
      "url": "https://www.youtube.com/watch?v=0qhNi9xblk0"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/0qhNi9xblk0.jpg"
+   ],
+   "thumb": "assets/youtube/0qhNi9xblk0.jpg"
+  },
+  {
+   "id": "2026-07-24-youtube",
+   "date": "2026-07-24",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 7/24 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · 인간 대형견 댕댕이 찹츄 윤식이 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/jiNFTnOXey4"
@@ -3580,11 +3640,10 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/0qhNi9xblk0.jpg",
     "assets/youtube/jiNFTnOXey4.jpg",
     "assets/youtube/vzx2B4jfmRs.jpg"
    ],
-   "thumb": "assets/youtube/0qhNi9xblk0.jpg"
+   "thumb": "assets/youtube/jiNFTnOXey4.jpg"
   },
   {
    "id": "2026-07-24-xhs-6a62f40e",
@@ -3648,9 +3707,9 @@
   {
    "id": "2026-07-25-youtube",
    "date": "2026-07-25",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 7/25 (영상 3편 · 쇼츠 3편)",
+   "title": "유튜브 — 7/25 (영상 3편)",
    "caption": "",
    "tags": [
     "Snack Paper"
@@ -3667,7 +3726,28 @@
     {
      "label": "유튜브 · [김윤식/박시우] SnackPaper 🖤❤️ (3)",
      "url": "https://www.youtube.com/watch?v=ktINH5aWNAc"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/C7sOs-8vQ8o.jpg",
+    "assets/youtube/4Mv5dJDgibk.jpg",
+    "assets/youtube/ktINH5aWNAc.jpg"
+   ],
+   "thumb": "assets/youtube/C7sOs-8vQ8o.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-07-25-youtube-fan",
+   "date": "2026-07-25",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 7/25 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · 사랑 듬뿍 받는 윤식이 💕 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/VechYUM4lY4"
@@ -3682,11 +3762,11 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/C7sOs-8vQ8o.jpg",
-    "assets/youtube/4Mv5dJDgibk.jpg",
-    "assets/youtube/ktINH5aWNAc.jpg"
+    "assets/youtube/VechYUM4lY4.jpg",
+    "assets/youtube/dBINn_O3gwo.jpg",
+    "assets/youtube/rN5RqZ8Je5w.jpg"
    ],
-   "thumb": "assets/youtube/C7sOs-8vQ8o.jpg"
+   "thumb": "assets/youtube/VechYUM4lY4.jpg"
   },
   {
    "id": "2026-07-25-xhs-6a644900",
@@ -3723,9 +3803,9 @@
   {
    "id": "2026-07-26-youtube",
    "date": "2026-07-26",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 7/26 (영상 4편 · 쇼츠 2편)",
+   "title": "유튜브 — 7/26 (영상 4편)",
    "caption": "",
    "tags": [
     "Snack Paper"
@@ -3746,7 +3826,28 @@
     {
      "label": "유튜브 · [김윤식/박시우] SnackPaper 🖤🤍",
      "url": "https://www.youtube.com/watch?v=edVUBNcWWuE"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/p2iqcO_R2HY.jpg",
+    "assets/youtube/h8Mc-QTJA40.jpg",
+    "assets/youtube/uWg5BMkpF5o.jpg"
+   ],
+   "thumb": "assets/youtube/p2iqcO_R2HY.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-07-26-youtube-fan",
+   "date": "2026-07-26",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 7/26 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 260726 샤오홍슈 ( Xiaohongshu ) - chocolate 🍫🍪 #YoonZip #김",
      "url": "https://www.youtube.com/shorts/Fuwvk_V0F2E"
@@ -3757,11 +3858,10 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/p2iqcO_R2HY.jpg",
-    "assets/youtube/h8Mc-QTJA40.jpg",
-    "assets/youtube/uWg5BMkpF5o.jpg"
+    "assets/youtube/Fuwvk_V0F2E.jpg",
+    "assets/youtube/sDTDueaMW20.jpg"
    ],
-   "thumb": "assets/youtube/p2iqcO_R2HY.jpg"
+   "thumb": "assets/youtube/Fuwvk_V0F2E.jpg"
   },
   {
    "id": "2026-07-26-xhs-6a65efcd",
@@ -3825,7 +3925,7 @@
   {
    "id": "2026-07-27-youtube",
    "date": "2026-07-27",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 7/27 (쇼츠 3편)",
    "caption": "",
@@ -3855,7 +3955,7 @@
   {
    "id": "2026-07-28-youtube",
    "date": "2026-07-28",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 7/28 (영상 1편 · 쇼츠 1편)",
    "caption": "",
@@ -3881,9 +3981,9 @@
   {
    "id": "2026-07-29-youtube",
    "date": "2026-07-29",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 7/29 (영상 1편 · 쇼츠 1편)",
+   "title": "유튜브 — 7/29 (영상 1편)",
    "caption": "",
    "tags": [
     "LOADING U"
@@ -3892,17 +3992,35 @@
     {
      "label": "유튜브 · [김윤식/박시우] LOADING U Magazine - 260729 #TheProsecutorsProposa",
      "url": "https://www.youtube.com/watch?v=nl4BQcGS58I"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/nl4BQcGS58I.jpg"
+   ],
+   "thumb": "assets/youtube/nl4BQcGS58I.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-07-29-youtube-fan",
+   "date": "2026-07-29",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 7/29 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · 윤식이의 최애 셔츠 👔💕 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/80tg0-3T--4"
     }
    ],
    "thumbs": [
-    "assets/youtube/nl4BQcGS58I.jpg",
     "assets/youtube/80tg0-3T--4.jpg"
    ],
-   "thumb": "assets/youtube/nl4BQcGS58I.jpg"
+   "thumb": "assets/youtube/80tg0-3T--4.jpg"
   },
   {
    "id": "2026-07-29-xhs-6a69ef27",
@@ -3941,9 +4059,9 @@
   {
    "id": "2026-07-30-youtube",
    "date": "2026-07-30",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 7/30 (영상 2편 · 쇼츠 3편)",
+   "title": "유튜브 — 7/30 (영상 1편 · 쇼츠 3편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -3952,10 +4070,6 @@
     {
      "label": "유튜브 · [김윤식] 爱我请举手 Weibo 260730 -  #김윤식 #kimyoonsik #Xiaohongshu #Y",
      "url": "https://www.youtube.com/watch?v=jWKL8ylS5Lc"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 🖤 - #김윤식 #박시우 #검사실의제안 #theprosecutorsp",
-     "url": "https://www.youtube.com/watch?v=1NGytYLnx4M"
     },
     {
      "label": "유튜브 · [김윤식] 跨海FUN送中 Weibo 260730 -  #김윤식 #kimyoonsik #Xiaohongshu ",
@@ -3972,10 +4086,33 @@
    ],
    "thumbs": [
     "assets/youtube/jWKL8ylS5Lc.jpg",
-    "assets/youtube/1NGytYLnx4M.jpg",
-    "assets/youtube/djlQGZEvoWQ.jpg"
+    "assets/youtube/djlQGZEvoWQ.jpg",
+    "assets/youtube/Y3evLNT3zq8.jpg"
    ],
    "thumb": "assets/youtube/jWKL8ylS5Lc.jpg"
+  },
+  {
+   "id": "2026-07-30-youtube-mag",
+   "date": "2026-07-30",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 7/30 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "Snack Paper"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper 🖤 - #김윤식 #박시우 #검사실의제안 #theprosecutorsp",
+     "url": "https://www.youtube.com/watch?v=1NGytYLnx4M"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/1NGytYLnx4M.jpg"
+   ],
+   "thumb": "assets/youtube/1NGytYLnx4M.jpg"
   },
   {
    "id": "2026-07-30-xhs-6a6ae9f4",
@@ -4044,7 +4181,7 @@
   {
    "id": "2026-07-31-loading-u-cover",
    "date": "2026-07-31",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "LOADING MAGAZINE 2026.07 커버 화보 (8장)",
    "caption": "",
@@ -4078,25 +4215,17 @@
   {
    "id": "2026-07-31-youtube",
    "date": "2026-07-31",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 7/31 (영상 1편 · 쇼츠 3편)",
+   "title": "유튜브 — 7/31 (영상 1편 · 쇼츠 1편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "Snack Paper"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식/박시우] Snack Paper 인터뷰 (1) 💚 260731 - #김윤식 #박시우 #검사실의제안 #",
      "url": "https://www.youtube.com/watch?v=lbEq4dPoeDc"
-    },
-    {
-     "label": "유튜브 · 윤식이형 첫인상은 도베르만 현인상은 골든 리트리버 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprose",
-     "url": "https://www.youtube.com/shorts/SVLi69wtEvU"
-    },
-    {
-     "label": "유튜브 · 시우의 왼쪽 허벅지는 제껍니다 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorspropo",
-     "url": "https://www.youtube.com/shorts/bH0Bk6jdRug"
     },
     {
      "label": "유튜브 · 윤식,시우 매거진 비하인드 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposa",
@@ -4105,15 +4234,42 @@
    ],
    "thumbs": [
     "assets/youtube/lbEq4dPoeDc.jpg",
+    "assets/youtube/pHRniB6R4f0.jpg"
+   ],
+   "thumb": "assets/youtube/lbEq4dPoeDc.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-07-31-youtube-fan",
+   "date": "2026-07-31",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 7/31 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · 윤식이형 첫인상은 도베르만 현인상은 골든 리트리버 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprose",
+     "url": "https://www.youtube.com/shorts/SVLi69wtEvU"
+    },
+    {
+     "label": "유튜브 · 시우의 왼쪽 허벅지는 제껍니다 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorspropo",
+     "url": "https://www.youtube.com/shorts/bH0Bk6jdRug"
+    }
+   ],
+   "thumbs": [
     "assets/youtube/SVLi69wtEvU.jpg",
     "assets/youtube/bH0Bk6jdRug.jpg"
    ],
-   "thumb": "assets/youtube/lbEq4dPoeDc.jpg"
+   "thumb": "assets/youtube/SVLi69wtEvU.jpg"
   },
   {
    "id": "2026-08-01-youtube",
    "date": "2026-08-01",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/1 (쇼츠 2편)",
    "caption": "",
@@ -4137,20 +4293,39 @@
    "thumb": "assets/youtube/3WByVZVIJP4.jpg"
   },
   {
-   "id": "2026-08-02-youtube",
+   "id": "2026-08-02-youtube-mag",
    "date": "2026-08-02",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 8/2 (영상 1편 · 쇼츠 2편)",
+   "title": "유튜브 — 8/2 (영상 1편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "피가로"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식/박시우] Madame Figaro 프리뷰  🐶🐰 260802 -  #김윤식 #박시우 #검사실의제안 ",
      "url": "https://www.youtube.com/watch?v=YZuuc-EmcVE"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/YZuuc-EmcVE.jpg"
+   ],
+   "thumb": "assets/youtube/YZuuc-EmcVE.jpg"
+  },
+  {
+   "id": "2026-08-02-youtube",
+   "date": "2026-08-02",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/2 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 어떤 윤식이가 좋으신가요? 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/E9RqdYRwNzc"
@@ -4161,16 +4336,15 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/YZuuc-EmcVE.jpg",
     "assets/youtube/E9RqdYRwNzc.jpg",
     "assets/youtube/rTeWX8KZJJU.jpg"
    ],
-   "thumb": "assets/youtube/YZuuc-EmcVE.jpg"
+   "thumb": "assets/youtube/E9RqdYRwNzc.jpg"
   },
   {
    "id": "2026-08-03-loading-u-behind",
    "date": "2026-08-03",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "LOADING MAGAZINE — 비하인드 컷 (8장)",
    "caption": "",
@@ -4202,20 +4376,49 @@
    "thumb": "assets/mag/loadingu_bh_01.jpg"
   },
   {
-   "id": "2026-08-03-youtube",
+   "id": "2026-08-03-youtube-mag",
    "date": "2026-08-03",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 8/3 (영상 1편 · 쇼츠 7편)",
+   "title": "유튜브 — 8/3 (영상 1편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "피가로"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식/박시우] Madame Figaro Hommes China August 2026 인터뷰 1 - #김윤",
      "url": "https://www.youtube.com/watch?v=iQOdQJS9rBg"
     },
+    {
+     "label": "유튜브 · [김윤식/박시우]  Madame Figaro Hommes China August 2026 - #김윤식 #박시",
+     "url": "https://www.youtube.com/shorts/nvj74qLh0ZM"
+    },
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper 260803 - #김윤식 #박시우 #검사실의제안 #theprosecu",
+     "url": "https://www.youtube.com/shorts/xi3OVmHc5CM"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/iQOdQJS9rBg.jpg",
+    "assets/youtube/nvj74qLh0ZM.jpg",
+    "assets/youtube/xi3OVmHc5CM.jpg"
+   ],
+   "thumb": "assets/youtube/iQOdQJS9rBg.jpg"
+  },
+  {
+   "id": "2026-08-03-youtube",
+   "date": "2026-08-03",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/3 (쇼츠 5편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 绿色同行交通卡 (1) 260803 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/2R_OFt_6WPE"
@@ -4233,29 +4436,21 @@
      "url": "https://www.youtube.com/shorts/Zvk7dBp5uhU"
     },
     {
-     "label": "유튜브 · [김윤식/박시우]  Madame Figaro Hommes China August 2026 - #김윤식 #박시",
-     "url": "https://www.youtube.com/shorts/nvj74qLh0ZM"
-    },
-    {
      "label": "유튜브 · 나도 맛집 가고 캠핑 가는거 좋아해 형 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutors",
      "url": "https://www.youtube.com/shorts/x4Lw8LzSIak"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 260803 - #김윤식 #박시우 #검사실의제안 #theprosecu",
-     "url": "https://www.youtube.com/shorts/xi3OVmHc5CM"
     }
    ],
    "thumbs": [
-    "assets/youtube/iQOdQJS9rBg.jpg",
     "assets/youtube/2R_OFt_6WPE.jpg",
-    "assets/youtube/r1VjyOS18No.jpg"
+    "assets/youtube/r1VjyOS18No.jpg",
+    "assets/youtube/VVYaRGhqNj8.jpg"
    ],
-   "thumb": "assets/youtube/iQOdQJS9rBg.jpg"
+   "thumb": "assets/youtube/2R_OFt_6WPE.jpg"
   },
   {
    "id": "2026-08-04-figaro-hommes-1",
    "date": "2026-08-04",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "마담 피가로 오뜨 — 인스타그램 화보 1 (12장)",
    "caption": "",
@@ -4293,7 +4488,7 @@
   {
    "id": "2026-08-04-figaro-hommes-2",
    "date": "2026-08-04",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "마담 피가로 오뜨 — 인스타그램 화보 2 (16장)",
    "caption": "",
@@ -4333,14 +4528,14 @@
    "thumb": "assets/mag/figaro2_01.jpg"
   },
   {
-   "id": "2026-08-04-youtube",
+   "id": "2026-08-04-youtube-mag",
    "date": "2026-08-04",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 8/4 (영상 4편 · 쇼츠 9편)",
+   "title": "유튜브 — 8/4 (영상 3편 · 쇼츠 1편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "피가로"
    ],
    "links": [
     {
@@ -4356,9 +4551,53 @@
      "url": "https://www.youtube.com/watch?v=FsQz244zxf4"
     },
     {
+     "label": "유튜브 · [김윤식/박시우] Figaro Behind 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecuto",
+     "url": "https://www.youtube.com/shorts/cA-jT-enmRs"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/nwyE8IED6zM.jpg",
+    "assets/youtube/sP0XPiQBzf0.jpg",
+    "assets/youtube/FsQz244zxf4.jpg"
+   ],
+   "thumb": "assets/youtube/nwyE8IED6zM.jpg"
+  },
+  {
+   "id": "2026-08-04-youtube-brand",
+   "date": "2026-08-04",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/4 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "绿色出行交通卡"
+   ],
+   "links": [
+    {
      "label": "유튜브 · [김윤식] 绿色出行交通卡 샤오홍슈 웨이보 (1) 260804 -  #김윤식 #kimyoonsik #Xiaoh",
      "url": "https://www.youtube.com/watch?v=a1zLYMPHdME"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/a1zLYMPHdME.jpg"
+   ],
+   "thumb": "assets/youtube/a1zLYMPHdME.jpg"
+  },
+  {
+   "id": "2026-08-04-youtube",
+   "date": "2026-08-04",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/4 (쇼츠 8편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 빠른 시일 내에 두분 캠핑 약속 잡으시길 👀🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecuto",
      "url": "https://www.youtube.com/shorts/0sgBrEYq9aw"
@@ -4380,10 +4619,6 @@
      "url": "https://www.youtube.com/shorts/J-pUYd4Rvo0"
     },
     {
-     "label": "유튜브 · [김윤식/박시우] Figaro Behind 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecuto",
-     "url": "https://www.youtube.com/shorts/cA-jT-enmRs"
-    },
-    {
      "label": "유튜브 · [김윤식] 绿色同行交通卡 샤오홍슈 김윤식의 음성 메세지 260804 -  #김윤식 #kimyoonsik #X",
      "url": "https://www.youtube.com/shorts/jM8oKz24FYs"
     },
@@ -4397,18 +4632,18 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/nwyE8IED6zM.jpg",
-    "assets/youtube/sP0XPiQBzf0.jpg",
-    "assets/youtube/FsQz244zxf4.jpg"
+    "assets/youtube/0sgBrEYq9aw.jpg",
+    "assets/youtube/1jH82U1V3Qc.jpg",
+    "assets/youtube/8BvyMcQ83Uk.jpg"
    ],
-   "thumb": "assets/youtube/nwyE8IED6zM.jpg"
+   "thumb": "assets/youtube/0sgBrEYq9aw.jpg"
   },
   {
    "id": "2026-08-05-youtube",
    "date": "2026-08-05",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/5 (영상 2편 · 쇼츠 11편)",
+   "title": "유튜브 — 8/5 (영상 2편 · 쇼츠 5편)",
    "caption": "",
    "tags": [
     "绿色出行交通卡"
@@ -4435,20 +4670,37 @@
      "url": "https://www.youtube.com/shorts/iSdZMUFTuCE"
     },
     {
-     "label": "유튜브 · [김윤식] 웨이보 260805 -  #김윤식 #kimyoonsik  #YoonZip",
-     "url": "https://www.youtube.com/shorts/8Xeb_-etRHA"
-    },
-    {
      "label": "유튜브 · [김윤식] MooeKiss 도우인 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/FYIA8X99aiA"
     },
     {
      "label": "유튜브 · [김윤식] MooeKiss x YoonSik 💕 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/IWUmbAcdKjw"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Y4OMYTRBuDQ.jpg",
+    "assets/youtube/TlJX3Yhme7I.jpg",
+    "assets/youtube/RpL2nw4ceeo.jpg"
+   ],
+   "thumb": "assets/youtube/Y4OMYTRBuDQ.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-08-05-youtube-fan",
+   "date": "2026-08-05",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/5 (쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
-     "label": "유튜브 · [김윤식] 샤오홍슈 '마담피가로 비하인드 영상' 260805 -  #김윤식 #kimyoonsik #Xiaoh",
-     "url": "https://www.youtube.com/shorts/WHCDVDO-MKQ"
+     "label": "유튜브 · [김윤식] 웨이보 260805 -  #김윤식 #kimyoonsik  #YoonZip",
+     "url": "https://www.youtube.com/shorts/8Xeb_-etRHA"
     },
     {
      "label": "유튜브 · 오랜만에 느껴보는 설렘 🐶🐰 - #김윤식 #박시우 #kimyoonsik #parksiwoo",
@@ -4461,18 +4713,42 @@
     {
      "label": "유튜브 · 검사실의 제안에서 형이 제일 나이 많다고 생각했어 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprose",
      "url": "https://www.youtube.com/shorts/lzHHKLW8x3s"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/8Xeb_-etRHA.jpg",
+    "assets/youtube/_Tz-mbMtivs.jpg",
+    "assets/youtube/dar1FCyxrQY.jpg"
+   ],
+   "thumb": "assets/youtube/8Xeb_-etRHA.jpg"
+  },
+  {
+   "id": "2026-08-05-youtube-mag",
+   "date": "2026-08-05",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/5 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "피가로"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] 샤오홍슈 '마담피가로 비하인드 영상' 260805 -  #김윤식 #kimyoonsik #Xiaoh",
+     "url": "https://www.youtube.com/shorts/WHCDVDO-MKQ"
     },
     {
      "label": "유튜브 · [김윤식] 인스타그램 260805 '피가로' 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecut",
      "url": "https://www.youtube.com/shorts/s7QPoDAwgzM"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/Y4OMYTRBuDQ.jpg",
-    "assets/youtube/TlJX3Yhme7I.jpg",
-    "assets/youtube/RpL2nw4ceeo.jpg"
+    "assets/youtube/WHCDVDO-MKQ.jpg",
+    "assets/youtube/s7QPoDAwgzM.jpg"
    ],
-   "thumb": "assets/youtube/Y4OMYTRBuDQ.jpg"
+   "thumb": "assets/youtube/WHCDVDO-MKQ.jpg"
   },
   {
    "id": "2026-08-05-xhs-6a72e85e",
@@ -4515,12 +4791,12 @@
   {
    "id": "2026-08-06-youtube",
    "date": "2026-08-06",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/6 (영상 2편 · 쇼츠 8편)",
+   "title": "유튜브 — 8/6 (영상 2편 · 쇼츠 5편)",
    "caption": "",
    "tags": [
-    "MooeKiss"
+    "绿色出行交通卡"
    ],
    "links": [
     {
@@ -4548,12 +4824,33 @@
      "url": "https://www.youtube.com/shorts/MQ1T8b9R5cg"
     },
     {
-     "label": "유튜브 · 윤식아 아침이야 일어나! 🐶 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/QTcqi2idrag"
-    },
-    {
      "label": "유튜브 · [김윤식] MooeKiss Douyin 도우인 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/i7kHkIU0RXo"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/UtbGhnUFfS0.jpg",
+    "assets/youtube/0R0F0YBrUMA.jpg",
+    "assets/youtube/JRPbo3d0psA.jpg"
+   ],
+   "thumb": "assets/youtube/UtbGhnUFfS0.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-08-06-youtube-fan",
+   "date": "2026-08-06",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/6 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · 윤식아 아침이야 일어나! 🐶 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/QTcqi2idrag"
     },
     {
      "label": "유튜브 · 저희는 이제 빠질테니 뒤는 알아서... 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutors",
@@ -4565,11 +4862,11 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/UtbGhnUFfS0.jpg",
-    "assets/youtube/0R0F0YBrUMA.jpg",
-    "assets/youtube/JRPbo3d0psA.jpg"
+    "assets/youtube/QTcqi2idrag.jpg",
+    "assets/youtube/p1rRR3-rynk.jpg",
+    "assets/youtube/pBYcuY--uFE.jpg"
    ],
-   "thumb": "assets/youtube/UtbGhnUFfS0.jpg"
+   "thumb": "assets/youtube/QTcqi2idrag.jpg"
   },
   {
    "id": "2026-08-06-anicent-Dbrl2YImZP8",
@@ -4695,14 +4992,14 @@
    "thumb": "assets/youtube/4NACQU4HnKo.jpg"
   },
   {
-   "id": "2026-08-07-youtube",
+   "id": "2026-08-07-youtube-brand",
    "date": "2026-08-07",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/7 (영상 2편 · 쇼츠 8편)",
+   "title": "유튜브 — 8/7 (영상 2편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "绿色出行交通卡"
    ],
    "links": [
     {
@@ -4712,7 +5009,27 @@
     {
      "label": "유튜브 · [김윤식] 绿色出行交通卡 샤오홍슈 -  #김윤식 #kimyoonsik #Xiaohongshu #YoonZip",
      "url": "https://www.youtube.com/watch?v=Rpz-yXLfKf4"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/3178IXhvMJs.jpg",
+    "assets/youtube/Rpz-yXLfKf4.jpg"
+   ],
+   "thumb": "assets/youtube/3178IXhvMJs.jpg"
+  },
+  {
+   "id": "2026-08-07-youtube",
+   "date": "2026-08-07",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/7 (쇼츠 8편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 시우 스타일의 옷... 설마 오늘 입은 옷이? 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecu",
      "url": "https://www.youtube.com/shorts/3IPJhvJPKhE"
@@ -4747,11 +5064,11 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/3178IXhvMJs.jpg",
-    "assets/youtube/Rpz-yXLfKf4.jpg",
-    "assets/youtube/3IPJhvJPKhE.jpg"
+    "assets/youtube/3IPJhvJPKhE.jpg",
+    "assets/youtube/3_MXWxXDCng.jpg",
+    "assets/youtube/DO9wFsyom8g.jpg"
    ],
-   "thumb": "assets/youtube/3178IXhvMJs.jpg"
+   "thumb": "assets/youtube/3IPJhvJPKhE.jpg"
   },
   {
    "id": "2026-08-07-xhs-6a75c618",
@@ -4824,20 +5141,39 @@
    ]
   },
   {
-   "id": "2026-08-08-youtube",
+   "id": "2026-08-08-youtube-brand",
    "date": "2026-08-08",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/8 (쇼츠 4편)",
+   "title": "유튜브 — 8/8 (쇼츠 1편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "MooeKiss"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] MooeKiss 도우인 douyin - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/8WktkuN0k0c"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/8WktkuN0k0c.jpg"
+   ],
+   "thumb": "assets/youtube/8WktkuN0k0c.jpg"
+  },
+  {
+   "id": "2026-08-08-youtube",
+   "date": "2026-08-08",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/8 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 서로에게 고맙고 오래오래 함께 하고 싶은 사이 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecu",
      "url": "https://www.youtube.com/shorts/Mb9yIHtGpiQ"
@@ -4852,18 +5188,18 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/8WktkuN0k0c.jpg",
     "assets/youtube/Mb9yIHtGpiQ.jpg",
-    "assets/youtube/jfeVihsWPgE.jpg"
+    "assets/youtube/jfeVihsWPgE.jpg",
+    "assets/youtube/w15uheMA7I8.jpg"
    ],
-   "thumb": "assets/youtube/8WktkuN0k0c.jpg"
+   "thumb": "assets/youtube/Mb9yIHtGpiQ.jpg"
   },
   {
    "id": "2026-08-09-youtube",
    "date": "2026-08-09",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/9 (영상 3편 · 쇼츠 4편)",
+   "title": "유튜브 — 8/9 (영상 2편 · 쇼츠 4편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -4876,10 +5212,6 @@
     {
      "label": "유튜브 · [김윤식] 谢谢你们 属于我们的一个美好的小回忆❤️ 샤오홍슈 260809 - #允植YoonZip #金允植 #KI",
      "url": "https://www.youtube.com/watch?v=SR9FXGpUpOk"
-    },
-    {
-     "label": "유튜브 · [김윤식] XCrossOver x KIMYOONSIK - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=rniarjGaPwM"
     },
     {
      "label": "유튜브 · [김윤식] 马上见 🫶⚡️샤오홍슈 260809 -  #김윤식 #kimyoonsik #Xiaohongshu #Y",
@@ -4901,9 +5233,32 @@
    "thumbs": [
     "assets/youtube/ubi9Qf3ih08.jpg",
     "assets/youtube/SR9FXGpUpOk.jpg",
-    "assets/youtube/rniarjGaPwM.jpg"
+    "assets/youtube/Sjz4tdmZ-tM.jpg"
    ],
    "thumb": "assets/youtube/ubi9Qf3ih08.jpg"
+  },
+  {
+   "id": "2026-08-09-youtube-brand",
+   "date": "2026-08-09",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/9 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "XCrossOver"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] XCrossOver x KIMYOONSIK - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=rniarjGaPwM"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/rniarjGaPwM.jpg"
+   ],
+   "thumb": "assets/youtube/rniarjGaPwM.jpg"
   },
   {
    "id": "2026-08-09-xhs-6a780ad0",
@@ -4947,7 +5302,7 @@
    "id": "2026-08-09-stage-donghwa-macau1-rehearsal",
    "date": "2026-08-09",
    "time": "16:59",
-   "platform": "promo",
+   "platform": "weibo",
    "kind": "video",
    "title": "동화(童话) 마카오 Vol.1 — 리허설 영상 (웨이보 원본, 3분 54초)",
    "caption": "像做梦一样的瞬间，谢谢大家的大合唱❤️\n\n#允植yoonzip# #跨海超时光#",
@@ -5027,7 +5382,7 @@
    "id": "2026-08-09-anicent-Db0f538vnig",
    "date": "2026-08-09",
    "time": "22:01",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — 光良 - 童话",
    "caption": "| 김윤식\n\n光良 - 童话\n(📸 ANICCAM_KIMYOONSIK)\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -5094,20 +5449,39 @@
    ]
   },
   {
-   "id": "2026-08-10-youtube",
+   "id": "2026-08-10-youtube-brand",
    "date": "2026-08-10",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/10 (영상 1편 · 쇼츠 5편)",
+   "title": "유튜브 — 8/10 (영상 1편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "绿色出行交通卡"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 绿色出行交通卡 샤오홍슈 260810 -  #김윤식 #kimyoonsik #Xiaohongshu #",
      "url": "https://www.youtube.com/watch?v=xIoBiZrWFAQ"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/xIoBiZrWFAQ.jpg"
+   ],
+   "thumb": "assets/youtube/xIoBiZrWFAQ.jpg"
+  },
+  {
+   "id": "2026-08-10-youtube",
+   "date": "2026-08-10",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/10 (쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 윤식이 러닝메이트 강재원 연기 모음 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/8GUSO4NbKcE"
@@ -5123,18 +5497,37 @@
     {
      "label": "유튜브 · 형과의 손 크기 차이 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
      "url": "https://www.youtube.com/shorts/s3hV6MX9XdU"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/8GUSO4NbKcE.jpg",
+    "assets/youtube/9ZNGZp1rFtw.jpg",
+    "assets/youtube/M-eyGn8CrGA.jpg"
+   ],
+   "thumb": "assets/youtube/8GUSO4NbKcE.jpg"
+  },
+  {
+   "id": "2026-08-10-youtube-mag",
+   "date": "2026-08-10",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/10 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "매거진"
+   ],
+   "links": [
     {
      "label": "유튜브 · 매거진 비하인드 맛집 (외로워서 못살겠다 🤧) - #김윤식 #박시우 #검사실의제안 #theprosecutor",
      "url": "https://www.youtube.com/shorts/tym_kvww3TU"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/xIoBiZrWFAQ.jpg",
-    "assets/youtube/8GUSO4NbKcE.jpg",
-    "assets/youtube/9ZNGZp1rFtw.jpg"
+    "assets/youtube/tym_kvww3TU.jpg"
    ],
-   "thumb": "assets/youtube/xIoBiZrWFAQ.jpg"
+   "thumb": "assets/youtube/tym_kvww3TU.jpg"
   },
   {
    "id": "2026-08-10-anicent-Db2EQY6xMp_",
@@ -5172,7 +5565,7 @@
    "id": "2026-08-10-anicent-Db20s0lESx4",
    "date": "2026-08-10",
    "time": "19:41",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애닉이엔티 — 📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶",
    "caption": "| 김윤식\n⠀\n📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶\n𝙱𝙴𝙷𝙸𝙽𝙳 𝙲𝚄𝚃✨\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -5238,9 +5631,9 @@
   {
    "id": "2026-08-11-youtube",
    "date": "2026-08-11",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/11 (쇼츠 5편)",
+   "title": "유튜브 — 8/11 (쇼츠 4편)",
    "caption": "",
    "tags": [
     "팬미팅"
@@ -5261,10 +5654,6 @@
     {
      "label": "유튜브 · [김윤식] X Cross Over 샤오홍슈 -  #김윤식 #kimyoonsik #Xiaohongshu",
      "url": "https://www.youtube.com/shorts/leOP1H6N0Mk"
-    },
-    {
-     "label": "유튜브 · [김윤식] MooeKiss 샤오홍슈 260811 -  #김윤식 #kimyoonsik #Xiaohongshu",
-     "url": "https://www.youtube.com/shorts/utERzX0EyUg"
     }
    ],
    "thumbs": [
@@ -5273,6 +5662,29 @@
     "assets/youtube/K_EIcr8PSsU.jpg"
    ],
    "thumb": "assets/youtube/-z1dkFQfjxg.jpg"
+  },
+  {
+   "id": "2026-08-11-youtube-brand",
+   "date": "2026-08-11",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/11 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "MooeKiss"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] MooeKiss 샤오홍슈 260811 -  #김윤식 #kimyoonsik #Xiaohongshu",
+     "url": "https://www.youtube.com/shorts/utERzX0EyUg"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/utERzX0EyUg.jpg"
+   ],
+   "thumb": "assets/youtube/utERzX0EyUg.jpg"
   },
   {
    "id": "2026-08-11-anicent-Db5QJ1jBtjj",
@@ -5309,7 +5721,7 @@
   {
    "id": "2026-08-12-youtube",
    "date": "2026-08-12",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/12 (쇼츠 2편)",
    "caption": "",
@@ -5335,7 +5747,7 @@
   {
    "id": "2026-08-13-youtube",
    "date": "2026-08-13",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/13 (영상 1편 · 쇼츠 2편)",
    "caption": "",
@@ -5366,7 +5778,7 @@
   {
    "id": "2026-08-14-youtube",
    "date": "2026-08-14",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/14 (영상 3편 · 쇼츠 2편)",
    "caption": "",
@@ -5443,7 +5855,7 @@
   {
    "id": "2026-08-15-youtube",
    "date": "2026-08-15",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/15 (쇼츠 3편)",
    "caption": "",
@@ -5474,7 +5886,7 @@
   {
    "id": "2026-08-16-youtube",
    "date": "2026-08-16",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/16 (쇼츠 2편)",
    "caption": "",
@@ -5521,9 +5933,9 @@
   {
    "id": "2026-08-17-youtube",
    "date": "2026-08-17",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/17 (쇼츠 6편)",
+   "title": "유튜브 — 8/17 (쇼츠 5편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -5536,10 +5948,6 @@
     {
      "label": "유튜브 · 대답은 키스로 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
      "url": "https://www.youtube.com/shorts/IZ2G3MTiwQ4"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] SEROVA - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
-     "url": "https://www.youtube.com/shorts/WDwKUR8t7ws"
     },
     {
      "label": "유튜브 · 넥타이 정리 하는데 수줍을 이유가? 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorspr",
@@ -5556,9 +5964,33 @@
    ],
    "thumbs": [
     "assets/youtube/G1hKEcXDRTM.jpg",
-    "assets/youtube/IZ2G3MTiwQ4.jpg"
+    "assets/youtube/IZ2G3MTiwQ4.jpg",
+    "assets/youtube/YtGAZczZzP8.jpg"
    ],
    "thumb": "assets/youtube/G1hKEcXDRTM.jpg"
+  },
+  {
+   "id": "2026-08-17-youtube-brand",
+   "date": "2026-08-17",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/17 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "SEROVA"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] SEROVA - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
+     "url": "https://www.youtube.com/shorts/WDwKUR8t7ws"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/WDwKUR8t7ws.jpg"
+   ],
+   "thumb": "assets/youtube/WDwKUR8t7ws.jpg"
   },
   {
    "id": "2026-08-17-anicent-DcICogaj_eS",
@@ -5590,7 +6022,7 @@
   {
    "id": "2026-08-18-youtube",
    "date": "2026-08-18",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/18 (쇼츠 3편)",
    "caption": "",
@@ -5644,12 +6076,12 @@
   {
    "id": "2026-08-19-youtube",
    "date": "2026-08-19",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/19 (영상 2편 · 쇼츠 5편)",
+   "title": "유튜브 — 8/19 (영상 1편 · 쇼츠 3편)",
    "caption": "",
    "tags": [
-    "Snack Paper"
+    "팬 영상"
    ],
    "links": [
     {
@@ -5657,16 +6089,8 @@
      "url": "https://www.youtube.com/watch?v=M3L8SJsVYnk"
     },
     {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 💚 260819 - #김윤식 #박시우 #검사실의제안 #theprose",
-     "url": "https://www.youtube.com/watch?v=dYG2N1wRT14"
-    },
-    {
      "label": "유튜브 · [김윤식] 七夕快乐💛 식빵좋아해요? 나는 소세지빵이 최애😋 샤오홍슈 260819 - #允植YoonZip #金",
      "url": "https://www.youtube.com/shorts/8ioEBAoENNE"
-    },
-    {
-     "label": "유튜브 · [김윤식] ROCKINGZOO 웨이보 260819 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/BQM6sq7greU"
     },
     {
      "label": "유튜브 · 시우의 웨이디엔 첫 라방 요약 🐰 -  #박시우 #parksiwoo",
@@ -5675,18 +6099,65 @@
     {
      "label": "유튜브 · 너무 맛있어서 축 처진 눈썹 귀여워 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/ZxijjeGyiXQ"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/M3L8SJsVYnk.jpg",
+    "assets/youtube/8ioEBAoENNE.jpg",
+    "assets/youtube/8FoiH-VCXmY.jpg"
+   ],
+   "thumb": "assets/youtube/M3L8SJsVYnk.jpg"
+  },
+  {
+   "id": "2026-08-19-youtube-mag",
+   "date": "2026-08-19",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/19 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "Snack Paper"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper 💚 260819 - #김윤식 #박시우 #검사실의제안 #theprose",
+     "url": "https://www.youtube.com/watch?v=dYG2N1wRT14"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/dYG2N1wRT14.jpg"
+   ],
+   "thumb": "assets/youtube/dYG2N1wRT14.jpg"
+  },
+  {
+   "id": "2026-08-19-youtube-brand",
+   "date": "2026-08-19",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/19 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "RockingZoo"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] ROCKINGZOO 웨이보 260819 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/BQM6sq7greU"
     },
     {
      "label": "유튜브 · [김윤식] Spês诗裴丝 샤오홍슈 260819 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/sleW00jfFM8"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/M3L8SJsVYnk.jpg",
-    "assets/youtube/dYG2N1wRT14.jpg",
-    "assets/youtube/8ioEBAoENNE.jpg"
+    "assets/youtube/BQM6sq7greU.jpg",
+    "assets/youtube/sleW00jfFM8.jpg"
    ],
-   "thumb": "assets/youtube/M3L8SJsVYnk.jpg"
+   "thumb": "assets/youtube/BQM6sq7greU.jpg"
   },
   {
    "id": "2026-08-19-xhs-6a853112",
@@ -5729,38 +6200,56 @@
   {
    "id": "2026-08-20-youtube",
    "date": "2026-08-20",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/20 (쇼츠 2편)",
+   "title": "유튜브 — 8/20 (쇼츠 1편)",
    "caption": "",
    "tags": [
-    "ROCKING ZOO"
+    "RockingZoo"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] ROCKING ZOO 웨이보 260820 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/d6WYnUaLabI"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/d6WYnUaLabI.jpg"
+   ],
+   "thumb": "assets/youtube/d6WYnUaLabI.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-08-20-youtube-fan",
+   "date": "2026-08-20",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/20 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · 윤식이 라디오 모음 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/q7Nle3PAM34"
     }
    ],
    "thumbs": [
-    "assets/youtube/d6WYnUaLabI.jpg",
     "assets/youtube/q7Nle3PAM34.jpg"
    ],
-   "thumb": "assets/youtube/d6WYnUaLabI.jpg"
+   "thumb": "assets/youtube/q7Nle3PAM34.jpg"
   },
   {
-   "id": "2026-08-21-youtube",
+   "id": "2026-08-21-youtube-brand",
    "date": "2026-08-21",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/21 (쇼츠 8편)",
+   "title": "유튜브 — 8/21 (쇼츠 3편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "RockingZoo"
    ],
    "links": [
     {
@@ -5774,11 +6263,51 @@
     {
      "label": "유튜브 · [김윤식] MOOE KISS 샤오홍슈 260821 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/99Gucp21diM"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/4yAEHq1pJyc.jpg",
+    "assets/youtube/7Y8Q1jU5YZ4.jpg",
+    "assets/youtube/99Gucp21diM.jpg"
+   ],
+   "thumb": "assets/youtube/4yAEHq1pJyc.jpg"
+  },
+  {
+   "id": "2026-08-21-youtube-mag",
+   "date": "2026-08-21",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/21 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "SUPER ELLE"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] Super ELLE 260821 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/_YU_I86aR8I"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/_YU_I86aR8I.jpg"
+   ],
+   "thumb": "assets/youtube/_YU_I86aR8I.jpg"
+  },
+  {
+   "id": "2026-08-21-youtube",
+   "date": "2026-08-21",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/21 (쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 웨이보 \"邀请大家来到金允植的动物园🦁🐼\" 260821 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/3gawmjEXWGM"
@@ -5797,11 +6326,11 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/4yAEHq1pJyc.jpg",
-    "assets/youtube/7Y8Q1jU5YZ4.jpg",
-    "assets/youtube/99Gucp21diM.jpg"
+    "assets/youtube/3gawmjEXWGM.jpg",
+    "assets/youtube/Kj64LUp8t2w.jpg",
+    "assets/youtube/SV99AlgOSLg.jpg"
    ],
-   "thumb": "assets/youtube/4yAEHq1pJyc.jpg"
+   "thumb": "assets/youtube/3gawmjEXWGM.jpg"
   },
   {
    "id": "2026-08-21-xhs-6a884540",
@@ -5844,7 +6373,7 @@
   {
    "id": "2026-08-22-youtube",
    "date": "2026-08-22",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 8/22 (영상 3편 · 쇼츠 10편)",
    "caption": "",
@@ -5991,12 +6520,12 @@
   {
    "id": "2026-08-23-youtube",
    "date": "2026-08-23",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/23 (영상 4편 · 쇼츠 9편)",
+   "title": "유튜브 — 8/23 (영상 4편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "Spes"
    ],
    "links": [
     {
@@ -6020,12 +6549,33 @@
      "url": "https://www.youtube.com/shorts/Ea6xrNB1kBc"
     },
     {
+     "label": "유튜브 · [김윤식] Spēs诗裴丝 웨이보 260823 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/k_R8M1VqrR8"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/IlOSUk6YVdg.jpg",
+    "assets/youtube/spbrgsBkeI0.jpg",
+    "assets/youtube/i67WdaOAlF0.jpg"
+   ],
+   "thumb": "assets/youtube/IlOSUk6YVdg.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-08-23-youtube-fan",
+   "date": "2026-08-23",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/23 (쇼츠 6편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
+    {
      "label": "유튜브 · [김윤식]\"다음부턴 장난 안치겠습니다..!TT \" 인스타그램 260823 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/bJz8FJ69Oj8"
-    },
-    {
-     "label": "유튜브 · [김윤식] SUPER ELLE 🖤 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/PUiNesZNqLY"
     },
     {
      "label": "유튜브 · 초면인 MC한테 애교 부리는 윤식이 🐶 - #김윤식 #kimyoonsik",
@@ -6040,10 +6590,6 @@
      "url": "https://www.youtube.com/shorts/hUemiilii60"
     },
     {
-     "label": "유튜브 · [김윤식] Spēs诗裴丝 웨이보 260823 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/k_R8M1VqrR8"
-    },
-    {
      "label": "유튜브 · [김윤식] 인스타그램 260823 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/lCY1Up4kAdc"
     },
@@ -6053,17 +6599,40 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/IlOSUk6YVdg.jpg",
-    "assets/youtube/spbrgsBkeI0.jpg",
-    "assets/youtube/i67WdaOAlF0.jpg"
+    "assets/youtube/bJz8FJ69Oj8.jpg",
+    "assets/youtube/WOAhN-YdMQ0.jpg",
+    "assets/youtube/c6wIpGzeLgI.jpg"
    ],
-   "thumb": "assets/youtube/IlOSUk6YVdg.jpg"
+   "thumb": "assets/youtube/bJz8FJ69Oj8.jpg"
+  },
+  {
+   "id": "2026-08-23-youtube-mag",
+   "date": "2026-08-23",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/23 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "SUPER ELLE"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] SUPER ELLE 🖤 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/PUiNesZNqLY"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/PUiNesZNqLY.jpg"
+   ],
+   "thumb": "assets/youtube/PUiNesZNqLY.jpg"
   },
   {
    "id": "2026-08-23-anicent-DcWOhv9vDq0",
    "date": "2026-08-23",
    "time": "00:23",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — 📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶",
    "caption": "| 김윤식\n⠀\n📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶\n𝚒𝚗 𝚜𝚎𝚘𝚞𝚕 ✨\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -6206,7 +6775,7 @@
   {
    "id": "2026-08-24-super-elle",
    "date": "2026-08-24",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "SUPER ELLE 2026.09 — 사진작가 공개 화보 (로고·무로고 24장)",
    "caption": "",
@@ -6256,9 +6825,9 @@
   {
    "id": "2026-08-24-youtube",
    "date": "2026-08-24",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/24 (영상 3편 · 쇼츠 3편)",
+   "title": "유튜브 — 8/24 (영상 1편 · 쇼츠 3편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -6267,14 +6836,6 @@
     {
      "label": "유튜브 · [김윤식/박시우]  inuffcompany FAN MEETING IN SEOUL Behind Film- #김",
      "url": "https://www.youtube.com/watch?v=B976sBK8XvQ"
-    },
-    {
-     "label": "유튜브 · [김윤식] Super ELLE 260824 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=6xc4793L1po"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] SEROVA 샤오홍슈 260824 - #김윤식 #박시우 #검사실의제안 #theprosecu",
-     "url": "https://www.youtube.com/watch?v=NDR6KWuZi6o"
     },
     {
      "label": "유튜브 · 그래도 시키면 곧 잘함 (🫳🏻복복) - #김윤식 #박시우 #검사실의제안 #theprosecutorspropo",
@@ -6291,16 +6852,62 @@
    ],
    "thumbs": [
     "assets/youtube/B976sBK8XvQ.jpg",
-    "assets/youtube/6xc4793L1po.jpg",
-    "assets/youtube/NDR6KWuZi6o.jpg"
+    "assets/youtube/1FtkVX4U5DQ.jpg",
+    "assets/youtube/ujIYI5faXrs.jpg"
    ],
    "thumb": "assets/youtube/B976sBK8XvQ.jpg"
+  },
+  {
+   "id": "2026-08-24-youtube-mag",
+   "date": "2026-08-24",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/24 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "SUPER ELLE"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Super ELLE 260824 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=6xc4793L1po"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/6xc4793L1po.jpg"
+   ],
+   "thumb": "assets/youtube/6xc4793L1po.jpg"
+  },
+  {
+   "id": "2026-08-24-youtube-brand",
+   "date": "2026-08-24",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/24 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "SEROVA"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] SEROVA 샤오홍슈 260824 - #김윤식 #박시우 #검사실의제안 #theprosecu",
+     "url": "https://www.youtube.com/watch?v=NDR6KWuZi6o"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/NDR6KWuZi6o.jpg"
+   ],
+   "thumb": "assets/youtube/NDR6KWuZi6o.jpg"
   },
   {
    "id": "2026-08-24-anicent-DcZ1VZlhufg",
    "date": "2026-08-24",
    "time": "10:00",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — 10cm-너에게 닿기를",
    "caption": "| 김윤식\n\n10cm-너에게 닿기를\n(📸 ANICCAM_KIMYOONSIK)\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -6483,9 +7090,9 @@
   {
    "id": "2026-08-25-youtube",
    "date": "2026-08-25",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/25 (영상 1편 · 쇼츠 7편)",
+   "title": "유튜브 — 8/25 (영상 1편 · 쇼츠 5편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -6494,10 +7101,6 @@
     {
      "label": "유튜브 · 검사실의 제안 마카오 팬미팅 - Salmonent IG",
      "url": "https://www.youtube.com/watch?v=iehe9O_-gIg"
-    },
-    {
-     "label": "유튜브 · [김윤식] spes诗裴丝 샤오홍슈 260825 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/9pGEnmcm-ww"
     },
     {
      "label": "유튜브 · 수면 부족 + 스케줄 3개 멍한 윤식이🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsp",
@@ -6518,28 +7121,52 @@
     {
      "label": "유튜브 · 윤식이한테 제대로 홀린 MC - #김윤식  #검사실의제안 #theprosecutorsproposal",
      "url": "https://www.youtube.com/shorts/tmEO9ARqrAs"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/iehe9O_-gIg.jpg",
+    "assets/youtube/G3gOil2aM34.jpg",
+    "assets/youtube/c4y0GBgbzsM.jpg"
+   ],
+   "thumb": "assets/youtube/iehe9O_-gIg.jpg"
+  },
+  {
+   "id": "2026-08-25-youtube-brand",
+   "date": "2026-08-25",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/25 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "Spes"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] spes诗裴丝 샤오홍슈 260825 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/9pGEnmcm-ww"
     },
     {
      "label": "유튜브 · [김윤식] Spes诗裴丝 샤오홍슈 260825 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/txS12LoQqUU"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/iehe9O_-gIg.jpg",
     "assets/youtube/9pGEnmcm-ww.jpg",
-    "assets/youtube/G3gOil2aM34.jpg"
+    "assets/youtube/txS12LoQqUU.jpg"
    ],
-   "thumb": "assets/youtube/iehe9O_-gIg.jpg"
+   "thumb": "assets/youtube/9pGEnmcm-ww.jpg"
   },
   {
-   "id": "2026-08-26-youtube",
+   "id": "2026-08-26-youtube-brand",
    "date": "2026-08-26",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/26 (쇼츠 6편)",
+   "title": "유튜브 — 8/26 (쇼츠 2편)",
    "caption": "",
    "tags": [
-    "Spes 诗裴丝"
+    "Spes"
    ],
    "links": [
     {
@@ -6549,11 +7176,50 @@
     {
      "label": "유튜브 · [김윤식] Spes (2) 샤오홍슈 260826 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/v5mBtm8NHEM"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/_cAXJdIuvbM.jpg",
+    "assets/youtube/v5mBtm8NHEM.jpg"
+   ],
+   "thumb": "assets/youtube/_cAXJdIuvbM.jpg"
+  },
+  {
+   "id": "2026-08-26-youtube-mag",
+   "date": "2026-08-26",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/26 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "SUPER ELLE"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] Super ELLE - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/Ldy2ZE3ZQOc"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/Ldy2ZE3ZQOc.jpg"
+   ],
+   "thumb": "assets/youtube/Ldy2ZE3ZQOc.jpg"
+  },
+  {
+   "id": "2026-08-26-youtube",
+   "date": "2026-08-26",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/26 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · 당신의 취향은? 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/egJtc6jw4W8"
@@ -6568,21 +7234,21 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/_cAXJdIuvbM.jpg",
-    "assets/youtube/v5mBtm8NHEM.jpg",
-    "assets/youtube/Ldy2ZE3ZQOc.jpg"
+    "assets/youtube/egJtc6jw4W8.jpg",
+    "assets/youtube/m2g_w-W-CJA.jpg",
+    "assets/youtube/qWChUbTpkwI.jpg"
    ],
-   "thumb": "assets/youtube/_cAXJdIuvbM.jpg"
+   "thumb": "assets/youtube/egJtc6jw4W8.jpg"
   },
   {
-   "id": "2026-08-27-youtube",
+   "id": "2026-08-27-youtube-mag",
    "date": "2026-08-27",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 8/27 (영상 3편 · 쇼츠 5편)",
+   "title": "유튜브 — 8/27 (영상 3편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "Snack Paper"
    ],
    "links": [
     {
@@ -6596,11 +7262,51 @@
     {
      "label": "유튜브 · [김윤식/박시우] Snack Paper《Summer Romance》260827 - #김윤식 #박시우 #검사실",
      "url": "https://www.youtube.com/watch?v=DZpuNlBOdxI"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/tgzGrEH1vZ0.jpg",
+    "assets/youtube/hWeT-J7P96E.jpg",
+    "assets/youtube/DZpuNlBOdxI.jpg"
+   ],
+   "thumb": "assets/youtube/tgzGrEH1vZ0.jpg"
+  },
+  {
+   "id": "2026-08-27-youtube-brand",
+   "date": "2026-08-27",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/27 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "Spes"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] Spes诗裴丝 샤오홍슈 260827 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/OGBgLu3uUuY"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/OGBgLu3uUuY.jpg"
+   ],
+   "thumb": "assets/youtube/OGBgLu3uUuY.jpg"
+  },
+  {
+   "id": "2026-08-27-youtube",
+   "date": "2026-08-27",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/27 (쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · 형 침대에 인형 없었는데? 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposa",
      "url": "https://www.youtube.com/shorts/A-EkWjMy0sk"
@@ -6619,18 +7325,18 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/tgzGrEH1vZ0.jpg",
-    "assets/youtube/hWeT-J7P96E.jpg",
-    "assets/youtube/DZpuNlBOdxI.jpg"
+    "assets/youtube/A-EkWjMy0sk.jpg",
+    "assets/youtube/ZQG7yCxEMXc.jpg",
+    "assets/youtube/eIrZ7FtTRmI.jpg"
    ],
-   "thumb": "assets/youtube/tgzGrEH1vZ0.jpg"
+   "thumb": "assets/youtube/A-EkWjMy0sk.jpg"
   },
   {
    "id": "2026-08-28-youtube",
    "date": "2026-08-28",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/28 (영상 3편 · 쇼츠 7편)",
+   "title": "유튜브 — 8/28 (영상 2편 · 쇼츠 5편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -6641,20 +7347,8 @@
      "url": "https://www.youtube.com/watch?v=cws_v5PV23k"
     },
     {
-     "label": "유튜브 · [김윤식] Spes 蓬松Q&A 260828 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=nM_CnShO2VU"
-    },
-    {
      "label": "유튜브 · [김윤식/박시우] Power Circles 260828 - #김윤식 #박시우 #검사실의제안 #theprose",
      "url": "https://www.youtube.com/watch?v=IQ0YOY80_ds"
-    },
-    {
-     "label": "유튜브 · [김윤식] LEECN莉肯 260828 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/LpnuNX5atXk"
-    },
-    {
-     "label": "유튜브 · [김윤식] ROCKINGZOO 260828 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/I0cg7asQLY0"
     },
     {
      "label": "유튜브 · *소리주의* 귀로 듣는 키스 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorspropos",
@@ -6679,17 +7373,50 @@
    ],
    "thumbs": [
     "assets/youtube/cws_v5PV23k.jpg",
-    "assets/youtube/nM_CnShO2VU.jpg",
-    "assets/youtube/IQ0YOY80_ds.jpg"
+    "assets/youtube/IQ0YOY80_ds.jpg",
+    "assets/youtube/RBC3Cecq4EU.jpg"
    ],
    "thumb": "assets/youtube/cws_v5PV23k.jpg"
   },
   {
+   "id": "2026-08-28-youtube-brand",
+   "date": "2026-08-28",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 8/28 (영상 1편 · 쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "Spes"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Spes 蓬松Q&A 260828 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=nM_CnShO2VU"
+    },
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯 260828 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/LpnuNX5atXk"
+    },
+    {
+     "label": "유튜브 · [김윤식] ROCKINGZOO 260828 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/I0cg7asQLY0"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/nM_CnShO2VU.jpg",
+    "assets/youtube/LpnuNX5atXk.jpg",
+    "assets/youtube/I0cg7asQLY0.jpg"
+   ],
+   "thumb": "assets/youtube/nM_CnShO2VU.jpg"
+  },
+  {
    "id": "2026-08-29-youtube",
    "date": "2026-08-29",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/29 (영상 6편 · 쇼츠 2편)",
+   "title": "유튜브 — 8/29 (영상 3편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -6702,18 +7429,6 @@
     {
      "label": "유튜브 · [김윤식] 방콕 팬미팅 'Cool - aloha' 260829 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=798jAZ3jPFo"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 260829 - #김윤식 #박시우 #검사실의제안 #theprosecu",
-     "url": "https://www.youtube.com/watch?v=Vc1O2RzQ4b8"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 🍉 260829 - #김윤식 #박시우 #검사실의제안 #theprose",
-     "url": "https://www.youtube.com/watch?v=xuSplbSx1wU"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper ❤️💙 260829 - #김윤식 #박시우 #검사실의제안 #thepro",
-     "url": "https://www.youtube.com/watch?v=YXKekY_KIyI"
     },
     {
      "label": "유튜브 · [김윤식/박시우] Power Circles 260829 - #김윤식 #박시우 #검사실의제안 #theprose",
@@ -6731,9 +7446,42 @@
    "thumbs": [
     "assets/youtube/Gby3jw_JYpI.jpg",
     "assets/youtube/798jAZ3jPFo.jpg",
-    "assets/youtube/Vc1O2RzQ4b8.jpg"
+    "assets/youtube/SQgw3bhVM9M.jpg"
    ],
    "thumb": "assets/youtube/Gby3jw_JYpI.jpg"
+  },
+  {
+   "id": "2026-08-29-youtube-mag",
+   "date": "2026-08-29",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/29 (영상 3편)",
+   "caption": "",
+   "tags": [
+    "Snack Paper"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper 260829 - #김윤식 #박시우 #검사실의제안 #theprosecu",
+     "url": "https://www.youtube.com/watch?v=Vc1O2RzQ4b8"
+    },
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper 🍉 260829 - #김윤식 #박시우 #검사실의제안 #theprose",
+     "url": "https://www.youtube.com/watch?v=xuSplbSx1wU"
+    },
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper ❤️💙 260829 - #김윤식 #박시우 #검사실의제안 #thepro",
+     "url": "https://www.youtube.com/watch?v=YXKekY_KIyI"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/Vc1O2RzQ4b8.jpg",
+    "assets/youtube/xuSplbSx1wU.jpg",
+    "assets/youtube/YXKekY_KIyI.jpg"
+   ],
+   "thumb": "assets/youtube/Vc1O2RzQ4b8.jpg"
   },
   {
    "id": "2026-08-29-xhs-6a924ec8",
@@ -6815,7 +7563,7 @@
    "id": "2026-08-29-anicent-DcnqvxbxSgD",
    "date": "2026-08-29",
    "time": "18:57",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — cool-Aroha",
    "caption": "| 김윤식\n\ncool-Aroha\n(📸 ANICCAM_KIMYOONSIK)\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -6879,7 +7627,7 @@
   {
    "id": "2026-08-30-powercircles",
    "date": "2026-08-30",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "势界 POWERCIRCLES 2026.09 — 화보 컷 (16장)",
    "caption": "",
@@ -6919,14 +7667,14 @@
    "thumb": "assets/mag/powercircles_01.jpg"
   },
   {
-   "id": "2026-08-30-youtube",
+   "id": "2026-08-30-youtube-mag",
    "date": "2026-08-30",
-   "platform": "youtube",
+   "platform": "magazine",
    "kind": "video",
-   "title": "유튜브 — 8/30 (영상 5편 · 쇼츠 8편)",
+   "title": "유튜브 — 8/30 (영상 2편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "POWERCIRCLES"
    ],
    "links": [
     {
@@ -6934,44 +7682,49 @@
      "url": "https://www.youtube.com/watch?v=ARSod5DBgXE"
     },
     {
-     "label": "유튜브 · [김윤식/박시우] iqiyi 인스타그램 모음 - #김윤식 #박시우 #검사실의제안 #theprosecutors",
-     "url": "https://www.youtube.com/watch?v=bFP-1rJIAxw"
-    },
-    {
      "label": "유튜브 · [김윤식/박시우] PowerCircles《눈 가리고 물건 맞히기 게임》- #김윤식 #박시우 #검사실의제안 #",
      "url": "https://www.youtube.com/watch?v=yrMhOAd9LQI"
-    },
-    {
-     "label": "유튜브 · [김윤식] LEECN莉肯 260830 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=VpEftkLVPNw"
-    },
-    {
-     "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 260830 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=-QtCaa-9-3M"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] 三文娱乐official 홍콩 팬미팅 260830 - #김윤식 #박시우 #검사실의제안 #th",
-     "url": "https://www.youtube.com/shorts/3XJ-_IxgN6M"
-    },
-    {
-     "label": "유튜브 · [김윤식] LEECN莉肯(리컨)의 브랜드 향수 앰버서더 260830 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/eYtu7oxr-0E"
     },
     {
      "label": "유튜브 · [김윤식/박시우] PowerCircles 샤오홍슈 260830 - #김윤식 #박시우 #검사실의제안 #thep",
      "url": "https://www.youtube.com/shorts/y-K0H-c_pUQ"
     },
     {
-     "label": "유튜브 · 당신은 로봇입니까? 🐶 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/EEvZNoFzi-Q"
-    },
-    {
      "label": "유튜브 · 매거진 비하인드 올라올때마다 설레는 1인 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutor",
      "url": "https://www.youtube.com/shorts/EOubG8B8mew"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/ARSod5DBgXE.jpg",
+    "assets/youtube/yrMhOAd9LQI.jpg",
+    "assets/youtube/y-K0H-c_pUQ.jpg"
+   ],
+   "thumb": "assets/youtube/ARSod5DBgXE.jpg"
+  },
+  {
+   "id": "2026-08-30-youtube",
+   "date": "2026-08-30",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/30 (영상 1편 · 쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] iqiyi 인스타그램 모음 - #김윤식 #박시우 #검사실의제안 #theprosecutors",
+     "url": "https://www.youtube.com/watch?v=bFP-1rJIAxw"
     },
     {
-     "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 260830 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/XG8vgkImVno"
+     "label": "유튜브 · [김윤식/박시우] 三文娱乐official 홍콩 팬미팅 260830 - #김윤식 #박시우 #검사실의제안 #th",
+     "url": "https://www.youtube.com/shorts/3XJ-_IxgN6M"
+    },
+    {
+     "label": "유튜브 · 당신은 로봇입니까? 🐶 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/EEvZNoFzi-Q"
     },
     {
      "label": "유튜브 · [김윤식] gallery_miniso 인스타그램 260830 - #김윤식 #kimyoonsik",
@@ -6983,27 +7736,88 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/ARSod5DBgXE.jpg",
     "assets/youtube/bFP-1rJIAxw.jpg",
-    "assets/youtube/yrMhOAd9LQI.jpg"
+    "assets/youtube/3XJ-_IxgN6M.jpg",
+    "assets/youtube/EEvZNoFzi-Q.jpg"
    ],
-   "thumb": "assets/youtube/ARSod5DBgXE.jpg"
+   "thumb": "assets/youtube/bFP-1rJIAxw.jpg"
   },
   {
-   "id": "2026-08-31-youtube",
-   "date": "2026-08-31",
-   "platform": "youtube",
+   "id": "2026-08-30-youtube-brand",
+   "date": "2026-08-30",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 8/31 (영상 2편 · 쇼츠 3편)",
+   "title": "유튜브 — 8/30 (영상 2편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "검사실의 제안"
+    "LEECN"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯 260830 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=VpEftkLVPNw"
+    },
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 260830 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=-QtCaa-9-3M"
+    },
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯(리컨)의 브랜드 향수 앰버서더 260830 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/eYtu7oxr-0E"
+    },
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 260830 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/XG8vgkImVno"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/VpEftkLVPNw.jpg",
+    "assets/youtube/-QtCaa-9-3M.jpg",
+    "assets/youtube/eYtu7oxr-0E.jpg"
+   ],
+   "thumb": "assets/youtube/VpEftkLVPNw.jpg"
+  },
+  {
+   "id": "2026-08-31-youtube-mag",
+   "date": "2026-08-31",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 8/31 (영상 1편 · 쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "POWERCIRCLES"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식/박시우] PowerCircles 인터뷰 260831 - #김윤식 #박시우 #검사실의제안 #thepr",
      "url": "https://www.youtube.com/watch?v=Bbv6bAJcrAQ"
     },
+    {
+     "label": "유튜브 · [김윤식/박시우] PowerCircles 관계자분 샤오홍슈 260831 - #김윤식 #박시우 #검사실의제안 ",
+     "url": "https://www.youtube.com/shorts/bPptYxWygzI"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/Bbv6bAJcrAQ.jpg",
+    "assets/youtube/bPptYxWygzI.jpg"
+   ],
+   "thumb": "assets/youtube/Bbv6bAJcrAQ.jpg"
+  },
+  {
+   "id": "2026-08-31-youtube",
+   "date": "2026-08-31",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 8/31 (영상 1편 · 쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "검사실의 제안"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식/박시우] INUFF IG 'FAN MEETING IN BANGKOK Behind Film' 2608",
      "url": "https://www.youtube.com/watch?v=FLydYh0At60"
@@ -7015,18 +7829,14 @@
     {
      "label": "유튜브 · [김윤식] #红秀GRAZIA 샤오홍슈 260831 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/Cm6JFYr-Qm8"
-    },
-    {
-     "label": "유튜브 · [김윤식/박시우] PowerCircles 관계자분 샤오홍슈 260831 - #김윤식 #박시우 #검사실의제안 ",
-     "url": "https://www.youtube.com/shorts/bPptYxWygzI"
     }
    ],
    "thumbs": [
-    "assets/youtube/Bbv6bAJcrAQ.jpg",
     "assets/youtube/FLydYh0At60.jpg",
-    "assets/youtube/0UpGm9ul854.jpg"
+    "assets/youtube/0UpGm9ul854.jpg",
+    "assets/youtube/Cm6JFYr-Qm8.jpg"
    ],
-   "thumb": "assets/youtube/Bbv6bAJcrAQ.jpg"
+   "thumb": "assets/youtube/FLydYh0At60.jpg"
   },
   {
    "id": "2026-08-31-xhs-6a9456d5",
@@ -7066,7 +7876,7 @@
    "id": "2026-08-31-anicent-DcskKAZkdxS",
    "date": "2026-08-31",
    "time": "16:36",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애닉이엔티 — 📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶 𝙸𝙽 𝙱𝚊𝚗𝚐𝚔𝚘𝚔",
    "caption": "| 김윤식\n⠀\n📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶 𝙸𝙽 𝙱𝚊𝚗𝚐𝚔𝚘𝚔\n\n𝘉𝘌𝘏𝘐𝘕𝘋 𝘊𝘜𝘛 ✨\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -7117,7 +7927,7 @@
   {
    "id": "2026-09-01-youtube",
    "date": "2026-09-01",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/1 (쇼츠 3편)",
    "caption": "",
@@ -7210,21 +8020,17 @@
   {
    "id": "2026-09-02-youtube",
    "date": "2026-09-02",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/2 (영상 1편 · 쇼츠 3편)",
+   "title": "유튜브 — 9/2 (영상 1편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "PowerCircles"
+    "팬 영상"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 파워동그라미 최고🩵 샤오홍슈 260902 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=8QJDL2hlI68"
-    },
-    {
-     "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260902 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/wXfJ4wm4t3o"
     },
     {
      "label": "유튜브 · 누가 누구보고 변태래 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
@@ -7237,10 +8043,33 @@
    ],
    "thumbs": [
     "assets/youtube/8QJDL2hlI68.jpg",
-    "assets/youtube/wXfJ4wm4t3o.jpg",
-    "assets/youtube/5vxOJyELx0U.jpg"
+    "assets/youtube/5vxOJyELx0U.jpg",
+    "assets/youtube/uWDetk6-hmk.jpg"
    ],
    "thumb": "assets/youtube/8QJDL2hlI68.jpg"
+  },
+  {
+   "id": "2026-09-02-youtube-brand",
+   "date": "2026-09-02",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/2 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "MARIE DALGAR"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260902 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/wXfJ4wm4t3o"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/wXfJ4wm4t3o.jpg"
+   ],
+   "thumb": "assets/youtube/wXfJ4wm4t3o.jpg"
   },
   {
    "id": "2026-09-02-xhs-6a97a801",
@@ -7283,7 +8112,7 @@
   {
    "id": "2026-09-03-youtube",
    "date": "2026-09-03",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/3 (영상 1편 · 쇼츠 3편)",
    "caption": "",
@@ -7318,7 +8147,7 @@
   {
    "id": "2026-09-04-youtube",
    "date": "2026-09-04",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/4 (쇼츠 3편)",
    "caption": "",
@@ -7381,7 +8210,7 @@
   {
    "id": "2026-09-05-youtube",
    "date": "2026-09-05",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/5 (쇼츠 4편)",
    "caption": "",
@@ -7454,9 +8283,9 @@
   {
    "id": "2026-09-06-youtube",
    "date": "2026-09-06",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/6 (영상 4편 · 쇼츠 5편)",
+   "title": "유튜브 — 9/6 (영상 3편 · 쇼츠 4편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -7475,10 +8304,6 @@
      "url": "https://www.youtube.com/watch?v=08CPjEjlAbY"
     },
     {
-     "label": "유튜브 · [김윤식] KIMYOONSIK X MARIE DALGAR - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=4XZLtlyEe2A"
-    },
-    {
      "label": "유튜브 · [김윤식] anicent_official 인스타그램 260906 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/2d-ZF3KVkRM"
     },
@@ -7491,10 +8316,6 @@
      "url": "https://www.youtube.com/shorts/0k8axf67_lU"
     },
     {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 샤오홍슈 260906 - #김윤식 #박시우 #검사실의제안 #thepr",
-     "url": "https://www.youtube.com/shorts/jKnLoH_UrL0"
-    },
-    {
      "label": "유튜브 · 옆에 윤식이 형이 없는 이유는요 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsprop",
      "url": "https://www.youtube.com/shorts/vusG-npUxmo"
     }
@@ -7505,6 +8326,52 @@
     "assets/youtube/08CPjEjlAbY.jpg"
    ],
    "thumb": "assets/youtube/6feNwCs_NuM.jpg"
+  },
+  {
+   "id": "2026-09-06-youtube-brand",
+   "date": "2026-09-06",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/6 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "MARIE DALGAR"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] KIMYOONSIK X MARIE DALGAR - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=4XZLtlyEe2A"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/4XZLtlyEe2A.jpg"
+   ],
+   "thumb": "assets/youtube/4XZLtlyEe2A.jpg"
+  },
+  {
+   "id": "2026-09-06-youtube-mag",
+   "date": "2026-09-06",
+   "platform": "magazine",
+   "kind": "video",
+   "title": "유튜브 — 9/6 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "Snack Paper"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] Snack Paper 샤오홍슈 260906 - #김윤식 #박시우 #검사실의제안 #thepr",
+     "url": "https://www.youtube.com/shorts/jKnLoH_UrL0"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/jKnLoH_UrL0.jpg"
+   ],
+   "thumb": "assets/youtube/jKnLoH_UrL0.jpg"
   },
   {
    "id": "2026-09-06-xhs-6a9d164d",
@@ -7548,7 +8415,7 @@
    "id": "2026-09-06-anicent-Dc8EtFtx4JF",
    "date": "2026-09-06",
    "time": "17:09",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — MC 張天賦 - A Gentleman’s Guide to Old-Fashioned Dating",
    "caption": "| 김윤식\n\nMC 張天賦 - A Gentleman’s Guide to Old-Fashioned Dating\n(📸 ANICCAM_KIMYOONSIK)\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -7602,25 +8469,17 @@
   {
    "id": "2026-09-07-youtube",
    "date": "2026-09-07",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/7 (영상 2편 · 쇼츠 3편)",
+   "title": "유튜브 — 9/7 (영상 1편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "LEECN莉肯"
+    "팬 영상"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 차오루님 샤오홍슈 260907 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=eUW_EAXd8_U"
-    },
-    {
-     "label": "유튜브 · [김윤식] LEECN莉肯 비하인드 샤오홍슈 260907 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=lgYGI69LLfI"
-    },
-    {
-     "label": "유튜브 · [김윤식] MARIE DALGAR 샤오홍슈 260907 -  #김윤식 #kimyoonsik #Xiaohong",
-     "url": "https://www.youtube.com/shorts/tY0ddZjbuEM"
     },
     {
      "label": "유튜브 · 버텨줘서 고맙고 늦게 알게 되었지만 그만큼 더 사랑한다 윤식아 💕 - #김윤식 #kimyoonsik",
@@ -7633,10 +8492,38 @@
    ],
    "thumbs": [
     "assets/youtube/eUW_EAXd8_U.jpg",
+    "assets/youtube/8Nf47bQcaDY.jpg",
+    "assets/youtube/RNofuwSDeRU.jpg"
+   ],
+   "thumb": "assets/youtube/eUW_EAXd8_U.jpg"
+  },
+  {
+   "id": "2026-09-07-youtube-brand",
+   "date": "2026-09-07",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/7 (영상 1편 · 쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "LEECN"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] LEECN莉肯 비하인드 샤오홍슈 260907 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=lgYGI69LLfI"
+    },
+    {
+     "label": "유튜브 · [김윤식] MARIE DALGAR 샤오홍슈 260907 -  #김윤식 #kimyoonsik #Xiaohong",
+     "url": "https://www.youtube.com/shorts/tY0ddZjbuEM"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
     "assets/youtube/lgYGI69LLfI.jpg",
     "assets/youtube/tY0ddZjbuEM.jpg"
    ],
-   "thumb": "assets/youtube/eUW_EAXd8_U.jpg"
+   "thumb": "assets/youtube/lgYGI69LLfI.jpg"
   },
   {
    "id": "2026-09-07-anicent-Dc-AE1WT_sG",
@@ -7712,7 +8599,7 @@
   {
    "id": "2026-09-08-youtube",
    "date": "2026-09-08",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/8 (영상 1편 · 쇼츠 2편)",
    "caption": "",
@@ -7744,7 +8631,7 @@
    "id": "2026-09-08-anicent-DdAx3nEEfSI",
    "date": "2026-09-08",
    "time": "13:00",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애닉이엔티 — 📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶 𝚒𝚗 𝙷𝙾𝙽𝙶𝙺𝙾𝙽𝙶",
    "caption": "| 김윤식\n⠀\n📸 𝙺𝙸𝙼𝚈𝙾𝙾𝙽𝚂𝙸𝙺 x 𝚃𝚑𝚎𝙿𝚛𝚘𝚜𝚎𝚌𝚞𝚝𝚘𝚛𝚜𝙿𝚛𝚘𝚙𝚘𝚜𝚊𝚕 𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶 𝚒𝚗 𝙷𝙾𝙽𝙶𝙺𝙾𝙽𝙶\n\n𝘉𝘌𝘏𝘐𝘕𝘋 𝘊𝘜𝘛 ✨\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -7770,7 +8657,7 @@
   {
    "id": "2026-09-09-youtube",
    "date": "2026-09-09",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/9 (영상 1편)",
    "caption": "",
@@ -7812,7 +8699,7 @@
   {
    "id": "2026-09-10-youtube",
    "date": "2026-09-10",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/10 (쇼츠 2편)",
    "caption": "",
@@ -7891,9 +8778,9 @@
   {
    "id": "2026-09-12-youtube",
    "date": "2026-09-12",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/12 (영상 2편 · 쇼츠 4편)",
+   "title": "유튜브 — 9/12 (영상 1편 · 쇼츠 4편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -7902,10 +8789,6 @@
     {
      "label": "유튜브 · [김윤식] Yoonsik’s vlog in Hongkong 260912 逛遍市區所有路燈🌌✨ - #김윤식 #k",
      "url": "https://www.youtube.com/watch?v=IAty5-22xRE"
-    },
-    {
-     "label": "유튜브 · [박시우]  Ongredients 비하인드 웨이보 260912 - #박시우 #ParkSiWoo",
-     "url": "https://www.youtube.com/watch?v=Iv0LwgwEPtE"
     },
     {
      "label": "유튜브 · 이 둘은 비하인드가 찐임 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
@@ -7926,16 +8809,40 @@
    ],
    "thumbs": [
     "assets/youtube/IAty5-22xRE.jpg",
-    "assets/youtube/Iv0LwgwEPtE.jpg"
+    "assets/youtube/1jgISnAOM0A.jpg",
+    "assets/youtube/bFl9zVaMy44.jpg"
    ],
    "thumb": "assets/youtube/IAty5-22xRE.jpg"
   },
   {
+   "id": "2026-09-12-youtube-brand",
+   "date": "2026-09-12",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/12 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "Ongredients"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [박시우]  Ongredients 비하인드 웨이보 260912 - #박시우 #ParkSiWoo",
+     "url": "https://www.youtube.com/watch?v=Iv0LwgwEPtE"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/Iv0LwgwEPtE.jpg"
+   ],
+   "thumb": "assets/youtube/Iv0LwgwEPtE.jpg"
+  },
+  {
    "id": "2026-09-13-youtube",
    "date": "2026-09-13",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/13 (영상 1편 · 쇼츠 7편)",
+   "title": "유튜브 — 9/13 (영상 1편 · 쇼츠 4편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -7948,18 +8855,6 @@
     {
      "label": "유튜브 · [김윤식] '갤러리사진 대방출(1)나만보기 아까워서😽' 샤오홍슈 260913 -  #김윤식 #kimyoons",
      "url": "https://www.youtube.com/shorts/Kvgb1K7k8eA"
-    },
-    {
-     "label": "유튜브 · [김윤식] Mooekiss Douyin 260913 💛 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/Mv0k9kz6Xxw"
-    },
-    {
-     "label": "유튜브 · [김윤식] Mooekiss 🍞💛 도우인 Douyin 260913 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/aNhFISXvPEM"
-    },
-    {
-     "label": "유튜브 · [김윤식] Mooekiss 도우인 douyin 260913 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/xsWOtFTtKPg"
     },
     {
      "label": "유튜브 · 시우야 어디 보는거야? 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposal",
@@ -7977,9 +8872,42 @@
    "thumbs": [
     "assets/youtube/Scjt1hWxQ5Y.jpg",
     "assets/youtube/Kvgb1K7k8eA.jpg",
-    "assets/youtube/Mv0k9kz6Xxw.jpg"
+    "assets/youtube/Dp6vnepuOys.jpg"
    ],
    "thumb": "assets/youtube/Scjt1hWxQ5Y.jpg"
+  },
+  {
+   "id": "2026-09-13-youtube-brand",
+   "date": "2026-09-13",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/13 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "MooeKiss"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Mooekiss Douyin 260913 💛 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/Mv0k9kz6Xxw"
+    },
+    {
+     "label": "유튜브 · [김윤식] Mooekiss 🍞💛 도우인 Douyin 260913 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/aNhFISXvPEM"
+    },
+    {
+     "label": "유튜브 · [김윤식] Mooekiss 도우인 douyin 260913 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/xsWOtFTtKPg"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/Mv0k9kz6Xxw.jpg",
+    "assets/youtube/aNhFISXvPEM.jpg",
+    "assets/youtube/xsWOtFTtKPg.jpg"
+   ],
+   "thumb": "assets/youtube/Mv0k9kz6Xxw.jpg"
   },
   {
    "id": "2026-09-13-anicent-DdNwn7HBxTP",
@@ -8053,7 +8981,7 @@
   {
    "id": "2026-09-14-youtube",
    "date": "2026-09-14",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/14 (쇼츠 1편)",
    "caption": "",
@@ -8074,12 +9002,12 @@
   {
    "id": "2026-09-15-youtube",
    "date": "2026-09-15",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/15 (쇼츠 3편)",
+   "title": "유튜브 — 9/15 (쇼츠 2편)",
    "caption": "",
    "tags": [
-    "Jmoon 极萌"
+    "팬 영상"
    ],
    "links": [
     {
@@ -8089,44 +9017,80 @@
     {
      "label": "유튜브 · 뽀뽀 절대 안해주는 삼식이... 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/oy-P6vUQ5xc"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/ieyXIGfIajw.jpg",
+    "assets/youtube/oy-P6vUQ5xc.jpg"
+   ],
+   "thumb": "assets/youtube/ieyXIGfIajw.jpg"
+  },
+  {
+   "id": "2026-09-15-youtube-brand",
+   "date": "2026-09-15",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/15 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "Jmoon"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] JMOON 极萌 샤오홍슈 260915 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/sGbAop2ciyU"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/ieyXIGfIajw.jpg",
-    "assets/youtube/oy-P6vUQ5xc.jpg",
     "assets/youtube/sGbAop2ciyU.jpg"
    ],
-   "thumb": "assets/youtube/ieyXIGfIajw.jpg"
+   "thumb": "assets/youtube/sGbAop2ciyU.jpg"
   },
   {
    "id": "2026-09-16-youtube",
    "date": "2026-09-16",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/16 (영상 1편 · 쇼츠 1편)",
+   "title": "유튜브 — 9/16 (영상 1편)",
    "caption": "",
    "tags": [
-    "Jmoon 极萌"
+    "팬 영상"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] 샤오홍슈 260916 -  #김윤식 #kimyoonsik #Xiaohongshu #YoonZip",
      "url": "https://www.youtube.com/watch?v=RVTFeMJ70aA"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/RVTFeMJ70aA.jpg"
+   ],
+   "thumb": "assets/youtube/RVTFeMJ70aA.jpg"
+  },
+  {
+   "id": "2026-09-16-youtube-brand",
+   "date": "2026-09-16",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 9/16 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "Jmoon"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] JMOON极萌 샤오홍슈 260916 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/Sfl0HrunPok"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/RVTFeMJ70aA.jpg",
     "assets/youtube/Sfl0HrunPok.jpg"
    ],
-   "thumb": "assets/youtube/RVTFeMJ70aA.jpg"
+   "thumb": "assets/youtube/Sfl0HrunPok.jpg"
   },
   {
    "id": "2026-09-16-xhs-6aaa8efd",
@@ -8170,12 +9134,12 @@
   {
    "id": "2026-09-17-youtube",
    "date": "2026-09-17",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 9/17 (영상 2편 · 쇼츠 3편)",
+   "title": "유튜브 — 9/17 (영상 2편 · 쇼츠 1편)",
    "caption": "",
    "tags": [
-    "Jmoon 极萌"
+    "Jmoon"
    ],
    "links": [
     {
@@ -8189,7 +9153,28 @@
     {
      "label": "유튜브 · [김윤식] Mooekiss 샤오홍슈 260917 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/r7Q20_5z4uE"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/2K-ThBvm0fc.jpg",
+    "assets/youtube/DDhPpYtvqZA.jpg",
+    "assets/youtube/r7Q20_5z4uE.jpg"
+   ],
+   "thumb": "assets/youtube/2K-ThBvm0fc.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-09-17-youtube-fan",
+   "date": "2026-09-17",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 9/17 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · 연참2 도건이 시절 윤식이 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/dz_sUOCe-gk"
@@ -8200,11 +9185,10 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/2K-ThBvm0fc.jpg",
-    "assets/youtube/DDhPpYtvqZA.jpg",
-    "assets/youtube/r7Q20_5z4uE.jpg"
+    "assets/youtube/dz_sUOCe-gk.jpg",
+    "assets/youtube/lWceyKDVulM.jpg"
    ],
-   "thumb": "assets/youtube/2K-ThBvm0fc.jpg"
+   "thumb": "assets/youtube/dz_sUOCe-gk.jpg"
   },
   {
    "id": "2026-09-17-anicent-DdYfVKpo0j-",
@@ -8238,7 +9222,7 @@
   {
    "id": "2026-09-18-youtube",
    "date": "2026-09-18",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 9/18 (쇼츠 2편)",
    "caption": "",
@@ -8264,12 +9248,12 @@
   {
    "id": "2026-09-19-youtube",
    "date": "2026-09-19",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 9/19 (쇼츠 4편)",
+   "title": "유튜브 — 9/19 (쇼츠 2편)",
    "caption": "",
    "tags": [
-    "Aarye 安野屋"
+    "Aarye"
    ],
    "links": [
     {
@@ -8279,7 +9263,27 @@
     {
      "label": "유튜브 · [김윤식] Aarye 安野屋 🍎 샤오홍슈 260919 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/NyKVFgAjf0w"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/GXqPKldIKUI.jpg",
+    "assets/youtube/NyKVFgAjf0w.jpg"
+   ],
+   "thumb": "assets/youtube/GXqPKldIKUI.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-09-19-youtube-fan",
+   "date": "2026-09-19",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 9/19 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · [Kim Yoon-sik] Gallery Photo Dump (2) Weibo 09/26/19 - #KimY",
      "url": "https://www.youtube.com/shorts/G-lQawF9OUs"
@@ -8290,11 +9294,10 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/GXqPKldIKUI.jpg",
-    "assets/youtube/NyKVFgAjf0w.jpg",
-    "assets/youtube/G-lQawF9OUs.jpg"
+    "assets/youtube/G-lQawF9OUs.jpg",
+    "assets/youtube/Nc7_08hbArk.jpg"
    ],
-   "thumb": "assets/youtube/GXqPKldIKUI.jpg"
+   "thumb": "assets/youtube/G-lQawF9OUs.jpg"
   },
   {
    "id": "2026-09-19-chat-photos",
@@ -8321,7 +9324,7 @@
   {
    "id": "2026-09-20-youtube",
    "date": "2026-09-20",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
    "title": "유튜브 — 9/20 (쇼츠 3편)",
    "caption": "",
@@ -8347,12 +9350,14 @@
     "assets/youtube/DLFpU8icePM.jpg",
     "assets/youtube/92aQiw_JfQY.jpg"
    ],
-   "thumb": "assets/youtube/An5_ZLrWS-Q.jpg"
+   "thumb": "assets/youtube/An5_ZLrWS-Q.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
   },
   {
    "id": "2026-09-20-aarye-ambassador",
    "date": "2026-09-20",
-   "platform": "promo",
+   "platform": "weibo",
    "kind": "news",
    "title": "Aarye(安野屋) 첫 브랜드 앰배서더 공개",
    "caption": "清冽的果香在静谧中缓缓流淌… 很高兴成为 @Aarye安野屋 品牌大使! 「允」你香甜，「植」手可及",
@@ -8450,12 +9455,12 @@
   {
    "id": "2026-09-21-youtube",
    "date": "2026-09-21",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 9/21 (영상 1편 · 쇼츠 3편)",
+   "title": "유튜브 — 9/21 (영상 1편 · 쇼츠 2편)",
    "caption": "",
    "tags": [
-    "Jmoon 极萌"
+    "Jmoon"
    ],
    "links": [
     {
@@ -8469,10 +9474,6 @@
     {
      "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260921 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/tkPdjO0Xg8Y"
-    },
-    {
-     "label": "유튜브 · Looking forward to our first winter together 🐶 - #KimYoonsik",
-     "url": "https://www.youtube.com/shorts/Rolu3DJ6kAQ"
     }
    ],
    "thumbs": [
@@ -8480,7 +9481,30 @@
     "assets/youtube/UfqzYqfbrgc.jpg",
     "assets/youtube/tkPdjO0Xg8Y.jpg"
    ],
-   "thumb": "assets/youtube/-hgYfqNUq2s.jpg"
+   "thumb": "assets/youtube/-hgYfqNUq2s.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-09-21-youtube-fan",
+   "date": "2026-09-21",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 9/21 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · Looking forward to our first winter together 🐶 - #KimYoonsik",
+     "url": "https://www.youtube.com/shorts/Rolu3DJ6kAQ"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Rolu3DJ6kAQ.jpg"
+   ],
+   "thumb": "assets/youtube/Rolu3DJ6kAQ.jpg"
   },
   {
    "id": "2026-09-21-chat-photos",
@@ -8735,20 +9759,44 @@
    ]
   },
   {
-   "id": "2026-09-24-youtube",
+   "id": "2026-09-24-youtube-brand",
    "date": "2026-09-24",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 9/24 (쇼츠 5편)",
+   "title": "유튜브 — 9/24 (쇼츠 2편)",
    "caption": "",
    "tags": [
-    "Aarye 安野屋"
+    "Aarye"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/9vtrs48aKbQ"
     },
+    {
+     "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/sjJdQGCKgZw"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/9vtrs48aKbQ.jpg",
+    "assets/youtube/sjJdQGCKgZw.jpg"
+   ],
+   "thumb": "assets/youtube/9vtrs48aKbQ.jpg"
+  },
+  {
+   "id": "2026-09-24-youtube",
+   "date": "2026-09-24",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 9/24 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · [박시우] Where are you ? Park Siwoo! 사진작가님 샤오홍슈 260924 - #박시우",
      "url": "https://www.youtube.com/shorts/FvAK4kglM1Y"
@@ -8760,18 +9808,14 @@
     {
      "label": "유튜브 · 어린시절 얼굴 그대로인 윤식이 🐶 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/hOQpMwAdsKU"
-    },
-    {
-     "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/sjJdQGCKgZw"
     }
    ],
    "thumbs": [
-    "assets/youtube/9vtrs48aKbQ.jpg",
     "assets/youtube/FvAK4kglM1Y.jpg",
-    "assets/youtube/V3pXhOIT4Mc.jpg"
+    "assets/youtube/V3pXhOIT4Mc.jpg",
+    "assets/youtube/hOQpMwAdsKU.jpg"
    ],
-   "thumb": "assets/youtube/9vtrs48aKbQ.jpg"
+   "thumb": "assets/youtube/FvAK4kglM1Y.jpg"
   },
   {
    "id": "2026-09-24-chat-photos",
@@ -9457,21 +10501,17 @@
   {
    "id": "2026-09-29-youtube",
    "date": "2026-09-29",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 9/29 (영상 1편 · 쇼츠 2편)",
+   "title": "유튜브 — 9/29 (영상 1편 · 쇼츠 1편)",
    "caption": "",
    "tags": [
-    "Jmoon 极萌"
+    "Jmoon"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260929 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=w8xk1BljSZY"
-    },
-    {
-     "label": "유튜브 · 내가 느낀 윤식이 첫인상과 현인상 차이 🐶 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/GOEIYKczz6s"
     },
     {
      "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260929 - #김윤식 #kimyoonsik",
@@ -9480,10 +10520,32 @@
    ],
    "thumbs": [
     "assets/youtube/w8xk1BljSZY.jpg",
-    "assets/youtube/GOEIYKczz6s.jpg",
     "assets/youtube/xujlxKB5Kfg.jpg"
    ],
-   "thumb": "assets/youtube/w8xk1BljSZY.jpg"
+   "thumb": "assets/youtube/w8xk1BljSZY.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-09-29-youtube-fan",
+   "date": "2026-09-29",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 9/29 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · 내가 느낀 윤식이 첫인상과 현인상 차이 🐶 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/GOEIYKczz6s"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/GOEIYKczz6s.jpg"
+   ],
+   "thumb": "assets/youtube/GOEIYKczz6s.jpg"
   },
   {
    "id": "2026-09-29-chat-photos",
@@ -9542,28 +10604,46 @@
   {
    "id": "2026-09-30-youtube",
    "date": "2026-09-30",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 9/30 (쇼츠 2편)",
+   "title": "유튜브 — 9/30 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "MooeKiss"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] mooekiss 샤오홍슈 260930 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/0_k8uJN_d3Y"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/0_k8uJN_d3Y.jpg"
+   ],
+   "thumb": "assets/youtube/0_k8uJN_d3Y.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-09-30-youtube-fan",
+   "date": "2026-09-30",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 9/30 (쇼츠 1편)",
    "caption": "",
    "tags": [
     "검사실의 제안"
    ],
    "links": [
     {
-     "label": "유튜브 · [김윤식] mooekiss 샤오홍슈 260930 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/0_k8uJN_d3Y"
-    },
-    {
      "label": "유튜브 · 체육시간에 딴짓한 티가 남 🐶🐰 - #김윤식 #박시우 #검사실의제안 #theprosecutorsproposa",
      "url": "https://www.youtube.com/shorts/0v7vFMcwNk0"
     }
    ],
    "thumbs": [
-    "assets/youtube/0_k8uJN_d3Y.jpg",
     "assets/youtube/0v7vFMcwNk0.jpg"
    ],
-   "thumb": "assets/youtube/0_k8uJN_d3Y.jpg"
+   "thumb": "assets/youtube/0v7vFMcwNk0.jpg"
   },
   {
    "id": "2026-09-30-chat-photos",
@@ -9702,20 +10782,39 @@
    ]
   },
   {
-   "id": "2026-10-02-youtube",
+   "id": "2026-10-02-youtube-brand",
    "date": "2026-10-02",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 10/2 (영상 1편 · 쇼츠 2편)",
+   "title": "유튜브 — 10/2 (영상 1편)",
    "caption": "",
    "tags": [
-    "SANSHI 三式"
+    "SANSHI"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] SANSHI三式 티저 공개 (1) 261002 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=HZuANkKR3fc"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/HZuANkKR3fc.jpg"
+   ],
+   "thumb": "assets/youtube/HZuANkKR3fc.jpg"
+  },
+  {
+   "id": "2026-10-02-youtube",
+   "date": "2026-10-02",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 10/2 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 같이 빵먹으러가자!😺 웨이보 261002 -  #김윤식 #kimyoonsik  #YoonZip",
      "url": "https://www.youtube.com/shorts/vNgSTXRgu4M"
@@ -9726,11 +10825,10 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/HZuANkKR3fc.jpg",
     "assets/youtube/vNgSTXRgu4M.jpg",
     "assets/youtube/kEogvZmtM9o.jpg"
    ],
-   "thumb": "assets/youtube/HZuANkKR3fc.jpg"
+   "thumb": "assets/youtube/vNgSTXRgu4M.jpg"
   },
   {
    "id": "2026-10-02-chat-photos",
@@ -9806,7 +10904,7 @@
   {
    "id": "2026-10-03-nylon-web1",
    "date": "2026-10-03",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON尼龙 — 웨이보 웹화보 (9장)",
    "caption": "",
@@ -10064,7 +11162,7 @@
   {
    "id": "2026-10-04-nylon-web2",
    "date": "2026-10-04",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON尼龙 — 샤오홍슈 웹화보 (18장)",
    "caption": "",
@@ -10110,20 +11208,39 @@
    "thumb": "assets/mag/nylon_web2_01.jpg"
   },
   {
-   "id": "2026-10-04-youtube",
+   "id": "2026-10-04-youtube-brand",
    "date": "2026-10-04",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 10/4 (영상 1편 · 쇼츠 4편)",
+   "title": "유튜브 — 10/4 (영상 1편)",
    "caption": "",
    "tags": [
-    "NYLON"
+    "SANSHI"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] SANSHI三式 티저 공개 (3) 261004 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=UBwlLQi5NOY"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/UBwlLQi5NOY.jpg"
+   ],
+   "thumb": "assets/youtube/UBwlLQi5NOY.jpg"
+  },
+  {
+   "id": "2026-10-04-youtube",
+   "date": "2026-10-04",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 10/4 (쇼츠 4편)",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 라코스테 🐊파리 패션 위크 with adrien brody 🇨🇵 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/1d3toGIEp08"
@@ -10142,10 +11259,11 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/UBwlLQi5NOY.jpg",
-    "assets/youtube/1d3toGIEp08.jpg"
+    "assets/youtube/1d3toGIEp08.jpg",
+    "assets/youtube/LvF9wMUII5I.jpg",
+    "assets/youtube/mweehuIyC7Y.jpg"
    ],
-   "thumb": "assets/youtube/UBwlLQi5NOY.jpg"
+   "thumb": "assets/youtube/1d3toGIEp08.jpg"
   },
   {
    "id": "2026-10-04-xhs-6ac1ff04",
@@ -10326,9 +11444,9 @@
   {
    "id": "2026-10-06-youtube",
    "date": "2026-10-06",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 10/6 (영상 1편 · 쇼츠 3편)",
+   "title": "유튜브 — 10/6 (영상 1편 · 쇼츠 1편)",
    "caption": "",
    "tags": [
     "SEROVA"
@@ -10339,24 +11457,43 @@
      "url": "https://www.youtube.com/watch?v=4viYhLdnoDU"
     },
     {
-     "label": "유튜브 · [김윤식] yoonsik in Paris🥐 웨이보 261006 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/0TldX1ns8gY"
-    },
-    {
-     "label": "유튜브 · [김윤식] nylonchina 인스타그램 261006 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/JmmwCDIloGE"
-    },
-    {
      "label": "유튜브 · [김윤식] LEECN莉肯 샤오홍슈 261006 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/sh4-Org7j-w"
     }
    ],
    "thumbs": [
     "assets/youtube/4viYhLdnoDU.jpg",
+    "assets/youtube/sh4-Org7j-w.jpg"
+   ],
+   "thumb": "assets/youtube/4viYhLdnoDU.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-10-06-youtube-fan",
+   "date": "2026-10-06",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 10/6 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] yoonsik in Paris🥐 웨이보 261006 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/0TldX1ns8gY"
+    },
+    {
+     "label": "유튜브 · [김윤식] nylonchina 인스타그램 261006 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/JmmwCDIloGE"
+    }
+   ],
+   "thumbs": [
     "assets/youtube/0TldX1ns8gY.jpg",
     "assets/youtube/JmmwCDIloGE.jpg"
    ],
-   "thumb": "assets/youtube/4viYhLdnoDU.jpg"
+   "thumb": "assets/youtube/0TldX1ns8gY.jpg"
   },
   {
    "id": "2026-10-06-chat-photos",
@@ -10432,7 +11569,7 @@
   {
    "id": "2026-10-07-youtube",
    "date": "2026-10-07",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 10/7 (쇼츠 1편)",
    "caption": "",
@@ -10520,7 +11657,7 @@
   {
    "id": "2026-10-08-nylon-web3",
    "date": "2026-10-08",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON尼龙 — 웨이보·샤오홍슈 웹화보 (18장)",
    "caption": "",
@@ -10984,7 +12121,7 @@
   {
    "id": "2026-10-13-youtube",
    "date": "2026-10-13",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 10/13 (영상 1편)",
    "caption": "",
@@ -11491,7 +12628,7 @@
    "id": "2026-10-18-stage-neoui-modeun-sungan",
    "date": "2026-10-18",
    "time": "16:14",
-   "platform": "promo",
+   "platform": "weibo",
    "kind": "video",
    "title": "너의 모든 순간(Every moment of you) — 무대 영상 (웨이보 원본, 3분 43초)",
    "caption": "我的世界 被劃分為認識你之前和之後\n\n<Every moment of you>\n\n#允植yoonzip# #植得一见#",
@@ -11592,7 +12729,7 @@
   {
    "id": "2026-10-19-nylon-cover-a",
    "date": "2026-10-19",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON尼龙 10월호 커버스토리 — 화보 A (13장)",
    "caption": "",
@@ -11631,7 +12768,7 @@
   {
    "id": "2026-10-19-nylon-cover-b",
    "date": "2026-10-19",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON尼龙 10월호 커버스토리 — 화보 B (13장)",
    "caption": "",
@@ -11670,7 +12807,7 @@
   {
    "id": "2026-10-19-nylon-interview",
    "date": "2026-10-19",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON尼龙 10월호 커버스토리 — 인터뷰 화보 (14장)",
    "caption": "",
@@ -11714,7 +12851,7 @@
   {
    "id": "2026-10-19-youtube",
    "date": "2026-10-19",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 10/19 (영상 1편 · 쇼츠 7편)",
    "caption": "",
@@ -11765,7 +12902,7 @@
   {
    "id": "2026-10-19-nylon-october",
    "date": "2026-10-19",
-   "platform": "press",
+   "platform": "magazine",
    "kind": "photo",
    "title": "NYLON 10월호 커버·화보 6종 공개",
    "caption": "",
@@ -11784,7 +12921,9 @@
     "assets/ys-nylon-2.jpg"
    ],
    "thumb": "assets/ys-nylon-cover.jpg",
-   "time": "14:00"
+   "time": "14:00",
+   "author": "NYLON Korea",
+   "handle": "인스타 @nylonkorea"
   },
   {
    "id": "2026-10-19-anicent-Deq8ePlR8pL",
@@ -11906,25 +13045,17 @@
   {
    "id": "2026-10-20-youtube",
    "date": "2026-10-20",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 10/20 (영상 3편 · 쇼츠 1편)",
+   "title": "유튜브 — 10/20 (영상 1편 · 쇼츠 1편)",
    "caption": "",
    "tags": [
-    "绿色出行交通卡"
+    "팬 영상"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] NYLON 파리 패션위크 VLOG (1) 261020 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=9By6vy8JmoU"
-    },
-    {
-     "label": "유튜브 · [김윤식] 绿色出行交通卡 티저 비하인드 공개 261020 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=j6ELDnF-5_c"
-    },
-    {
-     "label": "유튜브 · [김윤식] 绿色出行交通卡 빈티지 필름 스타일 프리뷰 비하인드 261020 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=4PRAfF0IPlI"
     },
     {
      "label": "유튜브 · 바빠서 몸도 피곤하고 지치지만 이순간이 행복한 윤식이 🐶 - #김윤식 #kimyoonsik",
@@ -11933,28 +13064,52 @@
    ],
    "thumbs": [
     "assets/youtube/9By6vy8JmoU.jpg",
-    "assets/youtube/j6ELDnF-5_c.jpg"
+    "assets/youtube/Zgt9tC6trDY.jpg"
    ],
    "thumb": "assets/youtube/9By6vy8JmoU.jpg"
   },
   {
-   "id": "2026-10-21-youtube",
-   "date": "2026-10-21",
-   "platform": "youtube",
+   "id": "2026-10-20-youtube-brand",
+   "date": "2026-10-20",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 10/21 (영상 3편 · 쇼츠 3편)",
+   "title": "유튜브 — 10/20 (영상 2편)",
    "caption": "",
    "tags": [
     "绿色出行交通卡"
    ],
    "links": [
     {
-     "label": "유튜브 · [김윤식/박시우] 검사실의 제안 방콕 팬미팅 เจอกันอีกแล้วครับ~ - #김윤식 #박시우 #검사실",
-     "url": "https://www.youtube.com/watch?v=j7jijsG_5U0"
+     "label": "유튜브 · [김윤식] 绿色出行交通卡 티저 비하인드 공개 261020 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=j6ELDnF-5_c"
     },
     {
-     "label": "유튜브 · [김윤식] 植绿色出行交通卡 빈티지 스타일 촬영 비하인드 261021 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=dNiMHFBniCQ"
+     "label": "유튜브 · [김윤식] 绿色出行交通卡 빈티지 필름 스타일 프리뷰 비하인드 261020 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=4PRAfF0IPlI"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/j6ELDnF-5_c.jpg",
+    "assets/youtube/4PRAfF0IPlI.jpg"
+   ],
+   "thumb": "assets/youtube/j6ELDnF-5_c.jpg"
+  },
+  {
+   "id": "2026-10-21-youtube",
+   "date": "2026-10-21",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 10/21 (영상 2편 · 쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식/박시우] 검사실의 제안 방콕 팬미팅 เจอกันอีกแล้วครับ~ - #김윤식 #박시우 #검사실",
+     "url": "https://www.youtube.com/watch?v=j7jijsG_5U0"
     },
     {
      "label": "유튜브 · [김윤식]  绿色同行交通卡 촬영 비하인드 261021 - #김윤식 #kimyoonsik",
@@ -11965,20 +13120,44 @@
      "url": "https://www.youtube.com/shorts/MkbU5hH_PJQ"
     },
     {
-     "label": "유튜브 · [김윤식] Ahaofun MARIE DALGAR - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/PbwMI9q8tFg"
-    },
-    {
      "label": "유튜브 · [김윤식] 某些瞬间，关于我_🤔 샤오홍슈 261021 -  #김윤식 #kimyoonsik #Xiaohongsh",
      "url": "https://www.youtube.com/shorts/mSSnYW99WK8"
     }
    ],
    "thumbs": [
     "assets/youtube/j7jijsG_5U0.jpg",
-    "assets/youtube/dNiMHFBniCQ.jpg",
-    "assets/youtube/6o_35tYblPY.jpg"
+    "assets/youtube/6o_35tYblPY.jpg",
+    "assets/youtube/MkbU5hH_PJQ.jpg"
    ],
    "thumb": "assets/youtube/j7jijsG_5U0.jpg"
+  },
+  {
+   "id": "2026-10-21-youtube-brand",
+   "date": "2026-10-21",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 10/21 (영상 1편 · 쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "绿色出行交通卡"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] 植绿色出行交通卡 빈티지 스타일 촬영 비하인드 261021 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=dNiMHFBniCQ"
+    },
+    {
+     "label": "유튜브 · [김윤식] Ahaofun MARIE DALGAR - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/PbwMI9q8tFg"
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/dNiMHFBniCQ.jpg",
+    "assets/youtube/PbwMI9q8tFg.jpg"
+   ],
+   "thumb": "assets/youtube/dNiMHFBniCQ.jpg"
   },
   {
    "id": "2026-10-21-xhs-6ad8ad84",
@@ -12018,12 +13197,12 @@
   {
    "id": "2026-10-22-youtube",
    "date": "2026-10-22",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 10/22 (영상 2편 · 쇼츠 1편)",
+   "title": "유튜브 — 10/22 (영상 2편)",
    "caption": "",
    "tags": [
-    "绿色出行交通卡"
+    "팬 영상"
    ],
    "links": [
     {
@@ -12033,18 +13212,36 @@
     {
      "label": "유튜브 · [김윤식] 绿色同行交通卡 촬영 비하인드 (2) 261022 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=WX7IbDMNQIs"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/itmoXzwajxU.jpg",
+    "assets/youtube/WX7IbDMNQIs.jpg"
+   ],
+   "thumb": "assets/youtube/itmoXzwajxU.jpg"
+  },
+  {
+   "id": "2026-10-22-youtube-brand",
+   "date": "2026-10-22",
+   "platform": "promo",
+   "kind": "video",
+   "title": "유튜브 — 10/22 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "绿色出行交通卡"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] 중국어 음성 메세지 植绿色出行交通卡 261022 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/shorts/dLa41iIXQZI"
     }
    ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
-    "assets/youtube/itmoXzwajxU.jpg",
-    "assets/youtube/WX7IbDMNQIs.jpg",
     "assets/youtube/dLa41iIXQZI.jpg"
    ],
-   "thumb": "assets/youtube/itmoXzwajxU.jpg"
+   "thumb": "assets/youtube/dLa41iIXQZI.jpg"
   },
   {
    "id": "2026-10-23-jungwoo-vlog-cannes",
@@ -12072,7 +13269,7 @@
   {
    "id": "2026-10-23-youtube",
    "date": "2026-10-23",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
    "title": "유튜브 — 10/23 (쇼츠 1편)",
    "caption": "",
@@ -12088,7 +13285,9 @@
    "thumbs": [
     "assets/youtube/cHvRdbcoUOM.jpg"
    ],
-   "thumb": "assets/youtube/cHvRdbcoUOM.jpg"
+   "thumb": "assets/youtube/cHvRdbcoUOM.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
   },
   {
    "id": "2026-10-25-insta-De6qp7XmSkE",
@@ -12115,7 +13314,7 @@
   {
    "id": "2026-10-25-youtube",
    "date": "2026-10-25",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
    "title": "유튜브 — 10/25 (영상 1편)",
    "caption": "",
@@ -12131,7 +13330,9 @@
    "thumbs": [
     "assets/youtube/KImoxVGJltA.jpg"
    ],
-   "thumb": "assets/youtube/KImoxVGJltA.jpg"
+   "thumb": "assets/youtube/KImoxVGJltA.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
   },
   {
    "id": "2026-10-26-insta-De_FMaVGbQS",
@@ -12177,20 +13378,39 @@
    "thumb": "assets/youtube/avjt_EoWZTo.jpg"
   },
   {
-   "id": "2026-10-26-youtube",
+   "id": "2026-10-26-youtube-brand",
    "date": "2026-10-26",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 10/26 (영상 1편 · 쇼츠 2편)",
+   "title": "유튜브 — 10/26 (영상 1편)",
    "caption": "",
    "tags": [
-    "LEECN莉肯"
+    "LEECN"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] LEECN莉肯 261026 - #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=PfTMUTtzpFs"
-    },
+    }
+   ],
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "thumbs": [
+    "assets/youtube/PfTMUTtzpFs.jpg"
+   ],
+   "thumb": "assets/youtube/PfTMUTtzpFs.jpg"
+  },
+  {
+   "id": "2026-10-26-youtube",
+   "date": "2026-10-26",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 10/26 (쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] A20 LITE - NEON dance challenge 'Oh, dance is so easy!",
      "url": "https://www.youtube.com/shorts/6t80DC-ibDQ"
@@ -12201,10 +13421,10 @@
     }
    ],
    "thumbs": [
-    "assets/youtube/PfTMUTtzpFs.jpg",
-    "assets/youtube/6t80DC-ibDQ.jpg"
+    "assets/youtube/6t80DC-ibDQ.jpg",
+    "assets/youtube/q5Vky_ewiZk.jpg"
    ],
-   "thumb": "assets/youtube/PfTMUTtzpFs.jpg"
+   "thumb": "assets/youtube/6t80DC-ibDQ.jpg"
   },
   {
    "id": "2026-10-26-xhs-6adf5336",
@@ -12270,7 +13490,7 @@
   {
    "id": "2026-10-29-youtube",
    "date": "2026-10-29",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 10/29 (쇼츠 1편)",
    "caption": "",
@@ -12335,7 +13555,7 @@
   {
    "id": "2026-10-31-youtube",
    "date": "2026-10-31",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 10/31 (영상 1편 · 쇼츠 1편)",
    "caption": "",
@@ -12362,7 +13582,7 @@
    "id": "2026-10-31-stage-geureol-rehearsal",
    "date": "2026-10-31",
    "time": "17:46",
-   "platform": "promo",
+   "platform": "weibo",
    "kind": "video",
    "title": "그럴 때마다 — 리허설 영상 (웨이보 원본, 4분 3초)",
    "caption": "I'll always be here\n\n-Be There For You-\n\n#允植yoonzip# #植得一见#",
@@ -12461,7 +13681,7 @@
   {
    "id": "2026-11-01-youtube",
    "date": "2026-11-01",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/1 (쇼츠 1편)",
    "caption": "",
@@ -12520,7 +13740,7 @@
   {
    "id": "2026-11-02-youtube",
    "date": "2026-11-02",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/2 (영상 1편)",
    "caption": "",
@@ -12542,7 +13762,7 @@
    "id": "2026-11-02-anicent-DfOWGr8hMy5",
    "date": "2026-11-02",
    "time": "12:30",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — TOY - 그럴때마다",
    "caption": "| 김윤식\n\nTOY - 그럴때마다\n(📸 ANICCAM_KIMYOONSIK)\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -12573,7 +13793,7 @@
   {
    "id": "2026-11-04-youtube",
    "date": "2026-11-04",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/4 (영상 1편)",
    "caption": "",
@@ -12618,7 +13838,7 @@
   {
    "id": "2026-11-06-youtube",
    "date": "2026-11-06",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/6 (쇼츠 1편)",
    "caption": "",
@@ -12639,7 +13859,7 @@
   {
    "id": "2026-11-08-youtube",
    "date": "2026-11-08",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/8 (영상 1편)",
    "caption": "",
@@ -12780,7 +14000,7 @@
   {
    "id": "2026-11-11-youtube",
    "date": "2026-11-11",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/11 (영상 2편)",
    "caption": "",
@@ -12845,7 +14065,7 @@
   {
    "id": "2026-11-13-youtube",
    "date": "2026-11-13",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/13 (쇼츠 1편)",
    "caption": "",
@@ -12888,7 +14108,7 @@
   {
    "id": "2026-11-14-youtube",
    "date": "2026-11-14",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/14 (쇼츠 1편)",
    "caption": "",
@@ -12947,7 +14167,7 @@
   {
    "id": "2026-11-15-youtube",
    "date": "2026-11-15",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/15 (영상 1편)",
    "caption": "",
@@ -12968,7 +14188,7 @@
   {
    "id": "2026-11-16-youtube",
    "date": "2026-11-16",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/16 (쇼츠 1편)",
    "caption": "",
@@ -13010,7 +14230,7 @@
   {
    "id": "2026-11-17-youtube",
    "date": "2026-11-17",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/17 (쇼츠 1편)",
    "caption": "",
@@ -13145,9 +14365,9 @@
   {
    "id": "2026-11-20-hochiminh-departure",
    "date": "2026-11-20",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
-   "title": "호찌민 출국 — MTN STAR·디스패치 4K 영상",
+   "title": "유튜브 — 11/20 (영상 3편)",
    "caption": "",
    "tags": [
     "출국"
@@ -13270,7 +14490,7 @@
   {
    "id": "2026-11-21-x-applewood-couple",
    "date": "2026-11-21",
-   "platform": "promo",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애플우드 공식 X — 호찌민 팬미팅 커플 고화질 20장",
    "caption": "",
@@ -13315,7 +14535,7 @@
   {
    "id": "2026-11-21-x-applewood-yunsik",
    "date": "2026-11-21",
-   "platform": "promo",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애플우드 공식 X — 김윤식 호찌민 팬미팅 고화질 10장",
    "caption": "",
@@ -13492,28 +14712,46 @@
   {
    "id": "2026-11-23-youtube",
    "date": "2026-11-23",
-   "platform": "youtube",
+   "platform": "promo",
    "kind": "video",
-   "title": "유튜브 — 11/23 (영상 1편 · 쇼츠 1편)",
+   "title": "유튜브 — 11/23 (영상 1편)",
    "caption": "",
    "tags": [
-    "SANSHI 三式"
+    "SANSHI"
    ],
    "links": [
     {
      "label": "유튜브 · [김윤식] SANSHI 三式 비하인드 공개 261123 -  #김윤식 #kimyoonsik",
      "url": "https://www.youtube.com/watch?v=xC3CIyDzYqo"
-    },
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/xC3CIyDzYqo.jpg"
+   ],
+   "thumb": "assets/youtube/xC3CIyDzYqo.jpg",
+   "author": "안고독한 김윤식",
+   "handle": "유튜브 · 단톡방 공유 클립"
+  },
+  {
+   "id": "2026-11-23-youtube-fan",
+   "date": "2026-11-23",
+   "platform": "fan",
+   "kind": "video",
+   "title": "유튜브 — 11/23 (쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "팬 영상"
+   ],
+   "links": [
     {
      "label": "유튜브 · [김윤식] ' 要记住这样的我멋진 내 모습 꼭 기억해 줘 🤔🤣 ' 샤오홍슈 261123 - #김윤식 #kimy",
      "url": "https://www.youtube.com/shorts/K-9TO2G6vpc"
     }
    ],
    "thumbs": [
-    "assets/youtube/xC3CIyDzYqo.jpg",
     "assets/youtube/K-9TO2G6vpc.jpg"
    ],
-   "thumb": "assets/youtube/xC3CIyDzYqo.jpg"
+   "thumb": "assets/youtube/K-9TO2G6vpc.jpg"
   },
   {
    "id": "2026-11-23-xhs-6b030eb7",
@@ -13559,7 +14797,7 @@
    "id": "2026-11-23-anicent-DgFAdoRhfqD",
    "date": "2026-11-23",
    "time": "17:59",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애닉이엔티 — 김윤식 배우의 첫 단독 팬미팅 👋",
    "caption": "| 김윤식\n\n김윤식 배우의 첫 단독 팬미팅 👋\n2026 김윤식 팬미팅 <반가워요! 김윤식입니다>\n\n올겨울, 김윤식 배우가 여러분께 반가운 인사를 건넵니다.\n첫 단독 팬미팅에서 만나요🩵\n\n📅 12.19(토) 오후 3시 / 오후 7시\n📍 연세대학교 백주년기념관 콘서트홀\n\n예매 일정과 자세한 내용은 티켓링크에서 확인해 주세요.\n\n#김윤식 #KIMYOONSIK #반가워요김윤식입니다\n#애닉이엔티 #ANICENT",
@@ -13582,7 +14820,7 @@
   {
    "id": "2026-11-23-sanshi-lucky-cafe",
    "date": "2026-11-23",
-   "platform": "live",
+   "platform": "weibo",
    "kind": "event",
    "title": "SANSHI 三式 ‘LUCKY CAFÉ’ 라이브 — 점장 콘셉트",
    "caption": "直播预告｜允植店长的幸运店铺即将营业啦～好久没见，你那边天气好不好？天气在变，护肤的第一步不变把一天的疲倦洗净，也把自己照顾好幸运咖啡馆不看天气，只看约定 11月23日 20:00，准时营业 #三式# #金允植三式品牌代言人# #金允植# #幸运咖啡馆# #直播预约#",
@@ -13743,7 +14981,7 @@
   {
    "id": "2026-11-25-rockingzoo-live",
    "date": "2026-11-25",
-   "platform": "live",
+   "platform": "weibo",
    "kind": "video",
    "title": "락킹주(RockingZoo) 더우인 라이브 — 클렌징 세트·새 굿즈",
    "caption": "11.25晚19:00，「植」想见你 净卸之后，「植」面自我 摇滚动物园品牌大使@金允植 即将空降摇滚动物园直播间！11月25日晚19:00✨全新周边即将上线 锁定🎵直播间，敬请期待~ #金允植摇滚动物园品牌大使# #摇滚动物园# #净卸之后植面真我# #金允植# #摇滚动物园卸妆膏#",
@@ -13839,7 +15077,7 @@
   {
    "id": "2026-11-26-dazed-movie-edition-cover",
    "date": "2026-11-26",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "데이즈드〈무비 에디션〉별책 커버 A·B·C 공개 — CHAPTER TWO",
    "caption": "",
@@ -13923,7 +15161,7 @@
    "id": "2026-11-27-anicent-DgOcyd1hXXf",
    "date": "2026-11-27",
    "time": "10:00",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — “반가워요! 김윤식입니다”👋🏻",
    "caption": "| 김윤식\n\n“반가워요! 김윤식입니다”👋🏻\n12월 19일, 우리 만나서 인사해요🩵\n\n선예매를 기다린다면, 티켓링크에서 멤버십 인증부터 진행해 주세요!\n\n🎫 티켓링크 예매 일정 (KST)\n- 멤버십 선예매 인증기간 : 11.27(금) 18:00 ~ 11.30(월) 23:59\n- 선예매 티켓오픈 : 11.30(월) 20:00 ~ 23:59\n- 일반 예매 티켓오픈 : 12.01(화) 20:00 ~\n\n※ 가입 이메일과 멤버십 번호는 fromm 앱 내 멤버십 페이지에서 확인하실 수 있습니다.\n※ 티켓링크 글로벌 예매 페이지도 오픈될 예정입니다.\n\n#김윤식 #KIMYOONSIK #반가워요김윤식입니다\n#애닉이엔티 #ANICENT",
@@ -14089,7 +15327,7 @@
   {
    "id": "2026-11-28-youtube",
    "date": "2026-11-28",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/28 (영상 4편 · 쇼츠 1편)",
    "caption": "",
@@ -14219,7 +15457,7 @@
    "id": "2026-11-28-anicent-DgR1m_fhHX6",
    "date": "2026-11-28",
    "time": "17:34",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — The Prosecutors Proposal FANMEETING",
    "caption": "| 김윤식\n\nThe Prosecutors Proposal FANMEETING\nFINAL IN MACAU\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -14243,7 +15481,7 @@
    "id": "2026-11-28-anicent-DgSBQPoh7T8",
    "date": "2026-11-28",
    "time": "19:16",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — 光良 - 童话 (📸The Prosecutors Proposal FANMEETING",
    "caption": "| 김윤식\n\n光良 - 童话 (📸The Prosecutors Proposal FANMEETING\nFINAL IN MACAU.ver)\n\n#김윤식 #KIMYOONSIK #金允植\n#애닉이엔티 #ANICENT",
@@ -14275,7 +15513,7 @@
    "id": "2026-11-28-stage-donghwa-macau3-rehearsal",
    "date": "2026-11-28",
    "time": "19:47",
-   "platform": "promo",
+   "platform": "weibo",
    "kind": "video",
    "title": "동화(童话) 마카오 Vol.3 — 리허설 영상 (웨이보 원본, 4분 49초)",
    "caption": "我們故事沒有終點\n\n謝謝你們 愛你們\n\n#允植yoonzip# #植得一见#",
@@ -14315,7 +15553,7 @@
   {
    "id": "2026-11-29-youtube",
    "date": "2026-11-29",
-   "platform": "youtube",
+   "platform": "fan",
    "kind": "video",
    "title": "유튜브 — 11/29 (쇼츠 1편)",
    "caption": "",
@@ -14382,7 +15620,7 @@
    "id": "2026-11-30-anicent-DgWZUQGhxbY",
    "date": "2026-11-30",
    "time": "12:03",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "video",
    "title": "애닉이엔티 — 🎫 오늘 오후 8시, 멤버십 선예매가 시작됩니다!",
    "caption": "| 김윤식\n\n🎫 오늘 오후 8시, 멤버십 선예매가 시작됩니다!\n\n김윤식 배우의 첫 단독 팬미팅\n2026 김윤식 팬미팅 〈반가워요! 김윤식입니다〉 👋🏻\n\n📅 12.19(토) 15:00 / 19:00 (KST)\n📍 연세대학교 백주년기념관 콘서트홀\n\n▪️ 멤버십 선예매 예매기간 : 11.30(월) 20:00 ~ 23:59 (KST)\n▪️ 예매처 : 티켓링크\n▪️ 예매 매수 : 회차당 1인 1매\n\n아직 멤버십 인증 전이라면, 티켓링크 공연 예매 페이지에서 ‘선예매 인증’을 먼저 완료해 주세요.\n🌐 해외 팬분들은 티켓링크 글로벌 예매 페이지에서 안내를 확인해 주세요.\n\n12월 19일, 우리 만나요🩵\n\n#김윤식 #KIMYOONSIK #반가워요김윤식입니다\n#애닉이엔티 #ANICENT",
@@ -14413,7 +15651,7 @@
   {
    "id": "2026-11-30-dazed-psycho-reel",
    "date": "2026-11-30",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "video",
    "title": "데이즈드 코리아 릴스 — ‘김윤식이 사이코가 된다면’",
    "caption": "POV. 김윤식이 사이코가 된다면 — 김윤식의 즉흥 연기로 엿보는 〈데이즈드〉 무비 에디션 부록 콘셉트 스포일러!",
@@ -14437,7 +15675,7 @@
   {
    "id": "2026-12-01-dazed-movie-reel",
    "date": "2026-12-01",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "video",
    "title": "데이즈드 코리아 — 이모지 퀴즈 릴스 & 사인 폴라로이드 이벤트",
    "caption": "음악 감상이 취미라는 김윤식을 위해 준비한 이모지 노래 제목 퀴즈. 풀버전을 포함한 사인 폴라로이드 이벤트는 〈데이즈드〉 유튜브에서",
@@ -14522,7 +15760,7 @@
    "id": "2026-12-03-anicent-DgeAbERIya0",
    "date": "2026-12-03",
    "time": "11:00",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "photo",
    "title": "애닉이엔티 — 2026 KIM YOONSIK FANMEETING",
    "caption": "| 김윤식\n\n2026 KIM YOONSIK FANMEETING\n[반가워요! 김윤식입니다] 팬 여러분의 참여를 기다립니다.\n\n💌 ASK YOONSIK | 윤식 배우에게 전하고 싶은 말이 있나요?\n\n작품을 보다가 문득 궁금했던 것, ‘이때다!’ 싶었던 입덕의 순간, 윤식 배우 앞에서 꼭 해보고 싶은 주접 한 줄까지. 팬미팅에서 보고 싶은 모습도 좋습니다!\n\n여러분이 보내주신 이야기를 팬미팅에서 함께 나누고, 궁금한 질문에는 윤식 배우가 직접 답해드립니다💬\n\n📅 참여 기간\n2026.12.03(목) 오전 11시 ~ 12.06(일) 오후 11시 (KST)\n\n📝 참여 방법\n네이버폼(https://naver.me/GM3UZNWq) 링크 접속 후, 참석 회차, ID 또는 이름, 윤식 배우에게 전하고 싶은 내용을 남겨주세요.\n\n▪️ 참석 회차 : 12.19(토) 오후 3시 / 오후 7시 (복수 선택 가능)\n▪️ ASK YOONSIK : 50자 이내\n\n팬 여러분의 이야기를 기다릴게요.\n우리 12월 19일에 만나요! 👋\n\n#김윤식 #KIMYOONSIK #반가워요김윤식입니다\n#애닉이엔티 #ANICENT",
@@ -14546,7 +15784,7 @@
   {
    "id": "2026-12-03-insta-bangkok-fanmeeting",
    "date": "2026-12-03",
-   "platform": "anicent",
+   "platform": "fanmeeting",
    "kind": "news",
    "title": "인스타 — 김윤식 방콕 팬미팅 발표 (2027.01.16 SAT · SiamPic Hall)",
    "caption": "| 김윤식 KIM YOONSIK FANMEETING IN BANGKOK — 새해에는 방콕에서 만나요! 💙 See you in Bangkok this January! ✨ 📅 2027.01.16 (SAT) 📍 SiamPic Hall",
@@ -14571,7 +15809,7 @@
   {
    "id": "2026-12-03-weibo-memories-on-stage",
    "date": "2026-12-03",
-   "platform": "promo",
+   "platform": "weibo",
    "kind": "video",
    "title": "웨이보 — ‘MEMORIES ON STAGE’ 6분 11초 무대 기록 영상 (2026.08.09~11.28)",
    "caption": "MEMORIES ON STAGE 🎤\n#允植yoonzip# #植得一见#",
@@ -14691,7 +15929,7 @@
    "id": "2026-12-07-dazed-one-roll",
    "date": "2026-12-07",
    "time": "16:00",
-   "platform": "promo",
+   "platform": "magazine",
    "kind": "photo",
    "title": "데이즈드 코리아 — ONE ROLL with KIM YOONSIK 필름 카메라 화보 (10장)",
    "caption": "ONE ROLL with KIM YOONSIK\n\n@kimyoonsik_ \n\n필름 카메라에 담은, 김윤식과 함께한 어느 가을날.\n\neditor HAEZ\nart PONY\n\nDiscover more in 〈DAZED〉 KOREA 2026 Movie Edition.",
@@ -14727,7 +15965,7 @@
   {
    "id": "2026-12-09-dazed-movie-edition",
    "date": "2026-12-09",
-   "platform": "press",
+   "platform": "magazine",
    "kind": "news",
    "title": "데이즈드 코리아 2026 무비 에디션 — 김윤식 부록 A·B·C",
    "caption": "",
@@ -14749,7 +15987,9 @@
     "assets/ys-dazed-cover-2.jpg",
     "assets/ys-dazed-cover-3.jpg"
    ],
-   "thumb": "assets/ys-dazed-cover-1.jpg"
+   "thumb": "assets/ys-dazed-cover-1.jpg",
+   "author": "데이즈드 코리아",
+   "handle": "인스타 @dazedkorea"
   }
  ],
  "trips": [

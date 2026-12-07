@@ -24,7 +24,7 @@ BLOCK = re.compile(
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 URL = re.compile(r"^https?://")
 TIME = re.compile(r"^\d{2}:\d{2}$")
-PLATFORMS = ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"]
+PLATFORMS = ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
 
 
 def fail(msg):

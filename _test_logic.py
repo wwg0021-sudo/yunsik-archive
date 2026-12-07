@@ -1,13 +1,17 @@
 #!/usr/bin/env python3
 """index.html 의 앱 스크립트를 QuickJS로 실제 실행해 로직을 검증한다.
 
-2026-12-06 개편 기준
+2026-12-07 개편 기준
   · 타임라인 없음 — 전체보기(인스타 피드 3열 격자)가 메인
   · 전체보기에서는 기사(press)·팬캠(fan)·촬영(shoot)을 빼고 사진·영상이 있는 게시물만
-  · 대분류 10개: 전체보기 / 인스타 / 샤오홍슈 / 애닉이엔티 / 홍보 / 유튜브 / 라이브 / 팬캠 / 촬영 / 기사
+  · 대분류 13개: 전체보기 / 인스타 / 샤오홍슈 / 웨이보 / 애닉이엔티 / 홍보 / 유튜브 / 잡지 / 팬미팅 / 라이브 / 팬캠 / 촬영 / 기사
     (+ 🗓 달력 · 🧍 전신샷)
-  · 인스타·샤오홍슈는 윤식 본인 계정 게시물만, 애닉이엔티는 소속사, 홍보는 잡지·브랜드·매체,
+  · 인스타·샤오홍슈는 윤식 본인 계정 게시물만, 애닉이엔티는 소속사, 홍보는 브랜드·매체 영상,
     라이브는 생방송 다시보기 기록 (author 필드로 글쓴이를 적는다)
+  · 유튜브에는 2022 한국가스공사 `구석구석` 8편만 — 단톡방에서 돌던 클립·짤은 팬캠,
+    브랜드 광고·캠페인 영상은 홍보, 매거진 영상은 잡지에 모았고, 웨이보 원문 게시물(weibo.com·m.weibo.cn)은 웨이보 탭으로 옮겼다
+  · 웨이보 탭 아이콘은 작은 웨이보 눈 로고(인라인 SVG) — 이모지 💬 아님
+  · 휴대폰 뒤로가기(popstate)로 상세·라이트박스·메모 시트를 맨 위부터 하나씩 닫는다
   · 게시물을 누르면 인스타 게시물 스타일 상세(프로필·날짜·좌우 캐러셀·점 인디케이터·원문 캡션·원문 링크)
   · 기사는 기사 목록 카드, 전신샷은 착장별 1컷 3:4 세로 그리드
 
@@ -27,8 +31,10 @@ ALL = DATA["entries"]
 LOOKS = DATA.get("looks") or []
 PLABEL = {p["id"]: p["label"] for p in DATA["platforms"]}
 PIDS = [p["id"] for p in DATA["platforms"]]
-CATS = ["all", "instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"]
-CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "애닉이엔티", "홍보", "유튜브", "라이브", "팬캠", "촬영", "기사"]
+CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube",
+        "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
+CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "홍보", "유튜브",
+               "잡지", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
 
 m = re.search(r"<script>\s*(\(function\(\)\{.*?\}\)\(\);)\s*</script>", HTML, re.S)
 if not m:
@@ -110,7 +116,20 @@ var document = {
   querySelector: function(){ return null; },
   addEventListener: function(){}
 };
-var window = { scrollTo: function(){}, open: function(){} };
+var __winH = {};
+var window = { scrollTo: function(){}, open: function(){}, addEventListener: function(t, f){ __winH[t] = f; } };
+/* 히스토리 스텁 — pushState/back 을 브라우저처럼 흉내 낸다 (back 은 popstate 를 바로 던짐) */
+var __hist = { list: [{ state: null }], i: 0, backs: 0 };
+var history = {
+  pushState: function(st){ __hist.list = __hist.list.slice(0, __hist.i + 1); __hist.list.push({ state: st }); __hist.i++; },
+  replaceState: function(st){ __hist.list[__hist.i] = { state: st }; },
+  back: function(){ __hist.backs++; if (__hist.i > 0) { __hist.i--; __firePop(); } }
+};
+function __firePop(){
+  if (__winH.popstate) __winH.popstate({ state: __hist.list[__hist.i].state });
+}
+/* 손가락·브라우저 뒤로가기 = 그냥 back */
+function userBack(){ history.back(); }
 var setTimeout = function(fn){ return fn(); };
 var clearTimeout = function(){};
 var fetch = function(){
@@ -167,6 +186,7 @@ out.chipLabels = (out.chipHTML.match(/<\/span>([^<]+)<span class="n">/g) || []).
   return x.replace("</span>", "").replace('<span class="n">', "");
 });
 out.chipAllPressed = out.chipHTML.indexOf('data-platform="all" aria-pressed="true"') !== -1;
+out.chipWeibo = String((out.chipHTML.match(/data-platform="weibo"[\s\S]*?<\/button>/) || [""])[0]);
 
 /* 2. 플랫폼별 인스타 스타일 */
 function chip(id){
@@ -179,7 +199,7 @@ function mixed(pid){
   return bad;
 }
 out.plat = {};
-["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot"].forEach(function(pid){
+["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "live", "fan", "shoot"].forEach(function(pid){
   chip(pid);
   out.plat[pid] = { tiles: tilesOf(), mixed: mixed(pid), html: String(view.innerHTML) };
 });
@@ -410,6 +430,77 @@ out.kwTiles = count(view.innerHTML, 'class="igtile');
 __registry["reset-filters"]._h["click"]({});
 out.kwReset = count(view.innerHTML, 'class="igtile');
 
+/* 16. 휴대폰 뒤로가기(popstate)로 상세·라이트박스 닫기 */
+function clickPost(sel, val){ __registry["post"]._h["click"](fake(sel, val)); }
+function lbCloseBtn(){ __registry["lbclose"]._h["click"]({ stopPropagation: function(){} }); }
+var navBase = __hist.i;
+out.navBase = navBase;
+out.navDepthBefore = __hist.i - navBase;
+
+/* 16a. 상세 열고 뒤로가기 → 상세 닫힘 */
+openPost(MULTI_ID);
+out.navPostDepth = __hist.i - navBase;
+userBack();
+out.navBackClosesPost = __registry["post"].hidden === true && __hist.i === navBase;
+
+/* 16b. 중첩: 상세 → 라이트박스 → 뒤로가기 두 번 (라이트박스 → 상세 순서) */
+openPost(MULTI_ID);
+clickPost("[data-zoom]", "0");
+out.navNestedDepth = __hist.i - navBase;
+out.navNestedLb = __registry["lb"].hidden === false;
+userBack();
+out.navBack1LbClosed = __registry["lb"].hidden === true;
+out.navBack1PostStays = __registry["post"].hidden === false;
+userBack();
+out.navBack2PostClosed = __registry["post"].hidden === true;
+out.navBack2Base = __hist.i === navBase;
+
+/* 16c. X 로 닫으면 쌓아 둔 칸도 걷어 낸다 — 그 뒤 뒤로가기 한 번이면 상세가 닫힌다 */
+openPost(MULTI_ID);
+clickPost("[data-zoom]", "0");
+lbCloseBtn();
+out.navXDepth = __hist.i - navBase;
+out.navXKeepsPost = __registry["post"].hidden === false;
+userBack();
+out.navAfterXClosesPost = __registry["post"].hidden === true && __hist.i === navBase;
+
+/* 16d. 라이트박스 안에서 옆 사진으로 넘겨도 칸은 하나 */
+openPost(MULTI_ID);
+clickPost("[data-zoom]", "0");
+__registry["lbnext"]._h["click"]({ stopPropagation: function(){} });
+out.navStepDepth = __hist.i - navBase;
+userBack();
+out.navStepClosesLb = __registry["lb"].hidden === true && __registry["post"].hidden === false;
+userBack();
+out.navStepClosesPost = __registry["post"].hidden === true && __hist.i === navBase;
+
+/* 16e. 메모 시트가 맨 위 — 뒤로가기는 메모만 닫는다 */
+openPost(MULTI_ID);
+clickPost("[data-memo]", MULTI_ID);
+out.navMemoOpen = __registry["memobox"].hidden === false;
+out.navMemoDepth = __hist.i - navBase;
+userBack();
+out.navMemoBackClosesMemo = __registry["memobox"].hidden === true;
+out.navMemoBackKeepsPost = __registry["post"].hidden === false;
+userBack();
+out.navMemoBackClosesPost = __registry["post"].hidden === true && __hist.i === navBase;
+
+/* 16f. 배경(번 곳) 클릭으로 닫아도 칸이 걷힌다 */
+openPost(MULTI_ID);
+__registry["post"]._h["click"]({ target: __registry["post"] });
+out.navBackdropClosesPost = __registry["post"].hidden === true && __hist.i === navBase;
+openPost(MULTI_ID);
+clickPost("[data-zoom]", "0");
+__registry["lb"]._h["click"]({ target: __registry["lb"] });
+out.navLbBackdropClosesLb = __registry["lb"].hidden === true && __registry["post"].hidden === false;
+out.navLbBackdropDepth = __hist.i - navBase;
+userBack();
+out.navLbBackdropThenBack = __registry["post"].hidden === true && __hist.i === navBase;
+
+/* 16g. 다 닫은 뒤 뒤로가기는 화면을 건드리지 않는다 */
+userBack();
+out.navIdleSafe = __registry["post"].hidden === true && __registry["lb"].hidden === true;
+
 JSON.stringify(out);
 """
 
@@ -456,12 +547,18 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 409건", len(ALL) == 409, len(ALL))
-check("플랫폼 순서 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
-      PIDS == ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"], PIDS)
-check("플랫폼 라벨 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
-      [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "애닉이엔티", "홍보", "유튜브", "라이브", "팬캠", "촬영", "기사"],
+check("기록 471건 (묶음 분해 + 62장 · 이동 반영)", len(ALL) == 471, len(ALL))
+check("링크 959개 — 개편 전과 같은 편수", sum(len(e["links"]) for e in ALL) == 959,
+      sum(len(e["links"]) for e in ALL))
+check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
+      PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
+              "live", "fan", "shoot", "press"], PIDS)
+check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
+      [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "홍보", "유튜브", "잡지", "팬미팅",
+                                   "라이브", "팬캠", "촬영", "기사"],
       [PLABEL[p] for p in PIDS])
+check("새 탭 세 개가 앱 탭 목록에도 들어 있음",
+      CATS == ["all"] + PIDS, (CATS, PIDS))
 check("모든 기록 tags 는 1개", all(len(e["tags"]) == 1 for e in ALL))
 check("caption 키는 모두 있고 문자열", all(isinstance(e["caption"], str) for e in ALL))
 check("captionKo 는 원문이 있는 게시물에만",
@@ -474,17 +571,17 @@ check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL,
 check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
       len(plat_list(ALL, "xiaohongshu")) == 65 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
-      len(plat_list(ALL, "anicent")) == 46 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
+      len(plat_list(ALL, "anicent")) == 30 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("홍보는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
-      len(LIVE) == 23 and all("라이브" in e["title"] for e in LIVE), len(LIVE))
+      len(LIVE) == 21 and all("라이브" in e["title"] for e in LIVE), len(LIVE))
 check("라이브에 인스타·프롬·도우인·샤오홍슈 라이브", {"인스타 라이브", "프롬 라이브", "도우인 라이브", "샤오홍슈 라이브"} <=
       {e["tags"][0] for e in LIVE}, sorted({e["tags"][0] for e in LIVE}))
 check("유튜브에는 라이브 다시보기가 섞이지 않음",
       not any(re.search(r"인스타그램 라이브|Fromm Live|도우인 라이브", l["label"]) for e in plat_list(ALL, "youtube") for l in e["links"]))
 check("촬영 5건 — 전부 사진 없음", len(SHOOT) == 5 and all(not tl(e) for e in SHOOT))
-check("기사 3건", len(PRESS) == 3, len(PRESS))
+check("기사 1건 — 마카오 피날레 보도", len(PRESS) == 1, len(PRESS))
 check("전신샷 %d착장" % len(LOOKS), 20 <= len(LOOKS) <= 60, len(LOOKS))
 
 print()
@@ -512,13 +609,59 @@ check("정보줄 기록·사진 수", ("<b>%d</b> 기록" % len(ALL)) in result[
 
 print()
 print("[1b] 대분류 칩")
-check("칩 10개", result["chips"] == 10, result["chips"])
+check("칩 13개", result["chips"] == 13, result["chips"])
 check("칩 이름", result["chipLabels"] == CHIP_LABELS, result["chipLabels"])
 check("전체보기 칩이 선택 상태", result["chipAllPressed"] is True)
+check("웨이보 칩 아이콘 = 작은 눈 로고 SVG (💬 아님)",
+      "<svg" in result["chipWeibo"] and "💬" not in result["chipWeibo"] and "웨이보" in result["chipWeibo"],
+      result["chipWeibo"])
+
+print()
+print("[1c] 새 탭 분류 — 유튜브·웨이보·잡지·팬미팅")
+YT = plat_list(ALL, "youtube")
+WB = plat_list(ALL, "weibo")
+MAG = plat_list(ALL, "magazine")
+FM = plat_list(ALL, "fanmeeting")
+check("유튜브 8건 — 전부 ‘구석구석’", len(YT) == 8 and all(e["tags"] == ["구석구석"] for e in YT),
+      [e["title"][:20] for e in YT])
+check("웨이보 %d건 — 링크가 모두 웨이보 원문" % len(WB),
+      len(WB) == 8 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
+                            for e in WB), len(WB))
+check("웨이보에 무대·리허설·MEMORIES ON STAGE·Aarye·SANSHI·락킹주",
+      any("MEMORIES ON STAGE" in e["title"] for e in WB) and
+      any("리허설" in e["title"] for e in WB) and
+      any("무대" in e["title"] for e in WB) and
+      any("Aarye" in e["title"] for e in WB) and
+      any("SANSHI" in e["title"] for e in WB) and
+      any("락킹주" in e["title"] or "RockingZoo" in e["title"] for e in WB),
+      [e["title"][:26] for e in WB])
+check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
+      len(MAG) == 41 and all(e.get("author") for e in MAG), len(MAG))
+for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Snack Paper", "데이즈드"):
+    check("잡지에 %s" % name,
+          any(name.lower() in (e["title"] + " " + " ".join(e["tags"])).lower() for e in MAG))
+check("팬미팅 %d건 — 공식 포스터·공지·무대" % len(FM),
+      len(FM) == 18 and all(e.get("author") for e in FM), len(FM))
+check("팬미팅에 첫 단독 팬미팅 공지·선예매·방콕 발표",
+      any("첫 단독 팬미팅" in e["title"] for e in FM) and
+      any("선예매" in (e.get("caption") or "") or "선예매" in e["title"] for e in FM) and
+      any("방콕" in e["title"] for e in FM), [e["title"][:22] for e in FM][:6])
+check("팬미팅에 검사실의 제안 팬미팅 포스터·FANMEETING 무대",
+      any("FANMEETING" in e["title"] or "FANMEETING" in (e.get("caption") or "") or
+          "𝙵𝙰𝙽𝙼𝙴𝙴𝚃𝙸𝙽𝙶" in e["title"] for e in FM) and
+      sum(1 for e in FM if "ANICCAM" in (e.get("caption") or "")) == 5)
+check("팬미팅에 단톡방 사진(카톡방)은 없음 — 팬캠에 둠",
+      not any("카톡방" in e["title"] for e in FM))
+check("애닉이엔티에 팬미팅 포스터가 남아 있지 않음",
+      not any("FANMEETING" in e["title"] for e in plat_list(ALL, "anicent")))
+check("팬캠 %d건 — 카톡방 클립 포함" % len(FAN),
+      len(FAN) == 128 and any("카톡방" in e["title"] for e in FAN), len(FAN))
+check("홍보에 브랜드 영상(유튜브 분해분) 포함 — author 는 단톡방 채널",
+      any(e.get("handle") == "유튜브 · 단톡방 공유 클립" for e in plat_list(ALL, "promo")))
 
 print()
 print("[2] 플랫폼별 인스타 스타일 그리드")
-for pid in ("instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot"):
+for pid in ("instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "live", "fan", "shoot"):
     rows = plat_list(ALL, pid)
     got = result["plat"][pid]
     check("%s 타일 %d개" % (PLABEL[pid], len(rows)), got["tiles"] == len(rows), "%s vs %s" % (got["tiles"], len(rows)))
@@ -672,9 +815,38 @@ check("키워드 결과 있음", result["kwTiles"] > 0, result["kwTiles"])
 check("초기화 후 전체 복귀", result["kwReset"] == len(FEED), result["kwReset"])
 
 print()
+print("[16] 휴대폰 뒤로가기(popstate)로 상세·라이트박스 닫기")
+check("처음엔 쌓인 히스토리 없음", result["navBase"] == 0, result["navBase"])
+check("상세를 열면 히스토리 한 칸", result["navPostDepth"] == 1, result["navPostDepth"])
+check("뒤로가기 → 상세 닫힘", result["navBackClosesPost"] is True)
+check("상세 → 라이트박스 = 두 칸", result["navNestedDepth"] == 2 and result["navNestedLb"] is True,
+      "%s / %s" % (result["navNestedDepth"], result["navNestedLb"]))
+check("뒤로가기 1번 — 라이트박스만 닫힘", result["navBack1LbClosed"] is True and result["navBack1PostStays"] is True)
+check("뒤로가기 한 번 더 → 상세 닫힘", result["navBack2PostClosed"] is True and result["navBack2Base"] is True)
+check("X 로 라이트박스 닫으면 칸도 하나 줄어듦", result["navXDepth"] == 1 and result["navXKeepsPost"] is True,
+      result["navXDepth"])
+check("히스토리 안 꼬임 — 뒤로가기 1번에 상세가 닫힘",
+      result["navAfterXClosesPost"] is True)
+check("라이트박스 사진 넘기기는 칸을 더 쌓지 않음", result["navStepDepth"] == 2, result["navStepDepth"])
+check("넘긴 뒤에도 뒤로가기 순서는 라이트박스 → 상세",
+      result["navStepClosesLb"] is True and result["navStepClosesPost"] is True)
+check("메모 시트까지 열면 두 칸", result["navMemoDepth"] == 2 and result["navMemoOpen"] is True,
+      result["navMemoDepth"])
+check("뒤로가기 → 메모만 닫힘, 상세는 남음",
+      result["navMemoBackClosesMemo"] is True and result["navMemoBackKeepsPost"] is True)
+check("뒤로가기 한 번 더 → 상세 닫힘", result["navMemoBackClosesPost"] is True)
+check("상세 배경 클릭으로 닫혀도 칸이 걷힌다", result["navBackdropClosesPost"] is True)
+check("라이트박스 배경 클릭 — 라이트박스만 닫히고 한 칸 남음",
+      result["navLbBackdropClosesLb"] is True and result["navLbBackdropDepth"] == 1,
+      result["navLbBackdropDepth"])
+check("그 뒤 뒤로가기 → 상세 닫힘", result["navLbBackdropThenBack"] is True)
+check("다 닫은 뒤 뒤로가기는 화면을 건드리지 않음", result["navIdleSafe"] is True)
+
+print()
 if fails:
     print("실패 %d건: %s" % (len(fails), fails))
     sys.exit(1)
-print("QuickJS 로직 검증 전부 통과 — 기록 %d건 · 전체보기 %d개 묶음 · 사진 %d장 · 인스타 %d · 라이브 %d · 팬캠 %d · 기사 %d · 전신샷 %d착장"
-      % (len(ALL), len(FEED), sum(len(tl(e)) for e in FEED), len(plat_list(ALL, "instagram")), len(LIVE), len(FAN),
+print("QuickJS 로직 검증 전부 통과 — 기록 %d건 · 전체보기 %d개 묶음 · 사진 %d장 · 웨이보 %d · 잡지 %d · 팬미팅 %d · 팬캠 %d · 기사 %d · 전신샷 %d착장"
+      % (len(ALL), len(FEED), sum(len(tl(e)) for e in FEED), len(plat_list(ALL, "weibo")),
+         len(plat_list(ALL, "magazine")), len(plat_list(ALL, "fanmeeting")), len(FAN),
          len(PRESS), len(LOOKS)))
