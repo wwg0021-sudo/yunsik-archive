@@ -456,7 +456,7 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 264건", len(ALL) == 264, len(ALL))
+check("기록 329건", len(ALL) == 329, len(ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"], PIDS)
 check("플랫폼 라벨 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
@@ -471,7 +471,8 @@ check("captionKo 는 원문과 다름", all(e["captionKo"].strip() != e["caption
 check("AI 요약(summary) 필드 없음", all("summary" not in e for e in ALL))
 check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL, "instagram")),
       all(not e.get("author") for e in plat_list(ALL, "instagram")))
-check("샤오홍슈는 윤식 본인만 — 현재 0건", len(plat_list(ALL, "xiaohongshu")) == 0)
+check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
+      len(plat_list(ALL, "xiaohongshu")) == 65 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
       len(plat_list(ALL, "anicent")) == 2 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("홍보는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
@@ -517,13 +518,14 @@ check("전체보기 칩이 선택 상태", result["chipAllPressed"] is True)
 
 print()
 print("[2] 플랫폼별 인스타 스타일 그리드")
-for pid in ("instagram", "anicent", "promo", "youtube", "live", "fan", "shoot"):
+for pid in ("instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot"):
     rows = plat_list(ALL, pid)
     got = result["plat"][pid]
     check("%s 타일 %d개" % (PLABEL[pid], len(rows)), got["tiles"] == len(rows), "%s vs %s" % (got["tiles"], len(rows)))
     check("%s 탭에 다른 플랫폼 안 섞임" % PLABEL[pid], got["mixed"] == 0, got["mixed"])
 xhs = result["plat"]["xiaohongshu"]
-check("샤오홍슈 0건 — 빈 안내 문구", xhs["tiles"] == 0 and "샤오홍슈 게시물이 아직 없어요" in xhs["html"], xhs["html"][:40])
+check("샤오홍슈 탭 %d개 — 빈 안내 문구 없음" % len(plat_list(ALL, "xiaohongshu")),
+      xhs["tiles"] == len(plat_list(ALL, "xiaohongshu")) and "샤오홍슈 게시물이 아직 없어요" not in xhs["html"], xhs["tiles"])
 check("전체보기로 복귀", result["backTiles"] == len(FEED), result["backTiles"])
 
 print()
