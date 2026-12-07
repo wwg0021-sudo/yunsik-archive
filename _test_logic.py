@@ -456,7 +456,7 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 233건", len(ALL) == 233, len(ALL))
+check("기록 252건", len(ALL) == 252, len(ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"], PIDS)
 check("플랫폼 라벨 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
@@ -477,7 +477,7 @@ check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "
 check("홍보는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
-      len(LIVE) == 15 and all("라이브" in e["title"] for e in LIVE), len(LIVE))
+      len(LIVE) == 23 and all("라이브" in e["title"] for e in LIVE), len(LIVE))
 check("라이브에 인스타·프롬·도우인·샤오홍슈 라이브", {"인스타 라이브", "프롬 라이브", "도우인 라이브", "샤오홍슈 라이브"} <=
       {e["tags"][0] for e in LIVE}, sorted({e["tags"][0] for e in LIVE}))
 check("유튜브에는 라이브 다시보기가 섞이지 않음",

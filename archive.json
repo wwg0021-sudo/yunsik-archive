@@ -2116,6 +2116,29 @@
    "thumb": "assets/insta/2023-05-18_CsYlzJJS_c5_01.jpg"
   },
   {
+   "id": "2026-05-26-jungwoo-bukhansan",
+   "date": "2026-05-26",
+   "platform": "promo",
+   "kind": "video",
+   "title": "북한산 백운대 같이 가볼까요? (요리하는 박정우 채널)",
+   "caption": "",
+   "tags": [
+    "박정우 브이로그"
+   ],
+   "author": "요리하는 박정우",
+   "handle": "유튜브 @요리하는박정우",
+   "links": [
+    {
+     "label": "유튜브 · 북한산 백운대 같이 가볼까요? (등산브이로그)",
+     "url": "https://www.youtube.com/watch?v=OYpwXsIHPFQ"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/OYpwXsIHPFQ.jpg"
+   ],
+   "thumb": "assets/youtube/OYpwXsIHPFQ.jpg"
+  },
+  {
    "id": "2026-07-04-live-drnACHeSHds",
    "date": "2026-07-04",
    "platform": "live",
@@ -2164,6 +2187,29 @@
    "thumb": null
   },
   {
+   "id": "2026-07-08-jungwoo-glamping",
+   "date": "2026-07-08",
+   "platform": "promo",
+   "kind": "video",
+   "title": "우리가 글램핑을 떠난 이유 (요리하는 박정우 채널)",
+   "caption": "",
+   "tags": [
+    "박정우 브이로그"
+   ],
+   "author": "요리하는 박정우",
+   "handle": "유튜브 @요리하는박정우",
+   "links": [
+    {
+     "label": "유튜브 · 우리가 글램핑을 떠난 이유, 브이로그",
+     "url": "https://www.youtube.com/watch?v=jCUWwcKGhbM"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/jCUWwcKGhbM.jpg"
+   ],
+   "thumb": "assets/youtube/jCUWwcKGhbM.jpg"
+  },
+  {
    "id": "2026-07-12-live-J_qGr357bZE",
    "date": "2026-07-12",
    "platform": "live",
@@ -2183,6 +2229,27 @@
     "assets/youtube/J_qGr357bZE.jpg"
    ],
    "thumb": "assets/youtube/J_qGr357bZE.jpg"
+  },
+  {
+   "id": "2026-07-18-live-fNBFxMYs1uU",
+   "date": "2026-07-18",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 7/18 프롬 라이브 (〈검사실의 제안〉 팀, 박시우)",
+   "caption": "",
+   "tags": [
+    "프롬 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · 260718 檢察官的提案검사실의제안 金允植朴時宇 김윤식 박시우 fromm live",
+     "url": "https://www.youtube.com/watch?v=fNBFxMYs1uU"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/fNBFxMYs1uU.jpg"
+   ],
+   "thumb": "assets/youtube/fNBFxMYs1uU.jpg"
   },
   {
    "id": "2026-07-18-youtube",
@@ -2901,6 +2968,27 @@
    "thumb": "assets/youtube/UtbGhnUFfS0.jpg"
   },
   {
+   "id": "2026-08-07-live-4NACQU4HnKo",
+   "date": "2026-08-07",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 8/7 프롬 라이브 Fromm Live",
+   "caption": "",
+   "tags": [
+    "프롬 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [LIVE] 20260807 프롬라이브 fromm LIVE #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=4NACQU4HnKo"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/4NACQU4HnKo.jpg"
+   ],
+   "thumb": "assets/youtube/4NACQU4HnKo.jpg"
+  },
+  {
    "id": "2026-08-07-youtube",
    "date": "2026-08-07",
    "platform": "youtube",
@@ -3040,6 +3128,85 @@
     "assets/youtube/rniarjGaPwM.jpg"
    ],
    "thumb": "assets/youtube/ubi9Qf3ih08.jpg"
+  },
+  {
+   "id": "2026-08-09-stage-donghwa-macau1-rehearsal",
+   "date": "2026-08-09",
+   "time": "16:59",
+   "platform": "promo",
+   "kind": "video",
+   "title": "동화(童话) 마카오 Vol.1 — 리허설 영상 (웨이보 원본, 3분 54초)",
+   "caption": "像做梦一样的瞬间，谢谢大家的大合唱❤️\n\n#允植yoonzip# #跨海超时光#",
+   "tags": [
+    "리허설"
+   ],
+   "links": [
+    {
+     "label": "웨이보 원문 (김윤식, 08-09 15:59 CST)",
+     "url": "https://m.weibo.cn/status/RcBiqagtZ"
+    },
+    {
+     "label": "영상 · 20260809_1659_weibo_stage-donghwa-macau1-rehearsal.mp4 (26.8MB)",
+     "url": "https://drive.google.com/file/d/16672ABzmf9MmlyFggrXC3LSiP_XeanCJ/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "thumbs": [
+    "assets/stage/20260809_1659_weibo_stage-donghwa-macau1-rehearsal.jpg"
+   ],
+   "thumb": "assets/stage/20260809_1659_weibo_stage-donghwa-macau1-rehearsal.jpg",
+   "videos": [
+    {
+     "name": "20260809_1659_weibo_stage-donghwa-macau1-rehearsal",
+     "thumb": "assets/stage/20260809_1659_weibo_stage-donghwa-macau1-rehearsal.jpg",
+     "videoUrl": "https://drive.google.com/file/d/16672ABzmf9MmlyFggrXC3LSiP_XeanCJ/view",
+     "embed": "https://drive.google.com/file/d/16672ABzmf9MmlyFggrXC3LSiP_XeanCJ/preview"
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_",
+   "captionKo": "꿈만 같은 순간이었어요, 다 같이 불러 주셔서 고마워요❤️"
+  },
+  {
+   "id": "2026-08-09-stage-donghwa-macau1",
+   "date": "2026-08-09",
+   "time": "22:09",
+   "platform": "fan",
+   "kind": "video",
+   "title": "동화(童话) 마카오 Vol.1 — 무대 영상 (애닉이엔티 IG, 팬 업로드)",
+   "caption": "260809 애닉이엔티 IG",
+   "tags": [
+    "무대"
+   ],
+   "links": [
+    {
+     "label": "X 원문 @Kimyoonsik0518 (08-09 13:09 UTC)",
+     "url": "https://x.com/Kimyoonsik0518/status/2086439624474505635"
+    },
+    {
+     "label": "영상 · 20260809_1309_x_stage-donghwa-macau1.mp4 (31.3MB)",
+     "url": "https://drive.google.com/file/d/1lelxyy3yteT57lDwHFsXLd3LHn--E1QA/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "thumbs": [
+    "assets/stage/20260809_1309_x_stage-donghwa-macau1.jpg"
+   ],
+   "thumb": "assets/stage/20260809_1309_x_stage-donghwa-macau1.jpg",
+   "videos": [
+    {
+     "name": "20260809_1309_x_stage-donghwa-macau1",
+     "thumb": "assets/stage/20260809_1309_x_stage-donghwa-macau1.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1lelxyy3yteT57lDwHFsXLd3LHn--E1QA/view",
+     "embed": "https://drive.google.com/file/d/1lelxyy3yteT57lDwHFsXLd3LHn--E1QA/preview"
+    }
+   ]
   },
   {
    "id": "2026-08-10-youtube",
@@ -3371,6 +3538,29 @@
    "thumb": "assets/youtube/G3BbA-5qras.jpg"
   },
   {
+   "id": "2026-08-19-sohu-korea-interview",
+   "date": "2026-08-19",
+   "platform": "promo",
+   "kind": "video",
+   "title": "SOHU KOREA 인터뷰 풀버전 — 〈오늘 노NG〉",
+   "caption": "",
+   "tags": [
+    "SOHU 인터뷰"
+   ],
+   "author": "SOHU KOREA",
+   "handle": "유튜브 @SOHU KOREA",
+   "links": [
+    {
+     "label": "유튜브 · 【Kim Yoonsik 김윤식】20260820 Kim Yoonsik 김윤식 SOHU KOREA interview 인터뷰（오늘 노NG）",
+     "url": "https://www.youtube.com/watch?v=NEIfacNC3JM"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/NEIfacNC3JM.jpg"
+   ],
+   "thumb": "assets/youtube/NEIfacNC3JM.jpg"
+  },
+  {
    "id": "2026-08-19-youtube",
    "date": "2026-08-19",
    "platform": "youtube",
@@ -3680,6 +3870,27 @@
    "thumb": "assets/youtube/B976sBK8XvQ.jpg"
   },
   {
+   "id": "2026-08-25-live-uIGm_V_KXnA",
+   "date": "2026-08-25",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 8/25 프롬 라이브 Fromm Live",
+   "caption": "",
+   "tags": [
+    "프롬 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [LIVE] 20260825 fromm live 프롬 라이브 #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=uIGm_V_KXnA"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/uIGm_V_KXnA.jpg"
+   ],
+   "thumb": "assets/youtube/uIGm_V_KXnA.jpg"
+  },
+  {
    "id": "2026-08-25-youtube",
    "date": "2026-08-25",
    "platform": "youtube",
@@ -3933,6 +4144,44 @@
     "assets/youtube/Vc1O2RzQ4b8.jpg"
    ],
    "thumb": "assets/youtube/Gby3jw_JYpI.jpg"
+  },
+  {
+   "id": "2026-08-29-stage-aroha-rehearsal",
+   "date": "2026-08-29",
+   "time": "18:28",
+   "platform": "fan",
+   "kind": "video",
+   "title": "아로하 — 리허설 영상 (팬 촬영, 5분 27초)",
+   "caption": "260829 김윤식 WB",
+   "tags": [
+    "리허설"
+   ],
+   "links": [
+    {
+     "label": "X 원문 @Kimyoonsik0518 (08-29 09:28 UTC)",
+     "url": "https://x.com/Kimyoonsik0518/status/2093631775490937335"
+    },
+    {
+     "label": "영상 · 20260829_0928_x_stage-aroha-rehearsal.mp4 (67.1MB)",
+     "url": "https://drive.google.com/file/d/1S7UmYEmyGD7w3z6PH9SIfnaolyMLWpjI/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "thumbs": [
+    "assets/stage/20260829_0928_x_stage-aroha-rehearsal.jpg"
+   ],
+   "thumb": "assets/stage/20260829_0928_x_stage-aroha-rehearsal.jpg",
+   "videos": [
+    {
+     "name": "20260829_0928_x_stage-aroha-rehearsal",
+     "thumb": "assets/stage/20260829_0928_x_stage-aroha-rehearsal.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1S7UmYEmyGD7w3z6PH9SIfnaolyMLWpjI/view",
+     "embed": "https://drive.google.com/file/d/1S7UmYEmyGD7w3z6PH9SIfnaolyMLWpjI/preview"
+    }
+   ]
   },
   {
    "id": "2026-08-30-youtube",
@@ -4265,6 +4514,29 @@
     "assets/youtube/08CPjEjlAbY.jpg"
    ],
    "thumb": "assets/youtube/6feNwCs_NuM.jpg"
+  },
+  {
+   "id": "2026-09-07-chaoroom-ep40",
+   "date": "2026-09-07",
+   "platform": "promo",
+   "kind": "video",
+   "title": "차오룸 EP.40 — 김윤식 (차오루 채널)",
+   "caption": "",
+   "tags": [
+    "차오룸"
+   ],
+   "author": "차오루",
+   "handle": "유튜브 @차오루",
+   "links": [
+    {
+     "label": "유튜브 · \"이렇게 잘생긴 검사님이라니\".. 글로벌 톱 대세 배우, 어렵게 모셨어요ㅣ차오룸🏠 EP.40 김윤식ㅣ",
+     "url": "https://www.youtube.com/watch?v=5cUZjovqwlE"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/5cUZjovqwlE.jpg"
+   ],
+   "thumb": "assets/youtube/5cUZjovqwlE.jpg"
   },
   {
    "id": "2026-09-07-youtube",
@@ -4662,28 +4934,6 @@
    "thumb": "assets/youtube/aagcPdreo1k.jpg"
   },
   {
-   "id": "2026-09-19-chat-photos",
-   "date": "2026-09-19",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "카톡방 사진 — 9/19 (1장)",
-   "caption": "",
-   "tags": [
-    "Aarye"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "thumbs": [
-    "assets/chat/20260919_215754_1.jpg"
-   ],
-   "thumb": "assets/chat/20260919_215754_1.jpg",
-   "time": "21:57"
-  },
-  {
    "id": "2026-09-19-youtube",
    "date": "2026-09-19",
    "platform": "youtube",
@@ -4717,6 +4967,59 @@
     "assets/youtube/G-lQawF9OUs.jpg"
    ],
    "thumb": "assets/youtube/GXqPKldIKUI.jpg"
+  },
+  {
+   "id": "2026-09-19-chat-photos",
+   "date": "2026-09-19",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/19 (1장)",
+   "caption": "",
+   "tags": [
+    "Aarye"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260919_215754_1.jpg"
+   ],
+   "thumb": "assets/chat/20260919_215754_1.jpg",
+   "time": "21:57"
+  },
+  {
+   "id": "2026-09-20-youtube",
+   "date": "2026-09-20",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 9/20 (쇼츠 3편)",
+   "caption": "",
+   "tags": [
+    "Jmoon 极萌"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Aarye 安野屋 샤오홍슈 260920 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/An5_ZLrWS-Q"
+    },
+    {
+     "label": "유튜브 · [김윤식] Jmoon极萌 샤오홍슈 Yoon-sik's video call 📞 260920 - #김윤식 #ki",
+     "url": "https://www.youtube.com/shorts/DLFpU8icePM"
+    },
+    {
+     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260920 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/92aQiw_JfQY"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/An5_ZLrWS-Q.jpg",
+    "assets/youtube/DLFpU8icePM.jpg",
+    "assets/youtube/92aQiw_JfQY.jpg"
+   ],
+   "thumb": "assets/youtube/An5_ZLrWS-Q.jpg"
   },
   {
    "id": "2026-09-20-aarye-ambassador",
@@ -4793,60 +5096,6 @@
    "time": "11:21"
   },
   {
-   "id": "2026-09-20-youtube",
-   "date": "2026-09-20",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "유튜브 — 9/20 (쇼츠 3편)",
-   "caption": "",
-   "tags": [
-    "Jmoon 极萌"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] Aarye 安野屋 샤오홍슈 260920 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/An5_ZLrWS-Q"
-    },
-    {
-     "label": "유튜브 · [김윤식] Jmoon极萌 샤오홍슈 Yoon-sik's video call 📞 260920 - #김윤식 #ki",
-     "url": "https://www.youtube.com/shorts/DLFpU8icePM"
-    },
-    {
-     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260920 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/92aQiw_JfQY"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/An5_ZLrWS-Q.jpg",
-    "assets/youtube/DLFpU8icePM.jpg",
-    "assets/youtube/92aQiw_JfQY.jpg"
-   ],
-   "thumb": "assets/youtube/An5_ZLrWS-Q.jpg"
-  },
-  {
-   "id": "2026-09-21-chat-photos",
-   "date": "2026-09-21",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "카톡방 사진 — 9/21 (2장)",
-   "caption": "",
-   "tags": [
-    "화보"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "thumbs": [
-    "assets/chat/20260921_193938_30.jpg",
-    "assets/chat/20260921_193938_31.jpg"
-   ],
-   "thumb": "assets/chat/20260921_193938_30.jpg",
-   "time": "19:39"
-  },
-  {
    "id": "2026-09-21-youtube",
    "date": "2026-09-21",
    "platform": "youtube",
@@ -4880,6 +5129,29 @@
     "assets/youtube/tkPdjO0Xg8Y.jpg"
    ],
    "thumb": "assets/youtube/-hgYfqNUq2s.jpg"
+  },
+  {
+   "id": "2026-09-21-chat-photos",
+   "date": "2026-09-21",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/21 (2장)",
+   "caption": "",
+   "tags": [
+    "화보"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260921_193938_30.jpg",
+    "assets/chat/20260921_193938_31.jpg"
+   ],
+   "thumb": "assets/chat/20260921_193938_30.jpg",
+   "time": "19:39"
   },
   {
    "id": "2026-09-22-chat-photos",
@@ -5111,6 +5383,45 @@
    ]
   },
   {
+   "id": "2026-09-24-youtube",
+   "date": "2026-09-24",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 9/24 (쇼츠 5편)",
+   "caption": "",
+   "tags": [
+    "Aarye 安野屋"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/9vtrs48aKbQ"
+    },
+    {
+     "label": "유튜브 · [박시우] Where are you ? Park Siwoo! 사진작가님 샤오홍슈 260924 - #박시우",
+     "url": "https://www.youtube.com/shorts/FvAK4kglM1Y"
+    },
+    {
+     "label": "유튜브 · 과거에서 온 추석 인사 메세지 🌕 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/V3pXhOIT4Mc"
+    },
+    {
+     "label": "유튜브 · 어린시절 얼굴 그대로인 윤식이 🐶 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/hOQpMwAdsKU"
+    },
+    {
+     "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/sjJdQGCKgZw"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/9vtrs48aKbQ.jpg",
+    "assets/youtube/FvAK4kglM1Y.jpg",
+    "assets/youtube/V3pXhOIT4Mc.jpg"
+   ],
+   "thumb": "assets/youtube/9vtrs48aKbQ.jpg"
+  },
+  {
    "id": "2026-09-24-chat-photos",
    "date": "2026-09-24",
    "platform": "fan",
@@ -5156,43 +5467,25 @@
    "time": "00:34"
   },
   {
-   "id": "2026-09-24-youtube",
-   "date": "2026-09-24",
-   "platform": "youtube",
+   "id": "2026-09-25-live-Jamv09g97Ek",
+   "date": "2026-09-25",
+   "platform": "live",
    "kind": "video",
-   "title": "유튜브 — 9/24 (쇼츠 5편)",
+   "title": "라이브 — 9/25 XCrossOver 샤오홍슈 라이브",
    "caption": "",
    "tags": [
-    "Aarye 安野屋"
+    "샤오홍슈 라이브"
    ],
    "links": [
     {
-     "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/9vtrs48aKbQ"
-    },
-    {
-     "label": "유튜브 · [박시우] Where are you ? Park Siwoo! 사진작가님 샤오홍슈 260924 - #박시우",
-     "url": "https://www.youtube.com/shorts/FvAK4kglM1Y"
-    },
-    {
-     "label": "유튜브 · 과거에서 온 추석 인사 메세지 🌕 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/V3pXhOIT4Mc"
-    },
-    {
-     "label": "유튜브 · 어린시절 얼굴 그대로인 윤식이 🐶 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/hOQpMwAdsKU"
-    },
-    {
-     "label": "유튜브 · [김윤식] Aarye安野屋 샤오홍슈 260924 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/sjJdQGCKgZw"
+     "label": "유튜브 · [LIVE] 20260925 #김윤식 XCrossOver 샤오홍슈(rednote) LIVE #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=Jamv09g97Ek"
     }
    ],
    "thumbs": [
-    "assets/youtube/9vtrs48aKbQ.jpg",
-    "assets/youtube/FvAK4kglM1Y.jpg",
-    "assets/youtube/V3pXhOIT4Mc.jpg"
+    "assets/youtube/Jamv09g97Ek.jpg"
    ],
-   "thumb": "assets/youtube/9vtrs48aKbQ.jpg"
+   "thumb": "assets/youtube/Jamv09g97Ek.jpg"
   },
   {
    "id": "2026-09-25-chat-photos",
@@ -5309,6 +5602,27 @@
      "embed": "https://drive.google.com/file/d/14pAhp1xegBLAMwbuCbFpIhea3wiz18Ew/preview"
     }
    ]
+  },
+  {
+   "id": "2026-09-26-live-LXC2oHxb4fY",
+   "date": "2026-09-26",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 9/26 MARIE DALGAR 샤오홍슈 라이브",
+   "caption": "",
+   "tags": [
+    "샤오홍슈 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [LIVE] 20260926 #김윤식 MARIE DALGAR 샤오홍슈(rednote) LIVE #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=LXC2oHxb4fY"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/LXC2oHxb4fY.jpg"
+   ],
+   "thumb": "assets/youtube/LXC2oHxb4fY.jpg"
   },
   {
    "id": "2026-09-26-chat-photos",
@@ -5475,6 +5789,27 @@
    ]
   },
   {
+   "id": "2026-09-27-live-im-HFVkq8Hk",
+   "date": "2026-09-27",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 9/27 웨이보 라이브",
+   "caption": "",
+   "tags": [
+    "웨이보 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [LIVE] 20260927 #김윤식 weibo LIVE #kimyoonsik FULL",
+     "url": "https://www.youtube.com/watch?v=im-HFVkq8Hk"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/im-HFVkq8Hk.jpg"
+   ],
+   "thumb": "assets/youtube/im-HFVkq8Hk.jpg"
+  },
+  {
    "id": "2026-09-27-chat-photos",
    "date": "2026-09-27",
    "platform": "fan",
@@ -5598,6 +5933,37 @@
    ]
   },
   {
+   "id": "2026-09-29-youtube",
+   "date": "2026-09-29",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 9/29 (영상 1편 · 쇼츠 2편)",
+   "caption": "",
+   "tags": [
+    "Jmoon 极萌"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260929 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=w8xk1BljSZY"
+    },
+    {
+     "label": "유튜브 · 내가 느낀 윤식이 첫인상과 현인상 차이 🐶 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/GOEIYKczz6s"
+    },
+    {
+     "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260929 - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/shorts/xujlxKB5Kfg"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/w8xk1BljSZY.jpg",
+    "assets/youtube/GOEIYKczz6s.jpg",
+    "assets/youtube/xujlxKB5Kfg.jpg"
+   ],
+   "thumb": "assets/youtube/w8xk1BljSZY.jpg"
+  },
+  {
    "id": "2026-09-29-chat-photos",
    "date": "2026-09-29",
    "platform": "fan",
@@ -5652,59 +6018,6 @@
    "time": "05:50"
   },
   {
-   "id": "2026-09-29-youtube",
-   "date": "2026-09-29",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "유튜브 — 9/29 (영상 1편 · 쇼츠 2편)",
-   "caption": "",
-   "tags": [
-    "Jmoon 极萌"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] Jmoon 极萌 샤오홍슈 260929 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=w8xk1BljSZY"
-    },
-    {
-     "label": "유튜브 · 내가 느낀 윤식이 첫인상과 현인상 차이 🐶 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/GOEIYKczz6s"
-    },
-    {
-     "label": "유튜브 · [김윤식] MARIE DALGAR 玛丽黛佳 샤오홍슈 260929 - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/shorts/xujlxKB5Kfg"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/w8xk1BljSZY.jpg",
-    "assets/youtube/GOEIYKczz6s.jpg",
-    "assets/youtube/xujlxKB5Kfg.jpg"
-   ],
-   "thumb": "assets/youtube/w8xk1BljSZY.jpg"
-  },
-  {
-   "id": "2026-09-30-chat-photos",
-   "date": "2026-09-30",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "카톡방 사진 — 9/30 (1장)",
-   "caption": "",
-   "tags": [
-    "화보"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "thumbs": [
-    "assets/chat/20260930_004300_309.jpg"
-   ],
-   "thumb": "assets/chat/20260930_004300_309.jpg",
-   "time": "00:43"
-  },
-  {
    "id": "2026-09-30-youtube",
    "date": "2026-09-30",
    "platform": "youtube",
@@ -5729,6 +6042,28 @@
     "assets/youtube/0v7vFMcwNk0.jpg"
    ],
    "thumb": "assets/youtube/0_k8uJN_d3Y.jpg"
+  },
+  {
+   "id": "2026-09-30-chat-photos",
+   "date": "2026-09-30",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 9/30 (1장)",
+   "caption": "",
+   "tags": [
+    "화보"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20260930_004300_309.jpg"
+   ],
+   "thumb": "assets/chat/20260930_004300_309.jpg",
+   "time": "00:43"
   },
   {
    "id": "2026-10-01-chat-photos",
@@ -5807,34 +6142,6 @@
    ]
   },
   {
-   "id": "2026-10-02-chat-photos",
-   "date": "2026-10-02",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "카톡방 사진 — 10/2 (7장)",
-   "caption": "",
-   "tags": [
-    "공항"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "thumbs": [
-    "assets/chat/20261002_101441_341.jpg",
-    "assets/chat/20261002_134741_342.jpg",
-    "assets/chat/20261002_134741_343.jpg",
-    "assets/chat/20261002_134741_344.jpg",
-    "assets/chat/20261002_153717_345.jpg",
-    "assets/chat/20261002_200113_346.jpg",
-    "assets/chat/20261002_221853_347.jpg"
-   ],
-   "thumb": "assets/chat/20261002_101441_341.jpg",
-   "time": "10:14"
-  },
-  {
    "id": "2026-10-02-youtube",
    "date": "2026-10-02",
    "platform": "youtube",
@@ -5864,6 +6171,77 @@
     "assets/youtube/kEogvZmtM9o.jpg"
    ],
    "thumb": "assets/youtube/HZuANkKR3fc.jpg"
+  },
+  {
+   "id": "2026-10-02-chat-photos",
+   "date": "2026-10-02",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 10/2 (7장)",
+   "caption": "",
+   "tags": [
+    "공항"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20261002_101441_341.jpg",
+    "assets/chat/20261002_134741_342.jpg",
+    "assets/chat/20261002_134741_343.jpg",
+    "assets/chat/20261002_134741_344.jpg",
+    "assets/chat/20261002_153717_345.jpg",
+    "assets/chat/20261002_200113_346.jpg",
+    "assets/chat/20261002_221853_347.jpg"
+   ],
+   "thumb": "assets/chat/20261002_101441_341.jpg",
+   "time": "10:14"
+  },
+  {
+   "id": "2026-10-03-insta-DeBvJnHCOCF",
+   "date": "2026-10-03",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/3",
+   "caption": "@yohjiyamamotoofficial\n🖤",
+   "tags": [
+    "yohjiyamamotoofficial"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeBvJnHCOCF/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg"
+  },
+  {
+   "id": "2026-10-03-live-F0os5Bic5yY",
+   "date": "2026-10-03",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 10/3 NYLON尼龙 샤오홍슈 라이브 (요지 야마모토)",
+   "caption": "",
+   "tags": [
+    "샤오홍슈 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [LIVE] 20261003 NYLON尼龙 샤오홍슈 LIVE #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=F0os5Bic5yY"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/F0os5Bic5yY.jpg"
+   ],
+   "thumb": "assets/youtube/F0os5Bic5yY.jpg"
   },
   {
    "id": "2026-10-03-chat-photos",
@@ -6008,28 +6386,6 @@
    ]
   },
   {
-   "id": "2026-10-03-insta-DeBvJnHCOCF",
-   "date": "2026-10-03",
-   "platform": "instagram",
-   "kind": "photo",
-   "title": "인스타 — 10/3",
-   "caption": "@yohjiyamamotoofficial\n🖤",
-   "tags": [
-    "yohjiyamamotoofficial"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeBvJnHCOCF/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
-    "assets/insta/2026-10-03_DeBvJnHCOCF_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg"
-  },
-  {
    "id": "2026-10-04-insta-DeEhzrMiAae",
    "date": "2026-10-04",
    "platform": "instagram",
@@ -6156,55 +6512,6 @@
    ]
   },
   {
-   "id": "2026-10-06-chat-photos",
-   "date": "2026-10-06",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "카톡방 사진 — 10/6 (28장)",
-   "caption": "",
-   "tags": [
-    "공항"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "thumbs": [
-    "assets/chat/20261006_025513_375.jpg",
-    "assets/chat/20261006_025513_376.jpg",
-    "assets/chat/20261006_070606_377.jpg",
-    "assets/chat/20261006_070606_378.jpg",
-    "assets/chat/20261006_070606_379.jpg",
-    "assets/chat/20261006_114835_380.jpg",
-    "assets/chat/20261006_141026_381.jpg",
-    "assets/chat/20261006_141026_382.jpg",
-    "assets/chat/20261006_143143_383.jpg",
-    "assets/chat/20261006_143636_384.jpg",
-    "assets/chat/20261006_145125_385.jpg",
-    "assets/chat/20261006_151239_386.jpg",
-    "assets/chat/20261006_160742_387.jpg",
-    "assets/chat/20261006_160748_388.jpg",
-    "assets/chat/20261006_162552_389.jpg",
-    "assets/chat/20261006_165015_390.jpg",
-    "assets/chat/20261006_170526_391.jpg",
-    "assets/chat/20261006_195632_392.jpg",
-    "assets/chat/20261006_195633_393.jpg",
-    "assets/chat/20261006_195634_394.jpg",
-    "assets/chat/20261006_195635_395.jpg",
-    "assets/chat/20261006_195636_396.jpg",
-    "assets/chat/20261006_195637_397.jpg",
-    "assets/chat/20261006_195638_398.jpg",
-    "assets/chat/20261006_195639_399.jpg",
-    "assets/chat/20261006_195640_400.jpg",
-    "assets/chat/20261006_195641_401.jpg",
-    "assets/chat/20261006_195641_402.jpg"
-   ],
-   "thumb": "assets/chat/20261006_025513_375.jpg",
-   "time": "02:55"
-  },
-  {
    "id": "2026-10-06-insta-DeJaK_Ok8W1",
    "date": "2026-10-06",
    "platform": "instagram",
@@ -6262,14 +6569,14 @@
    "thumb": "assets/youtube/4viYhLdnoDU.jpg"
   },
   {
-   "id": "2026-10-07-chat-photos",
-   "date": "2026-10-07",
+   "id": "2026-10-06-chat-photos",
+   "date": "2026-10-06",
    "platform": "fan",
    "kind": "photo",
-   "title": "카톡방 사진 — 10/7 (3장)",
+   "title": "카톡방 사진 — 10/6 (28장)",
    "caption": "",
    "tags": [
-    "안고독한 김윤식"
+    "공항"
    ],
    "links": [
     {
@@ -6278,12 +6585,37 @@
     }
    ],
    "thumbs": [
-    "assets/chat/20261007_000637_403.jpg",
-    "assets/chat/20261007_002340_404.jpg",
-    "assets/chat/20261007_173557_405.jpg"
+    "assets/chat/20261006_025513_375.jpg",
+    "assets/chat/20261006_025513_376.jpg",
+    "assets/chat/20261006_070606_377.jpg",
+    "assets/chat/20261006_070606_378.jpg",
+    "assets/chat/20261006_070606_379.jpg",
+    "assets/chat/20261006_114835_380.jpg",
+    "assets/chat/20261006_141026_381.jpg",
+    "assets/chat/20261006_141026_382.jpg",
+    "assets/chat/20261006_143143_383.jpg",
+    "assets/chat/20261006_143636_384.jpg",
+    "assets/chat/20261006_145125_385.jpg",
+    "assets/chat/20261006_151239_386.jpg",
+    "assets/chat/20261006_160742_387.jpg",
+    "assets/chat/20261006_160748_388.jpg",
+    "assets/chat/20261006_162552_389.jpg",
+    "assets/chat/20261006_165015_390.jpg",
+    "assets/chat/20261006_170526_391.jpg",
+    "assets/chat/20261006_195632_392.jpg",
+    "assets/chat/20261006_195633_393.jpg",
+    "assets/chat/20261006_195634_394.jpg",
+    "assets/chat/20261006_195635_395.jpg",
+    "assets/chat/20261006_195636_396.jpg",
+    "assets/chat/20261006_195637_397.jpg",
+    "assets/chat/20261006_195638_398.jpg",
+    "assets/chat/20261006_195639_399.jpg",
+    "assets/chat/20261006_195640_400.jpg",
+    "assets/chat/20261006_195641_401.jpg",
+    "assets/chat/20261006_195641_402.jpg"
    ],
-   "thumb": "assets/chat/20261007_000637_403.jpg",
-   "time": "00:06"
+   "thumb": "assets/chat/20261006_025513_375.jpg",
+   "time": "02:55"
   },
   {
    "id": "2026-10-07-insta-DeOI9Hvky-j",
@@ -6327,6 +6659,73 @@
     "assets/youtube/aj67hJTHySE.jpg"
    ],
    "thumb": "assets/youtube/aj67hJTHySE.jpg"
+  },
+  {
+   "id": "2026-10-07-chat-photos",
+   "date": "2026-10-07",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 10/7 (3장)",
+   "caption": "",
+   "tags": [
+    "안고독한 김윤식"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20261007_000637_403.jpg",
+    "assets/chat/20261007_002340_404.jpg",
+    "assets/chat/20261007_173557_405.jpg"
+   ],
+   "thumb": "assets/chat/20261007_000637_403.jpg",
+   "time": "00:06"
+  },
+  {
+   "id": "2026-10-08-insta-DePSf3Lk-wu",
+   "date": "2026-10-08",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/8",
+   "caption": "만나서 반가웠어요🩵",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DePSf3Lk-wu/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg"
+  },
+  {
+   "id": "2026-10-08-live-9yrPw0KCrJ8",
+   "date": "2026-10-08",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 10/8 LEECN莉肯 징동 라이브 (JD LIVE)",
+   "caption": "",
+   "tags": [
+    "징동 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [LIVE] 20261008 #김윤식 LEECN莉肯 징동 LIVE #kimyoonsik FULL",
+     "url": "https://www.youtube.com/watch?v=9yrPw0KCrJ8"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/9yrPw0KCrJ8.jpg"
+   ],
+   "thumb": "assets/youtube/9yrPw0KCrJ8.jpg"
   },
   {
    "id": "2026-10-08-chat-photos",
@@ -6376,28 +6775,6 @@
      "embed": "https://drive.google.com/file/d/1qdDDuXuHSgRZARRVg33_1zoUZ1J__WV9/preview"
     }
    ]
-  },
-  {
-   "id": "2026-10-08-insta-DePSf3Lk-wu",
-   "date": "2026-10-08",
-   "platform": "instagram",
-   "kind": "photo",
-   "title": "인스타 — 10/8",
-   "caption": "만나서 반가웠어요🩵",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DePSf3Lk-wu/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
-    "assets/insta/2026-10-08_DePSf3Lk-wu_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg"
   },
   {
    "id": "2026-10-09-chat-photos",
@@ -6527,6 +6904,28 @@
    ]
   },
   {
+   "id": "2026-10-11-insta-DeWJuiMk1ft",
+   "date": "2026-10-11",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/11",
+   "caption": "거울샷 최종본✋",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeWJuiMk1ft/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg"
+  },
+  {
    "id": "2026-10-11-chat-photos",
    "date": "2026-10-11",
    "platform": "fan",
@@ -6564,28 +6963,6 @@
    ],
    "thumb": "assets/chat/20261011_182723_441.jpg",
    "time": "18:27"
-  },
-  {
-   "id": "2026-10-11-insta-DeWJuiMk1ft",
-   "date": "2026-10-11",
-   "platform": "instagram",
-   "kind": "photo",
-   "title": "인스타 — 10/11",
-   "caption": "거울샷 최종본✋",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeWJuiMk1ft/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg",
-    "assets/insta/2026-10-11_DeWJuiMk1ft_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg"
   },
   {
    "id": "2026-10-12-chat-photos",
@@ -6662,6 +7039,27 @@
    ]
   },
   {
+   "id": "2026-10-13-youtube",
+   "date": "2026-10-13",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 10/13 (영상 1편)",
+   "caption": "",
+   "tags": [
+    "브이로그"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] Yoonsik’s vlog in SHANGHAI&CHANGSHA 261013 上海、长沙回忆合集.z",
+     "url": "https://www.youtube.com/watch?v=Fhc59UDrYRg"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Fhc59UDrYRg.jpg"
+   ],
+   "thumb": "assets/youtube/Fhc59UDrYRg.jpg"
+  },
+  {
    "id": "2026-10-13-chat-photos",
    "date": "2026-10-13",
    "platform": "fan",
@@ -6698,27 +7096,6 @@
    ],
    "thumb": "assets/chat/20261013_001245_486.jpg",
    "time": "00:12"
-  },
-  {
-   "id": "2026-10-13-youtube",
-   "date": "2026-10-13",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "유튜브 — 10/13 (영상 1편)",
-   "caption": "",
-   "tags": [
-    "브이로그"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] Yoonsik’s vlog in SHANGHAI&CHANGSHA 261013 上海、长沙回忆合集.z",
-     "url": "https://www.youtube.com/watch?v=Fhc59UDrYRg"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/Fhc59UDrYRg.jpg"
-   ],
-   "thumb": "assets/youtube/Fhc59UDrYRg.jpg"
   },
   {
    "id": "2026-10-14-chat-photos",
@@ -7002,6 +7379,28 @@
    ]
   },
   {
+   "id": "2026-10-18-insta-DeqL3jOmb5D",
+   "date": "2026-10-18",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 10/18",
+   "caption": "🍀",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DeqL3jOmb5D/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg"
+  },
+  {
    "id": "2026-10-18-chat-videos",
    "date": "2026-10-18",
    "platform": "fan",
@@ -7036,26 +7435,45 @@
    ]
   },
   {
-   "id": "2026-10-18-insta-DeqL3jOmb5D",
+   "id": "2026-10-18-stage-neoui-modeun-sungan",
    "date": "2026-10-18",
-   "platform": "instagram",
-   "kind": "photo",
-   "title": "인스타 — 10/18",
-   "caption": "🍀",
+   "time": "16:14",
+   "platform": "promo",
+   "kind": "video",
+   "title": "너의 모든 순간(Every moment of you) — 무대 영상 (웨이보 원본, 3분 43초)",
+   "caption": "我的世界 被劃分為認識你之前和之後\n\n<Every moment of you>\n\n#允植yoonzip# #植得一见#",
    "tags": [
-    "김윤식"
+    "무대"
    ],
    "links": [
     {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DeqL3jOmb5D/"
+     "label": "웨이보 원문 (김윤식, 10-18 15:14 CST)",
+     "url": "https://m.weibo.cn/status/RneV61tDl"
+    },
+    {
+     "label": "영상 · 20261018_1614_weibo_stage-neoui-modeun-sungan.mp4 (32.4MB)",
+     "url": "https://drive.google.com/file/d/1mUSssHvbg0irKlWimv91odj1kREJ5b2A/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
     }
    ],
    "thumbs": [
-    "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg",
-    "assets/insta/2026-10-18_DeqL3jOmb5D_02.jpg"
+    "assets/stage/20261018_1614_weibo_stage-neoui-modeun-sungan.jpg"
    ],
-   "thumb": "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg"
+   "thumb": "assets/stage/20261018_1614_weibo_stage-neoui-modeun-sungan.jpg",
+   "videos": [
+    {
+     "name": "20261018_1614_weibo_stage-neoui-modeun-sungan",
+     "thumb": "assets/stage/20261018_1614_weibo_stage-neoui-modeun-sungan.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1mUSssHvbg0irKlWimv91odj1kREJ5b2A/view",
+     "embed": "https://drive.google.com/file/d/1mUSssHvbg0irKlWimv91odj1kREJ5b2A/preview"
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_",
+   "captionKo": "내 세상은 너를 알기 전과 후로 나뉘어 — <Every moment of you>"
   },
   {
    "id": "2026-10-19-insta-Deq2fESGQI8",
@@ -7078,30 +7496,6 @@
     "assets/insta/2026-10-19_Deq2fESGQI8_02.jpg"
    ],
    "thumb": "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg"
-  },
-  {
-   "id": "2026-10-19-nylon-october",
-   "date": "2026-10-19",
-   "platform": "press",
-   "kind": "photo",
-   "title": "NYLON 10월호 커버·화보 6종 공개",
-   "caption": "",
-   "tags": [
-    "NYLON"
-   ],
-   "links": [
-    {
-     "label": "NYLON 코리아",
-     "url": "https://www.instagram.com/nylonkorea/"
-    }
-   ],
-   "thumbs": [
-    "assets/ys-nylon-cover.jpg",
-    "assets/ys-nylon-1.jpg",
-    "assets/ys-nylon-2.jpg"
-   ],
-   "thumb": "assets/ys-nylon-cover.jpg",
-   "time": "14:00"
   },
   {
    "id": "2026-10-19-youtube",
@@ -7153,6 +7547,30 @@
     "assets/youtube/rYeSgm-NqcQ.jpg"
    ],
    "thumb": "assets/youtube/e5JcymQYbS4.jpg"
+  },
+  {
+   "id": "2026-10-19-nylon-october",
+   "date": "2026-10-19",
+   "platform": "press",
+   "kind": "photo",
+   "title": "NYLON 10월호 커버·화보 6종 공개",
+   "caption": "",
+   "tags": [
+    "NYLON"
+   ],
+   "links": [
+    {
+     "label": "NYLON 코리아",
+     "url": "https://www.instagram.com/nylonkorea/"
+    }
+   ],
+   "thumbs": [
+    "assets/ys-nylon-cover.jpg",
+    "assets/ys-nylon-1.jpg",
+    "assets/ys-nylon-2.jpg"
+   ],
+   "thumb": "assets/ys-nylon-cover.jpg",
+   "time": "14:00"
   },
   {
    "id": "2026-10-20-live-hYZvpak0ucI",
@@ -7282,6 +7700,29 @@
     "assets/youtube/dLa41iIXQZI.jpg"
    ],
    "thumb": "assets/youtube/itmoXzwajxU.jpg"
+  },
+  {
+   "id": "2026-10-23-jungwoo-vlog-cannes",
+   "date": "2026-10-23",
+   "platform": "promo",
+   "kind": "video",
+   "title": "V-Log, 칸에 가고싶은 남자 4명 (요리하는 박정우 채널)",
+   "caption": "",
+   "tags": [
+    "박정우 브이로그"
+   ],
+   "author": "요리하는 박정우",
+   "handle": "유튜브 @요리하는박정우",
+   "links": [
+    {
+     "label": "유튜브 · V-Log, 칸에 가고싶은 남자 4명",
+     "url": "https://www.youtube.com/watch?v=VQcIvlDAHHA"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/VQcIvlDAHHA.jpg"
+   ],
+   "thumb": "assets/youtube/VQcIvlDAHHA.jpg"
   },
   {
    "id": "2026-10-23-youtube",
@@ -7532,6 +7973,47 @@
     "assets/youtube/RacmTaV15gw.jpg"
    ],
    "thumb": "assets/youtube/QZwC8oI8oUM.jpg"
+  },
+  {
+   "id": "2026-10-31-stage-geureol-rehearsal",
+   "date": "2026-10-31",
+   "time": "17:46",
+   "platform": "promo",
+   "kind": "video",
+   "title": "그럴 때마다 — 리허설 영상 (웨이보 원본, 4분 3초)",
+   "caption": "I'll always be here\n\n-Be There For You-\n\n#允植yoonzip# #植得一见#",
+   "tags": [
+    "리허설"
+   ],
+   "links": [
+    {
+     "label": "웨이보 원문 (김윤식, 10-31 16:46 CST)",
+     "url": "https://m.weibo.cn/status/Rpe4Kc7QD"
+    },
+    {
+     "label": "영상 · 20261031_1746_weibo_stage-geureol-rehearsal.mp4 (49.1MB)",
+     "url": "https://drive.google.com/file/d/1-Snk9SYJqUWBVfUdtGEhgyxnKlkrkeVr/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "thumbs": [
+    "assets/stage/20261031_1746_weibo_stage-geureol-rehearsal.jpg"
+   ],
+   "thumb": "assets/stage/20261031_1746_weibo_stage-geureol-rehearsal.jpg",
+   "videos": [
+    {
+     "name": "20261031_1746_weibo_stage-geureol-rehearsal",
+     "thumb": "assets/stage/20261031_1746_weibo_stage-geureol-rehearsal.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1-Snk9SYJqUWBVfUdtGEhgyxnKlkrkeVr/view",
+     "embed": "https://drive.google.com/file/d/1-Snk9SYJqUWBVfUdtGEhgyxnKlkrkeVr/preview"
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_",
+   "captionKo": "난 언제나 여기 있을게 — Be There For You"
   },
   {
    "id": "2026-11-01-insta-DfOtDVJm7Bb",
@@ -7915,6 +8397,28 @@
    "handle": "인스타 @anicent_official"
   },
   {
+   "id": "2026-11-20-insta-Df_dOhMmSWD",
+   "date": "2026-11-20",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/20",
+   "caption": "Hẹn gặp lại ngay nhé!",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/Df_dOhMmSWD/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg"
+  },
+  {
    "id": "2026-11-20-hochiminh-departure",
    "date": "2026-11-20",
    "platform": "youtube",
@@ -7944,28 +8448,6 @@
    ],
    "thumb": "assets/ys-mtn-1.jpg",
    "time": "17:40"
-  },
-  {
-   "id": "2026-11-20-insta-Df_dOhMmSWD",
-   "date": "2026-11-20",
-   "platform": "instagram",
-   "kind": "photo",
-   "title": "인스타 — 11/20",
-   "caption": "Hẹn gặp lại ngay nhé!",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/Df_dOhMmSWD/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg",
-    "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg"
   },
   {
    "id": "2026-11-21-chat-videos",
@@ -8103,6 +8585,28 @@
    "handle": "X @applewood_kr"
   },
   {
+   "id": "2026-11-22-insta-DgEl_9vGedz",
+   "date": "2026-11-22",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/22",
+   "caption": "SANSHI 비하인드☕️🍰",
+   "tags": [
+    "김윤식"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgEl_9vGedz/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg"
+  },
+  {
    "id": "2026-11-22-chat-photos",
    "date": "2026-11-22",
    "platform": "fan",
@@ -8182,28 +8686,6 @@
    ]
   },
   {
-   "id": "2026-11-22-insta-DgEl_9vGedz",
-   "date": "2026-11-22",
-   "platform": "instagram",
-   "kind": "photo",
-   "title": "인스타 — 11/22",
-   "caption": "SANSHI 비하인드☕️🍰",
-   "tags": [
-    "김윤식"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgEl_9vGedz/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
-    "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg"
-  },
-  {
    "id": "2026-11-23-insta-DgFAdoRhfqD",
    "date": "2026-11-23",
    "platform": "instagram",
@@ -8246,6 +8728,32 @@
    "thumb": "assets/youtube/r2So_QAeo4I.jpg"
   },
   {
+   "id": "2026-11-23-youtube",
+   "date": "2026-11-23",
+   "platform": "youtube",
+   "kind": "video",
+   "title": "유튜브 — 11/23 (영상 1편 · 쇼츠 1편)",
+   "caption": "",
+   "tags": [
+    "SANSHI 三式"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] SANSHI 三式 비하인드 공개 261123 -  #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=xC3CIyDzYqo"
+    },
+    {
+     "label": "유튜브 · [김윤식] ' 要记住这样的我멋진 내 모습 꼭 기억해 줘 🤔🤣 ' 샤오홍슈 261123 - #김윤식 #kimy",
+     "url": "https://www.youtube.com/shorts/K-9TO2G6vpc"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/xC3CIyDzYqo.jpg",
+    "assets/youtube/K-9TO2G6vpc.jpg"
+   ],
+   "thumb": "assets/youtube/xC3CIyDzYqo.jpg"
+  },
+  {
    "id": "2026-11-23-sanshi-lucky-cafe",
    "date": "2026-11-23",
    "platform": "live",
@@ -8275,32 +8783,6 @@
    "author": "SANSHI 三式",
    "handle": "웨이보 @SANSHI三式",
    "captionKo": "라이브 예고｜윤식 점장의 ‘럭키 숍’이 곧 문을 엽니다~ 오랜만이에요, 그쪽 날씨는 어때요? 날씨는 변해도 스킨케어의 첫 단계는 그대로예요. 하루의 피로를 씻어 내고 자신도 잘 돌봐 주세요. 럭키 카페는 날씨를 보지 않고 약속만 봅니다. 11월 23일 20:00, 정시에 영업합니다"
-  },
-  {
-   "id": "2026-11-23-youtube",
-   "date": "2026-11-23",
-   "platform": "youtube",
-   "kind": "video",
-   "title": "유튜브 — 11/23 (영상 1편 · 쇼츠 1편)",
-   "caption": "",
-   "tags": [
-    "SANSHI 三式"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식] SANSHI 三式 비하인드 공개 261123 -  #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=xC3CIyDzYqo"
-    },
-    {
-     "label": "유튜브 · [김윤식] ' 要记住这样的我멋진 내 모습 꼭 기억해 줘 🤔🤣 ' 샤오홍슈 261123 - #김윤식 #kimy",
-     "url": "https://www.youtube.com/shorts/K-9TO2G6vpc"
-    }
-   ],
-   "thumbs": [
-    "assets/youtube/xC3CIyDzYqo.jpg",
-    "assets/youtube/K-9TO2G6vpc.jpg"
-   ],
-   "thumb": "assets/youtube/xC3CIyDzYqo.jpg"
   },
   {
    "id": "2026-11-01-jtbc-fifty-days-shoot",
@@ -8446,6 +8928,50 @@
    "captionKo": "11.25 저녁 19:00, ‘植’만 보고 싶은 마음 — 깨끗이 씻어낸 뒤 ‘植’다운 나를 마주하기. 락킹주(RockingZoo) 브랜드 앰버서더 @김윤식 님이 곧 락킹주 라이브룸에 깜짝 등장합니다! 11월 25일 저녁 19:00 ✨새 굿즈도 곧 공개돼요. 🎵 라이브 채널에서 기대해 주세요~"
   },
   {
+   "id": "2026-11-26-insta-DgO0jQLkwLF",
+   "date": "2026-11-26",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 11/26",
+   "caption": "@dazedkorea\n🔪",
+   "tags": [
+    "dazedkorea"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문",
+     "url": "https://www.instagram.com/p/DgO0jQLkwLF/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg",
+    "assets/insta/2026-11-26_DgO0jQLkwLF_02.jpg",
+    "assets/insta/2026-11-26_DgO0jQLkwLF_03.jpg"
+   ],
+   "thumb": "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg"
+  },
+  {
+   "id": "2026-11-26-live-Ywz1zWXW1eg",
+   "date": "2026-11-26",
+   "platform": "live",
+   "kind": "video",
+   "title": "라이브 — 11/26 ROCKINGZOO 도우인 라이브 하이라이트",
+   "caption": "",
+   "tags": [
+    "도우인 라이브"
+   ],
+   "links": [
+    {
+     "label": "유튜브 · [김윤식] ROCKINGZOO 도우인 라이브 하이라이트 261126  - #김윤식 #kimyoonsik",
+     "url": "https://www.youtube.com/watch?v=Ywz1zWXW1eg"
+    }
+   ],
+   "thumbs": [
+    "assets/youtube/Ywz1zWXW1eg.jpg"
+   ],
+   "thumb": "assets/youtube/Ywz1zWXW1eg.jpg"
+  },
+  {
    "id": "2026-11-26-dazed-movie-edition-cover",
    "date": "2026-11-26",
    "platform": "promo",
@@ -8500,48 +9026,33 @@
    "handle": "X @dazedkorea"
   },
   {
-   "id": "2026-11-26-insta-DgO0jQLkwLF",
-   "date": "2026-11-26",
-   "platform": "instagram",
+   "id": "2026-11-27-icn-fan",
+   "date": "2026-11-27",
+   "platform": "fan",
    "kind": "photo",
-   "title": "인스타 — 11/26",
-   "caption": "@dazedkorea\n🔪",
-   "tags": [
-    "dazedkorea"
-   ],
-   "links": [
-    {
-     "label": "인스타 원문",
-     "url": "https://www.instagram.com/p/DgO0jQLkwLF/"
-    }
-   ],
-   "thumbs": [
-    "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg",
-    "assets/insta/2026-11-26_DgO0jQLkwLF_02.jpg",
-    "assets/insta/2026-11-26_DgO0jQLkwLF_03.jpg"
-   ],
-   "thumb": "assets/insta/2026-11-26_DgO0jQLkwLF_01.jpg"
-  },
-  {
-   "id": "2026-11-26-live-Ywz1zWXW1eg",
-   "date": "2026-11-26",
-   "platform": "live",
-   "kind": "video",
-   "title": "라이브 — 11/26 ROCKINGZOO 도우인 라이브 하이라이트",
+   "title": "인천공항 출국 — 마카오 피날레 가는 길",
    "caption": "",
    "tags": [
-    "도우인 라이브"
+    "공항"
    ],
    "links": [
     {
-     "label": "유튜브 · [김윤식] ROCKINGZOO 도우인 라이브 하이라이트 261126  - #김윤식 #kimyoonsik",
-     "url": "https://www.youtube.com/watch?v=Ywz1zWXW1eg"
+     "label": "현장 사진 1",
+     "url": "https://x.com/Wsshhuuaa/status/2126170007512154443"
+    },
+    {
+     "label": "현장 사진 2",
+     "url": "https://x.com/o3o_ikham/status/2126183587443847515"
     }
    ],
    "thumbs": [
-    "assets/youtube/Ywz1zWXW1eg.jpg"
+    "assets/ys-airport-1.jpg",
+    "assets/ys-airport-2.jpg",
+    "assets/ys-airport-3.jpg",
+    "assets/ys-airport-4.jpg"
    ],
-   "thumb": "assets/youtube/Ywz1zWXW1eg.jpg"
+   "thumb": "assets/ys-airport-1.jpg",
+   "time": "09:30"
   },
   {
    "id": "2026-11-27-chat-photos",
@@ -8611,63 +9122,6 @@
    ]
   },
   {
-   "id": "2026-11-27-icn-fan",
-   "date": "2026-11-27",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "인천공항 출국 — 마카오 피날레 가는 길",
-   "caption": "",
-   "tags": [
-    "공항"
-   ],
-   "links": [
-    {
-     "label": "현장 사진 1",
-     "url": "https://x.com/Wsshhuuaa/status/2126170007512154443"
-    },
-    {
-     "label": "현장 사진 2",
-     "url": "https://x.com/o3o_ikham/status/2126183587443847515"
-    }
-   ],
-   "thumbs": [
-    "assets/ys-airport-1.jpg",
-    "assets/ys-airport-2.jpg",
-    "assets/ys-airport-3.jpg",
-    "assets/ys-airport-4.jpg"
-   ],
-   "thumb": "assets/ys-airport-1.jpg",
-   "time": "09:30"
-  },
-  {
-   "id": "2026-11-28-chat-photos",
-   "date": "2026-11-28",
-   "platform": "fan",
-   "kind": "photo",
-   "title": "카톡방 사진 — 11/28 (7장)",
-   "caption": "",
-   "tags": [
-    "마카오"
-   ],
-   "links": [
-    {
-     "label": "Drive 사진 폴더 (윤식/사진)",
-     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-    }
-   ],
-   "thumbs": [
-    "assets/chat/20261128_161715_629.jpg",
-    "assets/chat/20261128_161715_630.jpg",
-    "assets/chat/20261128_161715_631.jpg",
-    "assets/chat/20261128_222908_632.jpg",
-    "assets/chat/20261128_223828_633.jpg",
-    "assets/chat/20261128_223828_634.jpg",
-    "assets/chat/20261128_223828_635.jpg"
-   ],
-   "thumb": "assets/chat/20261128_161715_629.jpg",
-   "time": "16:17"
-  },
-  {
    "id": "2026-11-28-insta-DgSj65Gk5T4",
    "date": "2026-11-28",
    "platform": "instagram",
@@ -8695,29 +9149,6 @@
     "assets/insta/2026-11-28_DgSj65Gk5T4_10.jpg"
    ],
    "thumb": "assets/insta/2026-11-28_DgSj65Gk5T4_01.jpg"
-  },
-  {
-   "id": "2026-11-28-macau-finale",
-   "date": "2026-11-28",
-   "platform": "press",
-   "kind": "event",
-   "title": "〈검사실의 제안〉 마카오 피날레 팬미팅",
-   "caption": "",
-   "tags": [
-    "팬미팅"
-   ],
-   "links": [
-    {
-     "label": "공식 안내",
-     "url": "https://x.com/salmonent666/status/2120683001608634663"
-    }
-   ],
-   "thumbs": [
-    "assets/ys-macau-1.jpg",
-    "assets/ys-macau-2.jpg"
-   ],
-   "thumb": "assets/ys-macau-1.jpg",
-   "time": "15:00"
   },
   {
    "id": "2026-11-28-youtube",
@@ -8759,11 +9190,34 @@
    "thumb": "assets/youtube/oPLzhziiEZE.jpg"
   },
   {
-   "id": "2026-11-29-chat-photos",
-   "date": "2026-11-29",
+   "id": "2026-11-28-macau-finale",
+   "date": "2026-11-28",
+   "platform": "press",
+   "kind": "event",
+   "title": "〈검사실의 제안〉 마카오 피날레 팬미팅",
+   "caption": "",
+   "tags": [
+    "팬미팅"
+   ],
+   "links": [
+    {
+     "label": "공식 안내",
+     "url": "https://x.com/salmonent666/status/2120683001608634663"
+    }
+   ],
+   "thumbs": [
+    "assets/ys-macau-1.jpg",
+    "assets/ys-macau-2.jpg"
+   ],
+   "thumb": "assets/ys-macau-1.jpg",
+   "time": "15:00"
+  },
+  {
+   "id": "2026-11-28-chat-photos",
+   "date": "2026-11-28",
    "platform": "fan",
    "kind": "photo",
-   "title": "카톡방 사진 — 11/29 (1장)",
+   "title": "카톡방 사진 — 11/28 (7장)",
    "caption": "",
    "tags": [
     "마카오"
@@ -8775,10 +9229,57 @@
     }
    ],
    "thumbs": [
-    "assets/chat/20261129_145528_636.jpg"
+    "assets/chat/20261128_161715_629.jpg",
+    "assets/chat/20261128_161715_630.jpg",
+    "assets/chat/20261128_161715_631.jpg",
+    "assets/chat/20261128_222908_632.jpg",
+    "assets/chat/20261128_223828_633.jpg",
+    "assets/chat/20261128_223828_634.jpg",
+    "assets/chat/20261128_223828_635.jpg"
    ],
-   "thumb": "assets/chat/20261129_145528_636.jpg",
-   "time": "14:55"
+   "thumb": "assets/chat/20261128_161715_629.jpg",
+   "time": "16:17"
+  },
+  {
+   "id": "2026-11-28-stage-donghwa-macau3-rehearsal",
+   "date": "2026-11-28",
+   "time": "19:47",
+   "platform": "promo",
+   "kind": "video",
+   "title": "동화(童话) 마카오 Vol.3 — 리허설 영상 (웨이보 원본, 4분 49초)",
+   "caption": "我們故事沒有終點\n\n謝謝你們 愛你們\n\n#允植yoonzip# #植得一见#",
+   "tags": [
+    "리허설"
+   ],
+   "links": [
+    {
+     "label": "웨이보 원문 (김윤식, 11-28 18:47 CST)",
+     "url": "https://m.weibo.cn/status/RtuPHzbWv"
+    },
+    {
+     "label": "영상 · 20261128_1947_weibo_stage-donghwa-macau3-rehearsal.mp4 (44.4MB)",
+     "url": "https://drive.google.com/file/d/1eb4DjAuUjI02jFnjed-1R0HMo5GeSxqd/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "thumbs": [
+    "assets/stage/20261128_1947_weibo_stage-donghwa-macau3-rehearsal.jpg"
+   ],
+   "thumb": "assets/stage/20261128_1947_weibo_stage-donghwa-macau3-rehearsal.jpg",
+   "videos": [
+    {
+     "name": "20261128_1947_weibo_stage-donghwa-macau3-rehearsal",
+     "thumb": "assets/stage/20261128_1947_weibo_stage-donghwa-macau3-rehearsal.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1eb4DjAuUjI02jFnjed-1R0HMo5GeSxqd/view",
+     "embed": "https://drive.google.com/file/d/1eb4DjAuUjI02jFnjed-1R0HMo5GeSxqd/preview"
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_",
+   "captionKo": "우리 이야기에는 끝이 없어요. 고마워요, 사랑해요."
   },
   {
    "id": "2026-11-29-youtube",
@@ -8800,6 +9301,28 @@
     "assets/youtube/dQQPNdBe6uw.jpg"
    ],
    "thumb": "assets/youtube/dQQPNdBe6uw.jpg"
+  },
+  {
+   "id": "2026-11-29-chat-photos",
+   "date": "2026-11-29",
+   "platform": "fan",
+   "kind": "photo",
+   "title": "카톡방 사진 — 11/29 (1장)",
+   "caption": "",
+   "tags": [
+    "마카오"
+   ],
+   "links": [
+    {
+     "label": "Drive 사진 폴더 (윤식/사진)",
+     "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
+    }
+   ],
+   "thumbs": [
+    "assets/chat/20261129_145528_636.jpg"
+   ],
+   "thumb": "assets/chat/20261129_145528_636.jpg",
+   "time": "14:55"
   },
   {
    "id": "2026-11-30-chat-photos",
