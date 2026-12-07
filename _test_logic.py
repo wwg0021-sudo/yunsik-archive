@@ -456,7 +456,7 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 365건", len(ALL) == 365, len(ALL))
+check("기록 409건", len(ALL) == 409, len(ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "anicent", "promo", "youtube", "live", "fan", "shoot", "press"], PIDS)
 check("플랫폼 라벨 = 인스타·샤오홍슈·애닉이엔티·홍보·유튜브·라이브·팬캠·촬영·기사",
@@ -474,7 +474,7 @@ check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL,
 check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
       len(plat_list(ALL, "xiaohongshu")) == 65 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
-      len(plat_list(ALL, "anicent")) == 2 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
+      len(plat_list(ALL, "anicent")) == 46 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("홍보는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
