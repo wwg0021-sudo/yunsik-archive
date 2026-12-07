@@ -8,7 +8,7 @@
   "updated": "2026-12-07",
   "periodStart": "2019-08-30",
   "periodEnd": "2026-12-09",
-  "note": "김윤식 본인 계정(인스타 @kimyoonsik_)·소속사 애닉이엔티·홍보(잡지·브랜드·매체)·유튜브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다."
+  "note": "김윤식 본인 계정(인스타 @kimyoonsik_)·소속사 애닉이엔티·홍보(잡지·브랜드·매체)·유튜브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. '유튜브'에는 2022 한국가스공사 유튜브 콘텐츠 '구석구석'(김윤식 진행) 공개 8편도 함께 들어 있습니다."
  },
  "platforms": [
   {
@@ -2028,6 +2028,222 @@
     "assets/insta/2022-12-24_CmjLF_ry6Zx_01.jpg"
    ],
    "thumb": "assets/insta/2022-12-24_CmjLF_ry6Zx_01.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-01",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.01-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.01- (7분 19초)",
+     "url": "https://www.youtube.com/watch?v=gpzdE0AgifU"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=gpzdE0AgifU",
+   "videoUrl": "https://www.youtube.com/watch?v=gpzdE0AgifU",
+   "embed": "https://www.youtube.com/embed/gpzdE0AgifU",
+   "thumbs": [
+    "assets/youtube/gpzdE0AgifU.jpg"
+   ],
+   "thumb": "assets/youtube/gpzdE0AgifU.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-02",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.02-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.02- (7분 23초)",
+     "url": "https://www.youtube.com/watch?v=PsoAmRgYnrA"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=PsoAmRgYnrA",
+   "videoUrl": "https://www.youtube.com/watch?v=PsoAmRgYnrA",
+   "embed": "https://www.youtube.com/embed/PsoAmRgYnrA",
+   "thumbs": [
+    "assets/youtube/PsoAmRgYnrA.jpg"
+   ],
+   "thumb": "assets/youtube/PsoAmRgYnrA.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-03",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.03-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.03- (8분 4초)",
+     "url": "https://www.youtube.com/watch?v=c-DvMQNXdcY"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=c-DvMQNXdcY",
+   "videoUrl": "https://www.youtube.com/watch?v=c-DvMQNXdcY",
+   "embed": "https://www.youtube.com/embed/c-DvMQNXdcY",
+   "thumbs": [
+    "assets/youtube/c-DvMQNXdcY.jpg"
+   ],
+   "thumb": "assets/youtube/c-DvMQNXdcY.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-04",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.04-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.04- (6분 36초)",
+     "url": "https://www.youtube.com/watch?v=CZlTVbW9bo0"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=CZlTVbW9bo0",
+   "videoUrl": "https://www.youtube.com/watch?v=CZlTVbW9bo0",
+   "embed": "https://www.youtube.com/embed/CZlTVbW9bo0",
+   "thumbs": [
+    "assets/youtube/CZlTVbW9bo0.jpg"
+   ],
+   "thumb": "assets/youtube/CZlTVbW9bo0.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-07",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.07-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.07- (7분 37초)",
+     "url": "https://www.youtube.com/watch?v=OteJvJiCK9U"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=OteJvJiCK9U",
+   "videoUrl": "https://www.youtube.com/watch?v=OteJvJiCK9U",
+   "embed": "https://www.youtube.com/embed/OteJvJiCK9U",
+   "thumbs": [
+    "assets/youtube/OteJvJiCK9U.jpg"
+   ],
+   "thumb": "assets/youtube/OteJvJiCK9U.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-08",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.08-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.08- (6분 42초)",
+     "url": "https://www.youtube.com/watch?v=TVZXlvieqH4"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=TVZXlvieqH4",
+   "videoUrl": "https://www.youtube.com/watch?v=TVZXlvieqH4",
+   "embed": "https://www.youtube.com/embed/TVZXlvieqH4",
+   "thumbs": [
+    "assets/youtube/TVZXlvieqH4.jpg"
+   ],
+   "thumb": "assets/youtube/TVZXlvieqH4.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-09",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.09-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.09- (7분 22초)",
+     "url": "https://www.youtube.com/watch?v=TCEZRS5xNVA"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=TCEZRS5xNVA",
+   "videoUrl": "https://www.youtube.com/watch?v=TCEZRS5xNVA",
+   "embed": "https://www.youtube.com/embed/TCEZRS5xNVA",
+   "thumbs": [
+    "assets/youtube/TCEZRS5xNVA.jpg"
+   ],
+   "thumb": "assets/youtube/TCEZRS5xNVA.jpg"
+  },
+  {
+   "id": "2023-01-09-youtube-guseok-10",
+   "date": "2023-01-09",
+   "platform": "youtube",
+   "kind": "video",
+   "media": true,
+   "title": "2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.10-",
+   "caption": "",
+   "tags": [
+    "구석구석"
+   ],
+   "author": "Snows JYK",
+   "handle": "유튜브 @JYKim_Portfolio",
+   "links": [
+    {
+     "label": "유튜브 · 2022 한국가스공사 유튜브 콘텐츠 - 구석구석 Ep.10- (6분 28초)",
+     "url": "https://www.youtube.com/watch?v=hJIaajhz3hQ"
+    }
+   ],
+   "sourceUrl": "https://www.youtube.com/watch?v=hJIaajhz3hQ",
+   "videoUrl": "https://www.youtube.com/watch?v=hJIaajhz3hQ",
+   "embed": "https://www.youtube.com/embed/hJIaajhz3hQ",
+   "thumbs": [
+    "assets/youtube/hJIaajhz3hQ.jpg"
+   ],
+   "thumb": "assets/youtube/hJIaajhz3hQ.jpg"
   },
   {
    "id": "2023-01-24-insta-CnylLpwyEMb",
