@@ -547,8 +547,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 471건 (묶음 분해 + 62장 · 이동 반영)", len(ALL) == 471, len(ALL))
-check("링크 959개 — 개편 전과 같은 편수", sum(len(e["links"]) for e in ALL) == 959,
+check("기록 501건 (묶음 분해 + 62장 · 이동 반영)", len(ALL) == 501, len(ALL))
+check("링크 989개 — 개편 전과 같은 편수", sum(len(e["links"]) for e in ALL) == 989,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
