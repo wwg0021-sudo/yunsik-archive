@@ -1051,6 +1051,968 @@
    "calLabel": "1주년"
   }
  ],
+ "route": {
+  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 36개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
+  "ruleNote": "정거장 기록은 행사 날짜와 그 전후에 올라온 비하인드·화보 공개 게시물을 날짜·태그·키워드로 묶었습니다. 팬 캡처·소장 사진처럼 날짜만 남은 기록과 아직 어느 정거장에도 들어가지 않은 게시물은 전체보기·사진 전체 탭에 그대로 있습니다.",
+  "periods": [
+   {
+    "id": "p1",
+    "label": "6~8월",
+    "head": "드라마 시작 · 첫 광고들",
+    "from": "2026-06-26",
+    "to": "2026-08-31",
+    "stations": [
+     {
+      "n": 1,
+      "date": "2026-06-26",
+      "type": "드라마",
+      "name": "검사실의 제안 드라마",
+      "item": "드라마 · 첫 주연",
+      "sub": "주태선 역 · 6.26 첫 방송",
+      "thumb": "assets/insta/2026-06-25_DZ_1gWoKSnL_01.jpg",
+      "rules": [
+       {
+        "dates": [
+         "2026-06-25",
+         "2026-06-26",
+         "2026-06-28",
+         "2026-06-30",
+         "2026-07-02"
+        ],
+        "platforms": [
+         "instagram"
+        ]
+       },
+       {
+        "from": "2026-06-24",
+        "to": "2026-07-24",
+        "tags": [
+         "검사실의 제안"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "date": "2026-07-22",
+      "type": "화보",
+      "name": "마담 피가로 화보",
+      "item": "잡지 화보",
+      "sub": "마담 피가로 오뜨 · 7.22 촬영",
+      "thumb": "assets/mag/figaro1_01.jpg",
+      "rules": [
+       {
+        "dates": [
+         "2026-07-22"
+        ],
+        "platforms": [
+         "shoot"
+        ]
+       },
+       {
+        "from": "2026-08-02",
+        "to": "2026-08-05",
+        "tags": [
+         "피가로"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "date": "2026-07-26",
+      "type": "광고",
+      "name": "SnackPaper 광고",
+      "item": "의류 · 화보",
+      "sub": "스낵페이퍼 콜라보 · 7.26",
+      "thumb": "assets/insta/2026-07-26_DbP8szjmZlC_01.jpg",
+      "rules": [
+       {
+        "from": "2026-07-24",
+        "to": "2026-07-31",
+        "kw": [
+         "Snack ?Paper",
+         "SnackPaper",
+         "스낵"
+        ]
+       },
+       {
+        "dates": [
+         "2026-07-26"
+        ],
+        "platforms": [
+         "instagram"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "date": "2026-08-06",
+      "type": "광고",
+      "name": "그린 트래블 교통카드 광고",
+      "item": "교통카드 · 캠페인",
+      "sub": "녹색동행 교통카드 · 8.6 발매",
+      "thumb": "assets/xhs/2026-08-06_6a73f4e6_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-04",
+        "to": "2026-08-10",
+        "kw": [
+         "绿色出行",
+         "교통카드",
+         "그린 트래블",
+         "녹색동행"
+        ]
+       },
+       {
+        "dates": [
+         "2026-08-06"
+        ],
+        "platforms": [
+         "xiaohongshu"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "date": "2026-08-09",
+      "type": "팬미팅",
+      "name": "검사실의 제안 마카오 팬미팅",
+      "item": "팬미팅 · 마카오",
+      "sub": "1회차 · 8.9 MACAU",
+      "thumb": "assets/xhs/2026-08-09_6a780ad0_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-08",
+        "to": "2026-08-14",
+        "kw": [
+         "마카오",
+         "MACAU",
+         "리허설",
+         "무대",
+         "童话",
+         "동화"
+        ]
+       },
+       {
+        "dates": [
+         "2026-08-09",
+         "2026-08-10"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "weibo",
+         "fanmeeting"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "date": "2026-08-10",
+      "type": "광고",
+      "name": "XCrossOver 광고",
+      "item": "주얼리 · 광고",
+      "sub": "크로스오버 · 8.10 공개",
+      "thumb": "assets/anicent/2026-08-10_Db2EQY6xMp_.jpg",
+      "rules": [
+       {
+        "from": "2026-08-08",
+        "to": "2026-09-30",
+        "kw": [
+         "XCrossOver",
+         "크로스오버",
+         "CrossOver"
+        ]
+       },
+       {
+        "dates": [
+         "2026-09-25",
+         "2026-09-26"
+        ],
+        "platforms": [
+         "live",
+         "anicent"
+        ],
+        "excl": [
+         "MARIE DALGAR",
+         "마리"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "date": "2026-08-17",
+      "type": "광고",
+      "name": "SEROVA 안경 광고",
+      "item": "안경 · 아이웨어",
+      "sub": "세로바 · 8.17 공개",
+      "thumb": "",
+      "rules": [
+       {
+        "from": "2026-08-17",
+        "to": "2026-10-08",
+        "kw": [
+         "SEROVA",
+         "세로바",
+         "施洛华"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "date": "2026-08-19",
+      "type": "광고",
+      "name": "RockingZoo 광고",
+      "item": "클렌징 · 뷰티",
+      "sub": "락킹주 · 8.19 공개",
+      "thumb": "assets/xhs/2026-11-25_6b05a7f9_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-19",
+        "to": "2026-08-21",
+        "kw": [
+         "RockingZoo",
+         "락킹주",
+         "摇滚动物园"
+        ]
+       },
+       {
+        "from": "2026-11-23",
+        "to": "2026-11-26",
+        "kw": [
+         "RockingZoo",
+         "락킹주",
+         "摇滚动物园"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 9,
+      "date": "2026-08-21",
+      "type": "화보",
+      "name": "SUPER ELLE 화보",
+      "item": "잡지 화보",
+      "sub": "슈퍼엘르 2026.09 · 8.21",
+      "thumb": "assets/anicent/2026-08-23_DcaAuZ0D7nJ_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-21",
+        "to": "2026-09-13",
+        "kw": [
+         "SUPER ELLE",
+         "슈퍼엘르",
+         "SuperELLE"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 10,
+      "date": "2026-08-22",
+      "type": "팬미팅",
+      "name": "검사실의 제안 서울 팬미팅",
+      "item": "팬미팅 · 서울",
+      "sub": "2·3회차 · 8.22 14시/19시",
+      "thumb": "assets/xhs/2026-08-22_6a89090e_01.jpg",
+      "rules": [
+       {
+        "dates": [
+         "2026-08-22",
+         "2026-08-23",
+         "2026-08-24"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting",
+         "fan"
+        ],
+        "excl": [
+         "Spes",
+         "스페스",
+         "诗裴丝",
+         "SEROVA",
+         "RockingZoo",
+         "SUPER ELLE",
+         "슈퍼엘르",
+         "Aarye",
+         "MOOEKISS"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 11,
+      "date": "2026-08-23",
+      "type": "광고",
+      "name": "Spes 헤어케어 광고",
+      "item": "헤어케어 · 샴푸",
+      "sub": "스페스 · 8.23 발탁",
+      "thumb": "assets/anicent/2026-08-23_DcXz4pkxxii.jpg",
+      "rules": [
+       {
+        "from": "2026-08-23",
+        "to": "2026-08-28",
+        "kw": [
+         "Spes",
+         "스페스",
+         "诗裴丝",
+         "시페스"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 12,
+      "date": "2026-08-29",
+      "type": "팬미팅",
+      "name": "검사실의 제안 방콕 팬미팅",
+      "item": "팬미팅 · 방콕",
+      "sub": "4회차 · 8.29 BANGKOK",
+      "thumb": "assets/xhs/2026-08-29_6a924ec8_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-28",
+        "to": "2026-09-01",
+        "kw": [
+         "방콕",
+         "BANGKOK",
+         "아로하",
+         "리허설",
+         "무대"
+        ]
+       },
+       {
+        "dates": [
+         "2026-08-29",
+         "2026-08-31"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 13,
+      "date": "2026-08-30",
+      "type": "화보",
+      "name": "势界 POWERCIRCLES 화보",
+      "item": "잡지 화보",
+      "sub": "势界 2026.09 · 8.30",
+      "thumb": "assets/anicent/2026-08-31_DcsphWVEQ_F_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-30",
+        "to": "2026-09-02",
+        "kw": [
+         "POWERCIRCLES",
+         "PowerCircles",
+         "势界",
+         "파워서클"
+        ]
+       },
+       {
+        "dates": [
+         "2026-08-31"
+        ],
+        "tags": [
+         "POWERCIRCLES"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 14,
+      "date": "2026-08-30",
+      "type": "광고",
+      "name": "LEECN 향수 광고",
+      "item": "향수 · 프래그런스",
+      "sub": "리컨 · 8.30 공개",
+      "thumb": "",
+      "rules": [
+       {
+        "from": "2026-08-30",
+        "to": "2026-10-26",
+        "kw": [
+         "LEECN",
+         "리컨",
+         "莉肯"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p2",
+    "label": "9월",
+    "head": "화보 · 광고 러시",
+    "from": "2026-09-01",
+    "to": "2026-09-30",
+    "stations": [
+     {
+      "n": 15,
+      "date": "2026-09-02",
+      "type": "광고",
+      "name": "MARIE DALGAR 광고",
+      "item": "메이크업",
+      "sub": "마리달가 · 9.2 공개",
+      "thumb": "assets/anicent/2026-09-07_Dc-AE1WT_sG.jpg",
+      "rules": [
+       {
+        "from": "2026-09-02",
+        "to": "2026-09-29",
+        "kw": [
+         "MARIE DALGAR",
+         "마리달가",
+         "마리 다르가르",
+         "玛丽黛佳"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 16,
+      "date": "2026-09-05",
+      "type": "팬미팅",
+      "name": "검사실의 제안 홍콩 팬미팅",
+      "item": "팬미팅 · 홍콩",
+      "sub": "5·6회차 · 9.5~6 HONGKONG",
+      "thumb": "assets/xhs/2026-09-05_6a9aded1_01.jpg",
+      "rules": [
+       {
+        "from": "2026-09-04",
+        "to": "2026-09-08",
+        "kw": [
+         "홍콩",
+         "HONGKONG",
+         "Hong Kong"
+        ]
+       },
+       {
+        "dates": [
+         "2026-09-05",
+         "2026-09-06",
+         "2026-09-08"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 17,
+      "date": "2026-09-09",
+      "type": "광고",
+      "name": "Mooekiss 광고",
+      "item": "립 · 뷰티",
+      "sub": "무이키스 · 9.9 공개",
+      "thumb": "assets/anicent/2026-08-06_Dbrl2YImZP8_01.jpg",
+      "rules": [
+       {
+        "from": "2026-08-06",
+        "to": "2026-09-30",
+        "kw": [
+         "MooeKiss",
+         "무이키스",
+         "MOOEKISS"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 18,
+      "date": "2026-09-15",
+      "type": "광고",
+      "name": "Jmoon 뷰티 디바이스 광고",
+      "item": "뷰티 디바이스",
+      "sub": "지멍 · 9.15 공개",
+      "thumb": "assets/xhs/2026-09-16_6aaa8efd_01.jpg",
+      "rules": [
+       {
+        "from": "2026-09-15",
+        "to": "2026-09-29",
+        "kw": [
+         "Jmoon",
+         "지멍",
+         "极萌"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 19,
+      "date": "2026-09-20",
+      "type": "광고",
+      "name": "Aarye 광고",
+      "item": "스킨케어",
+      "sub": "아리에 · 9.20 앰배서더",
+      "thumb": "assets/anicent/2026-09-20_DdfuRlSxmJL.jpg",
+      "rules": [
+       {
+        "from": "2026-09-19",
+        "to": "2026-09-24",
+        "kw": [
+         "Aarye",
+         "아리에",
+         "安野屋"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p3",
+    "label": "10월",
+    "head": "패션위크 · 앵콜 투어",
+    "from": "2026-10-01",
+    "to": "2026-10-31",
+    "stations": [
+     {
+      "n": 20,
+      "date": "2026-10-03",
+      "type": "패션위크",
+      "name": "파리 패션위크",
+      "item": "패션위크 · 파리",
+      "sub": "YOHJI YAMAMOTO · LACOSTE SS27 · 10.3~4",
+      "thumb": "assets/mag/nylon_web1_01.jpg",
+      "rules": [
+       {
+        "from": "2026-10-02",
+        "to": "2026-10-05",
+        "kw": [
+         "파리",
+         "PARIS",
+         "요지",
+         "YOHJI",
+         "LACOSTE",
+         "라코스테",
+         "패션위크",
+         "NYLON尼龙"
+        ]
+       },
+       {
+        "dates": [
+         "2026-10-03",
+         "2026-10-04"
+        ],
+        "platforms": [
+         "instagram",
+         "live",
+         "xiaohongshu"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 21,
+      "date": "2026-10-05",
+      "type": "광고",
+      "name": "SANSHI 1.0 광고",
+      "item": "스킨케어",
+      "sub": "삼식 1.0 · 10.5 LIFE SWITCH",
+      "thumb": "assets/anicent/2026-10-05_DeGypQkRe9_.jpg",
+      "rules": [
+       {
+        "from": "2026-10-02",
+        "to": "2026-10-05",
+        "kw": [
+         "SANSHI",
+         "산시",
+         "三式"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 22,
+      "date": "2026-10-12",
+      "type": "광고",
+      "name": "freiol 광고",
+      "item": "스킨케어 · 보디",
+      "sub": "프라이올 · 10.12 앰배서더",
+      "thumb": "assets/anicent/2026-10-12_DeYgWDEBGf0.jpg",
+      "rules": [
+       {
+        "from": "2026-10-10",
+        "to": "2026-10-14",
+        "kw": [
+         "freiol",
+         "프라이올",
+         "프라이웰",
+         "福来"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 23,
+      "date": "2026-10-16",
+      "type": "화보",
+      "name": "NYLON 10월호 화보",
+      "item": "잡지 화보",
+      "sub": "나일론 차이나 10월호 · 10.16",
+      "thumb": "assets/anicent/2026-10-16_Dei6XolRKd9.jpg",
+      "rules": [
+       {
+        "from": "2026-10-16",
+        "to": "2026-10-20",
+        "kw": [
+         "NYLON",
+         "나일론"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 24,
+      "date": "2026-10-18",
+      "type": "팬미팅",
+      "name": "마카오 팬미팅 앵콜",
+      "item": "팬미팅 · 마카오",
+      "sub": "7회차 · 10.18 MACAU",
+      "thumb": "assets/xhs/2026-10-17_6ad375a5_01.jpg",
+      "rules": [
+       {
+        "from": "2026-10-16",
+        "to": "2026-10-21",
+        "kw": [
+         "마카오",
+         "MACAU",
+         "무대",
+         "리허설",
+         "인사이드 아웃"
+        ]
+       },
+       {
+        "dates": [
+         "2026-10-17",
+         "2026-10-18",
+         "2026-10-19"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting",
+         "fan",
+         "weibo"
+        ],
+        "excl": [
+         "NYLON",
+         "나일론"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 25,
+      "date": "2026-10-21",
+      "type": "캐스팅",
+      "name": "넷플릭스 〈할매〉 합류",
+      "item": "드라마 · 캐스팅",
+      "sub": "김수겸 역 · 10.21 발표",
+      "thumb": "",
+      "rules": [
+       {
+        "tags": [
+         "할매"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 26,
+      "date": "2026-10-31",
+      "type": "팬미팅",
+      "name": "방콕 팬미팅 앵콜",
+      "item": "팬미팅 · 방콕",
+      "sub": "8회차 · 10.31 BANGKOK",
+      "thumb": "assets/xhs/2026-10-31_6ae5de66_01.jpg",
+      "rules": [
+       {
+        "from": "2026-10-29",
+        "to": "2026-11-02",
+        "kw": [
+         "방콕",
+         "BANGKOK",
+         "무대",
+         "리허설",
+         "그럴 때마다",
+         "그럴때마다"
+        ]
+       },
+       {
+        "dates": [
+         "2026-10-31",
+         "2026-11-01"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting",
+         "fan",
+         "weibo"
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "p4",
+    "label": "11~12월",
+    "head": "피날레 · 새 시작",
+    "from": "2026-11-01",
+    "to": "2027-01-16",
+    "stations": [
+     {
+      "n": 27,
+      "date": "2026-11-10",
+      "type": "발매",
+      "name": "2027 시즌그리팅 〈IN BETWEEN〉",
+      "item": "시즌그리팅",
+      "sub": "11.10 예약 판매 시작",
+      "thumb": "assets/ys-sg-teaser.jpg",
+      "rules": [
+       {
+        "from": "2026-11-10",
+        "to": "2026-11-26",
+        "kw": [
+         "시즌그리팅",
+         "SEASON.?S GREETINGS",
+         "IN BETWEEN"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 28,
+      "date": "2026-11-20",
+      "type": "광고",
+      "name": "SANSHI 2.0 광고",
+      "item": "스킨케어",
+      "sub": "삼식 2.0 · 11.20 공개",
+      "thumb": "assets/xhs/2026-11-20_6affd137_01.jpg",
+      "rules": [
+       {
+        "from": "2026-11-20",
+        "to": "2026-11-23",
+        "kw": [
+         "SANSHI",
+         "산시",
+         "三式"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 29,
+      "date": "2026-11-21",
+      "type": "팬미팅",
+      "name": "검사실의 제안 호찌민 팬미팅",
+      "item": "팬미팅 · 호찌민",
+      "sub": "9회차 · 11.21 HO CHI MINH",
+      "thumb": "assets/xhs/2026-11-21_6b01335c_01.jpg",
+      "rules": [
+       {
+        "from": "2026-11-20",
+        "to": "2026-11-21",
+        "kw": [
+         "호찌민",
+         "HO CHI MINH",
+         "베트남",
+         "Vietnam",
+         "애플우드",
+         "출국"
+        ]
+       },
+       {
+        "dates": [
+         "2026-11-21"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting",
+         "fan",
+         "instagram"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 30,
+      "date": "2026-11-24",
+      "type": "촬영",
+      "name": "JTBC 〈50일의 썸〉 촬영",
+      "item": "드라마 촬영",
+      "sub": "양지훈 역 · 11.24 첫 촬영",
+      "thumb": "",
+      "rules": [
+       {
+        "tags": [
+         "50일의 썸"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 31,
+      "date": "2026-11-26",
+      "type": "화보",
+      "name": "데이즈드 무비 에디션 화보",
+      "item": "잡지 화보",
+      "sub": "데이즈드 무비 에디션 · 11.26",
+      "thumb": "assets/2026-11-26-dazed-cover-a.jpg",
+      "rules": [
+       {
+        "from": "2026-11-25",
+        "to": "2026-12-09",
+        "kw": [
+         "데이즈드",
+         "DAZED",
+         "Dazed"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 32,
+      "date": "2026-11-28",
+      "type": "팬미팅",
+      "name": "검사실의 제안 마카오 팬미팅 피날레",
+      "item": "팬미팅 · 마카오",
+      "sub": "10회차 · 11.28 FINAL IN MACAU",
+      "thumb": "assets/xhs/2026-11-27_6b098cdb_01.jpg",
+      "rules": [
+       {
+        "from": "2026-11-27",
+        "to": "2026-11-30",
+        "kw": [
+         "마카오",
+         "MACAU",
+         "무대",
+         "리허설",
+         "피아노",
+         "童话",
+         "동화",
+         "피날레"
+        ]
+       },
+       {
+        "dates": [
+         "2026-11-27",
+         "2026-11-28",
+         "2026-11-29"
+        ],
+        "platforms": [
+         "xiaohongshu",
+         "fanmeeting",
+         "fan",
+         "press",
+         "weibo"
+        ],
+        "excl": [
+         "반가워요"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 33,
+      "date": "2026-12-04",
+      "type": "영화",
+      "name": "단편영화 〈영원의 밤〉 예고편",
+      "item": "단편영화",
+      "sub": "임솔지 공연 · 12.4 예고편",
+      "thumb": "assets/2026-12-04-xhs-eternal-night-teaser.jpg",
+      "rules": [
+       {
+        "dates": [
+         "2026-12-04"
+        ],
+        "kw": [
+         "영원의 밤",
+         "永恒之夜",
+         "Eternal Night"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 34,
+      "date": "2026-12-19",
+      "type": "팬미팅",
+      "name": "단독 팬미팅 〈반가워요! 김윤식입니다〉",
+      "item": "단독 팬미팅",
+      "sub": "12.19 · 연세대 백주년기념관",
+      "thumb": "assets/anicent/2026-11-23_DgFAdoRhfqD_01.jpg",
+      "rules": [
+       {
+        "from": "2026-11-23",
+        "to": "2026-12-19",
+        "kw": [
+         "반가워요",
+         "단독 팬미팅"
+        ]
+       }
+      ],
+      "upcoming": true
+     },
+     {
+      "n": 35,
+      "date": "2026-12-23",
+      "type": "시상식",
+      "name": "2026 에이판 스타 어워즈",
+      "item": "시상식",
+      "sub": "12.23 · 상명아트센터 계당홀",
+      "thumb": "",
+      "rules": [
+       {
+        "from": "2026-12-01",
+        "to": "2026-12-23",
+        "kw": [
+         "에이판",
+         "APAN",
+         "아이돌챔프",
+         "유픽"
+        ]
+       }
+      ],
+      "upcoming": true
+     },
+     {
+      "n": 36,
+      "date": "2027-01-16",
+      "type": "팬미팅",
+      "name": "김윤식 팬미팅 IN BANGKOK",
+      "item": "팬미팅 · 방콕",
+      "sub": "2027.1.16 · SiamPic Hall",
+      "thumb": "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg",
+      "rules": [
+       {
+        "from": "2026-12-03",
+        "to": "2027-01-16",
+        "kw": [
+         "BANGKOK",
+         "방콕 팬미팅",
+         "SiamPic"
+        ]
+       }
+      ],
+      "upcoming": true
+     }
+    ]
+   }
+  ]
+ },
  "entries": [
   {
    "id": "2019-08-30-insta-B1xzS8BHQJu",
@@ -9642,29 +10604,6 @@
     "assets/youtube/bFl9zVaMy44.jpg"
    ],
    "thumb": "assets/youtube/IAty5-22xRE.jpg"
-  },
-  {
-   "id": "2026-09-12-youtube-brand",
-   "date": "2026-09-12",
-   "platform": "promo",
-   "kind": "video",
-   "title": "유튜브 — 9/12 (영상 1편)",
-   "caption": "",
-   "tags": [
-    "Ongredients"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [박시우]  Ongredients 비하인드 웨이보 260912 - #박시우 #ParkSiWoo",
-     "url": "https://www.youtube.com/watch?v=Iv0LwgwEPtE"
-    }
-   ],
-   "author": "안고독한 김윤식",
-   "handle": "유튜브 · 단톡방 공유 클립",
-   "thumbs": [
-    "assets/youtube/Iv0LwgwEPtE.jpg"
-   ],
-   "thumb": "assets/youtube/Iv0LwgwEPtE.jpg"
   },
   {
    "id": "2026-09-13-anicent-DdNwn7HBxTP",

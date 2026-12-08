@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """index.html 의 앱 스크립트를 QuickJS로 실제 실행해 로직을 검증한다.
 
-2026-12-07 개편 기준
-  · 타임라인 없음 — 전체보기(인스타 피드 3열 격자)가 메인
+2026-12-08 개편 기준
+  · 탭은 사진 전체 · 🕒 타임라인 · 프로필(·일정) 세 개 — 메인은 전체보기(인스타 피드 3열 격자)
+  · 🕒 타임라인 — 정거장 36개를 번호 없이 보라 노선·원으로 잇고, 왼쪽 대표 사진(31개 채움 · 5개 빈 자리)
+    + 이름·날짜 / 품목 한 줄 요약 / 기록 건수('N ›')만 보여 준다. 정거장을 누르면 그 자리의 기록이 열리고,
+    정거장을 연 히스토리는 한 칸씩 쌓여 뒤로가기로 목록으로 돌아온다
   · 전체보기에서는 기사(press)·팬캠(fan)·촬영(shoot)을 빼고 사진·영상이 있는 게시물만
   · 대분류 13개: 전체보기 / 인스타 / 샤오홍슈 / 웨이보 / 애닉이엔티 / 홍보 / 유튜브 / 잡지 / 팬미팅 / 라이브 / 팬캠 / 촬영 / 기사
     (+ 🗓 달력 · 🧍 전신샷)
@@ -35,6 +38,48 @@ CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube
         "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
 CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "홍보", "유튜브",
                "잡지", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
+
+
+ROUTE = DATA.get("route") or {}
+RST = [st for p in ROUTE.get("periods") or [] for st in p.get("stations") or []]
+
+
+def route_hay(e):
+    return " ".join([e.get("title") or "", e.get("summary") or "", e.get("caption") or "",
+                     e.get("captionKo") or "", e.get("date") or "",
+                     " ".join(e.get("tags") or []), PLABEL.get(e["platform"], ""),
+                     str(e.get("author") or ""), str(e.get("handle") or ""),
+                     str(e.get("bundleTitle") or "")]).lower()
+
+
+def route_rule_hit(r, e):
+    if r.get("platforms") and e["platform"] not in r["platforms"]:
+        return False
+    if r.get("from") and e["date"] < r["from"]:
+        return False
+    if r.get("to") and e["date"] > r["to"]:
+        return False
+    if r.get("dates") and e["date"] not in r["dates"]:
+        return False
+    if r.get("tags") and not (set(r["tags"]) & set(e.get("tags") or [])):
+        return False
+    if r.get("kw") and not any(re.search(k, route_hay(e), re.I) for k in r["kw"]):
+        return False
+    for x in r.get("excl") or []:
+        if re.search(x, route_hay(e), re.I):
+            return False
+    return True
+
+
+def route_rows(st):
+    return sorted([e for e in ALL if any(route_rule_hit(r, e) for r in st.get("rules") or [])],
+                  key=lambda e: (e["date"], e.get("time") or ""))
+
+
+ROUTE_COUNTS = {str(st["n"]): len(route_rows(st)) for st in RST}
+ROUTE_SEEN = {e["id"] for st in RST for e in route_rows(st)}
+STATION = [st for st in RST if st["n"] == 32][0]
+STATION_ROWS = route_rows(STATION)
 
 m = re.search(r"<script>\s*(\(function\(\)\{.*?\}\)\(\);)\s*</script>", HTML, re.S)
 if not m:
@@ -98,7 +143,7 @@ El.prototype.querySelectorAll = function(){ return []; };
 El.prototype.appendChild = function(){};
 
 var __tabs = [];
-["gallery", "profile"].forEach(function(v){
+["gallery", "route", "profile"].forEach(function(v){
   var b = new El("tab-" + v);
   b.setAttribute("data-view", v);
   b.setAttribute("aria-selected", "false");
@@ -361,6 +406,80 @@ out.goFeed = view.innerHTML.indexOf("go-feed") !== -1;
 __registry["go-feed"]._h["click"]({});
 out.afterGoFeedTiles = count(view.innerHTML, 'class="igtile');
 
+/* 10b. 🕒 타임라인 */
+tab("route")._h["click"]();
+out.routeTabSel = tab("route").attrs["aria-selected"];
+out.routeGallerySel = tab("gallery").attrs["aria-selected"];
+out.routeBodyView = String(document.body.attrs["data-view"] || "");
+out.routeStops = count(view.innerHTML, 'data-station="');
+out.routePeriods = count(view.innerHTML, 'class="rperiod"');
+out.routeDots = count(view.innerHTML, 'class="rdot');
+out.routeRing = count(view.innerHTML, 'class="rdot ring"');
+out.routeUpDots = count(view.innerHTML, 'class="rdot up"');
+out.routeShots = count(view.innerHTML, 'class="rshot');
+out.routeShotImgs = count(view.innerHTML, 'class="rshot"><img');
+out.routeBlank = count(view.innerHTML, 'class="rshot blank"');
+out.routeUpcoming = count(view.innerHTML, '>예정<');
+out.routeBadHtml = view.innerHTML.indexOf("undefined") !== -1 || view.innerHTML.indexOf("NaN") !== -1;
+out.routeInfo = String(__registry["info"].innerHTML || "");
+out.routeCalHidden = __registry["cal"].hidden === true;
+out.routeItems = {};
+(function(){ var re = /class="ritem">([^<]*)</g, m; while ((m = re.exec(view.innerHTML))) out.routeItems[m[1]] = 1; })();
+out.routeCounts = {};
+(function(){
+  var re = /data-station="(\d+)"[\s\S]*?class="rcnt[^"]*"[^>]*>(\d+)</g, m;
+  while ((m = re.exec(view.innerHTML))) out.routeCounts[m[1]] = Number(m[2]);
+})();
+out.routeNos = {};
+(function(){ var re = /data-station="(\d+)"/g, m; while ((m = re.exec(view.innerHTML))) out.routeNos[Number(m[1])] = 1; })();
+out.routeOrder = (function(){
+  var re = /data-station="(\d+)"/g, m, a = [];
+  while ((m = re.exec(view.innerHTML))) a.push(Number(m[1]));
+  return a;
+})();
+out.routeCssHidden = String(document.body.attrs["data-view"] || "") === "route";
+out.routeHtml = String(view.innerHTML || "");
+
+/* 10c. 정거장 클릭 → 그 정거장 기록 목록 → 뒤로가기 */
+var routeBase = __hist.i;
+out.routeNavBase = routeBase;
+__registry["view"]._h["click"](fake("[data-station]", "32"));
+out.routeStationTitle = String((view.innerHTML.match(/<h2>([^<]+)<\/h2>/) || ["", ""])[1]);
+out.routeStationHead = count(view.innerHTML, 'class="ronehead"');
+out.routeStationBack = count(view.innerHTML, 'data-routback="');
+out.routeStationList = count(view.innerHTML, 'data-station="');
+out.routeStationTiles = count(view.innerHTML, 'class="igtile');
+out.routeStationNav = __hist.i - routeBase;
+out.routeStationIds = {};
+(function(){ var re = /data-post="([^"]+)"/g, m; while ((m = re.exec(view.innerHTML))) out.routeStationIds[m[1]] = 1; })();
+out.routeStationMeta = String((view.innerHTML.match(/class="rmeta">([^<]*)</) || ["", ""])[1]);
+
+/* 10d. 정거장 기록 → 게시물 상세 → 뒤로가기 두 번 */
+var firstPost = (function(){ var m = /data-post="([^"]+)"/.exec(view.innerHTML); return m ? m[1] : ""; })();
+out.routeFirstPost = firstPost;
+__registry["view"]._h["click"](fake("[data-post]", firstPost));
+out.routePostOpen = __registry["post"].hidden === false;
+out.routePostNav = __hist.i - routeBase;
+userBack();
+out.routePostClosed = __registry["post"].hidden === true;
+out.routePostBackKeepsStation = count(view.innerHTML, 'data-station="') === 0 && count(view.innerHTML, 'class="ronehead"') === 1;
+out.routePostBackNav = __hist.i - routeBase;
+
+/* 10e. 뒤로가기로 타임라인 목록 복귀 */
+userBack();
+out.routeBackToList = count(view.innerHTML, 'data-station="');
+out.routeBackNav = __hist.i - routeBase;
+
+/* 10f. 기록 없는 정거장 — 안내 문구 */
+__registry["view"]._h["click"](fake("[data-station]", "35"));
+out.routeEmptyShown = count(view.innerHTML, 'class="rempty"');
+out.routeEmptyTiles = count(view.innerHTML, 'class="igtile');
+
+/* 10g. 정거장을 연 채 다른 탭으로 오면 쌓아 둔 칸도 걷한다 */
+tab("gallery")._h["click"]();
+out.routeTabSwitchNav = __hist.i - routeBase;
+out.routeTabSwitchView = count(view.innerHTML, 'class="gtile') > 0;
+
 /* 13. 전신샷 구역 */
 out.lookPressed0 = String(__registry["chiplook"].attrs["aria-pressed"] || "");
 out.lookChipText = String(__registry["chiplook"].innerHTML || "");
@@ -533,6 +652,7 @@ harness = harness.replace("NOKO_ID", json.dumps(noko_post["id"]))
 harness = harness.replace("KO_ID", json.dumps(ko_post["id"]))
 harness = harness.replace("AUTHOR_ID", json.dumps(author_post["id"]))
 harness = harness.replace("FIRST_ID", json.dumps(first_feed["id"]))
+harness = harness.replace("ROUTE_COUNTS", json.dumps(ROUTE_COUNTS))
 
 ctx = quickjs.Context()
 result = json.loads(ctx.eval(harness))
@@ -547,8 +667,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 501건 (묶음 분해 + 62장 · 이동 반영)", len(ALL) == 501, len(ALL))
-check("링크 989개 — 개편 전과 같은 편수", sum(len(e["links"]) for e in ALL) == 989,
+check("기록 500건 (12-08 박시우 영상 삭제 반영)", len(ALL) == 500, len(ALL))
+check("링크 988개 — 삭제한 기록의 링크 1개 제외", sum(len(e["links"]) for e in ALL) == 988,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
@@ -758,7 +878,7 @@ exp_gtiles = exp_g + len([e for e in ALL if not tl(e)])
 check("갤러리 타일 = 모든 사진 %d장 + 사진 없는 기록 %d칸" % (exp_g, len([e for e in ALL if not tl(e)])),
       result["gTiles"] == exp_gtiles, "%s vs %s" % (result["gTiles"], exp_gtiles))
 check("갤러리 사진 수", result["gImgs"] == exp_g, result["gImgs"])
-check("탭 선택 상태", result["tabSel"] == "gallery:true,profile:false", result["tabSel"])
+check("탭 선택 상태", result["tabSel"] == "gallery:true,route:false,profile:false", result["tabSel"])
 check("갤러리 타일 → 전체화면 뷰어", result.get("gLbOpen") is True, result.get("gLbOpen"))
 
 print()
@@ -769,6 +889,63 @@ check("D-day 칩", result["ddays"] == len(DATA["schedule"]), result["ddays"])
 check("프로필 이름", result["hasName"] is True)
 check("전체보기로 버튼", result["goFeed"] is True)
 check("프로필 → 전체보기 복귀", result["afterGoFeedTiles"] == len(FEED), result["afterGoFeedTiles"])
+
+print()
+print("[10b] 🕒 타임라인")
+ring_n = len([st for st in RST if st["type"] in ("팬미팅", "패션위크", "전시") and not st.get("upcoming")])
+up_n = len([st for st in RST if st.get("upcoming")])
+thumb_n = len([st for st in RST if (st.get("thumb") or "").strip()])
+dup_n = sum(ROUTE_COUNTS.values()) - len(ROUTE_SEEN)
+check("타임라인 탭 선택·전체보기 탭 해제",
+      result["routeTabSel"] == "true" and result["routeGallerySel"] == "false",
+      "%s / %s" % (result["routeTabSel"], result["routeGallerySel"]))
+check("화면 표시가 타임라인으로 바뀜 (body data-view)", result["routeBodyView"] == "route", result["routeBodyView"])
+check("정거장 36개", result["routeStops"] == 36 and len(result["routeNos"]) == 36, result["routeStops"])
+check("정거장 번호가 1부터 36까지 차례대로", result["routeOrder"] == list(range(1, 37)), result["routeOrder"][:5])
+check("기간 4구역", result["routePeriods"] == 4, result["routePeriods"])
+check("정거장별 기록 수 = archive.json 규칙 매칭",
+      result["routeCounts"] == ROUTE_COUNTS,
+      "%s vs %s" % (sorted(result["routeCounts"].items())[:3], sorted(ROUTE_COUNTS.items())[:3]))
+check("기록 %d건이 정거장에 붙음 (겹친 기록 %d건)" % (len(ROUTE_SEEN), dup_n), len(ROUTE_SEEN) > 150)
+check("기록 있는 정거장 %d개 · 기록 없는 정거장 %d개" %
+      (len([n for n in ROUTE_COUNTS.values() if n]), len([n for n in ROUTE_COUNTS.values() if not n])),
+      len([n for n in ROUTE_COUNTS.values() if not n]) == 1,
+      sorted([k for k, v in ROUTE_COUNTS.items() if not v]))
+check("대표 사진 %d개 · 빈 자리 %d개" % (thumb_n, 36 - thumb_n),
+      result["routeShotImgs"] == thumb_n and result["routeBlank"] == 36 - thumb_n and result["routeShots"] == 36,
+      "%s/%s/%s" % (result["routeShotImgs"], result["routeBlank"], result["routeShots"]))
+check("예정 정거장 %d개는 연보라 빈 원" % up_n,
+      result["routeUpcoming"] == up_n and result["routeUpDots"] == up_n,
+      "%s/%s" % (result["routeUpcoming"], result["routeUpDots"]))
+check("팬미팅·패션위크 %d개는 이중 원" % ring_n, result["routeRing"] == ring_n, result["routeRing"])
+check("정거장마다 둘째 줄 품목이 있음", all(st["item"] in result["routeItems"] for st in RST))
+check("정보줄 = 36개 정거장 · 연결 기록 수",
+      "36</b>개 정거장" in result["routeInfo"] and str(len(ROUTE_SEEN)) in result["routeInfo"], result["routeInfo"])
+check("타임라인엔 달력 숨김", result["routeCalHidden"] is True)
+check("타임라인에 undefined·NaN 없음", result["routeBadHtml"] is False)
+check("맨 아래 규칙 안내문", (ROUTE.get("ruleNote") or "")[:18] in result["routeHtml"], (ROUTE.get("ruleNote") or "")[:18])
+check("정거장 열기 — 제목·머리글·그 정거장 기록만",
+      result["routeStationTitle"] == STATION["name"] and result["routeStationHead"] == 1 and
+      result["routeStationList"] == 0, result["routeStationTitle"])
+check("정거장 기록 타일 %d개" % len(STATION_ROWS), result["routeStationTiles"] == len(STATION_ROWS),
+      "%s vs %s" % (result["routeStationTiles"], len(STATION_ROWS)))
+check("정거장 기록 = 그 정거장에 붙은 기록",
+      set(result["routeStationIds"]) == {e["id"] for e in STATION_ROWS}, len(result["routeStationIds"]))
+check("정거장 머리 날짜·품목 요약", STATION["item"] in result["routeStationMeta"] and
+      STATION["date"].replace("-", ".") in result["routeStationMeta"], result["routeStationMeta"])
+check("정거장을 열면 히스토리 한 칸", result["routeStationNav"] == 1, result["routeStationNav"])
+check("정거장 기록 → 게시물 상세", result["routePostOpen"] is True and result["routePostNav"] == 2, result["routePostNav"])
+check("뒤로가기 → 상세만 닫히고 정거장 유지",
+      result["routePostClosed"] is True and result["routePostBackKeepsStation"] is True and
+      result["routePostBackNav"] == 1, "%s/%s" % (result["routePostClosed"], result["routePostBackNav"]))
+check("뒤로가기 한 번 더 → 타임라인 목록",
+      result["routeBackToList"] == 36 and result["routeBackNav"] == 0,
+      "%s/%s" % (result["routeBackToList"], result["routeBackNav"]))
+check("기록 없는 정거장 — 안내 문구", result["routeEmptyShown"] == 1 and result["routeEmptyTiles"] == 0,
+      "%s/%s" % (result["routeEmptyShown"], result["routeEmptyTiles"]))
+check("정거장을 연 채 탭을 옮기면 쌓아 둔 칸도 걷힘",
+      result["routeTabSwitchNav"] == 0 and result["routeTabSwitchView"] is True,
+      "%s/%s" % (result["routeTabSwitchNav"], result["routeTabSwitchView"]))
 
 print()
 print("[13] 전신샷 구역")

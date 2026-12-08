@@ -203,10 +203,11 @@ def main():
     counts = {}
     for e in data["entries"]:
         counts[e["platform"]] = counts.get(e["platform"], 0) + 1
+    nstations = len([st for p in (data.get("route") or {}).get("periods", []) for st in p.get("stations", [])])
     print(
-        "archive.json OK — 기록 %d건 · 사진 %d장 · 링크 %d개 · 일정 %d건 · 전신샷 %d착장 · 기간 %s ~ %s"
+        "archive.json OK — 기록 %d건 · 사진 %d장 · 링크 %d개 · 일정 %d건 · 전신샷 %d착장 · 타임라인 %d정거장 · 기간 %s ~ %s"
         % (len(data["entries"]), thumbs, links, len(data["schedule"]), len(data.get("looks") or []),
-           min(dates), max(dates))
+           nstations, min(dates), max(dates))
     )
     print("  " + " · ".join("%s %d" % (k, counts.get(k, 0)) for k in PLATFORMS))
 
