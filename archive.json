@@ -8,7 +8,7 @@
   "updated": "2026-12-09",
   "periodStart": "2019-08-30",
   "periodEnd": "2026-12-09",
-  "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·홍보(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘홍보’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다."
+  "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·행사(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘행사’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다."
  },
  "platforms": [
   {
@@ -41,7 +41,7 @@
   },
   {
    "id": "promo",
-   "label": "홍보",
+   "label": "행사",
    "emoji": "📢",
    "c": "#EA580C",
    "soft": "#FFF1E6"
@@ -4549,7 +4549,8 @@
    "thumbs": [
     "assets/youtube/OYpwXsIHPFQ.jpg"
    ],
-   "thumb": "assets/youtube/OYpwXsIHPFQ.jpg"
+   "thumb": "assets/youtube/OYpwXsIHPFQ.jpg",
+   "behind": true
   },
   {
    "id": "2026-06-25-insta-DZ_1gWoKSnL",
@@ -4742,7 +4743,8 @@
     "assets/xhs/2026-07-06_6a4b60da_02.jpg"
    ],
    "thumb": "assets/xhs/2026-07-06_6a4b60da_01.jpg",
-   "captionKo": "최근 많은 분이 보내 주신 사랑과 응원을 받았습니다. 앞으로 이곳에서 더 많은 비하인드 스토리를 나누고, 배우의 소중한 순간 하나하나를 함께 기록하겠습니다.\n\n개설 기념으로 배우 김윤식의 미공개 사진을 특별히 준비했습니다!\n\n김윤식 배우도 와서 여러분과 소통할 예정이에요❤️\n\n앞으로도 많은 관심 부탁드려요🫶"
+   "captionKo": "최근 많은 분이 보내 주신 사랑과 응원을 받았습니다. 앞으로 이곳에서 더 많은 비하인드 스토리를 나누고, 배우의 소중한 순간 하나하나를 함께 기록하겠습니다.\n\n개설 기념으로 배우 김윤식의 미공개 사진을 특별히 준비했습니다!\n\n김윤식 배우도 와서 여러분과 소통할 예정이에요❤️\n\n앞으로도 많은 관심 부탁드려요🫶",
+   "behind": true
   },
   {
    "id": "2026-07-08-insta-DahdF0OGbVE",
@@ -4788,7 +4790,8 @@
    "thumbs": [
     "assets/youtube/jCUWwcKGhbM.jpg"
    ],
-   "thumb": "assets/youtube/jCUWwcKGhbM.jpg"
+   "thumb": "assets/youtube/jCUWwcKGhbM.jpg",
+   "behind": true
   },
   {
    "id": "2026-07-08-xhs-6a4df59e",
@@ -5492,7 +5495,8 @@
     "assets/insta/2026-07-25_DbOBp08mQX7_08.jpg",
     "assets/insta/2026-07-25_DbOBp08mQX7_09.jpg"
    ],
-   "thumb": "assets/insta/2026-07-25_DbOBp08mQX7_01.jpg"
+   "thumb": "assets/insta/2026-07-25_DbOBp08mQX7_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-07-25-xhs-6a644900",
@@ -5588,7 +5592,8 @@
     "assets/youtube/dBINn_O3gwo.jpg",
     "assets/youtube/rN5RqZ8Je5w.jpg"
    ],
-   "thumb": "assets/youtube/VechYUM4lY4.jpg"
+   "thumb": "assets/youtube/VechYUM4lY4.jpg",
+   "behind": true
   },
   {
    "id": "2026-07-26-insta-DbP8szjmZlC",
@@ -6138,7 +6143,8 @@
    ],
    "thumb": "assets/youtube/lbEq4dPoeDc.jpg",
    "author": "안고독한 김윤식",
-   "handle": "유튜브 · 단톡방 공유 클립"
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "behind": true
   },
   {
    "id": "2026-07-31-youtube-fan",
@@ -6324,7 +6330,8 @@
     "assets/mag/loadingu_bh_07.jpg",
     "assets/mag/loadingu_bh_08.jpg"
    ],
-   "thumb": "assets/mag/loadingu_bh_01.jpg"
+   "thumb": "assets/mag/loadingu_bh_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-03-youtube",
@@ -6587,7 +6594,8 @@
     "assets/youtube/sP0XPiQBzf0.jpg",
     "assets/youtube/FsQz244zxf4.jpg"
    ],
-   "thumb": "assets/youtube/nwyE8IED6zM.jpg"
+   "thumb": "assets/youtube/nwyE8IED6zM.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-05-insta-DbqFPk0mZDM",
@@ -6666,7 +6674,8 @@
      "videoUrl": "https://drive.google.com/file/d/1nBfQOL72Vp3oAeDe7PaJ9K3i88yH_ney/view",
      "embed": "https://drive.google.com/file/d/1nBfQOL72Vp3oAeDe7PaJ9K3i88yH_ney/preview"
     }
-   ]
+   ],
+   "behind": true
   },
   {
    "id": "2026-08-05-youtube",
@@ -6778,7 +6787,8 @@
     "assets/youtube/WHCDVDO-MKQ.jpg",
     "assets/youtube/s7QPoDAwgzM.jpg"
    ],
-   "thumb": "assets/youtube/WHCDVDO-MKQ.jpg"
+   "thumb": "assets/youtube/WHCDVDO-MKQ.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-06-anicent-Dbrl2YImZP8",
@@ -7017,7 +7027,8 @@
     "assets/insta/2026-08-07_DbuMUgjGRT3_04.jpg",
     "assets/insta/2026-08-07_DbuMUgjGRT3_05.jpg"
    ],
-   "thumb": "assets/insta/2026-08-07_DbuMUgjGRT3_01.jpg"
+   "thumb": "assets/insta/2026-08-07_DbuMUgjGRT3_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-07-insta-DbvRDa4q_50",
@@ -7733,7 +7744,8 @@
    "thumbs": [
     "assets/youtube/tym_kvww3TU.jpg"
    ],
-   "thumb": "assets/youtube/tym_kvww3TU.jpg"
+   "thumb": "assets/youtube/tym_kvww3TU.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-11-anicent-Db5QJ1jBtjj",
@@ -7903,7 +7915,8 @@
     "assets/youtube/-pCV9Yyjtiw.jpg",
     "assets/youtube/Kh7pJ518_IY.jpg"
    ],
-   "thumb": "assets/youtube/YF-Y_GJ9ldc.jpg"
+   "thumb": "assets/youtube/YF-Y_GJ9ldc.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-14-insta-DcBkqBCmX1t",
@@ -8009,7 +8022,8 @@
     "assets/youtube/Smn33X7r4uY.jpg",
     "assets/youtube/JTZexzkU_48.jpg"
    ],
-   "thumb": "assets/youtube/5ms9uXRA1m4.jpg"
+   "thumb": "assets/youtube/5ms9uXRA1m4.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-15-youtube",
@@ -8040,7 +8054,8 @@
     "assets/youtube/3JhQrEHP7TQ.jpg",
     "assets/youtube/E-vRLmqGQck.jpg"
    ],
-   "thumb": "assets/youtube/K9MmDtc92YM.jpg"
+   "thumb": "assets/youtube/K9MmDtc92YM.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-16-youtube",
@@ -8880,7 +8895,8 @@
    ],
    "thumb": "assets/anicent/2026-08-23_DcaAuZ0D7nJ_01.jpg",
    "author": "애닉이엔티",
-   "handle": "인스타 @anicent_official"
+   "handle": "인스타 @anicent_official",
+   "behind": true
   },
   {
    "id": "2026-08-23-insta-DcXxrhMKtDz",
@@ -8993,7 +9009,8 @@
    ],
    "thumb": "assets/youtube/IlOSUk6YVdg.jpg",
    "author": "안고독한 김윤식",
-   "handle": "유튜브 · 단톡방 공유 클립"
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "behind": true
   },
   {
    "id": "2026-08-23-youtube-fan",
@@ -9207,7 +9224,8 @@
     "assets/insta/2026-08-24_Dca72M7mRWP_06.jpg",
     "assets/insta/2026-08-24_Dca72M7mRWP_07.jpg"
    ],
-   "thumb": "assets/insta/2026-08-24_Dca72M7mRWP_01.jpg"
+   "thumb": "assets/insta/2026-08-24_Dca72M7mRWP_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-24-insta-DcaETl3mW1J",
@@ -9399,7 +9417,8 @@
     "assets/youtube/1FtkVX4U5DQ.jpg",
     "assets/youtube/ujIYI5faXrs.jpg"
    ],
-   "thumb": "assets/youtube/B976sBK8XvQ.jpg"
+   "thumb": "assets/youtube/B976sBK8XvQ.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-24-youtube-brand",
@@ -9815,7 +9834,8 @@
     "assets/youtube/IQ0YOY80_ds.jpg",
     "assets/youtube/RBC3Cecq4EU.jpg"
    ],
-   "thumb": "assets/youtube/cws_v5PV23k.jpg"
+   "thumb": "assets/youtube/cws_v5PV23k.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-28-youtube-brand",
@@ -10298,7 +10318,8 @@
     "assets/youtube/yrMhOAd9LQI.jpg",
     "assets/youtube/y-K0H-c_pUQ.jpg"
    ],
-   "thumb": "assets/youtube/ARSod5DBgXE.jpg"
+   "thumb": "assets/youtube/ARSod5DBgXE.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-31-anicent-DcskKAZkdxS",
@@ -10441,7 +10462,8 @@
     "assets/youtube/0UpGm9ul854.jpg",
     "assets/youtube/Cm6JFYr-Qm8.jpg"
    ],
-   "thumb": "assets/youtube/FLydYh0At60.jpg"
+   "thumb": "assets/youtube/FLydYh0At60.jpg",
+   "behind": true
   },
   {
    "id": "2026-08-31-youtube-mag",
@@ -10770,7 +10792,8 @@
     "assets/youtube/Pd5H7ER65Jk.jpg",
     "assets/youtube/l0DRn3P-9QI.jpg"
    ],
-   "thumb": "assets/youtube/ShX6ubwflwE.jpg"
+   "thumb": "assets/youtube/ShX6ubwflwE.jpg",
+   "behind": true
   },
   {
    "id": "2026-09-04-xhs-6a9a36b6",
@@ -11217,7 +11240,8 @@
      "videoUrl": "https://drive.google.com/file/d/1u7LI5RmDxJKPOMD_PvB_J7Sg-YYxBvga/view",
      "embed": "https://drive.google.com/file/d/1u7LI5RmDxJKPOMD_PvB_J7Sg-YYxBvga/preview"
     }
-   ]
+   ],
+   "behind": true
   },
   {
    "id": "2026-09-07-youtube",
@@ -11276,7 +11300,8 @@
     "assets/youtube/lgYGI69LLfI.jpg",
     "assets/youtube/tY0ddZjbuEM.jpg"
    ],
-   "thumb": "assets/youtube/lgYGI69LLfI.jpg"
+   "thumb": "assets/youtube/lgYGI69LLfI.jpg",
+   "behind": true
   },
   {
    "id": "2026-09-08-anicent-DdAx3nEEfSI",
@@ -11545,7 +11570,8 @@
     "assets/youtube/1jgISnAOM0A.jpg",
     "assets/youtube/bFl9zVaMy44.jpg"
    ],
-   "thumb": "assets/youtube/IAty5-22xRE.jpg"
+   "thumb": "assets/youtube/IAty5-22xRE.jpg",
+   "behind": true
   },
   {
    "id": "2026-09-13-anicent-DdNwn7HBxTP",
@@ -11783,7 +11809,8 @@
     "assets/insta/2026-09-16_DdWXdPWk-X4_06.jpg",
     "assets/insta/2026-09-16_DdWXdPWk-X4_07.jpg"
    ],
-   "thumb": "assets/insta/2026-09-16_DdWXdPWk-X4_01.jpg"
+   "thumb": "assets/insta/2026-09-16_DdWXdPWk-X4_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-09-16-xhs-6aaa8efd",
@@ -11980,7 +12007,8 @@
     "assets/youtube/aagcPdreo1k.jpg",
     "assets/youtube/nGxZ2jH6oZ0.jpg"
    ],
-   "thumb": "assets/youtube/aagcPdreo1k.jpg"
+   "thumb": "assets/youtube/aagcPdreo1k.jpg",
+   "behind": true
   },
   {
    "id": "2026-09-19-chat-photos",
@@ -12186,7 +12214,8 @@
     "assets/insta/2026-09-20_DdgngfKE5Aj_11.jpg",
     "assets/insta/2026-09-20_DdgngfKE5Aj_12.jpg"
    ],
-   "thumb": "assets/insta/2026-09-20_DdgngfKE5Aj_01.jpg"
+   "thumb": "assets/insta/2026-09-20_DdgngfKE5Aj_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-09-20-youtube",
@@ -15098,7 +15127,8 @@
    "thumbs": [
     "assets/youtube/Fhc59UDrYRg.jpg"
    ],
-   "thumb": "assets/youtube/Fhc59UDrYRg.jpg"
+   "thumb": "assets/youtube/Fhc59UDrYRg.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-14-chat-photos",
@@ -15903,7 +15933,8 @@
     "assets/youtube/1LfZsQfuwq4.jpg",
     "assets/youtube/rYeSgm-NqcQ.jpg"
    ],
-   "thumb": "assets/youtube/e5JcymQYbS4.jpg"
+   "thumb": "assets/youtube/e5JcymQYbS4.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-20-live-hYZvpak0ucI",
@@ -15950,7 +15981,8 @@
     "assets/youtube/9By6vy8JmoU.jpg",
     "assets/youtube/Zgt9tC6trDY.jpg"
    ],
-   "thumb": "assets/youtube/9By6vy8JmoU.jpg"
+   "thumb": "assets/youtube/9By6vy8JmoU.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-20-youtube-brand",
@@ -15978,7 +16010,8 @@
     "assets/youtube/j6ELDnF-5_c.jpg",
     "assets/youtube/4PRAfF0IPlI.jpg"
    ],
-   "thumb": "assets/youtube/j6ELDnF-5_c.jpg"
+   "thumb": "assets/youtube/j6ELDnF-5_c.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-21-xhs-6ad8ad84",
@@ -16048,7 +16081,8 @@
     "assets/youtube/6o_35tYblPY.jpg",
     "assets/youtube/MkbU5hH_PJQ.jpg"
    ],
-   "thumb": "assets/youtube/j7jijsG_5U0.jpg"
+   "thumb": "assets/youtube/j7jijsG_5U0.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-21-youtube-brand",
@@ -16076,7 +16110,8 @@
     "assets/youtube/dNiMHFBniCQ.jpg",
     "assets/youtube/PbwMI9q8tFg.jpg"
    ],
-   "thumb": "assets/youtube/dNiMHFBniCQ.jpg"
+   "thumb": "assets/youtube/dNiMHFBniCQ.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-22-youtube",
@@ -16102,7 +16137,8 @@
     "assets/youtube/itmoXzwajxU.jpg",
     "assets/youtube/WX7IbDMNQIs.jpg"
    ],
-   "thumb": "assets/youtube/itmoXzwajxU.jpg"
+   "thumb": "assets/youtube/itmoXzwajxU.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-22-youtube-brand",
@@ -16148,7 +16184,8 @@
    "thumbs": [
     "assets/youtube/VQcIvlDAHHA.jpg"
    ],
-   "thumb": "assets/youtube/VQcIvlDAHHA.jpg"
+   "thumb": "assets/youtube/VQcIvlDAHHA.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-23-youtube",
@@ -16193,7 +16230,8 @@
     "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg",
     "assets/insta/2026-10-25_De6qp7XmSkE_02.jpg"
    ],
-   "thumb": "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg"
+   "thumb": "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-25-youtube",
@@ -16369,7 +16407,8 @@
     "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg",
     "assets/insta/2026-10-29_DfE4-sXGW3X_02.jpg"
    ],
-   "thumb": "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg"
+   "thumb": "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-10-29-youtube",
@@ -16717,7 +16756,8 @@
    "thumbs": [
     "assets/youtube/1eZ8ctZ5meU.jpg"
    ],
-   "thumb": "assets/youtube/1eZ8ctZ5meU.jpg"
+   "thumb": "assets/youtube/1eZ8ctZ5meU.jpg",
+   "behind": true
   },
   {
    "id": "2026-11-06-youtube",
@@ -16791,7 +16831,8 @@
    "thumbs": [
     "assets/youtube/TmVmTNeAUBc.jpg"
    ],
-   "thumb": "assets/youtube/TmVmTNeAUBc.jpg"
+   "thumb": "assets/youtube/TmVmTNeAUBc.jpg",
+   "behind": true
   },
   {
    "id": "2026-11-09-anicent-DfggMo9o7zD",
@@ -17067,7 +17108,8 @@
    "thumbs": [
     "assets/youtube/5SJ_77GPJ6A.jpg"
    ],
-   "thumb": "assets/youtube/5SJ_77GPJ6A.jpg"
+   "thumb": "assets/youtube/5SJ_77GPJ6A.jpg",
+   "behind": true
   },
   {
    "id": "2026-11-16-youtube",
@@ -17088,7 +17130,8 @@
    "thumbs": [
     "assets/youtube/rXz-BWfOjgA.jpg"
    ],
-   "thumb": "assets/youtube/rXz-BWfOjgA.jpg"
+   "thumb": "assets/youtube/rXz-BWfOjgA.jpg",
+   "behind": true
   },
   {
    "id": "2026-11-17-live-p1GoJMW62A8",
@@ -17549,7 +17592,8 @@
     "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
     "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg"
    ],
-   "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg"
+   "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
+   "behind": true
   },
   {
    "id": "2026-11-23-anicent-DgFAdoRhfqD",
@@ -17709,7 +17753,8 @@
    ],
    "thumb": "assets/youtube/xC3CIyDzYqo.jpg",
    "author": "안고독한 김윤식",
-   "handle": "유튜브 · 단톡방 공유 클립"
+   "handle": "유튜브 · 단톡방 공유 클립",
+   "behind": true
   },
   {
    "id": "2026-11-23-youtube-fan",
@@ -18807,7 +18852,8 @@
     "assets/xhs/2026-12-06_6b156e4b_12.jpg"
    ],
    "thumb": "assets/xhs/2026-12-06_6b156e4b_01.jpg",
-   "captionKo": "여러분은 어떤 스타일이 제일 좋아요🤔"
+   "captionKo": "여러분은 어떤 스타일이 제일 좋아요🤔",
+   "behind": true
   },
   {
    "id": "2026-12-07-dazed-one-roll",
@@ -19288,7 +19334,8 @@
      "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
      "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview"
     }
-   ]
+   ],
+   "behind": true
   },
   {
    "id": "2026-12-09-xhs-6b19237a",

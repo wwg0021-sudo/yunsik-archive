@@ -41,8 +41,8 @@ PLABEL = {p["id"]: p["label"] for p in DATA["platforms"]}
 PIDS = [p["id"] for p in DATA["platforms"]]
 CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube",
         "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
-CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "홍보", "유튜브",
-               "잡지", "인터뷰", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
+CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브",
+               "잡지", "비하인드", "인터뷰", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
 
 
 ROUTE = DATA.get("route") or {}
@@ -182,6 +182,7 @@ FAN = plat_list(ALL, "fan")
 PRESS = plat_list(ALL, "press")
 LIVE = plat_list(ALL, "live")
 SHOOT = plat_list(ALL, "shoot")
+BEHIND = [e for e in ALL if e.get("behind")]
 
 harness = r"""
 var __registry = {};
@@ -290,6 +291,17 @@ out.chipLabels = (out.chipHTML.match(/<\/span>([^<]+)<span class="n">/g) || []).
 });
 out.chipAllPressed = out.chipHTML.indexOf('data-platform="all" aria-pressed="true"') !== -1;
 out.chipWeibo = String((out.chipHTML.match(/data-platform="weibo"[\s\S]*?<\/button>/) || [""])[0]);
+
+/* 1c. 🎬 비하인드 탭 — 플랫폼 탭과 별개로 behind 기록만 모아 본다 */
+chip("behind");
+out.behindPressed = __registry["chips"].innerHTML.indexOf('data-platform="behind" aria-pressed="true"') !== -1;
+out.behindTiles = count(view.innerHTML, 'class="igtile');
+out.behindHit = 0;
+BEHIND_IDS.forEach(function(id){ if (view.innerHTML.indexOf('data-post="' + id + '"') !== -1) out.behindHit++; });
+out.behindInfo = String(__registry["info"].innerHTML || "");
+out.behindCalHidden = __registry["cal"].hidden;
+out.behindBadHtml = view.innerHTML.indexOf("undefined") !== -1 || view.innerHTML.indexOf("NaN") !== -1;
+chip("all");
 
 /* 2. 플랫폼별 인스타 스타일 */
 function chip(id){
@@ -842,6 +854,7 @@ first_feed = max(FEED, key=lambda e: (e["date"], e.get("time") or ""))
 harness = harness.replace("PRESS_IDS", json.dumps([e["id"] for e in PRESS]))
 harness = harness.replace("FAN_IDS", json.dumps([e["id"] for e in FAN]))
 harness = harness.replace("SHOOT_IDS", json.dumps([e["id"] for e in SHOOT]))
+harness = harness.replace("BEHIND_IDS", json.dumps([e["id"] for e in BEHIND]))
 harness = harness.replace("LOOK_SHOTS", json.dumps([it["shot"] for it in LOOKS]))
 harness = harness.replace("ALL_IDS", json.dumps([e["id"] for e in ALL]))
 harness = harness.replace("MULTI_ID", json.dumps(multi["id"]))
@@ -877,10 +890,16 @@ check("링크 1056개 — 12-09 emoz 원문 2개·HAOKOREAMAG·캐치업 링크 
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
               "live", "fan", "shoot", "press"], PIDS)
-check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
-      [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "홍보", "유튜브", "잡지", "팬미팅",
+check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·행사·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
+      [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브", "잡지", "팬미팅",
                                    "라이브", "팬캠", "촬영", "기사"],
       [PLABEL[p] for p in PIDS])
+check("🎬 비하인드 표시 %d건 — 비하인드·브이로그·花絮·Behind Film" % len(BEHIND),
+      40 <= len(BEHIND) <= 60, len(BEHIND))
+check("behind 는 true 만 (형식)", all(e["behind"] is True for e in ALL if "behind" in e))
+check("비하인드에 인스타·샤오홍슈·행사·팬캠 기록이 두루 있음",
+      {"instagram", "xiaohongshu", "promo", "fan"} <= {e["platform"] for e in BEHIND},
+      sorted({e["platform"] for e in BEHIND}))
 check("새 탭 세 개가 앱 탭 목록에도 들어 있음",
       CATS == ["all"] + PIDS, (CATS, PIDS))
 check("모든 기록 tags 는 1개", all(len(e["tags"]) == 1 for e in ALL))
@@ -896,7 +915,7 @@ check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongs
       len(plat_list(ALL, "xiaohongshu")) == 66 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
       len(plat_list(ALL, "anicent")) == 30 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
-check("홍보는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
+check("행사는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
       len(LIVE) == 21 and all("라이브" in e["title"] for e in LIVE), len(LIVE))
@@ -940,9 +959,18 @@ check("정보줄 기록·사진 수", ("<b>%d</b> 기록" % len(ALL)) in result[
 
 print()
 print("[1b] 대분류 칩")
-check("칩 14개", result["chips"] == 14, result["chips"])
+check("칩 15개", result["chips"] == 15, result["chips"])
 check("칩 이름", result["chipLabels"] == CHIP_LABELS, result["chipLabels"])
 check("전체보기 칩이 선택 상태", result["chipAllPressed"] is True)
+check("🎬 비하인드 칩이 선택 표시", result["behindPressed"] is True)
+check("비하인드 탭 = 비하인드 기록 %d건 전부" % len(BEHIND), result["behindTiles"] == len(BEHIND),
+      "%s vs %s" % (result["behindTiles"], len(BEHIND)))
+check("비하인드 탭에 비하인드 기록이 빠짐없이 등장", result["behindHit"] == len(BEHIND),
+      "%s vs %s" % (result["behindHit"], len(BEHIND)))
+check("비하인드 탭 정보줄", ("<b>%d</b>건 비하인드" % len(BEHIND)) in result["behindInfo"], result["behindInfo"])
+check("비하인드 탭에서는 달력 숨김", result["behindCalHidden"] is True or result["behindCalHidden"] == "true",
+      result["behindCalHidden"])
+check("비하인드 탭에 undefined/NaN 없음", result["behindBadHtml"] is False)
 check("웨이보 칩 아이콘 = 작은 눈 로고 SVG (💬 아님)",
       "<svg" in result["chipWeibo"] and "💬" not in result["chipWeibo"] and "웨이보" in result["chipWeibo"],
       result["chipWeibo"])

@@ -80,6 +80,8 @@ def load():
                 fail("captionKo 가 있는데 원문 caption 이 비었습니다: %s" % e["id"])
             if ko.strip() == e["caption"].strip():
                 fail("captionKo 가 원문과 같습니다(번역이 아님): %s" % e["id"])
+        if "behind" in e and not isinstance(e["behind"], bool):
+            fail("behind 는 true/false 여야 합니다: %s" % e["id"])
         tags = e.get("tags")
         if not isinstance(tags, list) or len(tags) != 1 or not str(tags[0]).strip():
             fail("tags 는 대표 태그 1개만: %s → %r" % (e["id"], tags))
@@ -91,7 +93,7 @@ def load():
             if k in e and (not isinstance(e[k], str) or not e[k].strip()):
                 fail("%s 는 계정 이름 문자열이어야 합니다: %s" % (k, e["id"]))
         if e["platform"] in ("anicent", "promo") and not e.get("author"):
-            fail("애닉이엔티·홍보 기록에는 author(계정 이름)가 필요합니다: %s" % e["id"])
+            fail("애닉이엔티·행사 기록에는 author(계정 이름)가 필요합니다: %s" % e["id"])
         if e["platform"] in ("instagram", "xiaohongshu") and e.get("author"):
             fail("인스타·샤오홍슈는 윤식 본인 계정만 — author 를 두지 않습니다: %s" % e["id"])
         if e.get("time") and not TIME.match(e["time"]):
