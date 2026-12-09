@@ -3,7 +3,7 @@
 
 2026-12-08 개편 기준
   · 탭은 사진 전체 · 🕒 타임라인 · 프로필(·일정) 세 개 — 메인은 전체보기(인스타 피드 3열 격자)
-  · 🕒 타임라인 — 정거장 37개를 번호 없이 보라 노선·원으로 잇고, 왼쪽 대표 사진(32개 채움 · 5개 빈 자리)
+  · 🕒 타임라인 — 정거장 37개를 번호 없이 보라 노선·원으로 잇고, 최신 정거장이 맨 위(최근 기간부터 내림차순), 왼쪽 대표 사진(32개 채움 · 5개 빈 자리)
     + 이름·날짜 / 품목 한 줄 요약 / 기록 건수('N ›')만 보여 준다. 정거장을 누르면 그 자리의 기록이 열리고,
     정거장을 연 히스토리는 한 칸씩 쌓여 뒤로가기로 목록으로 돌아온다
   · 전체보기에서는 기사(press)·팬캠(fan)·촬영(shoot)을 빼고 사진·영상이 있는 게시물만
@@ -17,6 +17,8 @@
   · 휴대폰 뒤로가기(popstate)로 상세·라이트박스·메모 시트를 맨 위부터 하나씩 닫는다
   · 게시물을 누르면 인스타 게시물 스타일 상세(프로필·날짜·좌우 캐러셀·점 인디케이터·원문 캡션·원문 링크)
   · 기사는 기사 목록 카드, 전신샷은 착장별 1컷 3:4 세로 그리드
+  · 사진을 크게 열면 그 사진의 기록 링크만 보인다 — 사진 칸에는 '▶ 영상 보기'·'Drive 영상 폴더'·'영상 N · …mp4' 같은
+    영상 링크를 붙이지 않고(모든 글), 영상 칸·순수 영상 게시물에서만 그 영상 재생을 남긴다
 
 DOM은 최소 스텁으로 대신하고, 렌더 결과 HTML을 세어 확인한다.
 """
@@ -648,7 +650,49 @@ out.ivBad = __registry["ivcontent"].innerHTML.indexOf("undefined") !== -1 ||
   __registry["ivcontent"].innerHTML.indexOf("NaN") !== -1;
 __registry["ivclose"]._h["click"]({});
 out.ivClosed = __registry["ivpost"].hidden === true;
-chip("all");
+chip("all")
+
+/* 19. 사진 칸에는 '관련 영상' 링크를 붙이지 않는다 — 모든 글에 동일하게 적용 */
+function lbLinks(){ return String(__registry["lblinks"].innerHTML || ""); }
+/* (a) 사진+영상이 섞인 묶음의 사진 칸 */
+openPost(MIX_ID);
+clickPost("[data-zoom]", String(MIX_PHOTO_I));
+out.mixLbOpen = __registry["lb"].hidden === false;
+out.mixLbPhotoLinks = lbLinks();
+out.mixLbPhotoPlay = count(out.mixLbPhotoLinks, "data-play=");
+out.mixLbPhotoVideoWord = out.mixLbPhotoLinks.indexOf("영상") !== -1;
+out.mixLbPhotoMp4 = out.mixLbPhotoLinks.indexOf(".mp4") !== -1;
+out.mixLbPhotoKeepsPhoto = out.mixLbPhotoLinks.indexOf("사진 폴더") !== -1 || out.mixLbPhotoLinks.indexOf("원문") !== -1;
+out.mixLbPhotoMeta = String(__registry["lbcap"].textContent || "");
+out.mixLbPhotoImg = String(__registry["lbimg"].src || "");
+out.mixLbPhotoFrame = String(__registry["lbvid"].src || "");
+userBack();
+out.mixLbClosed = __registry["lb"].hidden === true;
+out.mixPostStillOpen = __registry["post"].hidden === false;
+userBack();
+out.mixPostClosed = __registry["post"].hidden === true;
+/* (b) 같은 묶음의 영상 칸 — 그 영상 자체는 그대로 열린다 */
+openPost(MIX_ID);
+for (var mi = 0; mi < MIX_VID_I; mi++) clickPost("[data-pnav]", "1");
+out.mixVidPostPlay = __registry["postplay"].hidden === false;
+out.mixVidPostLinks = String(__registry["postlinks"].innerHTML || "");
+clickPost("[data-zoom]", String(MIX_VID_I));
+out.mixVidLbLinks = lbLinks();
+out.mixVidLbPlay = count(out.mixVidLbLinks, "data-play=");
+out.mixVidLbFrame = String(__registry["lbvid"].src || "");
+out.mixVidLbMeta = String(__registry["lbcap"].textContent || "");
+userBack();
+userBack();
+/* (c) 순수 영상 게시물(스틸 한 장)도 재생 버튼은 남는다 */
+openPost(VID_ID);
+out.vidPostPlay = __registry["postplay"].hidden === false;
+clickPost("[data-zoom]", "0");
+out.vidLbLinks = lbLinks();
+out.vidLbPlay = count(out.vidLbLinks, "data-play=");
+out.vidLbNoWord = out.vidLbLinks.indexOf("영상") !== -1 || out.vidLbLinks.indexOf("릴스") !== -1 || out.vidLbPlay > 0;
+userBack();
+userBack();
+out.endPostClosed = __registry["post"].hidden === true && __registry["lb"].hidden === true;
 
 JSON.stringify(out);
 """
@@ -662,6 +706,35 @@ def pick(pred, key, rev=True):
 
 multi = [e for e in MEDIA if 1 < len(tl(e)) <= 12][0]
 single = [e for e in MEDIA if len(tl(e)) == 1][0]
+
+
+# 사진과 영상이 한 묶음에 섞인 기록(카톡방 묶음 등) — 사진 칸에는 영상 링크를 붙이지 않는다
+# 사진 칸에는 영상 링크를 붙이지 않는다 (순수 영상 게시물은 그 영상 재생 유지)
+def _mix_shots(e):
+    if not (e.get("videos") or []):
+        return None
+    th = tl(e)
+    vids = [i for i in range(len(th)) if video_of_thumb(e, i)]
+    photos = [i for i in range(len(th)) if video_of_thumb(e, i) is None]
+    if not vids or not photos:
+        return None
+    return photos, vids
+
+
+mix_posts = [e for e in ALL if _mix_shots(e)]
+
+
+def _has_video_link(e):
+    for l in e.get("links") or []:
+        if ".mp4" in str(l.get("url") or "") or "영상" in str(l.get("label") or ""):
+            return True
+    return False
+
+
+mix_post = ([e for e in mix_posts if _has_video_link(e)] or mix_posts)[0]
+MIX_PHOTO_I, MIX_VIDS = _mix_shots(mix_post)
+MIX_VID_I = MIX_VIDS[0]
+vid_post = [e for e in ALL if e["kind"] == "video" and len(tl(e)) == 1][0]
 cap_post = [e for e in MEDIA if e["caption"].strip()][0]
 nocap_post = [e for e in MEDIA if not e["caption"].strip()][0]
 ko_post = [e for e in MEDIA if (e.get("captionKo") or "").strip()][0]
@@ -675,6 +748,10 @@ harness = harness.replace("SHOOT_IDS", json.dumps([e["id"] for e in SHOOT]))
 harness = harness.replace("LOOK_SHOTS", json.dumps([it["shot"] for it in LOOKS]))
 harness = harness.replace("ALL_IDS", json.dumps([e["id"] for e in ALL]))
 harness = harness.replace("MULTI_ID", json.dumps(multi["id"]))
+harness = harness.replace("MIX_ID", json.dumps(mix_post["id"]))
+harness = harness.replace("MIX_PHOTO_I", json.dumps(MIX_PHOTO_I))
+harness = harness.replace("MIX_VID_I", json.dumps(MIX_VID_I))
+harness = harness.replace("VID_ID", json.dumps(vid_post["id"]))
 harness = harness.replace("SINGLE_ID", json.dumps(single["id"]))
 harness = harness.replace("NOCAP_ID", json.dumps(nocap_post["id"]))
 harness = harness.replace("CAP_ID", json.dumps(cap_post["id"]))
@@ -938,7 +1015,8 @@ check("타임라인 탭 선택·전체보기 탭 해제",
       "%s / %s" % (result["routeTabSel"], result["routeGallerySel"]))
 check("화면 표시가 타임라인으로 바뀜 (body data-view)", result["routeBodyView"] == "route", result["routeBodyView"])
 check("정거장 37개", result["routeStops"] == 37 and len(result["routeNos"]) == 37, result["routeStops"])
-check("정거장 번호가 1부터 37까지 차례대로", result["routeOrder"] == list(range(1, 38)), result["routeOrder"][:5])
+check("정거장 번호가 최신순(37 → 1)으로 위에서부터",
+      result["routeOrder"] == list(range(37, 0, -1)), result["routeOrder"][:5])
 check("기간 4구역", result["routePeriods"] == 4, result["routePeriods"])
 check("정거장별 기록 수 = archive.json 규칙 매칭",
       result["routeCounts"] == ROUTE_COUNTS,
@@ -1092,6 +1170,32 @@ check("답변은 단락으로 나뉨 (단락 %d개)" % result["ivParas"], result
 check("본문에 원문 링크", result["ivLink"].startswith("https://"), result["ivLink"])
 check("본문에 undefined/NaN 없음", result["ivBad"] is False)
 check("닫기 → 목록으로", result["ivClosed"] is True)
+
+print()
+print("[19] 사진 칸의 무관한 영상 링크 제거 — 모든 글")
+check("묶음(%s) 사진 칸 라이트박스가 열림" % mix_post["id"], result.get("mixLbOpen") is True)
+check("사진 칸에 '▶ 영상 보기' 버튼 없음", result.get("mixLbPhotoPlay") == 0, result.get("mixLbPhotoPlay"))
+check("사진 칸 링크에 영상·.mp4 없음",
+      result.get("mixLbPhotoVideoWord") is False and result.get("mixLbPhotoMp4") is False,
+      result.get("mixLbPhotoLinks"))
+check("사진 칸에는 사진·원문 링크는 남음", result.get("mixLbPhotoKeepsPhoto") is True,
+      result.get("mixLbPhotoLinks"))
+check("사진 칸은 사진으로 열림 (영상 프레임 없음)",
+      result.get("mixLbPhotoFrame") == "" and str(result.get("mixLbPhotoImg") or "").startswith("assets/"),
+      (result.get("mixLbPhotoImg"), result.get("mixLbPhotoFrame")))
+check("사진 칸 정보줄은 사진으로 표기",
+      "사진" in str(result.get("mixLbPhotoMeta") or "") and "· 영상" not in str(result.get("mixLbPhotoMeta") or ""),
+      result.get("mixLbPhotoMeta"))
+check("라이트박스 닫으면 상세로 돌아옴", result.get("mixLbClosed") is True and result.get("mixPostStillOpen") is True)
+check("상세까지 닫힘", result.get("mixPostClosed") is True)
+check("같은 묶음의 영상 칸은 재생 버튼 유지", result.get("mixVidPostPlay") is True)
+check("영상 칸 라이트박스에 영상 링크·재생 유지",
+      result.get("mixVidLbPlay") >= 1 and "영상" in str(result.get("mixVidLbLinks") or ""),
+      (result.get("mixVidLbPlay"), str(result.get("mixVidLbLinks") or "")[:120]))
+check("순수 영상 게시물(%s)도 재생 버튼 유지" % vid_post["id"],
+      result.get("vidPostPlay") is True and result.get("vidLbPlay") >= 1,
+      (result.get("vidPostPlay"), result.get("vidLbPlay")))
+check("테스트 끝 상태 = 모든 창 닫힘", result.get("endPostClosed") is True)
 
 print()
 if fails:

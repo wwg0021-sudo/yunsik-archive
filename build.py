@@ -146,6 +146,40 @@ def load():
         if dup:
             fail("looks 에 같은 사진이 여러 번 들어 있습니다: %r" % dup[:3])
 
+    # 🎙 인터뷰 — 게시판 목록(날짜·매체) + 질문/답변 본문 + 원문 링크
+    if "interviews" in data:
+        ivs = data["interviews"]
+        if not isinstance(ivs, list):
+            fail("interviews 는 배열이어야 합니다")
+        entry_ids = {e["id"] for e in data["entries"]}
+        seen_iv = []
+        for it in ivs:
+            for k in ("id", "date", "outlet", "headline", "qa", "links"):
+                if not it.get(k):
+                    fail("인터뷰 항목에 %s 가 없습니다: %r" % (k, it.get("id")))
+            if it["id"] in seen_iv:
+                fail("인터뷰 id 중복: %s" % it["id"])
+            seen_iv.append(it["id"])
+            if not DATE.match(it["date"]):
+                fail("인터뷰 날짜 형식 오류(%s): %r" % (it["id"], it["date"]))
+            if not isinstance(it["qa"], list) or not it["qa"]:
+                fail("인터뷰 Q&A 가 비었습니다: %s" % it["id"])
+            for qa in it["qa"]:
+                if not isinstance(qa, dict) or not str(qa.get("q", "")).strip() or not str(qa.get("a", "")).strip():
+                    fail("인터뷰 Q&A 의 질문·답변이 비었습니다: %s" % it["id"])
+            for k in ("issue", "headline", "deck", "byline", "photoNote", "lang"):
+                if k in it and (not isinstance(it[k], str) or not it[k].strip()):
+                    fail("인터뷰 %s 는 빈 문자열일 수 없습니다: %s" % (k, it["id"]))
+            for ph in it.get("photos") or []:
+                if not isinstance(ph, str) or not (URL.match(ph) or
+                        (ph.startswith("assets/") and ph.lower().endswith((".jpg", ".jpeg", ".png", ".webp")))):
+                    fail("인터뷰 사진 경로 오류(%s): %r" % (it["id"], ph))
+            for l in it["links"]:
+                if not l.get("label") or not URL.match(str(l.get("url", ""))):
+                    fail("인터뷰 링크 오류(%s): %r" % (it["id"], l))
+            if it.get("entryId") and it["entryId"] not in entry_ids:
+                fail("인터뷰가 가리키는 기록이 없습니다(%s): %s" % (it["id"], it["entryId"]))
+
     for s in data["schedule"]:
         for k in ("date", "title"):
             if not s.get(k):
@@ -164,34 +198,6 @@ def load():
                 fail("schedule calLabel 이 비었습니다: %r" % s.get("date"))
             if len(s["calLabel"]) > 6:
                 fail("schedule calLabel 은 6자 이내(%s): %r" % (s["date"], s["calLabel"]))
-
-    # 인터뷰 — 게시판 한 줄(날짜·잡지사/매체 이름+호수·구분)과 질문(Q)/답변(A) 본문
-    if "interviews" in data:
-        ivs = data["interviews"]
-        if not isinstance(ivs, list):
-            fail("interviews 는 배열이어야 합니다")
-        iids = [iv.get("id") for iv in ivs]
-        if len(iids) != len(set(iids)):
-            fail("interviews id 중복: %r" % sorted({i for i in iids if iids.count(i) > 1}))
-        for iv in ivs:
-            for k in ("id", "date", "outlet", "title", "qas"):
-                if not iv.get(k):
-                    fail("interviews 항목에 %s 없음: %r" % (k, iv.get("id")))
-            if not DATE.match(iv["date"]):
-                fail("인터뷰 날짜 형식 오류(%s): %r" % (iv["id"], iv["date"]))
-            if not isinstance(iv["qas"], list) or not iv["qas"]:
-                fail("인터뷰 qas 는 비어 있지 않은 배열이어야 합니다: %s" % iv["id"])
-            for pair in iv["qas"]:
-                for k in ("q", "a"):
-                    if not isinstance(pair.get(k), str) or not pair[k].strip():
-                        fail("인터뷰 %s 의 %s 가 비었습니다" % (iv["id"], k))
-            if iv.get("photo"):
-                ph = str(iv["photo"])
-                if ph.startswith("assets/") and not (ASSETS / ph.split("/", 1)[1]).exists():
-                    fail("인터뷰 지면 이미지가 없습니다: %s" % ph)
-            for l in iv.get("links") or []:
-                if not l.get("label") or not URL.match(str(l.get("url", ""))):
-                    fail("인터뷰 링크 오류(%s): %r" % (iv["id"], l))
 
     p = data["profile"]
     photo = p.get("photo")
@@ -232,12 +238,10 @@ def main():
     for e in data["entries"]:
         counts[e["platform"]] = counts.get(e["platform"], 0) + 1
     nstations = len([st for p in (data.get("route") or {}).get("periods", []) for st in p.get("stations", [])])
-    ivn = len(data.get("interviews") or [])
-    ivq = sum(len(iv.get("qas") or []) for iv in (data.get("interviews") or []))
     print(
-        "archive.json OK — 기록 %d건 · 사진 %d장 · 링크 %d개 · 일정 %d건 · 전신샷 %d착장 · 인터뷰 %d편(Q&A %d) · 타임라인 %d정거장 · 기간 %s ~ %s"
+        "archive.json OK — 기록 %d건 · 사진 %d장 · 링크 %d개 · 일정 %d건 · 전신샷 %d착장 · 타임라인 %d정거장 · 기간 %s ~ %s"
         % (len(data["entries"]), thumbs, links, len(data["schedule"]), len(data.get("looks") or []),
-           ivn, ivq, nstations, min(dates), max(dates))
+           nstations, min(dates), max(dates))
     )
     print("  " + " · ".join("%s %d" % (k, counts.get(k, 0)) for k in PLATFORMS))
 
