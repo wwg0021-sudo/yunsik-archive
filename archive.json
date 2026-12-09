@@ -1025,6 +1025,14 @@
    "note": "연세대학교 백주년기념관 콘서트홀"
   },
   {
+   "date": "2026-12-22",
+   "time": "23:59",
+   "title": "2026 iMGC(iMBC 엠그라운드 초이스) 베스트 남배우 본선 투표 마감",
+   "tag": "투표",
+   "calLabel": "iMGC마감",
+   "note": "투표 12-09~12-22 자정 · 엠그라운드+마이원픽 50:50 합산"
+  },
+  {
    "date": "2026-12-23",
    "title": "2026 에이판 스타 어워즈 본식",
    "tag": "시상식",
@@ -1961,6 +1969,11 @@
         ],
         "platforms": [
          "press"
+        ],
+        "excl": [
+         "iMGC",
+         "엠그라운드",
+         "M Ground"
         ]
        },
        {
@@ -17940,6 +17953,213 @@
      "thumb": "assets/urban-sof/2026-12-09_hiphye.jpg",
      "videoUrl": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/view",
      "embed": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-imgc-vote-open",
+   "date": "2026-12-09",
+   "time": "09:00",
+   "platform": "press",
+   "kind": "article",
+   "title": "iMBC연예 — ‘2026 iMBC 엠그라운드 초이스(2026 iMGC)’ 본선 투표 개막 · 김윤식 베스트 남배우 본선 TOP10 (09:00)",
+   "caption": "iMBC연예가 12-09 09:00에 올린 ‘“2026년 빛낸 ★ 누구?”…‘iMBC 엠그라운드 초이스’, 오늘(9일) 대망의 본선 투표 개막 [종합]’. 통합 팬덤 플랫폼 ‘엠그라운드(M Ground)’와 iMBC연예가 공동 주최·주관하는 ‘2026 iMGC’의 본선 투표가 12-09 시작됐다고 전했다. 11-18~12-01 예선을 거쳐 부문별 10명이 본선에 올랐고, ▲베스트 남배우 부문에 김수현·문상민·김영광·김윤식·박시우·이준혁·이채민·채종협·추영우·허남준이 이름을 올렸다 — 김윤식은 예선을 통과해 본선 진출자 10명에 들었다. 심사위원 점수 없이 팬 투표만으로 수상자를 정하며, 부문 1위에게는 실물 트로피와 수상 소감·주요 행보를 담은 헌정 영상, 배너 광고 집행이 주어진다. 본선 투표는 12-09~12-22 자정까지 공식 플랫폼 ‘엠그라운드’와 글로벌 팬덤 플랫폼 ‘마이원픽(MY1PICK)’에서 동시에 진행되고 두 플랫폼 득표율을 각각 50%씩 합산한다. 사진은 기사에 함께 실린 ‘본선투표 2026.12.09 - 12.22’ 포스터.",
+   "tags": [
+    "iMGC"
+   ],
+   "links": [
+    {
+     "label": "iMBC연예 기사 (2026-12-09 09:00 · 김종은 기자)",
+     "url": "https://enews.imbc.com/News/RetrieveNewsInfo/527494"
+    },
+    {
+     "label": "엠그라운드 초이스 투표 페이지",
+     "url": "https://mground.imbc.com/imgc/"
+    }
+   ],
+   "thumbs": [
+    "assets/2026-12-09-imgc-poster.jpg"
+   ],
+   "thumb": "assets/2026-12-09-imgc-poster.jpg",
+   "author": "iMBC연예 · 김종은 기자",
+   "handle": "enews.imbc.com"
+  },
+  {
+   "id": "2026-12-09-insta-DguMrg3Exz8",
+   "date": "2026-12-09",
+   "platform": "instagram",
+   "kind": "photo",
+   "title": "인스타 — 어반 소피스티케이션 ‘House of US Seoul’ (사진 8장)",
+   "caption": "@urbansophisticationtm 🎄",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "인스타 원문 (@kimyoonsik_)",
+     "url": "https://www.instagram.com/p/DguMrg3Exz8/"
+    }
+   ],
+   "thumbs": [
+    "assets/insta/2026-12-09_DguMrg3Exz8_01.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_02.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_03.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_04.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_05.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_06.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_07.jpg",
+    "assets/insta/2026-12-09_DguMrg3Exz8_08.jpg"
+   ],
+   "thumb": "assets/insta/2026-12-09_DguMrg3Exz8_01.jpg"
+  },
+  {
+   "id": "2026-12-09-us-holiday-halcyon",
+   "date": "2026-12-09",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 (폰케이스 고르는 김윤식)",
+   "caption": "(한국어/中文) Kim Yoonsik @kimyoonsik_ explores the playful phone case collection at Urban Sophistication’s @urbansophisticationtm House of US Seoul — which one will catch his eye? 👀\n\n<한국어>\n어반 소피스티케이션의 ‘House of US Seoul’에서 다양한 폰 케이스를 구경하는 김윤식, 과연 그의 마음을 사로잡은 디자인은 무엇일까요? 👀\n\n<中文>\n在Urban Sophistication首尔旗舰店House of US Seoul挑选手机壳的金允植，究竟哪一款设计最能俘获他的心呢？👀\n\n📍address: 31 Yunboseon-gil, Jongno-gu, Seoul\n\n📹📸: Halcyon Magazine\n\n#magazineh_entertainment\n#magazineh_fashion\n\n#UrbanSophistication #어반소피스티케이션 #김윤식",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "Halcyon Magazine 인스타 (@halcyon.magazine)",
+     "url": "https://www.instagram.com/p/DguN2ZthoDV/"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "Halcyon Magazine 할시온 매거진",
+   "handle": "인스타 @halcyon.magazine",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_halcyon-video.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_halcyon-video.jpg",
+   "videoUrl": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/view",
+   "embed": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-07.mp4 (26초)",
+     "thumb": "assets/urban-sof/2026-12-09_halcyon-video.jpg",
+     "videoUrl": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/view",
+     "embed": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-haokoreamag",
+   "date": "2026-12-09",
+   "time": "17:29",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (폰케이스 구경하는 김윤식)",
+   "caption": "今天在URBAN SOPHISTICATION活动现场遇见了金允植\n逛手机壳的样子也好帅！\n金允植的现场画面，好脉带给你～\n\t\n最快的韩国明星消息，就在好脉\n\t\n오늘 어반 소피스티케이션 행사에서 김윤식을 만났어\n폰케이스 구경하는 모습도 잘생겼다!\n김윤식의 현장 모습, 하오맥이 전해줄게~\n\t\n가장 빠른 한국 셀럽 소식은 하오맥\n\t\n#金允植[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #手机壳[话题]# #明星同款[话题]# #韩国演员[话题]# #韩国明星[话题]# #首尔活动[话题]# #韩国追星[话题]# #好脉[话题]#",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:29)",
+     "url": "http://xhslink.com/o/2jbN7i6VEWK"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "HAOKOREAMAGㅣ好脉",
+   "handle": "샤오홍슈",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_haokoreamag.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_haokoreamag.jpg",
+   "videoUrl": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/view",
+   "embed": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-04.mp4 (34초)",
+     "thumb": "assets/urban-sof/2026-12-09_haokoreamag.jpg",
+     "videoUrl": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/view",
+     "embed": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-coli-01",
+   "date": "2026-12-09",
+   "time": "17:33",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (폰케이스를 든 김윤식)",
+   "caption": "今日Urban Sophistication 圣诞派对活动上的#金允植[话题]# ✨\n\t\n#时尚资讯[话题]# #明星资讯[话题]# #韩娱[话题]# #生图[话题]#",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "샤오홍슈 원문 (C-Oli · 17:33)",
+     "url": "http://xhslink.com/o/8UBTLR2yRRF"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "C-Oli",
+   "handle": "샤오홍슈",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_coli-01.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_coli-01.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/view",
+   "embed": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-05.mp4 (19초)",
+     "thumb": "assets/urban-sof/2026-12-09_coli-01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/view",
+     "embed": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-coli-02",
+   "date": "2026-12-09",
+   "time": "17:46",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (웃음 짓는 김윤식, 64초)",
+   "caption": "今日圣代派对活动上的#金允植[话题]# ，笑起来太温暖啦！✨花絮随机掉落～？✨\n\t\n#时尚资讯[话题]# #明星资讯[话题]# #生图[话题]# #韩娱[话题]#",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "샤오홍슈 원문 (C-Oli · 17:46)",
+     "url": "http://xhslink.com/o/5NwkQz3i67h"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "C-Oli",
+   "handle": "샤오홍슈",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_coli-02.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_coli-02.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
+   "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-06.mp4 (64초)",
+     "thumb": "assets/urban-sof/2026-12-09_coli-02.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
+     "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview"
     }
    ]
   }

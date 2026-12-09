@@ -667,8 +667,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 504건 (12-09 어반 소피스티케이션 행사 3건 추가)", len(ALL) == 504, len(ALL))
-check("링크 998개 — 12-09 행사 보도사진·영상 링크 8개 포함", sum(len(e["links"]) for e in ALL) == 998,
+check("기록 510건 (12-09 행사 영상·사진 4건, 인스타 사진 8장 1건, iMGC 기사 1건 추가)", len(ALL) == 510, len(ALL))
+check("링크 1009개 — 12-09 행사 영상·사진·기사 링크 11개 포함", sum(len(e["links"]) for e in ALL) == 1009,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
@@ -701,7 +701,7 @@ check("라이브에 인스타·프롬·도우인·샤오홍슈 라이브", {"인
 check("유튜브에는 라이브 다시보기가 섞이지 않음",
       not any(re.search(r"인스타그램 라이브|Fromm Live|도우인 라이브", l["label"]) for e in plat_list(ALL, "youtube") for l in e["links"]))
 check("촬영 5건 — 전부 사진 없음", len(SHOOT) == 5 and all(not tl(e) for e in SHOOT))
-check("기사 2건 — 마카오 피날레·어반 소피스티케이션 행사 보도", len(PRESS) == 2, len(PRESS))
+check("기사 3건 — 마카오 피날레·어반 소피스티케이션 행사·2026 iMGC 보도", len(PRESS) == 3, len(PRESS))
 check("전신샷 %d착장" % len(LOOKS), 20 <= len(LOOKS) <= 60, len(LOOKS))
 
 print()
