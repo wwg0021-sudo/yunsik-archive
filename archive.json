@@ -1052,7 +1052,7 @@
   }
  ],
  "route": {
-  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 36개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
+  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 37개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
   "ruleNote": "정거장 기록은 행사 날짜와 그 전후에 올라온 비하인드·화보 공개 게시물을 날짜·태그·키워드로 묶었습니다. 팬 캡처·소장 사진처럼 날짜만 남은 기록과 아직 어느 정거장에도 들어가지 않은 게시물은 전체보기·사진 전체 탭에 그대로 있습니다.",
   "periods": [
    {
@@ -1948,6 +1948,32 @@
      },
      {
       "n": 34,
+      "date": "2026-12-09",
+      "type": "행사",
+      "name": "어반 소피스티케이션 홀리데이 행사",
+      "item": "브랜드 행사 · 북촌 한옥",
+      "sub": "House of US – Seoul · 12.9",
+      "thumb": "assets/urban-sof/2026-12-09_01.jpg",
+      "rules": [
+       {
+        "dates": [
+         "2026-12-09"
+        ],
+        "platforms": [
+         "press"
+        ]
+       },
+       {
+        "kw": [
+         "어반 ?소피스티케이션",
+         "Urban Sophistication",
+         "urbansophistication"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 35,
       "date": "2026-12-19",
       "type": "팬미팅",
       "name": "단독 팬미팅 〈반가워요! 김윤식입니다〉",
@@ -1967,7 +1993,7 @@
       "upcoming": true
      },
      {
-      "n": 35,
+      "n": 36,
       "date": "2026-12-23",
       "type": "시상식",
       "name": "2026 에이판 스타 어워즈",
@@ -1989,7 +2015,7 @@
       "upcoming": true
      },
      {
-      "n": 36,
+      "n": 37,
       "date": "2027-01-16",
       "type": "팬미팅",
       "name": "김윤식 팬미팅 IN BANGKOK",
@@ -17794,6 +17820,126 @@
      "thumb": "assets/ys-2026-12-09-ig-story-dazed.jpg",
      "videoUrl": "https://drive.google.com/file/d/15rj9J6sgoTjbNJIP00Ugl9Gddv3DWRZZ/view",
      "embed": "https://drive.google.com/file/d/15rj9J6sgoTjbNJIP00Ugl9Gddv3DWRZZ/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-press",
+   "date": "2026-12-09",
+   "platform": "press",
+   "kind": "event",
+   "title": "어반 소피스티케이션 홀리데이 페스티비티스 — 북촌 House of US 서울 (보도사진 5장)",
+   "caption": "",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "어반 소피스티케이션 공식 (@urbansophisticationtm)",
+     "url": "https://www.instagram.com/urbansophisticationtm/"
+    },
+    {
+     "label": "HIPHYE 현장 릴스 (@hiphye_official)",
+     "url": "https://www.instagram.com/p/Dgtrxk1R8ul/"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_01.jpg",
+    "assets/urban-sof/2026-12-09_02.jpg",
+    "assets/urban-sof/2026-12-09_03.jpg",
+    "assets/urban-sof/2026-12-09_04.jpg",
+    "assets/urban-sof/2026-12-09_05.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_01.jpg",
+   "author": "KtN · K Trendy News",
+   "handle": "보도사진 · 북촌 스토어"
+  },
+  {
+   "id": "2026-12-09-us-holiday-emoz",
+   "date": "2026-12-09",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — EMOZ 매거진 현장 영상 2편",
+   "caption": "",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "EMOZ MAG",
+   "handle": "인스타 @emoz.mag",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_emoz-01.jpg",
+    "assets/urban-sof/2026-12-09_emoz-02.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_emoz-01.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/view",
+   "embed": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-01 (30초)",
+     "thumb": "assets/urban-sof/2026-12-09_emoz-01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/view",
+     "embed": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/preview"
+    },
+    {
+     "name": "20261209_us-holiday-02 (11초)",
+     "thumb": "assets/urban-sof/2026-12-09_emoz-02.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/view",
+     "embed": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-hiphye",
+   "date": "2026-12-09",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — HIPHYE 현장 영상 (팝업에 깜짝 방문한 김윤식)",
+   "caption": "팝업에 깜짝 방문한 배우 김윤식 🎥 홀리데이 시즌을 맞아 새롭게 단장한 어반 소피스티케이션의 서울 플래그십 스토어에서 만난 김윤식.",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "HIPHYE 인스타 (@hiphye_official)",
+     "url": "https://www.instagram.com/p/Dgtrxk1R8ul/"
+    },
+    {
+     "label": "HIPHYE 스레드",
+     "url": "https://www.threads.com/share/DnvMacD1u"
+    },
+    {
+     "label": "X 백업 · 261209 김윤식 (@KYS_ARCV)",
+     "url": "https://x.com/KYS_ARCV/status/2130516497407815745"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "HIPHYE",
+   "handle": "인스타 @hiphye_official",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_hiphye.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_hiphye.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/view",
+   "embed": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-03 (10초)",
+     "thumb": "assets/urban-sof/2026-12-09_hiphye.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/view",
+     "embed": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/preview"
     }
    ]
   }

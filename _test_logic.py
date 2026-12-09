@@ -3,7 +3,7 @@
 
 2026-12-08 개편 기준
   · 탭은 사진 전체 · 🕒 타임라인 · 프로필(·일정) 세 개 — 메인은 전체보기(인스타 피드 3열 격자)
-  · 🕒 타임라인 — 정거장 36개를 번호 없이 보라 노선·원으로 잇고, 왼쪽 대표 사진(31개 채움 · 5개 빈 자리)
+  · 🕒 타임라인 — 정거장 37개를 번호 없이 보라 노선·원으로 잇고, 왼쪽 대표 사진(32개 채움 · 5개 빈 자리)
     + 이름·날짜 / 품목 한 줄 요약 / 기록 건수('N ›')만 보여 준다. 정거장을 누르면 그 자리의 기록이 열리고,
     정거장을 연 히스토리는 한 칸씩 쌓여 뒤로가기로 목록으로 돌아온다
   · 전체보기에서는 기사(press)·팬캠(fan)·촬영(shoot)을 빼고 사진·영상이 있는 게시물만
@@ -471,7 +471,7 @@ out.routeBackToList = count(view.innerHTML, 'data-station="');
 out.routeBackNav = __hist.i - routeBase;
 
 /* 10f. 기록 없는 정거장 — 안내 문구 */
-__registry["view"]._h["click"](fake("[data-station]", "35"));
+__registry["view"]._h["click"](fake("[data-station]", "36"));
 out.routeEmptyShown = count(view.innerHTML, 'class="rempty"');
 out.routeEmptyTiles = count(view.innerHTML, 'class="igtile');
 
@@ -667,8 +667,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 501건 (12-09 인스타 스토리 영상 1건 추가)", len(ALL) == 501, len(ALL))
-check("링크 990개 — 12-09 스토리 원문·X 백업 2개 포함", sum(len(e["links"]) for e in ALL) == 990,
+check("기록 504건 (12-09 어반 소피스티케이션 행사 3건 추가)", len(ALL) == 504, len(ALL))
+check("링크 998개 — 12-09 행사 보도사진·영상 링크 8개 포함", sum(len(e["links"]) for e in ALL) == 998,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
@@ -701,7 +701,7 @@ check("라이브에 인스타·프롬·도우인·샤오홍슈 라이브", {"인
 check("유튜브에는 라이브 다시보기가 섞이지 않음",
       not any(re.search(r"인스타그램 라이브|Fromm Live|도우인 라이브", l["label"]) for e in plat_list(ALL, "youtube") for l in e["links"]))
 check("촬영 5건 — 전부 사진 없음", len(SHOOT) == 5 and all(not tl(e) for e in SHOOT))
-check("기사 1건 — 마카오 피날레 보도", len(PRESS) == 1, len(PRESS))
+check("기사 2건 — 마카오 피날레·어반 소피스티케이션 행사 보도", len(PRESS) == 2, len(PRESS))
 check("전신샷 %d착장" % len(LOOKS), 20 <= len(LOOKS) <= 60, len(LOOKS))
 
 print()
@@ -900,8 +900,8 @@ check("타임라인 탭 선택·전체보기 탭 해제",
       result["routeTabSel"] == "true" and result["routeGallerySel"] == "false",
       "%s / %s" % (result["routeTabSel"], result["routeGallerySel"]))
 check("화면 표시가 타임라인으로 바뀜 (body data-view)", result["routeBodyView"] == "route", result["routeBodyView"])
-check("정거장 36개", result["routeStops"] == 36 and len(result["routeNos"]) == 36, result["routeStops"])
-check("정거장 번호가 1부터 36까지 차례대로", result["routeOrder"] == list(range(1, 37)), result["routeOrder"][:5])
+check("정거장 37개", result["routeStops"] == 37 and len(result["routeNos"]) == 37, result["routeStops"])
+check("정거장 번호가 1부터 37까지 차례대로", result["routeOrder"] == list(range(1, 38)), result["routeOrder"][:5])
 check("기간 4구역", result["routePeriods"] == 4, result["routePeriods"])
 check("정거장별 기록 수 = archive.json 규칙 매칭",
       result["routeCounts"] == ROUTE_COUNTS,
@@ -911,16 +911,16 @@ check("기록 있는 정거장 %d개 · 기록 없는 정거장 %d개" %
       (len([n for n in ROUTE_COUNTS.values() if n]), len([n for n in ROUTE_COUNTS.values() if not n])),
       len([n for n in ROUTE_COUNTS.values() if not n]) == 1,
       sorted([k for k, v in ROUTE_COUNTS.items() if not v]))
-check("대표 사진 %d개 · 빈 자리 %d개" % (thumb_n, 36 - thumb_n),
-      result["routeShotImgs"] == thumb_n and result["routeBlank"] == 36 - thumb_n and result["routeShots"] == 36,
+check("대표 사진 %d개 · 빈 자리 %d개" % (thumb_n, 37 - thumb_n),
+      result["routeShotImgs"] == thumb_n and result["routeBlank"] == 37 - thumb_n and result["routeShots"] == 37,
       "%s/%s/%s" % (result["routeShotImgs"], result["routeBlank"], result["routeShots"]))
 check("예정 정거장 %d개는 연보라 빈 원" % up_n,
       result["routeUpcoming"] == up_n and result["routeUpDots"] == up_n,
       "%s/%s" % (result["routeUpcoming"], result["routeUpDots"]))
 check("팬미팅·패션위크 %d개는 이중 원" % ring_n, result["routeRing"] == ring_n, result["routeRing"])
 check("정거장마다 둘째 줄 품목이 있음", all(st["item"] in result["routeItems"] for st in RST))
-check("정보줄 = 36개 정거장 · 연결 기록 수",
-      "36</b>개 정거장" in result["routeInfo"] and str(len(ROUTE_SEEN)) in result["routeInfo"], result["routeInfo"])
+check("정보줄 = 37개 정거장 · 연결 기록 수",
+      "37</b>개 정거장" in result["routeInfo"] and str(len(ROUTE_SEEN)) in result["routeInfo"], result["routeInfo"])
 check("타임라인엔 달력 숨김", result["routeCalHidden"] is True)
 check("타임라인에 undefined·NaN 없음", result["routeBadHtml"] is False)
 check("맨 아래 규칙 안내문", (ROUTE.get("ruleNote") or "")[:18] in result["routeHtml"], (ROUTE.get("ruleNote") or "")[:18])
@@ -939,7 +939,7 @@ check("뒤로가기 → 상세만 닫히고 정거장 유지",
       result["routePostClosed"] is True and result["routePostBackKeepsStation"] is True and
       result["routePostBackNav"] == 1, "%s/%s" % (result["routePostClosed"], result["routePostBackNav"]))
 check("뒤로가기 한 번 더 → 타임라인 목록",
-      result["routeBackToList"] == 36 and result["routeBackNav"] == 0,
+      result["routeBackToList"] == 37 and result["routeBackNav"] == 0,
       "%s/%s" % (result["routeBackToList"], result["routeBackNav"]))
 check("기록 없는 정거장 — 안내 문구", result["routeEmptyShown"] == 1 and result["routeEmptyTiles"] == 0,
       "%s/%s" % (result["routeEmptyShown"], result["routeEmptyTiles"]))
