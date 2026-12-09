@@ -971,6 +971,10 @@ check("비하인드 탭 정보줄", ("<b>%d</b>건 비하인드" % len(BEHIND)) 
 check("비하인드 탭에서는 달력 숨김", result["behindCalHidden"] is True or result["behindCalHidden"] == "true",
       result["behindCalHidden"])
 check("비하인드 탭에 undefined/NaN 없음", result["behindBadHtml"] is False)
+check("비하인드 상세에 #비하인드 태그 칩", '<span class="ptag bh">#비하인드</span>' in HTML and "lbtags .bhtag" in HTML)
+check("정거장 영상 카드 재생 버튼 = 글자 없는 원형 (vtag)",
+      '<span class="vtag" aria-hidden="true">' in HTML and ".rmcard .vtag{" in HTML and
+      '.rmcard .vtag svg{width:12px' in HTML)
 check("웨이보 칩 아이콘 = 작은 눈 로고 SVG (💬 아님)",
       "<svg" in result["chipWeibo"] and "💬" not in result["chipWeibo"] and "웨이보" in result["chipWeibo"],
       result["chipWeibo"])
