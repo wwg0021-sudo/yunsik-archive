@@ -18960,6 +18960,14 @@
    ],
    "links": [
     {
+     "label": "EMOZ 매거진 인스타 (@emoz.mag · 17:18)",
+     "url": "https://www.instagram.com/p/DguIb_8MI4s/"
+    },
+    {
+     "label": "EMOZ 매거진 인스타 (@emoz.mag · 17:25)",
+     "url": "https://www.instagram.com/p/DguI50dhaKU/"
+    },
+    {
      "label": "Drive 영상 폴더 (윤식/영상)",
      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
     }
@@ -19066,7 +19074,7 @@
    "date": "2026-12-09",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 어반 소피스티케이션 ‘House of US Seoul’ (사진 8장)",
+   "title": "인스타 — 어반 소피스티케이션 ‘House of US Seoul’ (사진 9장)",
    "caption": "@urbansophisticationtm 🎄",
    "tags": [
     "어반 소피스티케이션"
@@ -19078,6 +19086,7 @@
     }
    ],
    "thumbs": [
+    "assets/insta/2026-12-09_DguMrg3Exz8_09.jpg",
     "assets/insta/2026-12-09_DguMrg3Exz8_01.jpg",
     "assets/insta/2026-12-09_DguMrg3Exz8_02.jpg",
     "assets/insta/2026-12-09_DguMrg3Exz8_03.jpg",
@@ -19087,7 +19096,7 @@
     "assets/insta/2026-12-09_DguMrg3Exz8_07.jpg",
     "assets/insta/2026-12-09_DguMrg3Exz8_08.jpg"
    ],
-   "thumb": "assets/insta/2026-12-09_DguMrg3Exz8_01.jpg"
+   "thumb": "assets/insta/2026-12-09_DguMrg3Exz8_09.jpg"
   },
   {
    "id": "2026-12-09-us-holiday-halcyon",
@@ -19317,6 +19326,132 @@
     "assets/xhs/2026-12-09_6b19237a_12.jpg"
    ],
    "thumb": "assets/xhs/2026-12-09_6b19237a_01.jpg"
+  },
+  {
+   "id": "2026-12-09-us-holiday-haokoreamag-02",
+   "date": "2026-12-09",
+   "time": "17:55",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (\"잘생겼다\" 하니 뒤돌아본 김윤식, 9초)",
+   "caption": "在URBAN SOPHISTICATION活动现场喊了一句\"好帅！\" 金允植马上就回头了！\n那一瞬间的金允植，好脉带给你～\n最快的韩国明星消息，就在好脉\n\n어반 소피스티케이션 행사장에서 '잘생겼다!' 외쳤더니 김윤식이 바로 뒤돌아봤어!\n그 찰나의 김윤식, 하오맥이 전해줄게~\n가장 빠른 한국 셀럽 소식은 하오맥\n\n#金允植[话题]# #尹道健[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #韩国演员[话题]# #韩国明星[话题]# #帅哥[话题]# #现场直拍[话题]# #韩国追星[话题]# #好脉[话题]#",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:55)",
+     "url": "http://xhslink.com/o/4GSzdIfSflu"
+    },
+    {
+     "label": "Drive 원본 (9초)",
+     "url": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "HAOKOREAMAGㅣ好脉",
+   "handle": "샤오홍슈",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_haokoreamag-02.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_haokoreamag-02.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view",
+   "embed": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-09.mp4 (9초)",
+     "thumb": "assets/urban-sof/2026-12-09_haokoreamag-02.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view",
+     "embed": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-haokoreamag-03",
+   "date": "2026-12-09",
+   "time": "19:04",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (김윤식이 고른 폰케이스 THE PUFFER CASE® TEDDY BEAR, 21초)",
+   "caption": "好奇金允植挑的手机壳吗？好脉帮你们找来了\n就是URBAN SOPHISTICATION的THE PUFFER CASE® - TEDDY BEAR\n金允植的手机壳信息，好脉带给你～\nURBAN SOPHISTICATION旗舰店 📍首尔钟路区尹潽善街31\n最快的韩国明星消息，就在好脉\n\n윤식 배우가 고른 폰케이스 궁금했지? 하오맥이 가져왔어\n바로 어반 소피스티케이션의 THE PUFFER CASE® - TEDDY BEAR\n김윤식의 폰케이스 정보, 하오맥이 전해줄게~\n어반 소피스티케이션 플래그십 스토어 📍서울 종로구 윤보선길 31\n가장 빠른 한국 셀럽 소식은 하오맥\n\n#金允植[话题]# #尹道健[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #手机壳[话题]# #明星同款[话题]# #安国[话题]# #首尔探店[话题]# #韩国追星[话题]# #好脉[话题]#",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 19:04)",
+     "url": "http://xhslink.com/o/1GqMgWTOGYy"
+    },
+    {
+     "label": "Drive 원본 (21초)",
+     "url": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "HAOKOREAMAGㅣ好脉",
+   "handle": "샤오홍슈",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_haokoreamag-03.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_haokoreamag-03.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view",
+   "embed": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-10.mp4 (21초)",
+     "thumb": "assets/urban-sof/2026-12-09_haokoreamag-03.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view",
+     "embed": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-us-holiday-catchup",
+   "date": "2026-12-09",
+   "time": "18:30",
+   "platform": "promo",
+   "kind": "video",
+   "title": "어반 소피스티케이션 홀리데이 행사 — 캐치업(CATCHUP) 자체 촬영 릴스 (안국 플래그십 스토어, 33초)",
+   "caption": "어반 소피스티케이션\n: 김윤식의 잘생김 이거지\n\n오늘부터 남친짤은 윤식(@kimyoonsik_)으로 정했습니다…🫠 어반 소피스티케이션(@urbansophisticationtm) 안국 플래그십 스토어에 놀러 온 배우 윤식!\n\n잘생김 이거지~🥹\n\n🎥 캐치업\n\n#urbansophistication #어반소피스티케이션 #김윤식 #배우김윤식",
+   "tags": [
+    "어반 소피스티케이션"
+   ],
+   "links": [
+    {
+     "label": "인스타 릴스 (@catchup_source · 18:30)",
+     "url": "https://www.instagram.com/reel/DguQq2USR6i/"
+    },
+    {
+     "label": "Drive 원본 (33초)",
+     "url": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "author": "캐치업 (CATCHUP)",
+   "handle": "인스타 @catchup_source",
+   "thumbs": [
+    "assets/urban-sof/2026-12-09_catchup-reel.jpg"
+   ],
+   "thumb": "assets/urban-sof/2026-12-09_catchup-reel.jpg",
+   "videoUrl": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view",
+   "embed": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/preview",
+   "videos": [
+    {
+     "name": "20261209_us-holiday-11 (33초)",
+     "thumb": "assets/urban-sof/2026-12-09_catchup-reel.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view",
+     "embed": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/preview"
+    }
+   ]
   }
  ],
  "trips": [
