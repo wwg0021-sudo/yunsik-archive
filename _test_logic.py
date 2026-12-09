@@ -667,8 +667,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 500건 (12-08 박시우 영상 삭제 반영)", len(ALL) == 500, len(ALL))
-check("링크 988개 — 삭제한 기록의 링크 1개 제외", sum(len(e["links"]) for e in ALL) == 988,
+check("기록 501건 (12-09 인스타 스토리 영상 1건 추가)", len(ALL) == 501, len(ALL))
+check("링크 990개 — 12-09 스토리 원문·X 백업 2개 포함", sum(len(e["links"]) for e in ALL) == 990,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",

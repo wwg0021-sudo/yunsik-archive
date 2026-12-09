@@ -5,7 +5,7 @@
   "roman": "KIM YOON SIK",
   "handle": "@kimyoonsik_",
   "subtitle": "2019-08-30 ~ 2026-12-09, 게시물 기록과 모아 둔 사진",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "periodStart": "2019-08-30",
   "periodEnd": "2026-12-09",
   "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·홍보(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘홍보’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다."
@@ -17758,6 +17758,44 @@
    "thumb": "assets/ys-dazed-cover-1.jpg",
    "author": "데이즈드 코리아",
    "handle": "인스타 @dazedkorea"
+  },
+  {
+   "id": "2026-12-09-insta-story-dazed",
+   "date": "2026-12-09",
+   "platform": "instagram",
+   "kind": "video",
+   "media": true,
+   "title": "인스타 스토리 — 데이즈드 코리아 〈무비 에디션〉 영상 공유",
+   "caption": "ㄱㅇㅇ",
+   "tags": [
+    "데이즈드"
+   ],
+   "handle": "인스타 @kimyoonsik_",
+   "links": [
+    {
+     "label": "인스타 스토리 원문 (24시간)",
+     "url": "https://www.instagram.com/stories/kimyoonsik_/4048028120153283830"
+    },
+    {
+     "label": "X 백업 · 261209 윤식이 IGS (@KYS_ARCV)",
+     "url": "https://x.com/KYS_ARCV/status/2130487881739452661"
+    }
+   ],
+   "sourceUrl": "https://www.instagram.com/stories/kimyoonsik_/4048028120153283830",
+   "videoUrl": "https://drive.google.com/file/d/15rj9J6sgoTjbNJIP00Ugl9Gddv3DWRZZ/view",
+   "embed": "https://drive.google.com/file/d/15rj9J6sgoTjbNJIP00Ugl9Gddv3DWRZZ/preview",
+   "thumbs": [
+    "assets/ys-2026-12-09-ig-story-dazed.jpg"
+   ],
+   "thumb": "assets/ys-2026-12-09-ig-story-dazed.jpg",
+   "videos": [
+    {
+     "name": "2026-12-09_IGS_dazed-video-share",
+     "thumb": "assets/ys-2026-12-09-ig-story-dazed.jpg",
+     "videoUrl": "https://drive.google.com/file/d/15rj9J6sgoTjbNJIP00Ugl9Gddv3DWRZZ/view",
+     "embed": "https://drive.google.com/file/d/15rj9J6sgoTjbNJIP00Ugl9Gddv3DWRZZ/preview"
+    }
+   ]
   }
  ],
  "trips": [
