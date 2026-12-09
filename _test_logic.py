@@ -22,6 +22,8 @@
   · 기사는 기사 목록 카드, 전신샷은 착장별 1컷 3:4 세로 그리드
   · 사진을 크게 열면 그 사진의 기록 링크만 보인다 — 사진 칸에는 '▶ 영상 보기'·'Drive 영상 폴더'·'영상 N · …mp4' 같은
     영상 링크를 붙이지 않고(모든 글), 영상 칸·순수 영상 게시물에서만 그 영상 재생을 남긴다
+  · 2026-12-09 — 게시글 하나에는 본체 영상 한 편만. 다른 날·다른 상황 영상(쇼츠)이 연관으로 붙어 있던 97건을 정리했고,
+    10/20 쇼츠는 `2026-10-20-youtube-shorts` 로 따로 세웠다. 🎬 비하인드는 사용자가 고른 12건만.
 
 DOM은 최소 스텁으로 대신하고, 렌더 결과 HTML을 세어 확인한다.
 """
@@ -43,6 +45,35 @@ CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube
         "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
 CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브",
                "잡지", "비하인드", "인터뷰", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
+
+# 🎬 비하인드 탭에 남길 12건 — 2026-12-09 사용자가 직접 고른 목록
+BEHIND_12 = [
+    "2026-05-26-jungwoo-bukhansan",
+    "2026-07-08-jungwoo-glamping",
+    "2026-08-14-youtube",
+    "2026-09-03-youtube",
+    "2026-09-12-youtube",
+    "2026-10-13-youtube",
+    "2026-10-20-youtube",
+    "2026-10-23-jungwoo-vlog-cannes",
+    "2026-11-04-youtube",
+    "2026-11-08-youtube",
+    "2026-11-15-youtube",
+    "2026-11-16-youtube",
+]
+
+YT_ID = re.compile(
+    r"(?:youtube\.com/(?:watch\?v=|embed/|shorts/|live/|v/)|youtu\.be/)([\w-]{6,})", re.I)
+
+
+def yt_ids(e):
+    """그 기록의 링크에 달린 유튜브 영상 id 목록 (순서 유지)."""
+    out = []
+    for l in e.get("links") or []:
+        m = YT_ID.search(str(l.get("url") or ""))
+        if m:
+            out.append(m.group(1))
+    return out
 
 
 ROUTE = DATA.get("route") or {}
@@ -884,9 +915,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 546건 (12-09 어반 행사 매체 3건 추가 — HAOKOREAMAG 저녁 2편·캐치업 릴스)", len(ALL) == 546, len(ALL))
-check("링크 1056개 — 12-09 emoz 원문 2개·HAOKOREAMAG·캐치업 링크 포함", sum(len(e["links"]) for e in ALL) == 1056,
-      sum(len(e["links"]) for e in ALL))
+check("기록 547건 (12-09 546건 + 10/20 쇼츠 분리 1건)", len(ALL) == 547, len(ALL))
+check("링크 813개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개를 따로 세운 값",
+      sum(len(e["links"]) for e in ALL) == 813, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
               "live", "fan", "shoot", "press"], PIDS)
@@ -894,12 +925,13 @@ check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·�
       [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브", "잡지", "팬미팅",
                                    "라이브", "팬캠", "촬영", "기사"],
       [PLABEL[p] for p in PIDS])
-check("🎬 비하인드 표시 %d건 — 비하인드·브이로그·花絮·Behind Film" % len(BEHIND),
-      40 <= len(BEHIND) <= 60, len(BEHIND))
+check("🎬 비하인드 = 사용자가 고른 12건", [e["id"] for e in BEHIND] == BEHIND_12 or
+      sorted(e["id"] for e in BEHIND) == sorted(BEHIND_12), [e["id"] for e in BEHIND])
 check("behind 는 true 만 (형식)", all(e["behind"] is True for e in ALL if "behind" in e))
-check("비하인드에 인스타·샤오홍슈·행사·팬캠 기록이 두루 있음",
-      {"instagram", "xiaohongshu", "promo", "fan"} <= {e["platform"] for e in BEHIND},
-      sorted({e["platform"] for e in BEHIND}))
+check("비하인드 12건이 모두 실제 기록", all(i in {e["id"] for e in ALL} for i in BEHIND_12))
+check("비하인드 12건 = 브이로그·비하인드 영상 (영상 칸)",
+      all(e["kind"] == "video" for e in BEHIND),
+      [(e["id"], e["kind"]) for e in BEHIND if e["kind"] != "video"])
 check("새 탭 세 개가 앱 탭 목록에도 들어 있음",
       CATS == ["all"] + PIDS, (CATS, PIDS))
 check("모든 기록 tags 는 1개", all(len(e["tags"]) == 1 for e in ALL))
@@ -1018,7 +1050,7 @@ check("팬미팅에 단톡방 사진(카톡방)은 없음 — 팬캠에 둠",
 check("애닉이엔티에 팬미팅 포스터가 남아 있지 않음",
       not any("FANMEETING" in e["title"] for e in plat_list(ALL, "anicent")))
 check("팬캠 %d건 — 카톡방 클립 포함" % len(FAN),
-      len(FAN) == 128 and any("카톡방" in e["title"] for e in FAN), len(FAN))
+      len(FAN) == 129 and any("카톡방" in e["title"] for e in FAN), len(FAN))
 check("홍보에 브랜드 영상(유튜브 분해분) 포함 — author 는 단톡방 채널",
       any(e.get("handle") == "유튜브 · 단톡방 공유 클립" for e in plat_list(ALL, "promo")))
 
@@ -1371,6 +1403,34 @@ check("순수 영상 게시물(%s)도 재생 버튼 유지" % vid_post["id"],
       result.get("vidPostPlay") is True and result.get("vidLbPlay") >= 1,
       (result.get("vidPostPlay"), result.get("vidLbPlay")))
 check("테스트 끝 상태 = 모든 창 닫힘", result.get("endPostClosed") is True)
+
+print()
+print("[20] 게시글마다 본체 영상 한 편 — 연관 영상 붙이지 않음 (2026-12-09)")
+BY_ID = {e["id"]: e for e in ALL}
+multi_vid = [e["id"] for e in ALL if len(set(yt_ids(e))) > 1]
+check("유튜브 영상이 2편 이상 달린 게시글 0건", multi_vid == [], multi_vid[:6])
+check("쇼츠 링크가 다른 영상 글에 붙어 있지 않음",
+      not any("/shorts/" in str(l.get("url") or "") for e in ALL if len(yt_ids(e)) > 1
+              for l in e.get("links") or []))
+b03 = BY_ID.get("2026-09-03-youtube")
+check("09-03 = 방콕·상하이 브이로그 1편만 (쇼츠 3편 없음)",
+      b03 is not None and len(b03["links"]) == 1 and yt_ids(b03) == ["ShX6ubwflwE"] and len(tl(b03)) == 1,
+      b03 and (yt_ids(b03), len(tl(b03))))
+b12 = BY_ID.get("2026-09-12-youtube")
+check("09-12 = 홍콩 브이로그 1편만 (쇼츠 4편 없음)",
+      b12 is not None and len(b12["links"]) == 1 and yt_ids(b12) == ["IAty5-22xRE"] and len(tl(b12)) == 1,
+      b12 and (yt_ids(b12), len(tl(b12))))
+b20 = BY_ID.get("2026-10-20-youtube")
+check("10-20 = 나일론 파리 브이로그 본편만",
+      b20 is not None and len(b20["links"]) == 1 and yt_ids(b20) == ["9By6vy8JmoU"],
+      b20 and yt_ids(b20))
+sc = BY_ID.get("2026-10-20-youtube-shorts")
+check("10-20 쇼츠는 따로 선 기록 (비하인드 아님 · 쇼츠 1편)",
+      sc is not None and not sc.get("behind") and yt_ids(sc) == ["Zgt9tC6trDY"]
+      and sc["date"] == "2026-10-20" and len(tl(sc)) == 1,
+      sc and (sc.get("behind"), yt_ids(sc)))
+check("본체 영상이 지워진 기록 없음 (영상 글은 링크 1개 이상)",
+      all(len(e["links"]) >= 1 for e in ALL))
 
 print()
 if fails:
