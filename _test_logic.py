@@ -667,8 +667,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 510건 (12-09 행사 영상·사진 4건, 인스타 사진 8장 1건, iMGC 기사 1건 추가)", len(ALL) == 510, len(ALL))
-check("링크 1009개 — 12-09 행사 영상·사진·기사 링크 11개 포함", sum(len(e["links"]) for e in ALL) == 1009,
+check("기록 511건 (12-09 행사 영상·사진 4건, 인스타 사진 8장 1건, iMGC 기사 1건, Halcyon 30초 영상 1건 추가)", len(ALL) == 511, len(ALL))
+check("링크 1012개 — 12-09 행사 영상·사진·기사 링크 11개 + Halcyon 30초 영상 링크 3개 포함", sum(len(e["links"]) for e in ALL) == 1012,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
