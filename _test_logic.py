@@ -871,8 +871,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 543건 (12-09 인스타 마지막 31건 + 샤오홍슈·홀리데이 11건)", len(ALL) == 543, len(ALL))
-check("링크 1045개 — 12-09 인스타 원문 31개·샤오홍슈 링크 포함", sum(len(e["links"]) for e in ALL) == 1045,
+check("기록 546건 (12-09 어반 행사 매체 3건 추가 — HAOKOREAMAG 저녁 2편·캐치업 릴스)", len(ALL) == 546, len(ALL))
+check("링크 1056개 — 12-09 emoz 원문 2개·HAOKOREAMAG·캐치업 링크 포함", sum(len(e["links"]) for e in ALL) == 1056,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
