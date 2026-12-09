@@ -2,7 +2,7 @@
 """index.html 의 앱 스크립트를 QuickJS로 실제 실행해 로직을 검증한다.
 
 2026-12-08 개편 기준
-  · 탭은 사진 전체 · 🕒 타임라인 · 프로필(·일정) 세 개 — 메인은 전체보기(인스타 피드 3열 격자)
+  · 탭은 사진 전체 · 🕒 타임라인 · 프로필(·일정) · 💬 인터뷰 네 개 — 메인은 전체보기(인스타 피드 3열 격자)
   · 🕒 타임라인 — 정거장 37개를 번호 없이 보라 노선·원으로 잇고, 왼쪽 대표 사진(32개 채움 · 5개 빈 자리)
     + 이름·날짜 / 품목 한 줄 요약 / 기록 건수('N ›')만 보여 준다. 정거장을 누르면 그 자리의 기록이 열리고,
     정거장을 연 히스토리는 한 칸씩 쌓여 뒤로가기로 목록으로 돌아온다
@@ -31,13 +31,17 @@ ROOT = pathlib.Path(__file__).resolve().parent
 HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 DATA = json.loads((ROOT / "archive.json").read_text(encoding="utf-8"))
 ALL = DATA["entries"]
+IVS = DATA.get("interviews") or []
 LOOKS = DATA.get("looks") or []
 PLABEL = {p["id"]: p["label"] for p in DATA["platforms"]}
 PIDS = [p["id"] for p in DATA["platforms"]]
 CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube",
         "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
 CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "홍보", "유튜브",
-               "잡지", "인터뷰", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
+               "잡지", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
+IV = IVS[0] if IVS else {}
+ST34 = [st for p in (DATA.get("route") or {}).get("periods") or [] for st in p.get("stations") or [] if st["n"] == 34][0]
+XHS12 = [e for e in ALL if e["id"] == "2026-12-09-xhs-6b19237a"]
 
 
 ROUTE = DATA.get("route") or {}
@@ -143,7 +147,7 @@ El.prototype.querySelectorAll = function(){ return []; };
 El.prototype.appendChild = function(){};
 
 var __tabs = [];
-["gallery", "route", "profile"].forEach(function(v){
+["gallery", "route", "profile", "interview"].forEach(function(v){
   var b = new El("tab-" + v);
   b.setAttribute("data-view", v);
   b.setAttribute("aria-selected", "false");
@@ -448,20 +452,27 @@ out.routeStationTitle = String((view.innerHTML.match(/<h2>([^<]+)<\/h2>/) || [""
 out.routeStationHead = count(view.innerHTML, 'class="ronehead"');
 out.routeStationBack = count(view.innerHTML, 'data-routback="');
 out.routeStationList = count(view.innerHTML, 'data-station="');
-out.routeStationTiles = count(view.innerHTML, 'class="igtile');
+out.routeStationTiles = count(view.innerHTML, 'class="gtile');
+out.routeStationShotBtns = count(view.innerHTML, 'data-shot="');
+out.routeStationMulti = count(view.innerHTML, 'class="igmulti');
+out.routeStationSrcs = {};
+(function(){ var re = /<img src="([^"]+)"/g, m; while ((m = re.exec(view.innerHTML))) out.routeStationSrcs[m[1]] = 1; })();
 out.routeStationNav = __hist.i - routeBase;
 out.routeStationIds = {};
 (function(){ var re = /data-post="([^"]+)"/g, m; while ((m = re.exec(view.innerHTML))) out.routeStationIds[m[1]] = 1; })();
+out.routeStationHasBundles = count(view.innerHTML, 'class="igtile');
 out.routeStationMeta = String((view.innerHTML.match(/class="rmeta">([^<]*)</) || ["", ""])[1]);
 
 /* 10d. 정거장 기록 → 게시물 상세 → 뒤로가기 두 번 */
-var firstPost = (function(){ var m = /data-post="([^"]+)"/.exec(view.innerHTML); return m ? m[1] : ""; })();
-out.routeFirstPost = firstPost;
-__registry["view"]._h["click"](fake("[data-post]", firstPost));
-out.routePostOpen = __registry["post"].hidden === false;
+var firstShot = (function(){ var m = /data-shot="(\d+)"/.exec(view.innerHTML); return m ? m[1] : ""; })();
+out.routeFirstShot = firstShot;
+__registry["view"]._h["click"](fake("[data-shot]", firstShot));
+out.routePostOpen = __registry["lb"].hidden === false;
+out.routeLbEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+out.routeLbImg = String(__registry["lbimg"].src || "");
 out.routePostNav = __hist.i - routeBase;
 userBack();
-out.routePostClosed = __registry["post"].hidden === true;
+out.routePostClosed = __registry["lb"].hidden === true;
 out.routePostBackKeepsStation = count(view.innerHTML, 'data-station="') === 0 && count(view.innerHTML, 'class="ronehead"') === 1;
 out.routePostBackNav = __hist.i - routeBase;
 
@@ -479,6 +490,52 @@ out.routeEmptyTiles = count(view.innerHTML, 'class="igtile');
 tab("gallery")._h["click"]();
 out.routeTabSwitchNav = __hist.i - routeBase;
 out.routeTabSwitchView = count(view.innerHTML, 'class="gtile') > 0;
+
+/* 10h. 💬 인터뷰 — 게시판 목록 → Q&A 본문 → 뒤로가기 */
+tab("interview")._h["click"]();
+out.ivTabSel = tab("interview").attrs["aria-selected"];
+out.ivGallerySel = tab("gallery").attrs["aria-selected"];
+out.ivBodyView = String(document.body.attrs["data-view"] || "");
+out.ivRows = count(view.innerHTML, 'class="ivrow"');
+out.ivDates = count(view.innerHTML, 'class="ivdate"');
+out.ivTitles = count(view.innerHTML, 'class="ivtitle"');
+out.ivKinds = count(view.innerHTML, 'class="ivkind"');
+out.ivTiles = count(view.innerHTML, 'class="igtile');
+out.ivBadHtml = view.innerHTML.indexOf("undefined") !== -1 || view.innerHTML.indexOf("NaN") !== -1;
+out.ivFirstTitle = String((view.innerHTML.match(/class="ivtitle">([^<]*)</) || ["",""])[1]);
+out.ivHtml = String(view.innerHTML || "");
+out.ivInfo = String(__registry["info"].innerHTML || "");
+out.ivCalHidden = __registry["cal"].hidden === true;
+var ivBase = __hist.i;
+out.ivNavBase = ivBase;
+__registry["view"]._h["click"](fake("[data-interview]", IV_ID));
+out.ivOpen = __registry["iv"].hidden === false;
+out.ivQBlocks = count(__registry["ivqa"].innerHTML, 'class="ivq"');
+out.ivMarksQ = count(__registry["ivqa"].innerHTML, 'class="mk q"');
+out.ivMarksA = count(__registry["ivqa"].innerHTML, 'class="mk a"');
+out.ivQText = String((__registry["ivqa"].innerHTML.match(/class="mk q"[^>]*>Q<\/span><p>([^<]*)</) || ["",""])[1]);
+out.ivAText = String((__registry["ivqa"].innerHTML.match(/class="mk a"[^>]*>A<\/span><p>([^<]*)</) || ["",""])[1]);
+out.ivTitleEl = String(__registry["ivtitle"].textContent || "");
+out.ivOutletEl = String(__registry["ivoutlet"].textContent || "");
+out.ivIssueEl = String(__registry["ivissue"].textContent || "");
+out.ivDateEl = String(__registry["ivdate"].textContent || "");
+out.ivMetaEl = String(__registry["ivmeta"].textContent || "");
+out.ivNav = __hist.i - ivBase;
+out.ivPhotoHidden0 = __registry["ivph"].hidden === true;
+out.ivAttBtnHidden0 = __registry["ivattbtn"].hidden === true;
+out.ivAttBtnText0 = String(__registry["ivattbtn"].textContent || "");
+__registry["iv"]._h["click"](fake("[data-ivphoto]", "1"));
+out.ivPhotoShown = __registry["ivph"].hidden === false;
+out.ivPhotoSrc = String(__registry["ivimg"].src || "");
+out.ivAttBtnText1 = String(__registry["ivattbtn"].textContent || "");
+__registry["iv"]._h["click"](fake("[data-ivphoto]", "1"));
+out.ivPhotoHidden1 = __registry["ivph"].hidden === true;
+userBack();
+out.ivBackClosed = __registry["iv"].hidden === true;
+out.ivBackNav = __hist.i - ivBase;
+out.ivRowsAfter = count(view.innerHTML, 'class="ivrow"');
+tab("gallery")._h["click"]();
+out.ivBackTiles = count(view.innerHTML, 'class="gtile');
 
 /* 13. 전신샷 구역 */
 out.lookPressed0 = String(__registry["chiplook"].attrs["aria-pressed"] || "");
@@ -620,29 +677,6 @@ out.navLbBackdropThenBack = __registry["post"].hidden === true && __hist.i === n
 userBack();
 out.navIdleSafe = __registry["post"].hidden === true && __registry["lb"].hidden === true;
 
-/* 18. 🎙 인터뷰 게시판 */
-chip("interview");
-out.ivBoard = view.innerHTML.indexOf('class="ivlist"') !== -1;
-out.ivRows = count(view.innerHTML, 'class="ivrow"');
-out.ivTitle = String((view.innerHTML.match(/<span class="ivmedia">([^<]*)/) || ["", ""])[1]);
-out.ivDates = count(view.innerHTML, 'class="ivdate"');
-out.ivQn = count(view.innerHTML, 'class="ivqn"');
-out.ivInfo = String(__registry["info"].innerHTML);
-out.ivChipPressed = __registry["chips"].innerHTML.indexOf('data-platform="interview" aria-pressed="true"') !== -1;
-var firstIv = String((view.innerHTML.match(/data-iv="([^"]+)"/) || ["", ""])[1]);
-out.ivFirstId = firstIv;
-__registry["view"]._h["click"](fake("[data-iv]", firstIv));
-out.ivOpenShown = __registry["ivpost"].hidden === false;
-out.ivQmarks = count(__registry["ivcontent"].innerHTML, 'class="qmark"');
-out.ivParas = count(__registry["ivcontent"].innerHTML, 'class="aline"');
-out.ivMediaHead = String(__registry["ivo"].innerHTML);
-out.ivLink = String((__registry["ivcontent"].innerHTML.match(/class="ivlinks"[\s\S]*?<a href="([^"]+)"/) || ["", ""])[1]);
-out.ivBad = __registry["ivcontent"].innerHTML.indexOf("undefined") !== -1 ||
-  __registry["ivcontent"].innerHTML.indexOf("NaN") !== -1;
-__registry["ivclose"]._h["click"]({});
-out.ivClosed = __registry["ivpost"].hidden === true;
-chip("all");
-
 JSON.stringify(out);
 """
 
@@ -676,6 +710,7 @@ harness = harness.replace("KO_ID", json.dumps(ko_post["id"]))
 harness = harness.replace("AUTHOR_ID", json.dumps(author_post["id"]))
 harness = harness.replace("FIRST_ID", json.dumps(first_feed["id"]))
 harness = harness.replace("ROUTE_COUNTS", json.dumps(ROUTE_COUNTS))
+harness = harness.replace("IV_ID", json.dumps(IV.get("id") or ""))
 
 ctx = quickjs.Context()
 result = json.loads(ctx.eval(harness))
@@ -690,8 +725,8 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 511건 (12-09 행사 영상·사진 4건, 인스타 사진 8장 1건, iMGC 기사 1건, Halcyon 30초 영상 1건 추가)", len(ALL) == 511, len(ALL))
-check("링크 1012개 — 12-09 행사 영상·사진·기사 링크 11개 + Halcyon 30초 영상 링크 3개 포함", sum(len(e["links"]) for e in ALL) == 1012,
+check("기록 512건 (12-09 샤오홍슈 12장 게시물 추가)", len(ALL) == 512, len(ALL))
+check("링크 1014개 — 12-09 샤오홍슈 12장 게시물 링크 2개 포함", sum(len(e["links"]) for e in ALL) == 1014,
       sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
@@ -712,7 +747,7 @@ check("AI 요약(summary) 필드 없음", all("summary" not in e for e in ALL))
 check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL, "instagram")),
       all(not e.get("author") for e in plat_list(ALL, "instagram")))
 check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
-      len(plat_list(ALL, "xiaohongshu")) == 65 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
+      len(plat_list(ALL, "xiaohongshu")) == 66 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
       len(plat_list(ALL, "anicent")) == 30 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("홍보는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
@@ -726,6 +761,18 @@ check("유튜브에는 라이브 다시보기가 섞이지 않음",
 check("촬영 5건 — 전부 사진 없음", len(SHOOT) == 5 and all(not tl(e) for e in SHOOT))
 check("기사 3건 — 마카오 피날레·어반 소피스티케이션 행사·2026 iMGC 보도", len(PRESS) == 3, len(PRESS))
 check("전신샷 %d착장" % len(LOOKS), 20 <= len(LOOKS) <= 60, len(LOOKS))
+check("샤오홍슈 12장 게시물 1건 — 사진 12장", len(XHS12) == 1 and len(tl(XHS12[0])) == 12,
+      len(tl(XHS12[0])) if XHS12 else 0)
+check("샤오홍슈 12장 게시물이 34번 정거장에 연결",
+      bool(XHS12) and XHS12[0]["id"] in {e["id"] for e in route_rows(ST34)},
+      [e["id"] for e in route_rows(ST34)][-3:])
+check("인터뷰 %d편 — 데이즈드 코리아 · 2026 무비 에디션" % len(IVS),
+      len(IVS) == 1 and (IV.get("title") == "데이즈드 코리아 · 2026 무비 에디션"), IV.get("title"))
+check("인터뷰 16문 16답 — 빈 질문·답변 없음",
+      len(IV.get("qas") or []) == 16 and all(p["q"].strip() and p["a"].strip() for p in IV.get("qas") or []),
+      len(IV.get("qas") or []))
+check("인터뷰 지면 스캔 이미지가 assets 에 있음",
+      (ROOT / str(IV.get("photo") or "")).exists(), IV.get("photo"))
 
 print()
 print("[1] 전체보기 (메인)")
@@ -752,7 +799,7 @@ check("정보줄 기록·사진 수", ("<b>%d</b> 기록" % len(ALL)) in result[
 
 print()
 print("[1b] 대분류 칩")
-check("칩 14개", result["chips"] == 14, result["chips"])
+check("칩 13개", result["chips"] == 13, result["chips"])
 check("칩 이름", result["chipLabels"] == CHIP_LABELS, result["chipLabels"])
 check("전체보기 칩이 선택 상태", result["chipAllPressed"] is True)
 check("웨이보 칩 아이콘 = 작은 눈 로고 SVG (💬 아님)",
@@ -901,7 +948,7 @@ exp_gtiles = exp_g + len([e for e in ALL if not tl(e)])
 check("갤러리 타일 = 모든 사진 %d장 + 사진 없는 기록 %d칸" % (exp_g, len([e for e in ALL if not tl(e)])),
       result["gTiles"] == exp_gtiles, "%s vs %s" % (result["gTiles"], exp_gtiles))
 check("갤러리 사진 수", result["gImgs"] == exp_g, result["gImgs"])
-check("탭 선택 상태", result["tabSel"] == "gallery:true,route:false,profile:false", result["tabSel"])
+check("탭 선택 상태", result["tabSel"] == "gallery:true,route:false,profile:false,interview:false", result["tabSel"])
 check("갤러리 타일 → 전체화면 뷰어", result.get("gLbOpen") is True, result.get("gLbOpen"))
 
 print()
@@ -950,15 +997,24 @@ check("맨 아래 규칙 안내문", (ROUTE.get("ruleNote") or "")[:18] in resul
 check("정거장 열기 — 제목·머리글·그 정거장 기록만",
       result["routeStationTitle"] == STATION["name"] and result["routeStationHead"] == 1 and
       result["routeStationList"] == 0, result["routeStationTitle"])
-check("정거장 기록 타일 %d개" % len(STATION_ROWS), result["routeStationTiles"] == len(STATION_ROWS),
-      "%s vs %s" % (result["routeStationTiles"], len(STATION_ROWS)))
-check("정거장 기록 = 그 정거장에 붙은 기록",
-      set(result["routeStationIds"]) == {e["id"] for e in STATION_ROWS}, len(result["routeStationIds"]))
+exp_station_shots = sum(len(tl(e)) for e in STATION_ROWS)
+check("정거장 안 사진 %d장이 한 장씩 타일로 펼쳐짐" % exp_station_shots,
+      result["routeStationTiles"] == exp_station_shots and result["routeStationShotBtns"] == exp_station_shots,
+      "%s / %s" % (result["routeStationTiles"], result["routeStationShotBtns"]))
+check("정거장 안에 묶음 타일(1/N)·멀티 배지 없음",
+      result["routeStationHasBundles"] == 0 and result["routeStationMulti"] == 0,
+      "%s / %s" % (result["routeStationHasBundles"], result["routeStationMulti"]))
+check("정거장 사진 = 그 정거장 기록의 사진 전부",
+      set(result["routeStationSrcs"]) == {src for e in STATION_ROWS for src in tl(e)},
+      len(result["routeStationSrcs"]))
 check("정거장 머리 날짜·품목 요약", STATION["item"] in result["routeStationMeta"] and
       STATION["date"].replace("-", ".") in result["routeStationMeta"], result["routeStationMeta"])
 check("정거장을 열면 히스토리 한 칸", result["routeStationNav"] == 1, result["routeStationNav"])
-check("정거장 기록 → 게시물 상세", result["routePostOpen"] is True and result["routePostNav"] == 2, result["routePostNav"])
-check("뒤로가기 → 상세만 닫히고 정거장 유지",
+check("정거장 사진 → 전체화면 뷰어(그 사진의 기록)",
+      result["routePostOpen"] is True and result["routePostNav"] == 2 and
+      result["routeLbEntry"] in {e["id"] for e in STATION_ROWS} and result["routeLbImg"].startswith("assets/"),
+      "%s / %s" % (result["routeLbEntry"], result["routeLbImg"]))
+check("뒤로가기 → 뷰어만 닫히고 정거장 유지",
       result["routePostClosed"] is True and result["routePostBackKeepsStation"] is True and
       result["routePostBackNav"] == 1, "%s/%s" % (result["routePostClosed"], result["routePostBackNav"]))
 check("뒤로가기 한 번 더 → 타임라인 목록",
@@ -969,6 +1025,40 @@ check("기록 없는 정거장 — 안내 문구", result["routeEmptyShown"] == 
 check("정거장을 연 채 탭을 옮기면 쌓아 둔 칸도 걷힘",
       result["routeTabSwitchNav"] == 0 and result["routeTabSwitchView"] is True,
       "%s/%s" % (result["routeTabSwitchNav"], result["routeTabSwitchView"]))
+
+print()
+print("[10h] 💬 인터뷰 — 게시판 목록 + Q&A 본문")
+check("인터뷰 탭 선택·전체보기 탭 해제",
+      result["ivTabSel"] == "true" and result["ivGallerySel"] == "false",
+      "%s / %s" % (result["ivTabSel"], result["ivGallerySel"]))
+check("화면 표시가 인터뷰로 바뀜 (body data-view)", result["ivBodyView"] == "interview", result["ivBodyView"])
+check("게시판 한 줄 = 인터뷰 1편", result["ivRows"] == len(IVS), result["ivRows"])
+check("줄마다 날짜·제목·구분", result["ivDates"] == len(IVS) and result["ivTitles"] == len(IVS) and
+      result["ivKinds"] == len(IVS), "%s/%s/%s" % (result["ivDates"], result["ivTitles"], result["ivKinds"]))
+check("목록 제목 = 잡지사 · 호수", result["ivFirstTitle"] == (IV.get("title") or ""), result["ivFirstTitle"])
+check("인터뷰 목록에 사진 카드 격자 없음", result["ivTiles"] == 0, result["ivTiles"])
+check("인터뷰에 undefined·NaN 없음", result["ivBadHtml"] is False)
+check("인터뷰 정보줄", ("<b>%d</b>편 인터뷰" % len(IVS)) in result["ivInfo"], result["ivInfo"])
+check("인터뷰엔 달력 숨김", result["ivCalHidden"] is True)
+check("잡지사 이름을 누르면 본문이 열림", result["ivOpen"] is True)
+check("Q&A 16문항 — Q·A 표시가 따로", result["ivQBlocks"] == 16 and result["ivMarksQ"] == 16 and
+      result["ivMarksA"] == 16, "%s/%s/%s" % (result["ivQBlocks"], result["ivMarksQ"], result["ivMarksA"]))
+check("첫 질문·첫 답변 본문", result["ivQText"].startswith("얼마 전 파리 패션위크") and
+      result["ivAText"].startswith("라코스테 쇼장에서"), (result["ivQText"][:20], result["ivAText"][:20]))
+check("본문 머리 — 잡지사·호수·날짜·구분",
+      result["ivOutletEl"] == "데이즈드 코리아" and result["ivIssueEl"] == "2026 무비 에디션" and
+      result["ivDateEl"] == "2026.12.09" and "화보 인터뷰" in result["ivMetaEl"],
+      "%s/%s/%s" % (result["ivOutletEl"], result["ivIssueEl"], result["ivDateEl"]))
+check("본문 제목", result["ivTitleEl"] == (IV.get("title") or ""), result["ivTitleEl"])
+check("본문을 열면 히스토리 한 칸", result["ivNav"] == 1, result["ivNav"])
+check("지면 스캔은 처음엔 접힘", result["ivPhotoHidden0"] is True and "보기" in result["ivAttBtnText0"],
+      result["ivAttBtnText0"])
+check("지면 스캔 펼치기", result["ivPhotoShown"] is True and result["ivPhotoSrc"] == (IV.get("photo") or "") and
+      "접기" in result["ivAttBtnText1"], result["ivPhotoSrc"])
+check("지면 스캔 다시 접기", result["ivPhotoHidden1"] is True)
+check("뒤로가기 → 본문 닫히고 목록 유지", result["ivBackClosed"] is True and result["ivBackNav"] == 0 and
+      result["ivRowsAfter"] == len(IVS), "%s/%s" % (result["ivBackClosed"], result["ivBackNav"]))
+check("인터뷰 → 사진 전체 복귀", result["ivBackTiles"] == exp_gtiles, result["ivBackTiles"])
 
 print()
 print("[13] 전신샷 구역")
@@ -1041,29 +1131,6 @@ check("라이트박스 배경 클릭 — 라이트박스만 닫히고 한 칸 �
       result["navLbBackdropDepth"])
 check("그 뒤 뒤로가기 → 상세 닫힘", result["navLbBackdropThenBack"] is True)
 check("다 닫은 뒤 뒤로가기는 화면을 건드리지 않음", result["navIdleSafe"] is True)
-
-print()
-print("[18] 🎙 인터뷰 게시판 — 목록은 매체 이름, 누르면 Q&A 본문")
-IV = DATA.get("interviews") or []
-IV_QA = sum(len(i["qa"]) for i in IV)
-check("interviews %d편 · Q&A %d개" % (len(IV), IV_QA), len(IV) == 2 and IV_QA == 14, (len(IV), IV_QA))
-check("인터뷰 탭은 게시판 목록 (ivlist · 줄 %d개)" % len(IV),
-      result["ivBoard"] is True and result["ivRows"] == len(IV), (result["ivBoard"], result["ivRows"]))
-check("목록 제목 = 매체 이름 (%s)" % IV[0]["outlet"], result["ivTitle"] == IV[0]["outlet"], result["ivTitle"])
-check("줄마다 날짜·Q&A 수 붙음", result["ivDates"] == len(IV) and result["ivQn"] == len(IV),
-      (result["ivDates"], result["ivQn"]))
-check("인터뷰 칩이 선택 표시", result["ivChipPressed"] is True)
-check("정보줄 = 편수·질문 수", ("<b>%d</b>편 인터뷰" % len(IV)) in result["ivInfo"] and
-      ("질문 <b>%d</b>개" % IV_QA) in result["ivInfo"], result["ivInfo"])
-check("제목(매체)을 누르면 본문이 열림", result["ivOpenShown"] is True)
-check("본문 헤더 = 매체·호수", IV[0]["outlet"] in result["ivMediaHead"], result["ivMediaHead"])
-check("Q %d개가 질문 표시로 나뉨" % len(IV[0]["qa"]), result["ivQmarks"] == len(IV[0]["qa"]),
-      (result["ivQmarks"], len(IV[0]["qa"])))
-check("답변은 단락으로 나뉨 (단락 %d개)" % result["ivParas"], result["ivParas"] >= len(IV[0]["qa"]),
-      result["ivParas"])
-check("본문에 원문 링크", result["ivLink"].startswith("https://"), result["ivLink"])
-check("본문에 undefined/NaN 없음", result["ivBad"] is False)
-check("닫기 → 목록으로", result["ivClosed"] is True)
 
 print()
 if fails:
