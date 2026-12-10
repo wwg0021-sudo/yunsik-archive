@@ -915,9 +915,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 548건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건)", len(ALL) == 548, len(ALL))
-check("링크 814개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·12-10 릴스를 따로 세운 값",
-      sum(len(e["links"]) for e in ALL) == 814, sum(len(e["links"]) for e in ALL))
+check("기록 550건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건)", len(ALL) == 550, len(ALL))
+check("링크 816개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·12-10 릴스·누락 릴스 2개를 따로 세운 값",
+      sum(len(e["links"]) for e in ALL) == 816, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
               "live", "fan", "shoot", "press"], PIDS)
