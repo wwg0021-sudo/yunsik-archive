@@ -68,6 +68,13 @@
    "soft": "#FCE7F3"
   },
   {
+   "id": "poca",
+   "label": "포카·스캔본",
+   "emoji": "🃏",
+   "c": "#B45309",
+   "soft": "#FEF3C7"
+  },
+  {
    "id": "live",
    "label": "라이브",
    "emoji": "🔴",
@@ -18563,6 +18570,38 @@
      "embed": "https://drive.google.com/file/d/1qavq3as8x-n1JwDiO3biGu6bC6aRiWzO/preview"
     }
    ]
+  },
+  {
+   "id": "2026-11-28-poca-macao3",
+   "date": "2026-11-28",
+   "platform": "poca",
+   "kind": "photo",
+   "title": "마카오 3차 팬미팅 포카 스캔본 — 6장",
+   "caption": "",
+   "tags": [
+    "포카"
+   ],
+   "links": [
+    {
+     "label": "Drive 폴더 (윤식/포카 스캔본)",
+     "url": "https://drive.google.com/drive/folders/1OCjQHh2ZljCQ1NutgvGO_ko4RXcnm_n0"
+    },
+    {
+     "label": "Drive 폴더 (시우/포카 스캔본)",
+     "url": "https://drive.google.com/drive/folders/1QCaAeJc__SkqXuijeK1wQ76qYSRLURoO"
+    }
+   ],
+   "thumbs": [
+    "assets/poca/2026-11-28_macao_3rd_fm_poca_01.jpg",
+    "assets/poca/2026-11-28_macao_3rd_fm_poca_02.jpg",
+    "assets/poca/2026-11-28_macao_3rd_fm_poca_03.jpg",
+    "assets/poca/2026-11-28_macao_3rd_fm_poca_04.jpg",
+    "assets/poca/2026-11-28_macao_3rd_fm_poca_05.jpg",
+    "assets/poca/2026-11-28_macao_3rd_fm_poca_06.jpg"
+   ],
+   "thumb": "assets/poca/2026-11-28_macao_3rd_fm_poca_01.jpg",
+   "author": "소장 포카",
+   "handle": "포카 스캔본"
   }
  ],
  "trips": [

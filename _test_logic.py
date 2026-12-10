@@ -42,9 +42,9 @@ LOOKS = DATA.get("looks") or []
 PLABEL = {p["id"]: p["label"] for p in DATA["platforms"]}
 PIDS = [p["id"] for p in DATA["platforms"]]
 CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube",
-        "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
+        "magazine", "fanmeeting", "poca", "live", "fan", "shoot", "press"]
 CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브",
-               "잡지", "비하인드", "인터뷰", "팬미팅", "라이브", "팬캠", "촬영", "기사"]
+               "잡지", "비하인드", "인터뷰", "팬미팅", "포카·스캔본", "라이브", "팬캠", "촬영", "기사"]
 
 # 🎬 비하인드 탭에 남길 12건 — 2026-12-09 사용자가 직접 고른 목록
 BEHIND_12 = [
@@ -207,7 +207,8 @@ def plat_list(rows, pid):
     return [e for e in rows if e["platform"] == pid]
 
 
-FEED = [e for e in ALL if e["platform"] not in ("press", "fan", "shoot") and tl(e)]
+FEED = [e for e in ALL if e["platform"] not in ("press", "fan", "shoot", "poca") and tl(e)]
+POCA = plat_list(ALL, "poca")
 MEDIA = [e for e in ALL if tl(e)]
 FAN = plat_list(ALL, "fan")
 PRESS = plat_list(ALL, "press")
@@ -661,6 +662,35 @@ out.looksOffByPlatform = String(__registry["chiplook"].attrs["aria-pressed"]) ==
 __registry["chips"]._h["click"](fake("[data-platform]", "all"));
 out.afterLooksReset = count(view.innerHTML, 'class="igtile');
 
+/* 13b. 🃏 포카·스캔본 탭 */
+out.pocaChipText = String((__registry["chips"].innerHTML.match(/data-platform="poca"[\s\S]*?<\/button>/) || [""])[0]);
+__registry["chips"]._h["click"](fake("[data-platform]", "poca"));
+out.pocaPressed = __registry["chips"].innerHTML.indexOf('data-platform="poca" aria-pressed="true"') !== -1;
+out.pocaTiles = count(view.innerHTML, 'class="looktile pocatile"');
+out.pocaImgs = count(view.innerHTML, '<img src="assets/poca/');
+out.pocaNums = count(view.innerHTML, 'class="pnum"');
+out.pocaDriveLinks = count(view.innerHTML, "drive.google.com/drive/folders/");
+out.pocaHero = (view.innerHTML.indexOf("소장 포토카드 스캔본") !== -1) && (view.innerHTML.indexOf("포카 · 스캔본") !== -1);
+out.pocaInfo = String(__registry["info"].innerHTML || "");
+out.pocaBadHtml = view.innerHTML.indexOf("undefined") !== -1 || view.innerHTML.indexOf("NaN") !== -1;
+out.pocaBadShots = 0;
+POCA_SHOTS.forEach(function(src){ if (view.innerHTML.indexOf('src="' + src + '"') === -1) out.pocaBadShots++; });
+(function(){
+  var mm = /class="looktile pocatile" data-shot="(\d+)"/.exec(view.innerHTML);
+  out.pocaShot = mm ? Number(mm[1]) : -1;
+  if (mm){
+    __registry["view"]._h["click"](fake("[data-shot]", String(mm[1])));
+    out.pocaLbOpen = __registry["lb"].hidden === false;
+    out.pocaLbImg = String(__registry["lbimg"].src || "");
+    out.pocaLbEntry = String(__registry["lbdetail"].attrs["data-entry"] || "");
+    __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+  }
+})();
+__registry["chips"]._h["click"](fake("[data-platform]", "all"));
+out.afterPocaTiles = count(view.innerHTML, 'class="igtile');
+out.pocaInFeed = view.innerHTML.indexOf('data-post="' + POCA_ID + '"') !== -1;
+out.pocaCountChip = String((__registry["chips"].innerHTML.match(/data-platform="poca"[\s\S]*?<\/button>/) || [""])[0]);
+
 /* 12. 수정 메모 */
 openPost(MULTI_ID);
 __registry["post"]._h["click"](fake("[data-zoom]", "0"));
@@ -901,6 +931,8 @@ harness = harness.replace("KO_ID", json.dumps(ko_post["id"]))
 harness = harness.replace("AUTHOR_ID", json.dumps(author_post["id"]))
 harness = harness.replace("FIRST_ID", json.dumps(first_feed["id"]))
 harness = harness.replace("ROUTE_COUNTS", json.dumps(ROUTE_COUNTS))
+harness = harness.replace("POCA_ID", json.dumps(POCA[0]["id"]))
+harness = harness.replace("POCA_SHOTS", json.dumps([t for e in POCA for t in (e.get("thumbs") or [])]))
 
 ctx = quickjs.Context()
 result = json.loads(ctx.eval(harness))
@@ -915,15 +947,15 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 554건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건 + 나머지 릴스 4건)", len(ALL) == 554, len(ALL))
-check("링크 820개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·릴스 6개를 따로 세운 값",
-      sum(len(e["links"]) for e in ALL) == 820, sum(len(e["links"]) for e in ALL))
-check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
+check("기록 555건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건 + 나머지 릴스 4건 + 마카오 3차 포카 스캔본 1건)", len(ALL) == 555, len(ALL))
+check("링크 822개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·릴스 6개를 따로 세운 값 + 포카 Drive 링크 2개",
+      sum(len(e["links"]) for e in ALL) == 822, sum(len(e["links"]) for e in ALL))
+check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
-              "live", "fan", "shoot", "press"], PIDS)
-check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·행사·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사",
+              "poca", "live", "fan", "shoot", "press"], PIDS)
+check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·행사·유튜브·잡지·팬미팅·포카·스캔본·라이브·팬캠·촬영·기사",
       [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브", "잡지", "팬미팅",
-                                   "라이브", "팬캠", "촬영", "기사"],
+                                   "포카·스캔본", "라이브", "팬캠", "촬영", "기사"],
       [PLABEL[p] for p in PIDS])
 check("🎬 비하인드 = 사용자가 고른 12건", [e["id"] for e in BEHIND] == BEHIND_12 or
       sorted(e["id"] for e in BEHIND) == sorted(BEHIND_12), [e["id"] for e in BEHIND])
@@ -991,7 +1023,7 @@ check("정보줄 기록·사진 수", ("<b>%d</b> 기록" % len(ALL)) in result[
 
 print()
 print("[1b] 대분류 칩")
-check("칩 15개", result["chips"] == 15, result["chips"])
+check("칩 16개", result["chips"] == 16, result["chips"])
 check("칩 이름", result["chipLabels"] == CHIP_LABELS, result["chipLabels"])
 check("전체보기 칩이 선택 상태", result["chipAllPressed"] is True)
 check("🎬 비하인드 칩이 선택 표시", result["behindPressed"] is True)
@@ -1296,6 +1328,26 @@ check("다시 누르면 닫힘", result["lookClosed"] is True)
 check("닫으면 전체보기 복귀", result["afterLooksTiles"] == len(FEED), result["afterLooksTiles"])
 check("플랫폼 누르면 전신샷 꺼짐", result["looksOffByPlatform"] is True)
 check("전신샷 후 전체보기 복귀", result["afterLooksReset"] == len(FEED), result["afterLooksReset"])
+
+print()
+print("[13b] 🃏 포카·스캔본 탭 (2026-12-10)")
+check("포카 칩 있음 · 기록 1건", ("포카·스캔본" in result["pocaChipText"]) and ("<span class=\"n\">1</span>" in result["pocaChipText"]),
+      result["pocaChipText"])
+check("포카 탭 누르면 열림", result["pocaPressed"] is True)
+check("포카 카드 %d장" % sum(len(e.get("thumbs") or []) for e in POCA),
+      result["pocaTiles"] == sum(len(e.get("thumbs") or []) for e in POCA), result["pocaTiles"])
+check("포카 사진 = assets/poca 6장", result["pocaImgs"] == 6 and result["pocaBadShots"] == 0,
+      "%s/%s" % (result["pocaImgs"], result["pocaBadShots"]))
+check("카드 번호 01~06", result["pocaNums"] == 6, result["pocaNums"])
+check("Drive 원본 폴더 링크 2곳 (윤식·시우)", result["pocaDriveLinks"] == 2, result["pocaDriveLinks"])
+check("포카 구역 머리글", result["pocaHero"] is True)
+check("포카 정보줄", "건" in result["pocaInfo"], result["pocaInfo"])
+check("포카 undefined 없음", not result["pocaBadHtml"])
+check("포카 카드 → 전체화면 뷰어", result.get("pocaLbOpen") is True and result.get("pocaLbImg", "").startswith("assets/poca/"),
+      "%s/%s" % (result.get("pocaLbOpen"), result.get("pocaLbImg")))
+check("포카 뷰어 상세 = 그 기록", result.get("pocaLbEntry") == POCA[0]["id"], result.get("pocaLbEntry"))
+check("전체보기에는 포카 스캔본이 섞이지 않음", result["pocaInFeed"] is False)
+check("포카 탭 뒤 전체보기 복귀", result["afterPocaTiles"] == len(FEED), result["afterPocaTiles"])
 
 print()
 print("[12] 수정 메모")

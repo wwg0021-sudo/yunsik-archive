@@ -24,7 +24,7 @@ BLOCK = re.compile(
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 URL = re.compile(r"^https?://")
 TIME = re.compile(r"^\d{2}:\d{2}$")
-PLATFORMS = ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "live", "fan", "shoot", "press"]
+PLATFORMS = ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "poca", "live", "fan", "shoot", "press"]
 YT_ID = re.compile(r"(?:youtube\.com/(?:watch\?v=|embed/|shorts/|live/|v/)|youtu\.be/)([\w-]{6,})", re.I)
 # 게시글 하나에 유튜브 영상은 본체 한 편만 — 다른 날·다른 상황 영상(쇼츠)을 연관으로 붙이지 않는다.
 # 그 게시글 자체가 여러 편짜리 시리즈인 기록만 예외로 적어 둔다 (없음).
