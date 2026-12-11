@@ -947,9 +947,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 555건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건 + 나머지 릴스 4건 + 마카오 3차 포카 스캔본 1건)", len(ALL) == 555, len(ALL))
-check("링크 822개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·릴스 6개를 따로 세운 값 + 포카 Drive 링크 2개",
-      sum(len(e["links"]) for e in ALL) == 822, sum(len(e["links"]) for e in ALL))
+check("기록 556건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건 + 나머지 릴스 4건 + 마카오 3차 포카 스캔본 1건 + 12-11 웨이보 데이즈드 비하인드 1건)", len(ALL) == 556, len(ALL))
+check("링크 823개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·릴스 6개를 따로 세운 값 + 포카 Drive 링크 2개 + 12-11 웨이보 1개",
+      sum(len(e["links"]) for e in ALL) == 823, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -997,6 +997,15 @@ check("샤오홍슈 12장 게시물 1건 — 사진 12장", len(XHS12) == 1 and 
       len(tl(XHS12[0])) if XHS12 else 0)
 check("샤오홍슈 12장 게시물이 34번 정거장(어반 소피스티케이션)에 연결",
       bool(XHS12) and XHS12[0]["id"] in ST34ROWS, len(ST34ROWS))
+DZWB = [e for e in ALL if e["id"] == "2026-12-11-weibo-dazed-behind"]
+ST31ROWS = {e["id"] for e in route_rows([st for p2 in (DATA.get("route") or {}).get("periods") or []
+                                        for st in p2.get("stations") or [] if st["n"] == 31][0])}
+check("12-11 웨이보 데이즈드 비하인드 — 사진 9장 · 21:30 · 웨이보 링크",
+      len(DZWB) == 1 and len(tl(DZWB[0])) == 9 and DZWB[0].get("time") == "21:30" and
+      any("weibo.com" in l["url"] for l in DZWB[0]["links"]),
+      len(tl(DZWB[0])) if DZWB else 0)
+check("12-11 웨이보 데이즈드 비하인드가 31번 정거장(데이즈드)에 연결",
+      bool(DZWB) and DZWB[0]["id"] in ST31ROWS, len(ST31ROWS))
 
 print()
 print("[1] 전체보기 (메인)")
@@ -1052,7 +1061,7 @@ FM = plat_list(ALL, "fanmeeting")
 check("유튜브 8건 — 전부 ‘구석구석’", len(YT) == 8 and all(e["tags"] == ["구석구석"] for e in YT),
       [e["title"][:20] for e in YT])
 check("웨이보 %d건 — 링크가 모두 웨이보 원문" % len(WB),
-      len(WB) == 8 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
+      len(WB) == 9 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
                             for e in WB), len(WB))
 check("웨이보에 무대·리허설·MEMORIES ON STAGE·Aarye·SANSHI·락킹주",
       any("MEMORIES ON STAGE" in e["title"] for e in WB) and

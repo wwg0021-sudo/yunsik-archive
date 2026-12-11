@@ -4,10 +4,10 @@
   "title": "김윤식 ARCHIVE",
   "roman": "KIM YOON SIK",
   "handle": "@kimyoonsik_",
-  "subtitle": "2019-08-30 ~ 2026-12-10, 게시물 기록과 모아 둔 사진",
-  "updated": "2026-12-10",
+  "subtitle": "2019-08-30 ~ 2026-12-11, 게시물 기록과 모아 둔 사진",
+  "updated": "2026-12-11",
   "periodStart": "2019-08-30",
-  "periodEnd": "2026-12-10",
+  "periodEnd": "2026-12-11",
   "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·행사(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘행사’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다."
  },
  "platforms": [
@@ -1889,7 +1889,7 @@
       "rules": [
        {
         "from": "2026-11-25",
-        "to": "2026-12-09",
+        "to": "2026-12-11",
         "kw": [
          "데이즈드",
          "DAZED",
@@ -18602,6 +18602,39 @@
    "thumb": "assets/poca/2026-11-28_macao_3rd_fm_poca_01.jpg",
    "author": "소장 포카",
    "handle": "포카 스캔본"
+  },
+  {
+   "id": "2026-12-11-weibo-dazed-behind",
+   "date": "2026-12-11",
+   "time": "21:30",
+   "platform": "weibo",
+   "kind": "photo",
+   "title": "웨이보 — 데이즈드 코리아 ‘가면 뒤의 진실’ 비하인드 컷 (사진 9장)",
+   "caption": "假面背后的真实 #允植yoonzip##植得一见#",
+   "captionKo": "가면 뒤의 진실\n#允植yoonzip# #植得一见# (한 번쯤 만나 볼 만한 ‘윤식’)",
+   "tags": [
+    "데이즈드"
+   ],
+   "links": [
+    {
+     "label": "김윤식 웨이보 (@金允植_KimYoonSik_)",
+     "url": "https://weibo.com/u/9118458188"
+    }
+   ],
+   "thumbs": [
+    "assets/weibo/2026-12-11_dazed_behind_01.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_02.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_03.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_04.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_05.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_06.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_07.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_08.jpg",
+    "assets/weibo/2026-12-11_dazed_behind_09.jpg"
+   ],
+   "thumb": "assets/weibo/2026-12-11_dazed_behind_01.jpg",
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_"
   }
  ],
  "trips": [
