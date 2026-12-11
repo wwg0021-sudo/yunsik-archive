@@ -24,7 +24,7 @@ BLOCK = re.compile(
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 URL = re.compile(r"^https?://")
 TIME = re.compile(r"^\d{2}:\d{2}$")
-PLATFORMS = ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "poca", "live", "fan", "shoot", "press"]
+PLATFORMS = ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting", "poca", "live", "fan", "shoot", "press"]
 YT_ID = re.compile(r"(?:youtube\.com/(?:watch\?v=|embed/|shorts/|live/|v/)|youtu\.be/)([\w-]{6,})", re.I)
 # 게시글 하나에 유튜브 영상은 본체 한 편만 — 다른 날·다른 상황 영상(쇼츠)을 연관으로 붙이지 않는다.
 # 그 게시글 자체가 여러 편짜리 시리즈인 기록만 예외로 적어 둔다 (없음).
@@ -96,8 +96,13 @@ def load():
         for k in ("author", "handle"):
             if k in e and (not isinstance(e[k], str) or not e[k].strip()):
                 fail("%s 는 계정 이름 문자열이어야 합니다: %s" % (k, e["id"]))
-        if e["platform"] in ("anicent", "promo") and not e.get("author"):
-            fail("애닉이엔티·행사 기록에는 author(계정 이름)가 필요합니다: %s" % e["id"])
+        if e["platform"] in ("anicent", "promo", "ambassador") and not e.get("author"):
+            fail("애닉이엔티·행사·앰배서더 기록에는 author(계정 이름)가 필요합니다: %s" % e["id"])
+        if e["platform"] == "ambassador":
+            if not isinstance(e.get("brand"), str) or not e["brand"].strip():
+                fail("앰배서더 기록에는 brand(브랜드명)가 있어야 합니다: %s" % e["id"])
+        if e["platform"] == "magazine" and not isinstance(e.get("magazine"), str):
+            fail("잡지 기록에는 magazine(잡지명, 못 정하면 빈 문자열) 키가 있어야 합니다: %s" % e["id"])
         if e["platform"] in ("instagram", "xiaohongshu") and e.get("author"):
             fail("인스타·샤오홍슈는 윤식 본인 계정만 — author 를 두지 않습니다: %s" % e["id"])
         if e.get("time") and not TIME.match(e["time"]):

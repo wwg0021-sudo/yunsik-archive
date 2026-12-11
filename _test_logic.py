@@ -41,9 +41,9 @@ ALL = DATA["entries"]
 LOOKS = DATA.get("looks") or []
 PLABEL = {p["id"]: p["label"] for p in DATA["platforms"]}
 PIDS = [p["id"] for p in DATA["platforms"]]
-CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube",
+CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube",
         "magazine", "fanmeeting", "poca", "live", "fan", "shoot", "press"]
-CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브",
+CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "앰배서더", "유튜브",
                "잡지", "브이로그", "인터뷰", "팬미팅", "포카·스캔본", "라이브", "팬캠", "촬영", "기사"]
 
 # 🎬 비하인드 탭에 남길 12건 — 2026-12-09 사용자가 직접 고른 목록
@@ -351,9 +351,73 @@ function mixed(pid){
   return bad;
 }
 out.plat = {};
-["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "live", "fan", "shoot"].forEach(function(pid){
+["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"].forEach(function(pid){
   chip(pid);
   out.plat[pid] = { tiles: tilesOf(), mixed: mixed(pid), html: String(view.innerHTML) };
+});
+
+/* 2c. 📚 잡지 — 이름별 박스 + 낱장 전체 펼침 + 정렬 토글 */
+function boxNames(html){
+  return (html.match(/class="mboxname">[^<]*/g) || []).map(function(x){ return x.replace('class="mboxname">', ''); });
+}
+chip("magazine");
+out.magBoxes = count(view.innerHTML, 'class="mbox"') + count(view.innerHTML, 'class="mbox undecided"');
+out.magTiles = count(view.innerHTML, 'class="boxtile');
+out.magShotButtons = count(view.innerHTML, 'data-shot="');
+out.magNilTiles = count(view.innerHTML, 'class="boxtile nil"');
+out.magNames = boxNames(view.innerHTML);
+out.magHtml = String(view.innerHTML);
+out.magInfo = String(__registry["info"].innerHTML || "");
+out.magCalHidden = __registry["cal"].hidden === true;
+out.magSortBtns = count(view.innerHTML, 'data-boxsort="');
+out.magSortDesc = view.innerHTML.indexOf('data-boxsort="desc" aria-pressed="true"') !== -1;
+out.magViolations = 0;
+BOX_ROWS.forEach(function(e){ if (e.platform !== "magazine" && view.innerHTML.indexOf('data-post="' + e.id + '"') !== -1) out.magViolations++; });
+out.magShots = 0;
+BOX_ROWS.forEach(function(e){ if (e.platform === "magazine") out.magShots += e.shots; });
+(function(){
+  var mm = /class="boxtile[^"]*"[^>]*data-shot="(\d+)"/.exec(view.innerHTML);
+  out.magShotIdx = mm ? Number(mm[1]) : -1;
+  if (mm){
+    __registry["view"]._h["click"](fake("[data-shot]", mm[1]));
+    out.magLbOpen = __registry["lb"].hidden === false;
+    out.magLbSrc = String(__registry["lbimg"].src || "");
+    out.magLbVid = lbFrameSrc();
+    __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+  }
+})();
+__registry["view"]._h["click"](fake("[data-boxsort]", "asc"));
+out.magAscNames = boxNames(view.innerHTML);
+out.magAscPressed = view.innerHTML.indexOf('data-boxsort="asc" aria-pressed="true"') !== -1 &&
+                    view.innerHTML.indexOf('data-boxsort="desc" aria-pressed="false"') !== -1;
+__registry["view"]._h["click"](fake("[data-boxsort]", "desc"));
+out.magDescNames = boxNames(view.innerHTML);
+out.magDescPressed = view.innerHTML.indexOf('data-boxsort="desc" aria-pressed="true"') !== -1;
+
+/* 2d. ✨ 앰배서더 — 브랜드별 박스 */
+chip("ambassador");
+out.ambBoxes = count(view.innerHTML, 'class="mbox"') + count(view.innerHTML, 'class="mbox undecided"');
+out.ambTiles = count(view.innerHTML, 'class="boxtile');
+out.ambNames = boxNames(view.innerHTML);
+out.ambInfo = String(__registry["info"].innerHTML || "");
+out.ambSortBtns = count(view.innerHTML, 'data-boxsort="');
+out.ambHtml = String(view.innerHTML);
+out.ambViolations = 0;
+BOX_ROWS.forEach(function(e){ if (e.platform !== "ambassador" && view.innerHTML.indexOf('data-post="' + e.id + '"') !== -1) out.ambViolations++; });
+out.ambShots = 0;
+BOX_ROWS.forEach(function(e){ if (e.platform === "ambassador") out.ambShots += e.shots; });
+__registry["view"]._h["click"](fake("[data-boxsort]", "asc"));
+out.ambAscNames = boxNames(view.innerHTML);
+out.ambAscPressed = view.innerHTML.indexOf('data-boxsort="asc" aria-pressed="true"') !== -1;
+__registry["view"]._h["click"](fake("[data-boxsort]", "desc"));
+out.ambDescNames = boxNames(view.innerHTML);
+chip("all");
+out.allHasAmb = 0;
+out.allAmbWant = 0;
+BOX_ROWS.forEach(function(e){
+  if (e.platform !== "ambassador") return;
+  if (e.shots) out.allAmbWant++;
+  if (view.innerHTML.indexOf('data-post="' + e.id + '"') !== -1) out.allHasAmb++;
 });
 chip("all");
 out.backTiles = tilesOf();
@@ -958,6 +1022,10 @@ harness = harness.replace("SHOOT_IDS", json.dumps([e["id"] for e in SHOOT]))
 harness = harness.replace("BEHIND_IDS", json.dumps([e["id"] for e in BEHIND]))
 harness = harness.replace("LOOK_SHOTS", json.dumps([it["shot"] for it in LOOKS]))
 harness = harness.replace("ALL_IDS", json.dumps([e["id"] for e in ALL]))
+harness = harness.replace("BOX_ROWS", json.dumps([
+    {"id": e["id"], "platform": e["platform"], "date": e["date"],
+     "magazine": e.get("magazine"), "brand": e.get("brand"), "shots": len(tl(e))}
+    for e in ALL], ensure_ascii=False))
 harness = harness.replace("MULTI_ID", json.dumps(multi["id"]))
 harness = harness.replace("MIX_ID", json.dumps(mix_post["id"]))
 harness = harness.replace("MIX_PHOTO_I", json.dumps(MIX_PHOTO_I))
@@ -991,11 +1059,11 @@ print("[0] 데이터 분류")
 check("기록 556건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건 + 나머지 릴스 4건 + 마카오 3차 포카 스캔본 1건 + 12-11 웨이보 데이즈드 비하인드 1건)", len(ALL) == 556, len(ALL))
 check("링크 823개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·릴스 6개를 따로 세운 값 + 포카 Drive 링크 2개 + 12-11 웨이보 1개",
       sum(len(e["links"]) for e in ALL) == 823, sum(len(e["links"]) for e in ALL))
-check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
-      PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting",
+check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
+      PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
-check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·행사·유튜브·잡지·팬미팅·포카·스캔본·라이브·팬캠·촬영·기사",
-      [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "유튜브", "잡지", "팬미팅",
+check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·행사·앰배서더·유튜브·잡지·팬미팅·포카·스캔본·라이브·팬캠·촬영·기사",
+      [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "앰배서더", "유튜브", "잡지", "팬미팅",
                                    "포카·스캔본", "라이브", "팬캠", "촬영", "기사"],
       [PLABEL[p] for p in PIDS])
 check("🎬 비하인드 = 사용자가 고른 12건", [e["id"] for e in BEHIND] == BEHIND_12 or
@@ -1073,7 +1141,7 @@ check("정보줄 기록·사진 수", ("<b>%d</b> 기록" % len(ALL)) in result[
 
 print()
 print("[1b] 대분류 칩")
-check("칩 16개", result["chips"] == 16, result["chips"])
+check("칩 17개", result["chips"] == 17, result["chips"])
 check("칩 이름", result["chipLabels"] == CHIP_LABELS, result["chipLabels"])
 check("전체보기 칩이 선택 상태", result["chipAllPressed"] is True)
 check("🎬 비하인드 칩이 선택 표시", result["behindPressed"] is True)
@@ -1133,12 +1201,143 @@ check("애닉이엔티에 팬미팅 포스터가 남아 있지 않음",
       not any("FANMEETING" in e["title"] for e in plat_list(ALL, "anicent")))
 check("팬캠 %d건 — 카톡방 클립 포함" % len(FAN),
       len(FAN) == 129 and any("카톡방" in e["title"] for e in FAN), len(FAN))
-check("홍보에 브랜드 영상(유튜브 분해분) 포함 — author 는 단톡방 채널",
-      any(e.get("handle") == "유튜브 · 단톡방 공유 클립" for e in plat_list(ALL, "promo")))
+check("홍보에 브랜드 영상(유튜브 분해분)은 없음 — 앰배서더로 이동",
+      not any(e.get("handle") == "유튜브 · 단톡방 공유 클립" for e in plat_list(ALL, "promo")) and
+      any(e.get("handle") == "유튜브 · 단톡방 공유 클립" for e in plat_list(ALL, "ambassador")))
+
+def is_video_shot(e, i):
+    """앱의 isVideoShot 과 같은 규칙 — 썸네일이 영상 포스터이거나, 영상뿐인 글의 한 장짜리 스틸."""
+    if video_of_thumb(e, i):
+        return True
+    if not (e.get("kind") == "video" or (e.get("videos") or []) or e.get("videoUrl")):
+        return False
+    return len(tl(e)) <= 1
+
+
+def box_order(rows, field, sort):
+    """앱의 boxGroups 와 같은 규칙 — 박스 이름 목록(미분류는 늘 맨 끝)."""
+    groups = {}
+    for e in rows:
+        name = (e.get(field) or "").strip() or "미분류 (확인 필요)"
+        g = groups.setdefault(name, {"name": name, "undecided": not (e.get(field) or "").strip(),
+                                     "min": e["date"], "max": e["date"], "photos": 0, "videos": 0, "nil": 0})
+        g["min"] = min(g["min"], e["date"])
+        g["max"] = max(g["max"], e["date"])
+        t = tl(e)
+        if not t:
+            g["nil"] += 1
+            continue
+        for i in range(len(t)):
+            if is_video_shot(e, i):
+                g["videos"] += 1
+            else:
+                g["photos"] += 1
+    return sorted(groups.values(), key=lambda g: (
+        g["undecided"],
+        (-(int(g["max"].replace("-", ""))) if sort == "desc" else int(g["min"].replace("-", ""))),
+        g["name"]))
+
+
+def box_stat(rows, field, sort="desc"):
+    g = box_order(rows, field, sort)
+    return {"boxes": len(g), "photos": sum(x["photos"] for x in g),
+            "videos": sum(x["videos"] for x in g), "nil": sum(x["nil"] for x in g),
+            "undecided": sum(1 for x in g if x["undecided"]),
+            "names": [x["name"] for x in g]}
+
+
+
+def box_info_expect(rows, field, word, sort="desc"):
+    """앱의 boxInfoHTML 과 같은 문자열."""
+    st = box_stat(rows, field, sort)
+    bits = []
+    if st["photos"]:
+        bits.append("사진 <b>%s</b>장" % format(st["photos"], ","))
+    if st["videos"]:
+        bits.append("영상 <b>%s</b>편" % format(st["videos"], ","))
+    if not bits:
+        bits.append("사진 <b>0</b>장")
+    s = "<b>%d</b>%s · %s" % (st["boxes"], word, " · ".join(bits))
+    if st["undecided"]:
+        s += " · 미분류 <b>%d</b>박스" % st["undecided"]
+    return s
+
+
+print()
+print("[1c] 📚 잡지 · ✨ 앰배서더 박스 분류 (2026-12-11)")
+AMB = plat_list(ALL, "ambassador")
+MAG_LABELS = sorted({(e.get("magazine") or "").strip() or "미분류 (확인 필요)" for e in MAG})
+AMB_BRANDS = sorted({e.get("brand") for e in AMB})
+MAG_ST = box_stat(MAG, "magazine", "desc")
+MAG_ST_ASC = box_stat(MAG, "magazine", "asc")
+AMB_ST = box_stat(AMB, "brand", "desc")
+AMB_ST_ASC = box_stat(AMB, "brand", "asc")
+check("platforms: ambassador=앰배서더(✨)", PLABEL.get("ambassador") == "앰배서더" and
+      [p for p in DATA["platforms"] if p["id"] == "ambassador"][0].get("emoji") == "✨",
+      PLABEL.get("ambassador"))
+check("잡지 41건 모두 magazine(잡지명) 필드 — 못 정한 1건은 빈 문자열",
+      all(isinstance(e.get("magazine"), str) for e in MAG) and
+      len([e for e in MAG if not e["magazine"].strip()]) == 1,
+      {e["id"]: e.get("magazine") for e in MAG if not (e.get("magazine") or "").strip()})
+check("잡지 박스 %d종 = %r" % (len(MAG_LABELS), MAG_LABELS),
+      len(MAG_LABELS) == MAG_ST["boxes"] and
+      {"LOADING U", "마담 피가로 오뜨", "SUPER ELLE", "势界 POWERCIRCLES", "NYLON 尼龙", "NYLON Korea",
+       "데이즈드 (무비 에디션)", "SnackPaper", "미분류 (확인 필요)"} == set(MAG_LABELS),
+      MAG_LABELS)
+check("잡지 박스 안 낱장 = 사진 %d장 · 영상 %d편 · 링크 %d건 (숨기지 않고 전부)" % (MAG_ST["photos"], MAG_ST["videos"], MAG_ST["nil"]),
+      MAG_ST["photos"] + MAG_ST["videos"] + MAG_ST["nil"] == sum(len(tl(e)) or 1 for e in MAG), MAG_ST)
+check("잡지 박스 순서 = 최신순 · 미분류 맨 끝",
+      result["magDescNames"] == MAG_ST["names"] and MAG_ST["names"][-1] == "미분류 (확인 필요)",
+      (result["magDescNames"], MAG_ST["names"]))
+check("잡지 정렬 토글 오래된순으로 누르면 순서가 뒤집힘 (미분류는 그대로 끝)",
+      result["magAscNames"] == MAG_ST_ASC["names"] and result["magAscNames"] != result["magDescNames"] and
+      result["magAscNames"][-1] == "미분류 (확인 필요)",
+      (result["magAscNames"], MAG_ST_ASC["names"]))
+check("잡지 박스 수·낱장 수·정렬 토글 = 화면",
+      result["magBoxes"] == MAG_ST["boxes"] and
+      result["magTiles"] == MAG_ST["photos"] + MAG_ST["videos"] + MAG_ST["nil"] and
+      result["magShotButtons"] == result["magShots"] == MAG_ST["photos"] + MAG_ST["videos"] and
+      result["magNilTiles"] == MAG_ST["nil"] and result["magSortBtns"] == 2 and
+      result["magSortDesc"] is True and result["magAscPressed"] is True and result["magDescPressed"] is True,
+      (result["magBoxes"], result["magTiles"], result["magShots"], result["magShotButtons"]))
+check("잡지 박스 정보줄 = N종 잡지 · 사진 X장 · 영상 Y편",
+      box_info_expect(MAG, "magazine", "종 잡지") in result["magInfo"],
+      (box_info_expect(MAG, "magazine", "종 잡지"), result["magInfo"]))
+check("잡지 낱장을 누르면 라이트박스로 바로 열림",
+      result["magLbOpen"] is True and
+      (result["magLbSrc"].startswith("assets/") or "youtube" in result["magLbVid"]),
+      (result["magLbOpen"], result["magLbSrc"], result["magLbVid"]))
+check("잡지 탭에서는 달력 숨김", result["magCalHidden"] is True)
+check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0, result["magViolations"])
+check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
+      len(AMB) == 52 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 12, AMB_BRANDS)
+check("앰배서더 브랜드 = MOOEKISS·SEROVA·LEECN·MARIE DALGAR·Aarye·Jmoon·SANSHI·Spes·RockingZoo·XCrossOver·교통카드·어반",
+      {"MOOEKISS", "SEROVA", "LEECN (莉肯)", "MARIE DALGAR", "Aarye", "Jmoon (极萌)", "SANSHI", "Spes",
+       "RockingZoo", "XCrossOver", "绿色出行交通卡", "어반 소피스티케이션"} == set(AMB_BRANDS), AMB_BRANDS)
+check("앰배서더 박스 = 브랜드별 · 최신순 · 낱장 전부",
+      result["ambBoxes"] == AMB_ST["boxes"] and result["ambNames"] == AMB_ST["names"] and
+      result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] + AMB_ST["nil"] and
+      result["ambShots"] == AMB_ST["photos"] + AMB_ST["videos"] and
+      result["ambSortBtns"] == 2 and result["ambDescNames"] == AMB_ST["names"],
+      (result["ambNames"], AMB_ST["names"]))
+check("앰배서더 정렬 토글 = 오래된순으로 뒤집힘",
+      result["ambAscNames"] == AMB_ST_ASC["names"] and result["ambAscNames"] != result["ambDescNames"] and
+      result["ambAscPressed"] is True,
+      (result["ambAscNames"], AMB_ST_ASC["names"]))
+check("앰배서더 박스 정보줄 = N개 브랜드 · 사진 X장 · 영상 Y편",
+      box_info_expect(AMB, "brand", "개 브랜드") in result["ambInfo"],
+      (box_info_expect(AMB, "brand", "개 브랜드"), result["ambInfo"]))
+check("앰배서더 탭에 다른 플랫폼 안 섞임", result["ambViolations"] == 0, result["ambViolations"])
+check("전체보기(all)에 앰배서더 기록이 그대로 (%d건)" % result["allAmbWant"],
+      result["allHasAmb"] == result["allAmbWant"] and result["allAmbWant"] > 0,
+      (result["allHasAmb"], result["allAmbWant"]))
+check("행사(promo) 탭에는 행사·매체 게시물만 — 브랜드 공식 광고 없음",
+      len(plat_list(ALL, "promo")) == 9 and not any("brand" in e for e in plat_list(ALL, "promo")),
+      len(plat_list(ALL, "promo")))
 
 print()
 print("[2] 플랫폼별 인스타 스타일 그리드")
-for pid in ("instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "magazine", "fanmeeting", "live", "fan", "shoot"):
+for pid in ("instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"):
     rows = plat_list(ALL, pid)
     got = result["plat"][pid]
     check("%s 타일 %d개" % (PLABEL[pid], len(rows)), got["tiles"] == len(rows), "%s vs %s" % (got["tiles"], len(rows)))
