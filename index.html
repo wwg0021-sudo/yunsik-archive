@@ -459,6 +459,21 @@
     font-family:inherit;cursor:pointer}
   #memocopy{background:var(--lilac);color:#fff}
   #memoclear{background:#fff;color:var(--lilac-dd);border:1px solid var(--lilac-line)}
+  .hidebar{display:flex;align-items:center;gap:6px;margin:-2px 0 10px}
+  .hidebar[hidden]{display:none}
+  .hidebar .hidepill{border:1px solid #F2C7C7;background:#FFF5F5;color:#B42318;font-size:11px;
+    font-weight:800;border-radius:999px;padding:6px 12px;font-family:inherit;cursor:pointer;
+    display:inline-flex;align-items:center;gap:4px;max-width:100%;white-space:nowrap;
+    overflow:hidden;text-overflow:ellipsis}
+  .hidebar .hideundo{border:1px solid var(--lilac-line);background:#fff;color:var(--lilac-dd);
+    font-size:10.5px;font-weight:800;border-radius:999px;padding:6px 10px;font-family:inherit;cursor:pointer}
+  .hidetoast{position:fixed;left:50%;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 58px);
+    transform:translateX(-50%);z-index:80;background:rgba(28,20,46,.94);color:#fff;font-size:11.5px;
+    font-weight:700;line-height:1.35;border-radius:12px;padding:9px 14px;max-width:min(88vw,360px);
+    box-shadow:0 10px 26px rgba(20,14,36,.3);text-align:center}
+  .hidetoast[hidden]{display:none}
+  .linkbtn.danger{color:#B42318;border-color:#F2C7C7;background:#FFF5F5}
+  #lbhide{color:#FFD5D5}
   .lb .lbmemo{position:static;margin:10px 0 0;background:rgba(15,23,42,.93);
     border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:7px 8px}
   .lb .lbmemo[hidden]{display:none}
@@ -1644,6 +1659,12 @@
     <button id="qclear" type="button" hidden aria-label="검색어 지우기">✕</button>
   </div>
 
+  <div class="hidebar" id="hidebar" hidden>
+    <button type="button" class="hidepill" id="hidecopy"><span aria-hidden="true">🗑️</span><span id="hidecount">숨긴 0건</span> · 목록 복사</button>
+    <button type="button" class="hideundo" id="hideundo">되돌리기</button>
+  </div>
+  <div class="hidetoast" id="hidetoast" role="status" aria-live="polite" hidden></div>
+
   <div class="metaline">
     <div class="info" id="info">불러오는 중…</div>
     <div class="tools">
@@ -1731,6 +1752,7 @@
     <div class="lbedge right" id="lbedgeR" aria-hidden="true"></div>
     <div class="lbbar" id="lbbar">
       <span class="lbbarcap" id="lbbarcap"></span>
+      <button class="lbbarbtn" type="button" id="lbhide" aria-label="이 사진 숨기기">🗑️ 이 사진 숨기기</button>
       <button class="lbbarbtn" type="button" id="lbmemobtn" aria-label="이 사진 수정 메모">💬 메모</button>
       <a class="lbbarbtn" id="lbopenlink" href="#" target="_blank" rel="noopener noreferrer" hidden>원본 ↗</a>
       <button class="lbbarbtn" type="button" id="lbinfo" aria-pressed="false">정보 ▾</button>
@@ -2008,7 +2030,13 @@
     if (id === INTERVIEW) return platIcon("interview");
     return esc(catEmoji(id));
   }
-  function entries(){ return (DATA && DATA.entries) || []; }
+  /* 🗑️ 사진을 모두 숨긴 게시물은 어느 화면에도 그리지 않는다 */
+  function entries(){
+    if (entriesCache) return entriesCache;
+    var all = (DATA && DATA.entries) || [];
+    entriesCache = all.filter(function(e){ return !entryHidden(e); });
+    return entriesCache;
+  }
   function posts(){ return entries(); }
   function linksOf(e){ return (e && e.links) || []; }
   function linkTotal(list){
@@ -2017,7 +2045,7 @@
   function thumbsOf(e){
     var t = (e && e.thumbs) || [];
     if (!t.length && e && e.thumb) t = [e.thumb];
-    return t.filter(function(x){ return !!x; });
+    return t.filter(function(x){ return !!x && !isHiddenShot(e, x); });
   }
   function thumbCount(list){
     return list.reduce(function(n, e){ return n + thumbsOf(e).length; }, 0);
@@ -3038,7 +3066,9 @@
       $("postmeta").textContent = p.label + (e.badge ? " · " + e.badge : "") + (isVid && isVideo(e) ? " · 영상" : "");
     }
     if ($("postlinks")){
-      var btns = '<button type="button" class="linkbtn" data-memo="' + esc(e.id) + '">💬 메모</button>';
+      var btns = '<button type="button" class="linkbtn danger" data-hide="' + esc(e.id) + '|' + i + '">' +
+        (t.length > 1 ? "🗑️ 이 사진 숨기기" : "🗑️ 이 게시물 숨기기") + '</button>' +
+        '<button type="button" class="linkbtn" data-memo="' + esc(e.id) + '">💬 메모</button>';
       if (t.length) btns += '<button type="button" class="linkbtn" data-zoom="' + i + '">🔍 크게 보기</button>';
       visibleLinksOf(e, i).slice(0, 6).forEach(function(l){
         btns += '<a class="linkbtn" href="' + esc(safeUrl(l.url)) + '" target="_blank" rel="noopener noreferrer">↗ ' + esc(shortLabel(l.label || "원문")) + '</a>';
@@ -3127,6 +3157,7 @@
     if ($("lblinks")) $("lblinks").innerHTML = btns;
     if ($("lbdetail")) $("lbdetail").setAttribute("data-entry", e.id);
     if ($("lbbarcap")) $("lbbarcap").textContent = e.title || "";
+    if ($("lbhide")) $("lbhide").textContent = (s && s.n > 1) ? "🗑️ 숨기기" : "🗑️ 게시물 숨기기";
     var first = visibleLinksOf(e, s && s.i)[0];
     var openA = $("lbopenlink");
     if (openA){
@@ -3433,6 +3464,7 @@
     }
     renderTagbar();
     renderMemoBar();
+    renderHideBar();
 
     var view = $("view");
     state.shots = [];
@@ -3588,6 +3620,8 @@
     var postBox = $("post");
     if (postBox) postBox.addEventListener("click", function(ev){
       var el = ev.target;
+      var hd = el && el.closest ? el.closest("[data-hide]") : null;
+      if (hd) { hideById(hd.getAttribute("data-hide")); return; }
       var cl = el && el.closest ? el.closest("[data-pclose]") : null;
       if (cl) { closePost(); return; }
       var pv = el && el.closest ? el.closest("[data-pnav]") : null;
@@ -3701,6 +3735,9 @@
       lbMemoSync();
       if ($("lbmtext") && $("lbmtext").focus) $("lbmtext").focus();
     });
+    if ($("lbhide")) $("lbhide").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); hideLBShot(); });
+    if ($("hidecopy")) $("hidecopy").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); copyHidden(); });
+    if ($("hideundo")) $("hideundo").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); unhideAll(); });
     if ($("lbprev")) $("lbprev").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(-1); });
     if ($("lbnext")) $("lbnext").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(1); });
     document.addEventListener("keydown", function(ev){
@@ -4039,7 +4076,173 @@
     renderMemoBar();
   }
 
-  /* ---------- 미니 캘린더 ---------- */
+  /* ---------- 🗑️ 숨기기(localStorage) ----------
+     상세·크게 보기의 🗑️ 버튼을 누르면 그 사진(한 장짜리 기록이면 게시물 카드)을 이 브라우저에서만
+     바로 감춘다. 감춘 목록을 복사해 슈에게 보내면 저장소(archive.json)에서도 지운다.
+     저장 모양: [{ entryId, asset, title, date, ts }] — asset 이 "*" 면 그 게시물 전체. */
+  var HIDDENKEY = "yunsik_hidden_v1";
+  var HIDDEN_HEAD = "윤식 아카이브 삭제 요청:";
+  var hiddenStore = loadHidden();
+  var hiddenMap = buildHiddenMap();
+  var ORIGSNAP = {};
+  var entriesCache = null;
+  var hideToastTimer = null;
+
+  function loadHidden(){
+    try {
+      if (typeof localStorage === "undefined" || !localStorage) return [];
+      var raw = localStorage.getItem(HIDDENKEY);
+      var o = raw ? JSON.parse(raw) : null;
+      if (!o) return [];
+      var list = (o && o.items) ? o.items : o;
+      return (list && list.length) ? list.slice() : [];
+    } catch (e) { return []; }
+  }
+  function saveHidden(){
+    try {
+      if (typeof localStorage !== "undefined" && localStorage)
+        localStorage.setItem(HIDDENKEY, JSON.stringify(hiddenStore));
+    } catch (e) {}
+  }
+  function hiddenKey(eid, asset){ return String(eid) + "\n" + String(asset); }
+  function buildHiddenMap(){
+    var m = {};
+    (hiddenStore || []).forEach(function(it){
+      if (it && it.entryId && it.asset) m[hiddenKey(it.entryId, it.asset)] = it;
+    });
+    return m;
+  }
+  function isHiddenShot(e, src){
+    if (!e || !hiddenMap) return false;
+    if (hiddenMap[hiddenKey(e.id, "*")]) return true;
+    return !!hiddenMap[hiddenKey(e.id, src || "")];
+  }
+  function snapshotEntry(e){
+    if (ORIGSNAP[e.id]) return ORIGSNAP[e.id];
+    var s = { thumbs: (e.thumbs || []).slice() };
+    ["thumbTitles", "shotLinks", "thumbMedia"].forEach(function(k){
+      if (e[k] && e[k].length) s[k] = e[k].slice();
+    });
+    ORIGSNAP[e.id] = s;
+    return s;
+  }
+  /* 숨긴 사진을 빼고 기록마다 thumbs 를 다시 세운다.
+     thumbTitles·shotLinks·thumbMedia 는 thumbs 와 나란한 배열이라 같은 자리만 남긴다. */
+  function applyHidden(){
+    hiddenMap = buildHiddenMap();
+    var all = (DATA && DATA.entries) || [];
+    all.forEach(function(e){
+      var touched = false;
+      for (var k in hiddenMap) if (hiddenMap[k] && hiddenMap[k].entryId === e.id) { touched = true; break; }
+      var snap = ORIGSNAP[e.id];
+      if (!snap && !touched) return;
+      if (!snap) snap = snapshotEntry(e);
+      var base = snap.thumbs || [];
+      var whole = !!hiddenMap[hiddenKey(e.id, "*")];
+      var keep = [];
+      for (var i = 0; i < base.length; i++)
+        if (!whole && !hiddenMap[hiddenKey(e.id, base[i])]) keep.push(i);
+      e.thumbs = keep.map(function(i){ return base[i]; });
+      ["thumbTitles", "shotLinks", "thumbMedia"].forEach(function(f){
+        if (!snap[f]) return;
+        e[f] = keep.map(function(i){ return snap[f][i]; });
+      });
+      if (e.thumb && (whole || hiddenMap[hiddenKey(e.id, e.thumb)]) && e.thumbs.length)
+        e.thumb = e.thumbs[0];
+    });
+    entriesCache = null;
+  }
+  function entryHidden(e){
+    if (!e || !hiddenMap) return false;
+    if (hiddenMap[hiddenKey(e.id, "*")]) return true;
+    var snap = ORIGSNAP[e.id];
+    return !!(snap && snap.thumbs && snap.thumbs.length && !(e.thumbs || []).length);
+  }
+  function hideToast(msg){
+    var el = $("hidetoast");
+    if (!el) return;
+    el.textContent = msg;
+    el.hidden = false;
+    if (hideToastTimer) clearTimeout(hideToastTimer);
+    hideToastTimer = setTimeout(function(){ el.hidden = true; }, 2600);
+  }
+  function renderHideBar(){
+    var bar = $("hidebar");
+    if (!bar) return;
+    var n = hiddenStore.length;
+    bar.hidden = n === 0;
+    if ($("hidecount")) $("hidecount").textContent = "숨긴 " + n + "건";
+  }
+  function storeHidden(e, i){
+    if (!e) return false;
+    var t = thumbsOf(e);
+    var idx = (i === undefined || i === null || i === "" || isNaN(Number(i))) ? -1 : Number(i);
+    var src = (idx >= 0 && t[idx]) ? t[idx] : (t[0] || "");
+    var whole = t.length <= 1;
+    var asset = whole ? "*" : src;
+    if (!asset) return false;
+    if (hiddenMap[hiddenKey(e.id, asset)]) return false;
+    hiddenStore.push({ entryId: String(e.id || ""), asset: asset, title: String(e.title || ""),
+      date: String(e.date || ""), ts: (typeof Date !== "undefined" ? Date.now() : 0) });
+    saveHidden();
+    applyHidden();
+    return true;
+  }
+  function hideShotAction(e, i){
+    if (!storeHidden(e, i)) return;
+    if (state.lbOpen) closeLB();
+    if (state.post) closePost();
+    render();
+    renderHideBar();
+    hideToast("숨겼어요 — 검색창 아래 ‘숨긴 N건’ 배지에서 목록을 복사해 슈에게 보내 주세요");
+  }
+  function hideLBShot(){
+    var s = (state.shots || [])[state.lb];
+    if (!s || !s.e) return;
+    hideShotAction(s.e, s.src ? s.i : -1);
+  }
+  function hideById(spec){
+    var parts = String(spec || "").split("|");
+    var list = entries();
+    for (var i = 0; i < list.length; i++)
+      if (list[i].id === parts[0]) { hideShotAction(list[i], parts[1]); return; }
+  }
+  function unhideAll(){
+    if (!hiddenStore.length) return;
+    hiddenStore = [];
+    saveHidden();
+    applyHidden();
+    render();
+    renderHideBar();
+    hideToast("숨긴 사진을 모두 되돌렸어요");
+  }
+  function hiddenListText(){
+    var lines = [HIDDEN_HEAD];
+    hiddenStore.forEach(function(it){
+      lines.push("- [" + (it.date || "-") + "] " + it.entryId + " / " +
+        (it.asset === "*" ? "게시물 전체" : it.asset) + (it.title ? " (" + it.title + ")" : ""));
+    });
+    return lines.join("\n");
+  }
+  function copyHidden(){
+    if (!hiddenStore.length) return;
+    var text = hiddenListText();
+    try {
+      if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText){
+        var p = navigator.clipboard.writeText(text);
+        if (p && p.then){
+          p.then(function(){ hideToast("복사됐어요! 슈한테 붙여넣기 해 주세요"); },
+                 function(){ showCopyBox(text); hideToast("복사 창을 열었어요 — 길게 눌러 복사해 주세요"); });
+          return;
+        }
+        hideToast("복사됐어요! 슈한테 붙여넣기 해 주세요");
+        return;
+      }
+    } catch (e) {}
+    showCopyBox(text);
+    hideToast("복사 창을 열었어요 — 길게 눌러 복사해 주세요");
+  }
+
   function dateNext(d){
     var p = d.split("-");
     var dt = new Date(Date.UTC(+p[0], +p[1] - 1, +p[2] + 1));
@@ -4285,6 +4488,7 @@
       return;
     }
     DATA = data;
+    applyHidden();
     var prof = data.profile || {};
     if (prof.role && $("herorole")) $("herorole").textContent = prof.role;
     if (prof.intro && $("herointro")) $("herointro").textContent = prof.intro;
