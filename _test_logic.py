@@ -365,6 +365,12 @@ out.magBoxes = count(view.innerHTML, 'class="mbox"') + count(view.innerHTML, 'cl
 out.magTiles = count(view.innerHTML, 'class="boxtile');
 out.magShotButtons = count(view.innerHTML, 'data-shot="');
 out.magNilTiles = count(view.innerHTML, 'class="boxtile nil"');
+out.magCards = count(view.innerHTML, 'class="mpost"') + count(view.innerHTML, 'class="mpost nil"');
+out.magNilCards = count(view.innerHTML, 'class="mpost nil"');
+out.magMultis = count(view.innerHTML, 'class="mslide multi"');
+out.magOneSlides = count(view.innerHTML, 'class="mslide one"');
+out.magTitles = (view.innerHTML.match(/class="mposttitle"[^>]*>[^<]*/g) || []).map(function(x){ return x.replace(/^.*>/, ''); });
+out.magFirstCardPost = String((view.innerHTML.match(/class="mposttitle" data-post="([^"]+)"/) || ["",""])[1]);
 out.magNames = boxNames(view.innerHTML);
 out.magHtml = String(view.innerHTML);
 out.magInfo = String(__registry["info"].innerHTML || "");
@@ -398,6 +404,11 @@ out.magDescPressed = view.innerHTML.indexOf('data-boxsort="desc" aria-pressed="t
 chip("ambassador");
 out.ambBoxes = count(view.innerHTML, 'class="mbox"') + count(view.innerHTML, 'class="mbox undecided"');
 out.ambTiles = count(view.innerHTML, 'class="boxtile');
+out.ambCards = count(view.innerHTML, 'class="mpost"') + count(view.innerHTML, 'class="mpost nil"');
+out.ambNilCards = count(view.innerHTML, 'class="mpost nil"');
+out.ambMultis = count(view.innerHTML, 'class="mslide multi"');
+out.ambTitles = (view.innerHTML.match(/class="mposttitle"[^>]*>[^<]*/g) || []).map(function(x){ return x.replace(/^.*>/, ''); });
+out.ambFirstCardPost = String((view.innerHTML.match(/class="mposttitle" data-post="([^"]+)"/) || ["",""])[1]);
 out.ambNames = boxNames(view.innerHTML);
 out.ambInfo = String(__registry["info"].innerHTML || "");
 out.ambSortBtns = count(view.innerHTML, 'data-boxsort="');
@@ -1295,11 +1306,29 @@ check("잡지 정렬 토글 오래된순으로 누르면 순서가 뒤집힘 (�
       (result["magAscNames"], MAG_ST_ASC["names"]))
 check("잡지 박스 수·낱장 수·정렬 토글 = 화면",
       result["magBoxes"] == MAG_ST["boxes"] and
-      result["magTiles"] == MAG_ST["photos"] + MAG_ST["videos"] + MAG_ST["nil"] and
+      result["magTiles"] == MAG_ST["photos"] + MAG_ST["videos"] and
       result["magShotButtons"] == result["magShots"] == MAG_ST["photos"] + MAG_ST["videos"] and
-      result["magNilTiles"] == MAG_ST["nil"] and result["magSortBtns"] == 2 and
+      result["magNilTiles"] == 0 and result["magSortBtns"] == 2 and
       result["magSortDesc"] is True and result["magAscPressed"] is True and result["magDescPressed"] is True,
       (result["magBoxes"], result["magTiles"], result["magShots"], result["magShotButtons"]))
+MAG_MULTI = len([e for e in MAG if len(tl(e)) > 1])
+MAG_NIL = len([e for e in MAG if not tl(e)])
+check("잡지 박스 안 = 게시물마다 작은 카드 %d개 (낱장 그리드 아님)" % len(MAG),
+      result["magCards"] == len(MAG) and result["magNilCards"] == MAG_NIL and
+      result["magOneSlides"] + result["magMultis"] == len(MAG) - MAG_NIL,
+      (result["magCards"], result["magNilCards"], result["magOneSlides"], result["magMultis"]))
+check("사진 여러 장인 게시물은 카드 안에서 가로 슬라이드 (%d개 카드)" % MAG_MULTI,
+      result["magMultis"] == MAG_MULTI, (result["magMultis"], MAG_MULTI))
+check("잡지 카드 제목 = 간결히 ('브랜드 — ' 접두어·(사진 N장) 꼬리 없음)",
+      len(result["magTitles"]) == len(MAG) and
+      all((" — " not in t) and not re.search(r"\((사진|영상|카드)", t) for t in result["magTitles"]),
+      result["magTitles"][:3])
+MAG_FIRST_BOX_IDS = {e["id"] for e in MAG
+                     if ((e.get("magazine") or "").strip() or "미분류 (확인 필요)") == MAG_ST["names"][0]}
+check("카드 제목을 누르면 그 게시물 상세 (data-post = 첫 박스의 카드)",
+      result["magFirstCardPost"] in MAG_FIRST_BOX_IDS, (result["magFirstCardPost"], sorted(MAG_FIRST_BOX_IDS)[:2]))
+check("타일의 1/9 같은 분수 번호 없음 (boxnum 제거)",
+      "boxnum" not in result["magHtml"] and "boxnum" not in HTML and ".mposttitle{" in HTML)
 check("잡지 박스 정보줄 = N종 잡지 · 사진 X장 · 영상 Y편",
       box_info_expect(MAG, "magazine", "종 잡지") in result["magInfo"],
       (box_info_expect(MAG, "magazine", "종 잡지"), result["magInfo"]))
@@ -1312,13 +1341,13 @@ check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0,
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
       ".boxtile .vtag{" in HTML and ".boxtile .vtag svg{width:8px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
-      len(AMB) == 52 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 12, AMB_BRANDS)
-check("앰배서더 브랜드 = MOOEKISS·SEROVA·LEECN·MARIE DALGAR·Aarye·Jmoon·SANSHI·Spes·RockingZoo·XCrossOver·교통카드·어반",
+      len(AMB) == 42 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 11, AMB_BRANDS)
+check("앰배서더 브랜드 = MOOEKISS·SEROVA·LEECN·MARIE DALGAR·Aarye·Jmoon·SANSHI·Spes·RockingZoo·XCrossOver·교통카드",
       {"MOOEKISS", "SEROVA", "LEECN (莉肯)", "MARIE DALGAR", "Aarye", "Jmoon (极萌)", "SANSHI", "Spes",
-       "RockingZoo", "XCrossOver", "绿色出行交通卡", "어반 소피스티케이션"} == set(AMB_BRANDS), AMB_BRANDS)
+       "RockingZoo", "XCrossOver", "绿色出行交通卡"} == set(AMB_BRANDS), AMB_BRANDS)
 check("앰배서더 박스 = 브랜드별 · 최신순 · 낱장 전부",
       result["ambBoxes"] == AMB_ST["boxes"] and result["ambNames"] == AMB_ST["names"] and
-      result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] + AMB_ST["nil"] and
+      result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] and
       result["ambShots"] == AMB_ST["photos"] + AMB_ST["videos"] and
       result["ambSortBtns"] == 2 and result["ambDescNames"] == AMB_ST["names"],
       (result["ambNames"], AMB_ST["names"]))
@@ -1326,6 +1355,15 @@ check("앰배서더 정렬 토글 = 오래된순으로 뒤집힘",
       result["ambAscNames"] == AMB_ST_ASC["names"] and result["ambAscNames"] != result["ambDescNames"] and
       result["ambAscPressed"] is True,
       (result["ambAscNames"], AMB_ST_ASC["names"]))
+AMB_MULTI = len([e for e in AMB if len(tl(e)) > 1])
+AMB_NIL = len([e for e in AMB if not tl(e)])
+check("앰배서더 = 게시물마다 작은 카드 %d개 · 슬라이드 %d개 · '사진 없음' 카드 %d개" % (len(AMB), AMB_MULTI, AMB_NIL),
+      result["ambCards"] == len(AMB) and result["ambMultis"] == AMB_MULTI and result["ambNilCards"] == AMB_NIL,
+      (result["ambCards"], result["ambMultis"], result["ambNilCards"]))
+check("앰배서더 카드 제목 = 간결히 ('브랜드 — …' 접두어·(사진 N장) 꼬리 없음)",
+      len(result["ambTitles"]) == len(AMB) and
+      all((" — " not in t) and not re.search(r"\((사진|영상|카드)", t) for t in result["ambTitles"]),
+      result["ambTitles"][:3])
 check("앰배서더 박스 정보줄 = N개 브랜드 · 사진 X장 · 영상 Y편",
       box_info_expect(AMB, "brand", "개 브랜드") in result["ambInfo"],
       (box_info_expect(AMB, "brand", "개 브랜드"), result["ambInfo"]))
@@ -1334,8 +1372,16 @@ check("전체보기(all)에 앰배서더 기록이 그대로 (%d건)" % result["
       result["allHasAmb"] == result["allAmbWant"] and result["allAmbWant"] > 0,
       (result["allHasAmb"], result["allAmbWant"]))
 check("행사(promo) 탭에는 행사·매체 게시물만 — 브랜드 공식 광고 없음",
-      len(plat_list(ALL, "promo")) == 9 and not any("brand" in e for e in plat_list(ALL, "promo")),
+      len(plat_list(ALL, "promo")) == 19 and not any("brand" in e for e in plat_list(ALL, "promo")),
       len(plat_list(ALL, "promo")))
+URBAN = ["2026-12-09-us-holiday-emoz", "2026-12-09-us-holiday-hiphye", "2026-12-09-us-holiday-halcyon",
+         "2026-12-09-us-holiday-halcyon-30s", "2026-12-09-us-holiday-haokoreamag", "2026-12-09-us-holiday-coli-01",
+         "2026-12-09-us-holiday-coli-02", "2026-12-09-us-holiday-haokoreamag-02",
+         "2026-12-09-us-holiday-haokoreamag-03", "2026-12-09-us-holiday-catchup"]
+BY_ID = {e["id"]: e for e in ALL}
+check("어반 소피스티케이션 10건 → 📢 행사(promo)로 복귀 · brand 필드 제거",
+      all(i in BY_ID and BY_ID[i]["platform"] == "promo" and "brand" not in BY_ID[i] for i in URBAN),
+      [(i, BY_ID.get(i, {}).get("platform")) for i in URBAN if BY_ID.get(i, {}).get("platform") != "promo"])
 
 print()
 print("[2] 플랫폼별 인스타 스타일 그리드")

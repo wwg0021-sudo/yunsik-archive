@@ -8,7 +8,7 @@
   "updated": "2026-12-11",
   "periodStart": "2019-08-30",
   "periodEnd": "2026-12-11",
-  "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·행사(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘행사’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다. ‘잡지’는 매거진 이름별 박스, ‘앰배서더’는 브랜드 공식 채널이 올린 광고·앰배서더 게시물을 브랜드별 박스로 묶어 사진·영상을 낱장으로 모두 펼쳐 보여 주고(오래된순↔최신순), 어느 쪽인지 못 정한 기록은 ‘미분류 (확인 필요)’ 박스에 따로 둡니다."
+  "note": "김윤식 본인 계정(인스타 @kimyoonsik_·샤오홍슈·웨이보)·소속사 애닉이엔티·행사(브랜드·매체)·유튜브·잡지·팬미팅·라이브·팬캠·촬영·기사 게시물을 나눠 모은 기록입니다. 글은 원문 캡션이 있는 것만 그대로 적었습니다. ‘유튜브’에는 2022 한국가스공사 유튜브 콘텐츠 ‘구석구석’(김윤식 진행) 공개 8편만 두었고, 단톡방(안고독한 김윤식)에서 돌던 클립·짤은 ‘팬캠’, 브랜드 광고·캠페인 영상은 ‘행사’, 매거진 영상은 ‘잡지’로 옮겼습니다. ‘웨이보’는 웨이보 원문(weibo.com·m.weibo.cn)에서 가져온 게시물, ‘잡지’는 매거진 커버·화보·인터뷰, ‘팬미팅’은 팬미팅 포스터·공지·보도·무대 기록을 모았습니다. ‘잡지’는 매거진 이름별, ‘앰배서더’는 브랜드 공식 채널이 올린 광고·앰배서더 게시물을 브랜드별 큰 박스로 묶고, 그 안에 게시물마다 작은 카드(날짜·제목)를 놓았습니다. 한 게시물에 사진이 여러 장이면 카드 안에서 옆으로 넘겨 보고, 카드 제목을 누르면 그 게시물 설명이 열립니다(오래된순↔최신순). 어느 쪽인지 못 정한 기록은 ‘미분류 (확인 필요)’ 박스에 따로 둡니다."
  },
  "platforms": [
   {
@@ -18129,7 +18129,7 @@
   {
    "id": "2026-12-09-us-holiday-emoz",
    "date": "2026-12-09",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — EMOZ 매거진 현장 영상 2편",
    "caption": "",
@@ -18172,13 +18172,12 @@
      "videoUrl": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/view",
      "embed": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-hiphye",
    "date": "2026-12-09",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — HIPHYE 현장 영상 (팝업에 깜짝 방문한 김윤식)",
    "caption": "팝업에 깜짝 방문한 배우 김윤식 🎥 홀리데이 시즌을 맞아 새롭게 단장한 어반 소피스티케이션의 서울 플래그십 스토어에서 만난 김윤식.",
@@ -18218,8 +18217,7 @@
      "videoUrl": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/view",
      "embed": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-imgc-vote-open",
@@ -18281,7 +18279,7 @@
   {
    "id": "2026-12-09-us-holiday-halcyon",
    "date": "2026-12-09",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 (폰케이스 고르는 김윤식)",
    "caption": "(한국어/中文) Kim Yoonsik @kimyoonsik_ explores the playful phone case collection at Urban Sophistication’s @urbansophisticationtm House of US Seoul — which one will catch his eye? 👀\n\n<한국어>\n어반 소피스티케이션의 ‘House of US Seoul’에서 다양한 폰 케이스를 구경하는 김윤식, 과연 그의 마음을 사로잡은 디자인은 무엇일까요? 👀\n\n<中文>\n在Urban Sophistication首尔旗舰店House of US Seoul挑选手机壳的金允植，究竟哪一款设计最能俘获他的心呢？👀\n\n📍address: 31 Yunboseon-gil, Jongno-gu, Seoul\n\n📹📸: Halcyon Magazine\n\n#magazineh_entertainment\n#magazineh_fashion\n\n#UrbanSophistication #어반소피스티케이션 #김윤식",
@@ -18313,13 +18311,12 @@
      "videoUrl": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/view",
      "embed": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-halcyon-30s",
    "date": "2026-12-09",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 풀버전 (30초, 폰케이스를 든 김윤식)",
    "caption": "金允植亮相充满节日氛围的Urban Sophistication首尔旗舰店House of US Seoul，以随性时髦的造型为传统韩屋增添了一抹独特魅力。🎄",
@@ -18355,14 +18352,13 @@
      "videoUrl": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/view",
      "embed": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-haokoreamag",
    "date": "2026-12-09",
    "time": "17:29",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (폰케이스 구경하는 김윤식)",
    "caption": "今天在URBAN SOPHISTICATION活动现场遇见了金允植\n逛手机壳的样子也好帅！\n金允植的现场画面，好脉带给你～\n\t\n最快的韩国明星消息，就在好脉\n\t\n오늘 어반 소피스티케이션 행사에서 김윤식을 만났어\n폰케이스 구경하는 모습도 잘생겼다!\n김윤식의 현장 모습, 하오맥이 전해줄게~\n\t\n가장 빠른 한국 셀럽 소식은 하오맥\n\t\n#金允植[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #手机壳[话题]# #明星同款[话题]# #韩国演员[话题]# #韩国明星[话题]# #首尔活动[话题]# #韩国追星[话题]# #好脉[话题]#",
@@ -18394,14 +18390,13 @@
      "videoUrl": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/view",
      "embed": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-coli-01",
    "date": "2026-12-09",
    "time": "17:33",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (폰케이스를 든 김윤식)",
    "caption": "今日Urban Sophistication 圣诞派对活动上的#金允植[话题]# ✨\n\t\n#时尚资讯[话题]# #明星资讯[话题]# #韩娱[话题]# #生图[话题]#",
@@ -18433,14 +18428,13 @@
      "videoUrl": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/view",
      "embed": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-coli-02",
    "date": "2026-12-09",
    "time": "17:46",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (웃음 짓는 김윤식, 64초)",
    "caption": "今日圣代派对活动上的#金允植[话题]# ，笑起来太温暖啦！✨花絮随机掉落～？✨\n\t\n#时尚资讯[话题]# #明星资讯[话题]# #生图[话题]# #韩娱[话题]#",
@@ -18472,8 +18466,7 @@
      "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
      "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-xhs-6b19237a",
@@ -18516,7 +18509,7 @@
    "id": "2026-12-09-us-holiday-haokoreamag-02",
    "date": "2026-12-09",
    "time": "17:55",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (\"잘생겼다\" 하니 뒤돌아본 김윤식, 9초)",
    "caption": "在URBAN SOPHISTICATION活动现场喊了一句\"好帅！\" 金允植马上就回头了！\n那一瞬间的金允植，好脉带给你～\n最快的韩国明星消息，就在好脉\n\n어반 소피스티케이션 행사장에서 '잘생겼다!' 외쳤더니 김윤식이 바로 뒤돌아봤어!\n그 찰나의 김윤식, 하오맥이 전해줄게~\n가장 빠른 한국 셀럽 소식은 하오맥\n\n#金允植[话题]# #尹道健[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #韩国演员[话题]# #韩国明星[话题]# #帅哥[话题]# #现场直拍[话题]# #韩国追星[话题]# #好脉[话题]#",
@@ -18552,14 +18545,13 @@
      "videoUrl": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view",
      "embed": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-haokoreamag-03",
    "date": "2026-12-09",
    "time": "19:04",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (김윤식이 고른 폰케이스 THE PUFFER CASE® TEDDY BEAR, 21초)",
    "caption": "好奇金允植挑的手机壳吗？好脉帮你们找来了\n就是URBAN SOPHISTICATION的THE PUFFER CASE® - TEDDY BEAR\n金允植的手机壳信息，好脉带给你～\nURBAN SOPHISTICATION旗舰店 📍首尔钟路区尹潽善街31\n最快的韩国明星消息，就在好脉\n\n윤식 배우가 고른 폰케이스 궁금했지? 하오맥이 가져왔어\n바로 어반 소피스티케이션의 THE PUFFER CASE® - TEDDY BEAR\n김윤식의 폰케이스 정보, 하오맥이 전해줄게~\n어반 소피스티케이션 플래그십 스토어 📍서울 종로구 윤보선길 31\n가장 빠른 한국 셀럽 소식은 하오맥\n\n#金允植[话题]# #尹道健[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #手机壳[话题]# #明星同款[话题]# #安国[话题]# #首尔探店[话题]# #韩国追星[话题]# #好脉[话题]#",
@@ -18595,14 +18587,13 @@
      "videoUrl": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view",
      "embed": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-09-us-holiday-catchup",
    "date": "2026-12-09",
    "time": "18:30",
-   "platform": "ambassador",
+   "platform": "promo",
    "kind": "video",
    "title": "어반 소피스티케이션 홀리데이 행사 — 캐치업(CATCHUP) 자체 촬영 릴스 (안국 플래그십 스토어, 33초)",
    "caption": "어반 소피스티케이션\n: 김윤식의 잘생김 이거지\n\n오늘부터 남친짤은 윤식(@kimyoonsik_)으로 정했습니다…🫠 어반 소피스티케이션(@urbansophisticationtm) 안국 플래그십 스토어에 놀러 온 배우 윤식!\n\n잘생김 이거지~🥹\n\n🎥 캐치업\n\n#urbansophistication #어반소피스티케이션 #김윤식 #배우김윤식",
@@ -18638,8 +18629,7 @@
      "videoUrl": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view",
      "embed": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/preview"
     }
-   ],
-   "brand": "어반 소피스티케이션"
+   ]
   },
   {
    "id": "2026-12-10-insta-DgwlghKh2k4",
