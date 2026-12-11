@@ -332,7 +332,7 @@ out.chipWeibo = String((out.chipHTML.match(/data-platform="weibo"[\s\S]*?<\/butt
 /* 1c. 🎬 비하인드 탭 — 플랫폼 탭과 별개로 behind 기록만 모아 본다 */
 chip("behind");
 out.behindPressed = __registry["chips"].innerHTML.indexOf('data-platform="behind" aria-pressed="true"') !== -1;
-out.behindTiles = count(view.innerHTML, 'class="igtile');
+out.behindTiles = count(view.innerHTML, 'class="rmsect pbox"');
 out.behindHit = 0;
 BEHIND_IDS.forEach(function(id){ if (view.innerHTML.indexOf('data-post="' + id + '"') !== -1) out.behindHit++; });
 out.behindInfo = String(__registry["info"].innerHTML || "");
@@ -344,7 +344,9 @@ chip("all");
 function chip(id){
   __registry["chips"]._h["click"](fake("[data-platform]", id));
 }
-function tilesOf(){ return count(view.innerHTML, 'class="igtile'); }
+function tilesOf(){ return count(view.innerHTML, 'class="rmsect pbox"'); }
+function gridOf(){ return count(view.innerHTML, 'class="igtile'); }
+function platHtml(){ return String(view.innerHTML); }
 function mixed(pid){
   var bad = 0;
   ALL_IDS.forEach(function(e){ if (e.platform !== pid && view.innerHTML.indexOf('data-post="' + e.id + '"') !== -1) bad++; });
@@ -353,7 +355,7 @@ function mixed(pid){
 out.plat = {};
 ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"].forEach(function(pid){
   chip(pid);
-  out.plat[pid] = { tiles: tilesOf(), mixed: mixed(pid), html: String(view.innerHTML) };
+  out.plat[pid] = { tiles: tilesOf(), mixed: mixed(pid), html: platHtml() };
 });
 
 /* 2c. 📚 잡지 — 이름별 박스 + 낱장 전체 펼침 + 정렬 토글 */
@@ -362,15 +364,14 @@ function boxNames(html){
 }
 chip("magazine");
 out.magBoxes = count(view.innerHTML, 'class="mbox"') + count(view.innerHTML, 'class="mbox undecided"');
-out.magTiles = count(view.innerHTML, 'class="boxtile');
+out.magTiles = count(view.innerHTML, 'class="rmcard');
 out.magShotButtons = count(view.innerHTML, 'data-shot="');
-out.magNilTiles = count(view.innerHTML, 'class="boxtile nil"');
-out.magCards = count(view.innerHTML, 'class="mpost"') + count(view.innerHTML, 'class="mpost nil"');
-out.magNilCards = count(view.innerHTML, 'class="mpost nil"');
-out.magMultis = count(view.innerHTML, 'class="mslide multi"');
-out.magOneSlides = count(view.innerHTML, 'class="mslide one"');
-out.magTitles = (view.innerHTML.match(/class="mposttitle"[^>]*>[^<]*/g) || []).map(function(x){ return x.replace(/^.*>/, ''); });
-out.magFirstCardPost = String((view.innerHTML.match(/class="mposttitle" data-post="([^"]+)"/) || ["",""])[1]);
+out.magNilTiles = count(view.innerHTML, 'class="rmcard fallback"');
+out.magCards = count(view.innerHTML, 'class="rmsect pbox"');
+out.magRails = count(view.innerHTML, 'class="rmrail"');
+out.magSlidetext = count(view.innerHTML, ' · 옆으로 →');
+out.magTitles = (view.innerHTML.match(/<button type="button" class="pboxname"[^>]*>([\s\S]*?)<\/button>/g) || []).map(function(x){ return x.replace(/<[^>]*>/g, ''); });
+out.magFirstCardPost = String((view.innerHTML.match(/class="pboxname" data-post="([^"]+)"/) || ["",""])[1]);
 out.magNames = boxNames(view.innerHTML);
 out.magHtml = String(view.innerHTML);
 out.magInfo = String(__registry["info"].innerHTML || "");
@@ -382,7 +383,7 @@ BOX_ROWS.forEach(function(e){ if (e.platform !== "magazine" && view.innerHTML.in
 out.magShots = 0;
 BOX_ROWS.forEach(function(e){ if (e.platform === "magazine") out.magShots += e.shots; });
 (function(){
-  var mm = /class="boxtile[^"]*"[^>]*data-shot="(\d+)"/.exec(view.innerHTML);
+  var mm = /class="rmcard[^"]*"[^>]*data-shot="(\d+)"/.exec(view.innerHTML);
   out.magShotIdx = mm ? Number(mm[1]) : -1;
   if (mm){
     __registry["view"]._h["click"](fake("[data-shot]", mm[1]));
@@ -403,12 +404,12 @@ out.magDescPressed = view.innerHTML.indexOf('data-boxsort="desc" aria-pressed="t
 /* 2d. ✨ 앰배서더 — 브랜드별 박스 */
 chip("ambassador");
 out.ambBoxes = count(view.innerHTML, 'class="mbox"') + count(view.innerHTML, 'class="mbox undecided"');
-out.ambTiles = count(view.innerHTML, 'class="boxtile');
-out.ambCards = count(view.innerHTML, 'class="mpost"') + count(view.innerHTML, 'class="mpost nil"');
-out.ambNilCards = count(view.innerHTML, 'class="mpost nil"');
-out.ambMultis = count(view.innerHTML, 'class="mslide multi"');
-out.ambTitles = (view.innerHTML.match(/class="mposttitle"[^>]*>[^<]*/g) || []).map(function(x){ return x.replace(/^.*>/, ''); });
-out.ambFirstCardPost = String((view.innerHTML.match(/class="mposttitle" data-post="([^"]+)"/) || ["",""])[1]);
+out.ambTiles = count(view.innerHTML, 'class="rmcard');
+out.ambCards = count(view.innerHTML, 'class="rmsect pbox"');
+out.ambNilCards = count(view.innerHTML, 'class="rmcard fallback"');
+out.ambSlidetext = count(view.innerHTML, ' · 옆으로 →');
+out.ambTitles = (view.innerHTML.match(/<button type="button" class="pboxname"[^>]*>([\s\S]*?)<\/button>/g) || []).map(function(x){ return x.replace(/<[^>]*>/g, ''); });
+out.ambFirstCardPost = String((view.innerHTML.match(/class="pboxname" data-post="([^"]+)"/) || ["",""])[1]);
 out.ambNames = boxNames(view.innerHTML);
 out.ambInfo = String(__registry["info"].innerHTML || "");
 out.ambSortBtns = count(view.innerHTML, 'data-boxsort="');
@@ -431,17 +432,17 @@ BOX_ROWS.forEach(function(e){
   if (view.innerHTML.indexOf('data-post="' + e.id + '"') !== -1) out.allHasAmb++;
 });
 chip("all");
-out.backTiles = tilesOf();
+out.backTiles = gridOf();
 
 /* 3. 기사 */
 chip("press");
-out.pressCards = count(view.innerHTML, 'class="pcardx"');
-out.pressLinks = count(view.innerHTML, 'class="pcx-link"');
-out.pressDates = count(view.innerHTML, 'class="pcx-date"');
-out.pressTitles = count(view.innerHTML, 'class="pcx-title"');
+out.pressCards = count(view.innerHTML, 'class="rmsect pbox"');
+out.pressLinks = count(view.innerHTML, 'class="pboxlink"');
+out.pressDates = count(view.innerHTML, 'class="pboxdate"');
+out.pressTitles = count(view.innerHTML, 'class="pboxname"');
 out.pressSums = count(view.innerHTML, 'class="pcx-sum"');
 out.pressHasTiles = count(view.innerHTML, 'class="igtile');
-out.pressFirstHref = String((view.innerHTML.match(/class="pcx-title"><a href="([^"]+)"/) || ["",""])[1]);
+out.pressFirstHref = String((view.innerHTML.match(/class="pboxlink" href="([^"]+)"/) || ["",""])[1]);
 chip("all");
 
 /* 4. 인스타 게시물 스타일 상세 */
@@ -1304,31 +1305,36 @@ check("잡지 정렬 토글 오래된순으로 누르면 순서가 뒤집힘 (�
       result["magAscNames"] == MAG_ST_ASC["names"] and result["magAscNames"] != result["magDescNames"] and
       result["magAscNames"][-1] == "미분류 (확인 필요)",
       (result["magAscNames"], MAG_ST_ASC["names"]))
-check("잡지 박스 수·낱장 수·정렬 토글 = 화면",
+check("잡지 이름표 %d줄 · 낱장 수·정렬 토글 = 화면" % MAG_ST["boxes"],
       result["magBoxes"] == MAG_ST["boxes"] and
-      result["magTiles"] == MAG_ST["photos"] + MAG_ST["videos"] and
       result["magShotButtons"] == result["magShots"] == MAG_ST["photos"] + MAG_ST["videos"] and
-      result["magNilTiles"] == 0 and result["magSortBtns"] == 2 and
+      result["magTiles"] == MAG_ST["photos"] + MAG_ST["videos"] + MAG_ST["nil"] and
+      result["magSortBtns"] == 2 and
       result["magSortDesc"] is True and result["magAscPressed"] is True and result["magDescPressed"] is True,
       (result["magBoxes"], result["magTiles"], result["magShots"], result["magShotButtons"]))
-MAG_MULTI = len([e for e in MAG if len(tl(e)) > 1])
+MAG_MULTI = len([e for e in MAG if 1 < len(tl(e)) <= 3])
+MAG_WIDE = len([e for e in MAG if len(tl(e)) > 3])
 MAG_NIL = len([e for e in MAG if not tl(e)])
-check("잡지 박스 안 = 게시물마다 작은 카드 %d개 (낱장 그리드 아님)" % len(MAG),
-      result["magCards"] == len(MAG) and result["magNilCards"] == MAG_NIL and
-      result["magOneSlides"] + result["magMultis"] == len(MAG) - MAG_NIL,
-      (result["magCards"], result["magNilCards"], result["magOneSlides"], result["magMultis"]))
-check("사진 여러 장인 게시물은 카드 안에서 가로 슬라이드 (%d개 카드)" % MAG_MULTI,
-      result["magMultis"] == MAG_MULTI, (result["magMultis"], MAG_MULTI))
-check("잡지 카드 제목 = 간결히 ('브랜드 — ' 접두어·(사진 N장) 꼬리 없음)",
+check("잡지 = 게시물마다 1열 풀폭 박스 %d개 (2열 좁은 카드 아님 · 사진 없는 기록 %d개는 '사진 없음' 카드)" % (len(MAG), MAG_NIL),
+      result["magCards"] == len(MAG) and
+      result["magNilTiles"] == MAG_NIL and len(result["magTitles"]) == len(MAG) and
+      result["magRails"] == len(MAG),
+      (result["magCards"], result["magNilTiles"], result["magRails"], len(result["magTitles"])))
+check("사진이 3장을 넘는 게시물 %d개만 '옆으로 →' 안내 (그 이하는 안내 없이 한눈에)" % MAG_WIDE,
+      result["magSlidetext"] == MAG_WIDE, (result["magSlidetext"], MAG_WIDE))
+check("잡지 박스 제목 = '날짜 · 제목' (끝의 '(사진 N장)' 꼬리는 뺌)",
       len(result["magTitles"]) == len(MAG) and
-      all((" — " not in t) and not re.search(r"\((사진|영상|카드)", t) for t in result["magTitles"]),
+      all(re.match(r"^\d{2}\.\d{2} \S", t) and not re.search(r"\(사진\s*\d+\s*장", t) for t in result["magTitles"]),
       result["magTitles"][:3])
 MAG_FIRST_BOX_IDS = {e["id"] for e in MAG
                      if ((e.get("magazine") or "").strip() or "미분류 (확인 필요)") == MAG_ST["names"][0]}
 check("카드 제목을 누르면 그 게시물 상세 (data-post = 첫 박스의 카드)",
       result["magFirstCardPost"] in MAG_FIRST_BOX_IDS, (result["magFirstCardPost"], sorted(MAG_FIRST_BOX_IDS)[:2]))
-check("타일의 1/9 같은 분수 번호 없음 (boxnum 제거)",
-      "boxnum" not in result["magHtml"] and "boxnum" not in HTML and ".mposttitle{" in HTML)
+check("타일의 1/9 같은 분수 번호 없음 · 1열 박스 뼈대(rmsect/rmrail/rmcard) 그대로",
+      "boxnum" not in result["magHtml"] and "boxnum" not in HTML and
+      ".pboxname{" in HTML and ".rmsect{" in HTML and ".rmrail{" in HTML and
+      ".mboxposts{display:flex;flex-direction:column" in HTML and
+      "grid-template-columns:repeat(2,minmax(0,1fr));gap:7px" not in HTML)
 check("잡지 박스 정보줄 = N종 잡지 · 사진 X장 · 영상 Y편",
       box_info_expect(MAG, "magazine", "종 잡지") in result["magInfo"],
       (box_info_expect(MAG, "magazine", "종 잡지"), result["magInfo"]))
@@ -1339,15 +1345,15 @@ check("잡지 낱장을 누르면 라이트박스로 바로 열림",
 check("잡지 탭에서는 달력 숨김", result["magCalHidden"] is True)
 check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0, result["magViolations"])
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
-      ".boxtile .vtag{" in HTML and ".boxtile .vtag svg{width:8px" in HTML)
+      ".rmcard .vtag{" in HTML and ".rmcard .vtag svg{width:12px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
       len(AMB) == 42 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 11, AMB_BRANDS)
 check("앰배서더 브랜드 = MOOEKISS·SEROVA·LEECN·MARIE DALGAR·Aarye·Jmoon·SANSHI·Spes·RockingZoo·XCrossOver·교통카드",
       {"MOOEKISS", "SEROVA", "LEECN (莉肯)", "MARIE DALGAR", "Aarye", "Jmoon (极萌)", "SANSHI", "Spes",
        "RockingZoo", "XCrossOver", "绿色出行交通卡"} == set(AMB_BRANDS), AMB_BRANDS)
-check("앰배서더 박스 = 브랜드별 · 최신순 · 낱장 전부",
+check("앰배서더 이름표 = 브랜드별 · 최신순 · 낱장 전부",
       result["ambBoxes"] == AMB_ST["boxes"] and result["ambNames"] == AMB_ST["names"] and
-      result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] and
+      result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] + AMB_ST["nil"] and
       result["ambShots"] == AMB_ST["photos"] + AMB_ST["videos"] and
       result["ambSortBtns"] == 2 and result["ambDescNames"] == AMB_ST["names"],
       (result["ambNames"], AMB_ST["names"]))
@@ -1355,14 +1361,15 @@ check("앰배서더 정렬 토글 = 오래된순으로 뒤집힘",
       result["ambAscNames"] == AMB_ST_ASC["names"] and result["ambAscNames"] != result["ambDescNames"] and
       result["ambAscPressed"] is True,
       (result["ambAscNames"], AMB_ST_ASC["names"]))
-AMB_MULTI = len([e for e in AMB if len(tl(e)) > 1])
+AMB_MULTI = len([e for e in AMB if 1 < len(tl(e)) <= 3])
+AMB_WIDE = len([e for e in AMB if len(tl(e)) > 3])
 AMB_NIL = len([e for e in AMB if not tl(e)])
-check("앰배서더 = 게시물마다 작은 카드 %d개 · 슬라이드 %d개 · '사진 없음' 카드 %d개" % (len(AMB), AMB_MULTI, AMB_NIL),
-      result["ambCards"] == len(AMB) and result["ambMultis"] == AMB_MULTI and result["ambNilCards"] == AMB_NIL,
-      (result["ambCards"], result["ambMultis"], result["ambNilCards"]))
-check("앰배서더 카드 제목 = 간결히 ('브랜드 — …' 접두어·(사진 N장) 꼬리 없음)",
+check("앰배서더 = 게시물마다 1열 풀폭 박스 %d개 · '옆으로 →' %d개 · '사진 없음' 카드 %d개" % (len(AMB), AMB_WIDE, AMB_NIL),
+      result["ambCards"] == len(AMB) and result["ambSlidetext"] == AMB_WIDE and result["ambNilCards"] == AMB_NIL,
+      (result["ambCards"], result["ambSlidetext"], result["ambNilCards"]))
+check("앰배서더 박스 제목 = '날짜 · 제목' ('(사진 N장)' 꼬리 없음)",
       len(result["ambTitles"]) == len(AMB) and
-      all((" — " not in t) and not re.search(r"\((사진|영상|카드)", t) for t in result["ambTitles"]),
+      all(re.match(r"^\d{2}\.\d{2} \S", t) and not re.search(r"\(사진\s*\d+\s*장", t) for t in result["ambTitles"]),
       result["ambTitles"][:3])
 check("앰배서더 박스 정보줄 = N개 브랜드 · 사진 X장 · 영상 Y편",
       box_info_expect(AMB, "brand", "개 브랜드") in result["ambInfo"],
@@ -1384,11 +1391,21 @@ check("어반 소피스티케이션 10건 → 📢 행사(promo)로 복귀 · br
       [(i, BY_ID.get(i, {}).get("platform")) for i in URBAN if BY_ID.get(i, {}).get("platform") != "promo"])
 
 print()
-print("[2] 플랫폼별 인스타 스타일 그리드")
+print("[2] 개별 플랫폼 탭 — 정거장 상세와 같은 1열 풀폭 박스 (2026-12-12)")
 for pid in ("instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"):
     rows = plat_list(ALL, pid)
     got = result["plat"][pid]
-    check("%s 타일 %d개" % (PLABEL[pid], len(rows)), got["tiles"] == len(rows), "%s vs %s" % (got["tiles"], len(rows)))
+    h = got["html"]
+    want_cards = sum(len(tl(e)) or 1 for e in rows)   # 사진 없는 기록은 대체 카드 1장
+    check("%s 박스 %d개 · [%s] 배지 · 날짜 · 사진 N장" % (PLABEL[pid], len(rows), PLABEL[pid]),
+          got["tiles"] == len(rows) and
+          h.count('<section class="rmsect pbox"') == len(rows) and
+          ('<span class="rmpill"' in h and (">" + PLABEL[pid] + "</span>") in h) and
+          h.count('class="pboxdate"') == len(rows) and
+          h.count('class="rmrail"') == len(rows) and
+          h.count('class="rmcard') == want_cards and
+          'class="igtile' not in h,
+          (got["tiles"], h.count('class="pboxdate"'), h.count('class="rmrail"'), h.count('class="rmcard')))
     check("%s 탭에 다른 플랫폼 안 섞임" % PLABEL[pid], got["mixed"] == 0, got["mixed"])
 xhs = result["plat"]["xiaohongshu"]
 check("샤오홍슈 탭 %d개 — 빈 안내 문구 없음" % len(plat_list(ALL, "xiaohongshu")),
