@@ -132,21 +132,32 @@ def media_name(e):
 
 
 def media_groups(rows):
-    """플랫폼 순서 → 카드 많은 순으로 정렬한 매체 묶음 (앱의 routeMediaGroups 와 같은 규칙)."""
+    """플랫폼 순서 → 카드 많은 순으로 정렬한 매체 묶음 (앱의 routeMediaGroups 와 같은 규칙).
+
+    여러 게시물을 한 박스로 합친 기록은 카드마다 적어 둔 매체(thumbMedia) 줄로 나뉜다.
+    """
     groups, order = {}, []
-    for e in rows:
-        name = media_name(e)
+
+    def group_of(e, name):
         key = (e["platform"], name)
         if key not in groups:
             groups[key] = {"p": e["platform"], "name": name, "rows": [], "photos": 0, "videos": 0, "cards": 0}
             order.append(key)
-        g = groups[key]
-        g["rows"].append(e)
+        return groups[key]
+
+    for e in rows:
+        name = media_name(e)
         th = tl(e)
+        tm = e.get("thumbMedia") or []
         if not th:
+            g = group_of(e, name)
+            g["rows"].append(e)
             g["cards"] += 1          # 사진 없이 링크만 있는 기록 — 대체 카드 한 장
             continue
         for i in range(len(th)):
+            g = group_of(e, tm[i] if i < len(tm) else name)
+            if i == 0:
+                g["rows"].append(e)
             g["cards"] += 1
             if video_of_thumb(e, i):
                 g["videos"] += 1
@@ -1068,9 +1079,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 556건 (12-09 546건 + 10/20 쇼츠 분리 1건 + 12-10 릴스 1건 + 누락 릴스 2건 + 나머지 릴스 4건 + 마카오 3차 포카 스캔본 1건 + 12-11 웨이보 데이즈드 비하인드 1건)", len(ALL) == 556, len(ALL))
-check("링크 823개 — 연관 영상 244개를 걷어 내고 10/20 쇼츠 1개·릴스 6개를 따로 세운 값 + 포카 Drive 링크 2개 + 12-11 웨이보 1개",
-      sum(len(e["links"]) for e in ALL) == 823, sum(len(e["links"]) for e in ALL))
+check("기록 547건 (556건에서 어반 소피스티케이션 10건을 1박스로 합침)", len(ALL) == 547, len(ALL))
+check("링크 814개 — 어반 10건을 합치며 겹친 Drive 폴더 링크 9개를 하나로",
+      sum(len(e["links"]) for e in ALL) == 814, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1379,16 +1390,19 @@ check("전체보기(all)에 앰배서더 기록이 그대로 (%d건)" % result["
       result["allHasAmb"] == result["allAmbWant"] and result["allAmbWant"] > 0,
       (result["allHasAmb"], result["allAmbWant"]))
 check("행사(promo) 탭에는 행사·매체 게시물만 — 브랜드 공식 광고 없음",
-      len(plat_list(ALL, "promo")) == 19 and not any("brand" in e for e in plat_list(ALL, "promo")),
+      len(plat_list(ALL, "promo")) == 10 and not any("brand" in e for e in plat_list(ALL, "promo")),
       len(plat_list(ALL, "promo")))
-URBAN = ["2026-12-09-us-holiday-emoz", "2026-12-09-us-holiday-hiphye", "2026-12-09-us-holiday-halcyon",
-         "2026-12-09-us-holiday-halcyon-30s", "2026-12-09-us-holiday-haokoreamag", "2026-12-09-us-holiday-coli-01",
-         "2026-12-09-us-holiday-coli-02", "2026-12-09-us-holiday-haokoreamag-02",
-         "2026-12-09-us-holiday-haokoreamag-03", "2026-12-09-us-holiday-catchup"]
+URBAN_IDS = ["2026-12-09-us-holiday-emoz", "2026-12-09-us-holiday-hiphye", "2026-12-09-us-holiday-halcyon",
+             "2026-12-09-us-holiday-halcyon-30s", "2026-12-09-us-holiday-haokoreamag", "2026-12-09-us-holiday-coli-01",
+             "2026-12-09-us-holiday-coli-02", "2026-12-09-us-holiday-haokoreamag-02",
+             "2026-12-09-us-holiday-haokoreamag-03", "2026-12-09-us-holiday-catchup"]
 BY_ID = {e["id"]: e for e in ALL}
-check("어반 소피스티케이션 10건 → 📢 행사(promo)로 복귀 · brand 필드 제거",
-      all(i in BY_ID and BY_ID[i]["platform"] == "promo" and "brand" not in BY_ID[i] for i in URBAN),
-      [(i, BY_ID.get(i, {}).get("platform")) for i in URBAN if BY_ID.get(i, {}).get("platform") != "promo"])
+URBAN = [BY_ID[i] for i in ["2026-12-09-urban-sofistication-holiday"] if i in BY_ID]
+check("어반 소피스티케이션 10건은 행사(promo) 1박스로 (카드 11장 · 원본 10건은 따로 남지 않음)",
+      len(URBAN) == 1 and URBAN[0]["platform"] == "promo" and "brand" not in URBAN[0] and
+      len(URBAN[0]["thumbs"]) == 11 and len(URBAN[0].get("videos") or []) == 11 and
+      not any(i in BY_ID for i in URBAN_IDS),
+      [i for i in URBAN_IDS if i in BY_ID][:3])
 
 print()
 print("[2] 개별 플랫폼 탭 — 정거장 상세와 같은 1열 풀폭 박스 (2026-12-12)")
@@ -1810,6 +1824,43 @@ check("10-20 쇼츠는 따로 선 기록 (비하인드 아님 · 쇼츠 1편)",
       sc and (sc.get("behind"), yt_ids(sc)))
 check("본체 영상이 지워진 기록 없음 (영상 글은 링크 1개 이상)",
       all(len(e["links"]) >= 1 for e in ALL))
+
+print()
+print("[21] 📢 행사 탭 — 같은 주제·같은 날짜는 1박스로 (2026-12-12)")
+MERGED = [e for e in plat_list(ALL, "promo") if e.get("merged")]
+URB = [e for e in MERGED if e["id"] == "2026-12-09-urban-sofistication-holiday"]
+check("행사 탭에 합친 박스 %d개 — 12.09 어반 소피스티케이션 홀리데이" % len(MERGED),
+      [e["id"] for e in MERGED] == ["2026-12-09-urban-sofistication-holiday"], [e["id"] for e in MERGED])
+if URB:
+    u = URB[0]
+    th = tl(u)
+    check("합친 박스 카드 11장 = 원본 10건의 영상 11편 (EMOZ 2 · HIPHYE 1 · 할시온 2 · HAOKOREAMAG 3 · C-Oli 2 · 캐치업 1)",
+          len(th) == 11 and
+          u["thumbMedia"].count("HAOKOREAMAGㅣ好脉") == 3 and u["thumbMedia"].count("C-Oli") == 2 and
+          u["thumbMedia"].count("EMOZ MAG") == 2 and u["thumbMedia"].count("Halcyon Magazine 할시온 매거진") == 2,
+          u["thumbMedia"])
+    ok_len = (len(u.get("thumbMedia") or []) == len(th) == len(u.get("thumbTitles") or [])
+              == len(u.get("shotLinks") or []))
+    ok_file = all((ROOT / t).is_file() for t in th)
+    ok_links = all(len(g) and all(l.get("label") and str(l.get("url", "")).startswith("http") for l in g)
+                   for g in u.get("shotLinks") or [])
+    ok_vid = all(vd.get("thumb") in th and vd.get("embed") for vd in u.get("videos") or [])
+    check("합친 박스는 카드마다 매체·제목·원문 링크·재생 영상이 있고 썸네일 파일도 있음",
+          ok_len and ok_file and ok_links and ok_vid, (ok_len, ok_file, ok_links, ok_vid))
+    check("합친 박스는 윤식 아카이브 규칙대로 summary 없이 caption 빈 문자열",
+          "summary" not in u and u.get("caption") == "",
+          (u.get("summary") is not None, u.get("caption")))
+    check("합친 박스 머리 = [행사] 12.09 · 어반 소피스티케이션 홀리데이 행사 — 매체 현장 영상 모음 · 영상 11편 · 옆으로 →",
+          "어반 소피스티케이션 홀리데이 행사 — 매체 현장 영상 모음" in result["plat"]["promo"]["html"] and
+          result["plat"]["promo"]["html"].count("영상 11편 · 옆으로 →") >= 1,
+          result["plat"]["promo"]["html"].count("영상 11편 · 옆으로 →"))
+    URB_ST = [st for st in RST if "어반" in st["name"]]
+    if URB_ST:
+        GROUPS = media_groups(route_rows(URB_ST[0]))
+        check("타임라인 어반 정거장은 매체별 %d줄 (합친 박스도 매체별로 나뉜다)" % len(GROUPS),
+              len(GROUPS) >= 6 and
+              {g["name"] for g in GROUPS} >= {"EMOZ MAG", "HIPHYE", "C-Oli", "캐치업 (CATCHUP)"},
+              [g["name"] for g in GROUPS])
 
 print()
 if fails:

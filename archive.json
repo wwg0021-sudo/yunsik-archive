@@ -18127,11 +18127,13 @@
    "handle": "보도사진 · 북촌 스토어"
   },
   {
-   "id": "2026-12-09-us-holiday-emoz",
+   "id": "2026-12-09-urban-sofistication-holiday",
    "date": "2026-12-09",
+   "time": "17:18",
    "platform": "promo",
    "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — EMOZ 매거진 현장 영상 2편",
+   "media": true,
+   "title": "어반 소피스티케이션 홀리데이 행사 — 매체 현장 영상 모음",
    "caption": "",
    "tags": [
     "어반 소피스티케이션"
@@ -18148,43 +18150,7 @@
     {
      "label": "Drive 영상 폴더 (윤식/영상)",
      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "EMOZ MAG",
-   "handle": "인스타 @emoz.mag",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_emoz-01.jpg",
-    "assets/urban-sof/2026-12-09_emoz-02.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_emoz-01.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/view",
-   "embed": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-01 (30초)",
-     "thumb": "assets/urban-sof/2026-12-09_emoz-01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/view",
-     "embed": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/preview"
     },
-    {
-     "name": "20261209_us-holiday-02 (11초)",
-     "thumb": "assets/urban-sof/2026-12-09_emoz-02.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/view",
-     "embed": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-hiphye",
-   "date": "2026-12-09",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — HIPHYE 현장 영상 (팝업에 깜짝 방문한 김윤식)",
-   "caption": "팝업에 깜짝 방문한 배우 김윤식 🎥 홀리데이 시즌을 맞아 새롭게 단장한 어반 소피스티케이션의 서울 플래그십 스토어에서 만난 김윤식.",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
     {
      "label": "HIPHYE 인스타 (@hiphye_official)",
      "url": "https://www.instagram.com/p/Dgtrxk1R8ul/"
@@ -18198,26 +18164,312 @@
      "url": "https://x.com/KYS_ARCV/status/2130516497407815745"
     },
     {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     "label": "Halcyon Magazine 인스타 (@halcyon.magazine)",
+     "url": "https://www.instagram.com/p/DguN2ZthoDV/"
+    },
+    {
+     "label": "샤오홍슈 원문 (HALCYONMAGAZINE)",
+     "url": "http://xhslink.com/o/99Y2f7KJmhB"
+    },
+    {
+     "label": "Halcyon Magazine 인스타 릴스 (@halcyon.magazine)",
+     "url": "https://www.instagram.com/reel/DguKZ9rBGqc/"
+    },
+    {
+     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:29)",
+     "url": "http://xhslink.com/o/2jbN7i6VEWK"
+    },
+    {
+     "label": "샤오홍슈 원문 (C-Oli · 17:33)",
+     "url": "http://xhslink.com/o/8UBTLR2yRRF"
+    },
+    {
+     "label": "샤오홍슈 원문 (C-Oli · 17:46)",
+     "url": "http://xhslink.com/o/5NwkQz3i67h"
+    },
+    {
+     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:55)",
+     "url": "http://xhslink.com/o/4GSzdIfSflu"
+    },
+    {
+     "label": "Drive 원본 (9초)",
+     "url": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view"
+    },
+    {
+     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 19:04)",
+     "url": "http://xhslink.com/o/1GqMgWTOGYy"
+    },
+    {
+     "label": "Drive 원본 (21초)",
+     "url": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view"
+    },
+    {
+     "label": "인스타 릴스 (@catchup_source · 18:30)",
+     "url": "https://www.instagram.com/reel/DguQq2USR6i/"
+    },
+    {
+     "label": "Drive 원본 (33초)",
+     "url": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view"
     }
    ],
-   "author": "HIPHYE",
-   "handle": "인스타 @hiphye_official",
+   "sourceUrl": "",
    "thumbs": [
-    "assets/urban-sof/2026-12-09_hiphye.jpg"
+    "assets/urban-sof/2026-12-09_emoz-01.jpg",
+    "assets/urban-sof/2026-12-09_emoz-02.jpg",
+    "assets/urban-sof/2026-12-09_hiphye.jpg",
+    "assets/urban-sof/2026-12-09_halcyon-video.jpg",
+    "assets/urban-sof/2026-12-09_halcyon-30s.jpg",
+    "assets/urban-sof/2026-12-09_haokoreamag.jpg",
+    "assets/urban-sof/2026-12-09_coli-01.jpg",
+    "assets/urban-sof/2026-12-09_coli-02.jpg",
+    "assets/urban-sof/2026-12-09_haokoreamag-02.jpg",
+    "assets/urban-sof/2026-12-09_haokoreamag-03.jpg",
+    "assets/urban-sof/2026-12-09_catchup-reel.jpg"
    ],
-   "thumb": "assets/urban-sof/2026-12-09_hiphye.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/view",
-   "embed": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/preview",
+   "thumb": "assets/urban-sof/2026-12-09_emoz-01.jpg",
+   "author": "매체 6곳 — EMOZ · HIPHYE · 할시온 · HAOKOREAMAG · C-Oli · 캐치업",
+   "handle": "인스타 3곳 · 샤오홍슈 3곳",
+   "thumbMedia": [
+    "EMOZ MAG",
+    "EMOZ MAG",
+    "HIPHYE",
+    "Halcyon Magazine 할시온 매거진",
+    "Halcyon Magazine 할시온 매거진",
+    "HAOKOREAMAGㅣ好脉",
+    "C-Oli",
+    "C-Oli",
+    "HAOKOREAMAGㅣ好脉",
+    "HAOKOREAMAGㅣ好脉",
+    "캐치업 (CATCHUP)"
+   ],
+   "thumbTitles": [
+    "어반 소피스티케이션 홀리데이 행사 — EMOZ 매거진 현장 영상 2편",
+    "어반 소피스티케이션 홀리데이 행사 — EMOZ 매거진 현장 영상 2편",
+    "어반 소피스티케이션 홀리데이 행사 — HIPHYE 현장 영상 (팝업에 깜짝 방문한 김윤식)",
+    "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 (폰케이스 고르는 김윤식)",
+    "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 풀버전 (30초, 폰케이스를 든 김윤식)",
+    "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (폰케이스 구경하는 김윤식)",
+    "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (폰케이스를 든 김윤식)",
+    "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (웃음 짓는 김윤식, 64초)",
+    "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (\"잘생겼다\" 하니 뒤돌아본 김윤식, 9초)",
+    "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (김윤식이 고른 폰케이스 THE PUFFER CASE® TEDDY BEAR, 21초)",
+    "어반 소피스티케이션 홀리데이 행사 — 캐치업(CATCHUP) 자체 촬영 릴스 (안국 플래그십 스토어, 33초)"
+   ],
+   "shotLinks": [
+    [
+     {
+      "label": "EMOZ 매거진 인스타 (@emoz.mag · 17:18)",
+      "url": "https://www.instagram.com/p/DguIb_8MI4s/"
+     },
+     {
+      "label": "EMOZ 매거진 인스타 (@emoz.mag · 17:25)",
+      "url": "https://www.instagram.com/p/DguI50dhaKU/"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "EMOZ 매거진 인스타 (@emoz.mag · 17:18)",
+      "url": "https://www.instagram.com/p/DguIb_8MI4s/"
+     },
+     {
+      "label": "EMOZ 매거진 인스타 (@emoz.mag · 17:25)",
+      "url": "https://www.instagram.com/p/DguI50dhaKU/"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "HIPHYE 인스타 (@hiphye_official)",
+      "url": "https://www.instagram.com/p/Dgtrxk1R8ul/"
+     },
+     {
+      "label": "HIPHYE 스레드",
+      "url": "https://www.threads.com/share/DnvMacD1u"
+     },
+     {
+      "label": "X 백업 · 261209 김윤식 (@KYS_ARCV)",
+      "url": "https://x.com/KYS_ARCV/status/2130516497407815745"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "Halcyon Magazine 인스타 (@halcyon.magazine)",
+      "url": "https://www.instagram.com/p/DguN2ZthoDV/"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "샤오홍슈 원문 (HALCYONMAGAZINE)",
+      "url": "http://xhslink.com/o/99Y2f7KJmhB"
+     },
+     {
+      "label": "Halcyon Magazine 인스타 릴스 (@halcyon.magazine)",
+      "url": "https://www.instagram.com/reel/DguKZ9rBGqc/"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:29)",
+      "url": "http://xhslink.com/o/2jbN7i6VEWK"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "샤오홍슈 원문 (C-Oli · 17:33)",
+      "url": "http://xhslink.com/o/8UBTLR2yRRF"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "샤오홍슈 원문 (C-Oli · 17:46)",
+      "url": "http://xhslink.com/o/5NwkQz3i67h"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:55)",
+      "url": "http://xhslink.com/o/4GSzdIfSflu"
+     },
+     {
+      "label": "Drive 원본 (9초)",
+      "url": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 19:04)",
+      "url": "http://xhslink.com/o/1GqMgWTOGYy"
+     },
+     {
+      "label": "Drive 원본 (21초)",
+      "url": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ],
+    [
+     {
+      "label": "인스타 릴스 (@catchup_source · 18:30)",
+      "url": "https://www.instagram.com/reel/DguQq2USR6i/"
+     },
+     {
+      "label": "Drive 원본 (33초)",
+      "url": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view"
+     },
+     {
+      "label": "Drive 영상 폴더 (윤식/영상)",
+      "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+     }
+    ]
+   ],
+   "merged": true,
    "videos": [
+    {
+     "name": "20261209_us-holiday-01 (30초)",
+     "thumb": "assets/urban-sof/2026-12-09_emoz-01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/view",
+     "embed": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/preview"
+    },
+    {
+     "name": "20261209_us-holiday-02 (11초)",
+     "thumb": "assets/urban-sof/2026-12-09_emoz-02.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/view",
+     "embed": "https://drive.google.com/file/d/1PRGhkZ50WJPELimww9op-ALs_Kir-BrT/preview"
+    },
     {
      "name": "20261209_us-holiday-03 (10초)",
      "thumb": "assets/urban-sof/2026-12-09_hiphye.jpg",
      "videoUrl": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/view",
      "embed": "https://drive.google.com/file/d/1Unwzx_kXECzTPLBQW_1Bxba88mC30QiJ/preview"
+    },
+    {
+     "name": "20261209_us-holiday-07.mp4 (26초)",
+     "thumb": "assets/urban-sof/2026-12-09_halcyon-video.jpg",
+     "videoUrl": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/view",
+     "embed": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/preview"
+    },
+    {
+     "name": "20261209_us-holiday-08.mp4 (30초)",
+     "thumb": "assets/urban-sof/2026-12-09_halcyon-30s.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/view",
+     "embed": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/preview"
+    },
+    {
+     "name": "20261209_us-holiday-04.mp4 (34초)",
+     "thumb": "assets/urban-sof/2026-12-09_haokoreamag.jpg",
+     "videoUrl": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/view",
+     "embed": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/preview"
+    },
+    {
+     "name": "20261209_us-holiday-05.mp4 (19초)",
+     "thumb": "assets/urban-sof/2026-12-09_coli-01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/view",
+     "embed": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/preview"
+    },
+    {
+     "name": "20261209_us-holiday-06.mp4 (64초)",
+     "thumb": "assets/urban-sof/2026-12-09_coli-02.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
+     "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview"
+    },
+    {
+     "name": "20261209_us-holiday-09.mp4 (9초)",
+     "thumb": "assets/urban-sof/2026-12-09_haokoreamag-02.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view",
+     "embed": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/preview"
+    },
+    {
+     "name": "20261209_us-holiday-10.mp4 (21초)",
+     "thumb": "assets/urban-sof/2026-12-09_haokoreamag-03.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view",
+     "embed": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/preview"
+    },
+    {
+     "name": "20261209_us-holiday-11 (33초)",
+     "thumb": "assets/urban-sof/2026-12-09_catchup-reel.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view",
+     "embed": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/preview"
     }
-   ]
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/view",
+   "embed": "https://drive.google.com/file/d/1kyC0jttwEO7S0wD3pB-A3qViWPqnYuft/preview"
   },
   {
    "id": "2026-12-09-imgc-vote-open",
@@ -18277,198 +18529,6 @@
    "thumb": "assets/insta/2026-12-09_DguMrg3Exz8_09.jpg"
   },
   {
-   "id": "2026-12-09-us-holiday-halcyon",
-   "date": "2026-12-09",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 (폰케이스 고르는 김윤식)",
-   "caption": "(한국어/中文) Kim Yoonsik @kimyoonsik_ explores the playful phone case collection at Urban Sophistication’s @urbansophisticationtm House of US Seoul — which one will catch his eye? 👀\n\n<한국어>\n어반 소피스티케이션의 ‘House of US Seoul’에서 다양한 폰 케이스를 구경하는 김윤식, 과연 그의 마음을 사로잡은 디자인은 무엇일까요? 👀\n\n<中文>\n在Urban Sophistication首尔旗舰店House of US Seoul挑选手机壳的金允植，究竟哪一款设计最能俘获他的心呢？👀\n\n📍address: 31 Yunboseon-gil, Jongno-gu, Seoul\n\n📹📸: Halcyon Magazine\n\n#magazineh_entertainment\n#magazineh_fashion\n\n#UrbanSophistication #어반소피스티케이션 #김윤식",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "Halcyon Magazine 인스타 (@halcyon.magazine)",
-     "url": "https://www.instagram.com/p/DguN2ZthoDV/"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "Halcyon Magazine 할시온 매거진",
-   "handle": "인스타 @halcyon.magazine",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_halcyon-video.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_halcyon-video.jpg",
-   "videoUrl": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/view",
-   "embed": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-07.mp4 (26초)",
-     "thumb": "assets/urban-sof/2026-12-09_halcyon-video.jpg",
-     "videoUrl": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/view",
-     "embed": "https://drive.google.com/file/d/18xjflBe7skzbz-bt3Giug--Xf-tbjmng/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-halcyon-30s",
-   "date": "2026-12-09",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — Halcyon Magazine 현장 영상 풀버전 (30초, 폰케이스를 든 김윤식)",
-   "caption": "金允植亮相充满节日氛围的Urban Sophistication首尔旗舰店House of US Seoul，以随性时髦的造型为传统韩屋增添了一抹独特魅力。🎄",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (HALCYONMAGAZINE)",
-     "url": "http://xhslink.com/o/99Y2f7KJmhB"
-    },
-    {
-     "label": "Halcyon Magazine 인스타 릴스 (@halcyon.magazine)",
-     "url": "https://www.instagram.com/reel/DguKZ9rBGqc/"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "Halcyon Magazine 할시온 매거진",
-   "handle": "샤오홍슈 HALCYONMAGAZINE · 인스타 @halcyon.magazine",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_halcyon-30s.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_halcyon-30s.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/view",
-   "embed": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-08.mp4 (30초)",
-     "thumb": "assets/urban-sof/2026-12-09_halcyon-30s.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/view",
-     "embed": "https://drive.google.com/file/d/1lpF7hU5iwl7AL25g8bVwVF5H0zZKTdBk/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-haokoreamag",
-   "date": "2026-12-09",
-   "time": "17:29",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (폰케이스 구경하는 김윤식)",
-   "caption": "今天在URBAN SOPHISTICATION活动现场遇见了金允植\n逛手机壳的样子也好帅！\n金允植的现场画面，好脉带给你～\n\t\n最快的韩国明星消息，就在好脉\n\t\n오늘 어반 소피스티케이션 행사에서 김윤식을 만났어\n폰케이스 구경하는 모습도 잘생겼다!\n김윤식의 현장 모습, 하오맥이 전해줄게~\n\t\n가장 빠른 한국 셀럽 소식은 하오맥\n\t\n#金允植[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #手机壳[话题]# #明星同款[话题]# #韩国演员[话题]# #韩国明星[话题]# #首尔活动[话题]# #韩国追星[话题]# #好脉[话题]#",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:29)",
-     "url": "http://xhslink.com/o/2jbN7i6VEWK"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "HAOKOREAMAGㅣ好脉",
-   "handle": "샤오홍슈",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_haokoreamag.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_haokoreamag.jpg",
-   "videoUrl": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/view",
-   "embed": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-04.mp4 (34초)",
-     "thumb": "assets/urban-sof/2026-12-09_haokoreamag.jpg",
-     "videoUrl": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/view",
-     "embed": "https://drive.google.com/file/d/19mWpFYgVPlcHIu0pUJ-cJWIw5h8ue_Qu/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-coli-01",
-   "date": "2026-12-09",
-   "time": "17:33",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (폰케이스를 든 김윤식)",
-   "caption": "今日Urban Sophistication 圣诞派对活动上的#金允植[话题]# ✨\n\t\n#时尚资讯[话题]# #明星资讯[话题]# #韩娱[话题]# #生图[话题]#",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (C-Oli · 17:33)",
-     "url": "http://xhslink.com/o/8UBTLR2yRRF"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "C-Oli",
-   "handle": "샤오홍슈",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_coli-01.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_coli-01.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/view",
-   "embed": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-05.mp4 (19초)",
-     "thumb": "assets/urban-sof/2026-12-09_coli-01.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/view",
-     "embed": "https://drive.google.com/file/d/1uFiY0MXZgcKtwXzGItL6CTquZGEAiNnx/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-coli-02",
-   "date": "2026-12-09",
-   "time": "17:46",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 크리스마스 파티 — C-Oli 현장 영상 (웃음 짓는 김윤식, 64초)",
-   "caption": "今日圣代派对活动上的#金允植[话题]# ，笑起来太温暖啦！✨花絮随机掉落～？✨\n\t\n#时尚资讯[话题]# #明星资讯[话题]# #生图[话题]# #韩娱[话题]#",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (C-Oli · 17:46)",
-     "url": "http://xhslink.com/o/5NwkQz3i67h"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "C-Oli",
-   "handle": "샤오홍슈",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_coli-02.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_coli-02.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
-   "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-06.mp4 (64초)",
-     "thumb": "assets/urban-sof/2026-12-09_coli-02.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/view",
-     "embed": "https://drive.google.com/file/d/1e9uN73gLTOYpCAVznMt_aKa2ilbCqqyI/preview"
-    }
-   ]
-  },
-  {
    "id": "2026-12-09-xhs-6b19237a",
    "date": "2026-12-09",
    "platform": "xiaohongshu",
@@ -18504,132 +18564,6 @@
     "assets/xhs/2026-12-09_6b19237a_12.jpg"
    ],
    "thumb": "assets/xhs/2026-12-09_6b19237a_01.jpg"
-  },
-  {
-   "id": "2026-12-09-us-holiday-haokoreamag-02",
-   "date": "2026-12-09",
-   "time": "17:55",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (\"잘생겼다\" 하니 뒤돌아본 김윤식, 9초)",
-   "caption": "在URBAN SOPHISTICATION活动现场喊了一句\"好帅！\" 金允植马上就回头了！\n那一瞬间的金允植，好脉带给你～\n最快的韩国明星消息，就在好脉\n\n어반 소피스티케이션 행사장에서 '잘생겼다!' 외쳤더니 김윤식이 바로 뒤돌아봤어!\n그 찰나의 김윤식, 하오맥이 전해줄게~\n가장 빠른 한국 셀럽 소식은 하오맥\n\n#金允植[话题]# #尹道健[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #韩国演员[话题]# #韩国明星[话题]# #帅哥[话题]# #现场直拍[话题]# #韩国追星[话题]# #好脉[话题]#",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 17:55)",
-     "url": "http://xhslink.com/o/4GSzdIfSflu"
-    },
-    {
-     "label": "Drive 원본 (9초)",
-     "url": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "HAOKOREAMAGㅣ好脉",
-   "handle": "샤오홍슈",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_haokoreamag-02.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_haokoreamag-02.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view",
-   "embed": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-09.mp4 (9초)",
-     "thumb": "assets/urban-sof/2026-12-09_haokoreamag-02.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/view",
-     "embed": "https://drive.google.com/file/d/1GTx9sXvr4qL2MegHqLoQnPNPHFVV4zlV/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-haokoreamag-03",
-   "date": "2026-12-09",
-   "time": "19:04",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — HAOKOREAMAG 현장 영상 (김윤식이 고른 폰케이스 THE PUFFER CASE® TEDDY BEAR, 21초)",
-   "caption": "好奇金允植挑的手机壳吗？好脉帮你们找来了\n就是URBAN SOPHISTICATION的THE PUFFER CASE® - TEDDY BEAR\n金允植的手机壳信息，好脉带给你～\nURBAN SOPHISTICATION旗舰店 📍首尔钟路区尹潽善街31\n最快的韩国明星消息，就在好脉\n\n윤식 배우가 고른 폰케이스 궁금했지? 하오맥이 가져왔어\n바로 어반 소피스티케이션의 THE PUFFER CASE® - TEDDY BEAR\n김윤식의 폰케이스 정보, 하오맥이 전해줄게~\n어반 소피스티케이션 플래그십 스토어 📍서울 종로구 윤보선길 31\n가장 빠른 한국 셀럽 소식은 하오맥\n\n#金允植[话题]# #尹道健[话题]# #KIMYUNSIK[话题]# #URBANSOPHISTICATION[话题]# #手机壳[话题]# #明星同款[话题]# #安国[话题]# #首尔探店[话题]# #韩国追星[话题]# #好脉[话题]#",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "샤오홍슈 원문 (HAOKOREAMAGㅣ好脉 · 19:04)",
-     "url": "http://xhslink.com/o/1GqMgWTOGYy"
-    },
-    {
-     "label": "Drive 원본 (21초)",
-     "url": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "HAOKOREAMAGㅣ好脉",
-   "handle": "샤오홍슈",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_haokoreamag-03.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_haokoreamag-03.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view",
-   "embed": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-10.mp4 (21초)",
-     "thumb": "assets/urban-sof/2026-12-09_haokoreamag-03.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/view",
-     "embed": "https://drive.google.com/file/d/1qOv9m_01qdbAdrwLIbrkGj86SZ_SabF-/preview"
-    }
-   ]
-  },
-  {
-   "id": "2026-12-09-us-holiday-catchup",
-   "date": "2026-12-09",
-   "time": "18:30",
-   "platform": "promo",
-   "kind": "video",
-   "title": "어반 소피스티케이션 홀리데이 행사 — 캐치업(CATCHUP) 자체 촬영 릴스 (안국 플래그십 스토어, 33초)",
-   "caption": "어반 소피스티케이션\n: 김윤식의 잘생김 이거지\n\n오늘부터 남친짤은 윤식(@kimyoonsik_)으로 정했습니다…🫠 어반 소피스티케이션(@urbansophisticationtm) 안국 플래그십 스토어에 놀러 온 배우 윤식!\n\n잘생김 이거지~🥹\n\n🎥 캐치업\n\n#urbansophistication #어반소피스티케이션 #김윤식 #배우김윤식",
-   "tags": [
-    "어반 소피스티케이션"
-   ],
-   "links": [
-    {
-     "label": "인스타 릴스 (@catchup_source · 18:30)",
-     "url": "https://www.instagram.com/reel/DguQq2USR6i/"
-    },
-    {
-     "label": "Drive 원본 (33초)",
-     "url": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view"
-    },
-    {
-     "label": "Drive 영상 폴더 (윤식/영상)",
-     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-    }
-   ],
-   "author": "캐치업 (CATCHUP)",
-   "handle": "인스타 @catchup_source",
-   "thumbs": [
-    "assets/urban-sof/2026-12-09_catchup-reel.jpg"
-   ],
-   "thumb": "assets/urban-sof/2026-12-09_catchup-reel.jpg",
-   "videoUrl": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view",
-   "embed": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/preview",
-   "videos": [
-    {
-     "name": "20261209_us-holiday-11 (33초)",
-     "thumb": "assets/urban-sof/2026-12-09_catchup-reel.jpg",
-     "videoUrl": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/view",
-     "embed": "https://drive.google.com/file/d/1zBoqvCk6a-pCWU5laRKRHPjSkwT7AR7h/preview"
-    }
-   ]
   },
   {
    "id": "2026-12-10-insta-DgwlghKh2k4",
