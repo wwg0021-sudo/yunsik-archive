@@ -1172,9 +1172,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더 29박스 + 애닉이엔티 같은 날 같은 화보 2건 병합)" % len(ALL), len(ALL) == 540, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 18박스)" % len(ALL), len(ALL) == 529, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 845, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 823, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1317,10 +1317,11 @@ check("애닉이엔티에 팬미팅 포스터가 남아 있지 않음",
       not any("FANMEETING" in e["title"] for e in plat_list(ALL, "anicent")))
 check("팬캠 %d건 — 카톡방 클립 포함" % len(FAN),
       len(FAN) == 129 and any("카톡방" in e["title"] for e in FAN), len(FAN))
-check("홍보에 브랜드 영상(유튜브 분해분)은 없음 — 앰배서더 브랜드 영상 박스로",
-      not any(e.get("handle") == "유튜브 · 단톡방 공유 클립" for e in plat_list(ALL, "promo")) and
-      sum(1 for e in plat_list(ALL, "ambassador") for l in (e.get("shotLinks") or []) for x in l
-          if "youtube.com" in (x.get("url") or "") or "youtu.be" in (x.get("url") or "")) >= 34)
+check("앰배서더 카드의 원문 링크는 전부 브랜드 공식 샤오홍슈 게시물 (유튜브·애닉이엔티 섞이지 않음)",
+      all("rednote.com/discovery/item/" in (x.get("url") or "")
+          for e in plat_list(ALL, "ambassador") for l in (e.get("shotLinks") or []) for x in l) and
+      not any("youtube" in (x.get("url") or "") or "instagram" in (x.get("url") or "")
+              for e in plat_list(ALL, "ambassador") for l in (e.get("shotLinks") or []) for x in l))
 
 def is_video_shot(e, i):
     """앱의 isVideoShot 과 같은 규칙 — 썸네일이 영상 포스터이거나, 영상뿐인 글의 한 장짜리 스틸."""
@@ -1452,10 +1453,10 @@ check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0,
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
       ".rmcard .vtag{" in HTML and ".rmcard .vtag svg{width:12px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
-      len(AMB) == 29 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
-check("앰배서더 브랜드 13 = 나무위키 3.3 광고 및 브랜드 협업 2026년 전체",
+      len(AMB) == 18 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 12, AMB_BRANDS)
+check("앰배서더 브랜드 12 = 공식 계정에서 윤식 사진·영상을 확인한 브랜드 (LEECN은 공식 계정 게시물 없음)",
       {"SnackPaper", "SEROVA", "绿色出行交通卡", "Mooekiss", "ROCKINGZOO", "XCrossOver", "MARIE DALGAR",
-       "Spes", "Aarye", "Jmoon (极萌)", "LEECN (莉肯)", "SANSHI", "freiol"} == set(AMB_BRANDS), AMB_BRANDS)
+       "Spes", "Aarye", "Jmoon (极萌)", "SANSHI", "freiol"} == set(AMB_BRANDS), AMB_BRANDS)
 check("앰배서더 이름표 = 브랜드별 · 최신순 · 낱장 전부",
       result["ambBoxes"] == AMB_ST["boxes"] and result["ambNames"] == AMB_ST["names"] and
       result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] + AMB_ST["nil"] and
@@ -1476,8 +1477,8 @@ check("앰배서더 박스 제목 = '날짜 · 제목' ('(사진 N장)' 꼬리 �
       len(result["ambTitles"]) == len(AMB) and
       all(re.match(r"^\d{2}\.\d{2} \S", t) and not re.search(r"\(사진\s*\d+\s*장", t) for t in result["ambTitles"]),
       result["ambTitles"][:3])
-check("앰배서더 브랜드 버튼 = 13곳 + 전체 1 · 처음엔 전체 보기", 
-      result["ambChips"] == 14 and result["ambChipAll"] is True and
+check("앰배서더 브랜드 버튼 = 12곳 + 전체 1 · 처음엔 전체 보기", 
+      result["ambChips"] == 13 and result["ambChipAll"] is True and
       sorted([x for x in result["ambChipNames"] if x]) == AMB_BRANDS,
       (result["ambChips"], [x for x in result["ambChipNames"] if x]))
 check("브랜드 버튼을 누르면 그 브랜드 박스만 위로 — 다시 누르면 전체 복귀 (%s)" % result["ambBrand"],
@@ -1704,7 +1705,7 @@ check("정거장별 기록 수 = archive.json 규칙 매칭",
 check("기록 %d건이 정거장에 붙음 (겹친 기록 %d건)" % (len(ROUTE_SEEN), dup_n), len(ROUTE_SEEN) > 150)
 check("기록 있는 정거장 %d개 · 기록 없는 정거장 %d개" %
       (len([n for n in ROUTE_COUNTS.values() if n]), len([n for n in ROUTE_COUNTS.values() if not n])),
-      len([n for n in ROUTE_COUNTS.values() if not n]) == 1,
+      len([n for n in ROUTE_COUNTS.values() if not n]) == 2,
       sorted([k for k, v in ROUTE_COUNTS.items() if not v]))
 check("대표 사진 %d개 · 빈 자리 %d개" % (thumb_n, 37 - thumb_n),
       result["routeShotImgs"] == thumb_n and result["routeBlank"] == 37 - thumb_n and result["routeShots"] == 37,
