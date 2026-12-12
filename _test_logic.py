@@ -1172,9 +1172,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 24박스)" % len(ALL), len(ALL) == 535, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 27박스)" % len(ALL), len(ALL) == 538, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 835, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 841, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1453,7 +1453,7 @@ check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0,
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
       ".rmcard .vtag{" in HTML and ".rmcard .vtag svg{width:12px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
-      len(AMB) == 24 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
+      len(AMB) == 27 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
 check("앰배서더 브랜드 13 = 공식 계정에서 윤식 사진·영상을 확인한 브랜드 (LEECN莉肯 샤오홍슈 공식 계정 포함)",
       {"SnackPaper", "SEROVA", "녹색동행 교통카드", "Mooekiss", "ROCKINGZOO", "XCrossOver", "MARIE DALGAR",
        "Spes", "Aarye", "Jmoon", "SANSHI", "freiol", "LEECN"} == set(AMB_BRANDS), AMB_BRANDS)
