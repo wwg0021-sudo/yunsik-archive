@@ -201,17 +201,24 @@ def load():
         entry_ids = {e["id"] for e in data["entries"]}
         seen_iv = []
         for it in ivs:
-            for k in ("id", "date", "outlet", "headline", "qa", "links"):
+            for k in ("id", "date", "outlet", "headline", "links", "type"):
                 if not it.get(k):
                     fail("인터뷰 항목에 %s 가 없습니다: %r" % (k, it.get("id")))
+            if it["type"] not in ("video", "written"):
+                fail("인터뷰 type 은 video(영상)·written(서면): %s → %r" % (it.get("id"), it["type"]))
+            if it["type"] == "written" and (not isinstance(it.get("qa"), list) or not it["qa"]):
+                fail("서면 인터뷰 Q&A 가 비었습니다: %s" % it["id"])
+            if it["type"] == "video" and not it.get("entryId"):
+                fail("영상 인터뷰에는 entryId(기록 id)가 필요합니다: %s" % it["id"])
+            if it.get("thumb") and not (URL.match(it["thumb"]) or
+                    (it["thumb"].startswith("assets/") and (ASSETS / it["thumb"].split("/", 1)[1]).exists())):
+                fail("인터뷰 썸네일 경로 오류(%s): %r" % (it["id"], it["thumb"]))
             if it["id"] in seen_iv:
                 fail("인터뷰 id 중복: %s" % it["id"])
             seen_iv.append(it["id"])
             if not DATE.match(it["date"]):
                 fail("인터뷰 날짜 형식 오류(%s): %r" % (it["id"], it["date"]))
-            if not isinstance(it["qa"], list) or not it["qa"]:
-                fail("인터뷰 Q&A 가 비었습니다: %s" % it["id"])
-            for qa in it["qa"]:
+            for qa in (it.get("qa") or []):
                 if not isinstance(qa, dict) or not str(qa.get("q", "")).strip() or not str(qa.get("a", "")).strip():
                     fail("인터뷰 Q&A 의 질문·답변이 비었습니다: %s" % it["id"])
             for k in ("issue", "headline", "deck", "byline", "photoNote", "lang"):

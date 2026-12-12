@@ -2169,7 +2169,8 @@
      "q": "어느덧 연말이네요. 많은 변화가 찾아온 2026년은 훗날 어떤 해로 기억될지 궁금해요.",
      "a": "걱정도 많이 하며 시작한 한 해였는데, 오히려 ‘이렇게 행복해도 되나?’ 싶을 만큼 행복한 순간이 많았어요. 정말 잊지 못할 해예요. 나중에 여든, 아흔이 되면 “내가 2026년에는 파리 패션위크도 가고 〈데이즈드〉 화보도 찍고 그랬어” 하면서 이야기할 것 같아요.(웃음) 시작은 잊지 못하잖아요. 저한테는 올해가 시작인 것 같아요. 기회가 된다면 팬분들과 함께 한 해를 마무리하고 싶어요. 그러면 완벽한 마무리가 될 것 같아요."
     }
-   ]
+   ],
+   "type": "written"
   },
   {
    "id": "iv-2026-10-19-nylon",
@@ -2229,7 +2230,8 @@
      "url": "https://drive.google.com/drive/folders/154w6RL_9njg2ucFhHHcNfe7wzAjC5hLw"
     }
    ],
-   "entryId": "2026-10-19-nylon-interview"
+   "entryId": "2026-10-19-nylon-interview",
+   "type": "written"
   },
   {
    "id": "iv-2026-09-04-superelle",
@@ -2285,7 +2287,48 @@
      "url": "https://drive.google.com/drive/folders/1GvuankK6mU9-SuOxu5Pc4WWmFz6R7D7V"
     }
    ],
-   "entryId": "2026-08-24-super-elle"
+   "entryId": "2026-08-24-super-elle",
+   "type": "written"
+  },
+  {
+   "id": "iv-2026-08-19-sohu-korea",
+   "date": "2026-08-19",
+   "type": "video",
+   "outlet": "SOHU KOREA",
+   "issue": "〈오늘 노NG〉 풀버전",
+   "headline": "김윤식 — SOHU KOREA 인터뷰 〈오늘 노NG〉",
+   "deck": "중국 포털 SOHU KOREA 가 만난 김윤식. 〈오늘 노NG〉 코너 인터뷰 풀버전.",
+   "byline": "SOHU KOREA · 유튜브",
+   "entryId": "2026-08-19-sohu-korea-interview",
+   "thumb": "assets/youtube/NEIfacNC3JM.jpg",
+   "videoUrl": "https://www.youtube.com/watch?v=NEIfacNC3JM",
+   "links": [
+    {
+     "label": "유튜브 · SOHU KOREA 인터뷰 풀버전",
+     "url": "https://www.youtube.com/watch?v=NEIfacNC3JM"
+    }
+   ],
+   "qa": []
+  },
+  {
+   "id": "iv-2026-09-07-chaoroom",
+   "date": "2026-09-07",
+   "type": "video",
+   "outlet": "차오룸 (차오루)",
+   "issue": "EP.40 — 김윤식",
+   "headline": "김윤식 — 차오룸 EP.40",
+   "deck": "차오루의 집들이 토크 〈차오룸〉 40회. 글로벌 톱 대세 배우로 소개된 김윤식 편.",
+   "byline": "차오루 · 유튜브",
+   "entryId": "2026-09-07-chaoroom-ep40",
+   "thumb": "assets/youtube/5cUZjovqwlE.jpg",
+   "videoUrl": "https://www.youtube.com/watch?v=5cUZjovqwlE",
+   "links": [
+    {
+     "label": "유튜브 · 차오룸 EP.40 김윤식",
+     "url": "https://www.youtube.com/watch?v=5cUZjovqwlE"
+    }
+   ],
+   "qa": []
   }
  ],
  "entries": [
@@ -4971,9 +5014,9 @@
   {
    "id": "2026-05-26-jungwoo-bukhansan",
    "date": "2026-05-26",
-   "platform": "promo",
+   "platform": "youtube",
    "kind": "video",
-   "title": "북한산 백운대 같이 가볼까요? (요리하는 박정우 채널)",
+   "title": "북한산 백운대 등산 브이로그 (요리하는 박정우)",
    "caption": "",
    "tags": [
     "박정우 브이로그"
@@ -5213,9 +5256,9 @@
   {
    "id": "2026-07-08-jungwoo-glamping",
    "date": "2026-07-08",
-   "platform": "promo",
+   "platform": "youtube",
    "kind": "video",
-   "title": "우리가 글램핑을 떠난 이유 (요리하는 박정우 채널)",
+   "title": "글램핑 브이로그 — 우리가 글램핑을 떠난 이유 (요리하는 박정우)",
    "caption": "",
    "tags": [
     "박정우 브이로그"
@@ -7904,7 +7947,7 @@
    "date": "2026-08-14",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 8/14",
+   "title": "마카오 브이로그 — Yoonsik's vlog in Macau",
    "caption": "",
    "tags": [
     "브이로그"
@@ -8137,7 +8180,7 @@
   {
    "id": "2026-08-19-sohu-korea-interview",
    "date": "2026-08-19",
-   "platform": "promo",
+   "platform": "youtube",
    "kind": "video",
    "title": "SOHU KOREA 인터뷰 풀버전 — 〈오늘 노NG〉",
    "caption": "",
@@ -10048,7 +10091,7 @@
    "date": "2026-09-03",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/3",
+   "title": "방콕·상하이 브이로그 — 동에번쩍 서에번쩍",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -10381,7 +10424,7 @@
   {
    "id": "2026-09-07-chaoroom-ep40",
    "date": "2026-09-07",
-   "platform": "promo",
+   "platform": "youtube",
    "kind": "video",
    "title": "차오룸 EP.40 — 김윤식 (차오루 채널)",
    "caption": "",
@@ -10681,7 +10724,7 @@
    "date": "2026-09-12",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 9/12",
+   "title": "홍콩 브이로그 — 시내 모든 가로등을 걷다",
    "caption": "",
    "tags": [
     "검사실의 제안"
@@ -13867,7 +13910,7 @@
    "date": "2026-10-13",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 10/13 (영상 1편)",
+   "title": "상하이·창사 브이로그 — 상하이·창사 추억 모음",
    "caption": "",
    "tags": [
     "브이로그"
@@ -14766,7 +14809,7 @@
    "date": "2026-10-20",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 10/20",
+   "title": "파리 브이로그 — NYLON 파리 패션위크 (1)",
    "caption": "",
    "tags": [
     "팬 영상"
@@ -14884,9 +14927,9 @@
   {
    "id": "2026-10-23-jungwoo-vlog-cannes",
    "date": "2026-10-23",
-   "platform": "promo",
+   "platform": "youtube",
    "kind": "video",
-   "title": "V-Log, 칸에 가고싶은 남자 4명 (요리하는 박정우 채널)",
+   "title": "칸 브이로그 — 칸에 가고 싶은 남자 4명 (요리하는 박정우)",
    "caption": "",
    "tags": [
     "박정우 브이로그"
@@ -15402,7 +15445,7 @@
    "date": "2026-11-04",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 11/4 (영상 1편)",
+   "title": "파리 브이로그 — 파리 생존일기 · 패션위크 신입생의 첫",
    "caption": "",
    "tags": [
     "브이로그"
@@ -15477,7 +15520,7 @@
    "date": "2026-11-08",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 11/8 (영상 1편)",
+   "title": "마카오 브이로그 — 색다른 그림을 담는 법",
    "caption": "",
    "tags": [
     "브이로그"
@@ -15755,7 +15798,7 @@
    "date": "2026-11-15",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 11/15 (영상 1편)",
+   "title": "방콕·닝보 브이로그 — 카메라 쏘리",
    "caption": "",
    "tags": [
     "브이로그"
@@ -15777,7 +15820,7 @@
    "date": "2026-11-16",
    "platform": "fan",
    "kind": "video",
-   "title": "유튜브 — 11/16 (쇼츠 1편)",
+   "title": "방콕 팬미팅 MC 브이로그 (쇼츠) — 『검사실의 제안』",
    "caption": "",
    "tags": [
     "브이로그"
