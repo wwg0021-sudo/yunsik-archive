@@ -1172,9 +1172,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더를 브랜드별 사진·영상 박스 29건으로 재구성 · 42건 → 29건)" % len(ALL), len(ALL) == 543, len(ALL))
+check("기록 %d건 (앰배서더 29박스 + 애닉이엔티 같은 날 같은 화보 2건 병합)" % len(ALL), len(ALL) == 540, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 848, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 845, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1203,7 +1203,7 @@ check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL,
 check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
       len(plat_list(ALL, "xiaohongshu")) == 66 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
-      len(plat_list(ALL, "anicent")) == 30 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
+      len(plat_list(ALL, "anicent")) == 27 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("행사는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
