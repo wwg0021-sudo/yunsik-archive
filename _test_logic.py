@@ -1004,6 +1004,9 @@ out.ivRows = count(view.innerHTML, 'class="ivrow');
 out.ivTitle = String((view.innerHTML.match(/<span class="ivmedia">([^<]*)/) || ["", ""])[1]);
 out.ivDates = count(view.innerHTML, 'class="ivdate"');
 out.ivQn = count(view.innerHTML, 'class="ivqn"');
+out.ivThumbSrcs = [];
+(function(){ var re = /class="ivthumb" src="([^"]+)"/g, mm, hh = view.innerHTML;
+  while ((mm = re.exec(hh))) out.ivThumbSrcs.push(mm[1]); })();
 out.ivInfo = String(__registry["info"].innerHTML);
 out.ivChipPressed = __registry["chips"].innerHTML.indexOf('data-platform="interview" aria-pressed="true"') !== -1;
 var firstIv = String((view.innerHTML.match(/data-iv="([^"]+)"/) || ["", ""])[1]);
@@ -1192,6 +1195,9 @@ out.isubWantWr = IVW.length;
 out.isubWrOnly = true;
 IVV.forEach(function(it){ if (out.isubWrHtml.indexOf('data-iv="' + it.id + '"') !== -1) out.isubWrOnly = false; });
 out.isubWrHasWritten = IV_FIRST_WR ? out.isubWrHtml.indexOf('data-iv="' + IV_FIRST_WR + '"') !== -1 : false;
+out.isubWrThumbSrcs = [];
+(function(){ var re = /class="ivthumb" src="([^"]+)"/g, mm, hh = out.isubWrHtml;
+  while ((mm = re.exec(hh))) out.isubWrThumbSrcs.push(mm[1]); })();
 /* 서면 인터뷰 줄은 지금처럼 본문(Q&A)이 열린다 */
 __registry["view"]._h["click"](fake("[data-iv]", IV_FIRST_WR));
 out.isubWrBodyOpen = __registry["ivpost"].hidden === false;
@@ -2398,6 +2404,24 @@ check("서면 인터뷰 = %d편만 (영상 안 섮임)" % len(IV_WRITTEN),
 check("서면 인터뷰 줄은 Q&A 본문이 열리고 닫힘",
       result["isubWrBodyOpen"] is True and result["isubWrBodyClosed"] is True,
       (result["isubWrBodyOpen"], result["isubWrBodyClosed"]))
+IV_BY_ID_ = {i["id"]: i for i in (DATA.get("interviews") or [])}
+IV_COVER = {
+    "iv-2026-12-09-dazed-movie-edition": "assets/2026-11-26-dazed-cover-a.jpg",
+    "iv-2026-10-19-nylon": "assets/mag/nylonA_01.jpg",
+    "iv-2026-09-04-superelle": "assets/anicent/2026-08-23_DcaAuZ0D7nJ_01.jpg",
+}
+check("서면 인터뷰 3편 모두 표지 썸네일을 가짐 (12-13)",
+      all(IV_BY_ID_.get(i, {}).get("thumb") == t for i, t in IV_COVER.items()) and
+      all(i.get("thumb") for i in IV_WRITTEN),
+      {i["id"]: i.get("thumb") for i in IV_WRITTEN})
+check("표지 썸네일 = 그 잡지의 진짜 표지 파일 (파일 있음)",
+      all((ROOT / t).exists() for t in IV_COVER.values()),
+      [t for t in IV_COVER.values() if not (ROOT / t).exists()])
+check("인터뷰 목록 썸네일 5개 = 영상 2 + 서면 3",
+      len(result["ivThumbSrcs"]) == 5, result["ivThumbSrcs"])
+check("서면 인터뷰 줄에도 영상과 같은 썸네일이 보임",
+      sorted(result["isubWrThumbSrcs"]) == sorted(IV_COVER.values()),
+      result["isubWrThumbSrcs"])
 check("같은 버튼을 다시 누르면 전체로 돌아옴", result["isubToggleBack"] is True)
 check("영상 인터뷰 화면에 undefined/NaN 없음", result["isubVidBad"] is False)
 
