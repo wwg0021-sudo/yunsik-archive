@@ -369,6 +369,32 @@ out.plat = {};
   out.plat[pid] = { tiles: tilesOf(), mixed: mixed(pid), html: platHtml() };
 });
 
+/* 2b. 🎤 팬미팅 탭 맨 위 — 『검사실의 제안』 팬미팅 풀버전 9편 한 박스 */
+chip("fanmeeting");
+out.fmSecBoxes = count(view.innerHTML, 'class="rmsect fmfull"');
+out.fmSecCards = count(view.innerHTML, 'class="fmcard');
+out.fmSecFirst = view.innerHTML.indexOf('class="rmsect fmfull"') !== -1 &&
+  (view.innerHTML.indexOf('class="rmsect pbox"') === -1 ||
+   view.innerHTML.indexOf('class="rmsect fmfull"') < view.innerHTML.indexOf('class="rmsect pbox"'));
+out.fmSecHtml = String(view.innerHTML);
+out.fmSecNames = (view.innerHTML.match(/<h3 class="fmname">([^<]*)<\/h3>/g) || []).map(function(x){ return x.replace(/<[^>]*>/g, ''); });
+out.fmSecDates = (view.innerHTML.match(/<span class="fmdate">([^<]*)<\/span>/g) || []).map(function(x){ return x.replace(/<[^>]*>/g, ''); });
+out.fmSecDurs = (view.innerHTML.match(/<span class="fmdur">([^<]*)<\/span>/g) || []).map(function(x){ return x.replace(/<[^>]*>/g, ''); });
+out.fmSecBadges = (view.innerHTML.match(/<span class="fmbar"><i>([^<]*)<\/i>/g) || []).map(function(x){ return x.replace(/<[^>]*>/g, ''); });
+(function(){
+  var mm = /class="fmcard[^"]*"[^>]*data-shot="(\d+)"/.exec(view.innerHTML);
+  out.fmFirstIdx = mm ? Number(mm[1]) : -1;
+  if (mm){
+    __registry["view"]._h["click"](fake("[data-shot]", mm[1]));
+    out.fmLbOpen = __registry["lb"].hidden === false;
+    out.fmLbVid = lbFrameSrc();
+    out.fmLbLinks = String(__registry["lblinks"].innerHTML || "");
+    out.fmLbCap = String(__registry["lbcap"].textContent || "");
+    __registry["lbclose"]._h["click"]({ stopPropagation: function(){} });
+  }
+})();
+chip("all");
+
 /* 2c. 📚 잡지 — 이름별 박스 + 낱장 전체 펼침 + 정렬 토글 */
 function boxNames(html){
   return (html.match(/class="mboxname">[^<]*/g) || []).map(function(x){ return x.replace('class="mboxname">', ''); });
@@ -1130,9 +1156,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 547건 (556건에서 어반 소피스티케이션 10건을 1박스로 합침)", len(ALL) == 547, len(ALL))
-check("링크 814개 — 어반 10건을 합치며 겹친 Drive 폴더 링크 9개를 하나로",
-      sum(len(e["links"]) for e in ALL) == 814, sum(len(e["links"]) for e in ALL))
+check("기록 %d건 (556건 + 『검사실의 제안』 팬미팅 풀버전 9편)" % len(ALL), len(ALL) == 556, len(ALL))
+check("링크 %d개 — 어반 10건 병합 9개 정리 + 팬미팅 풀버전 9편이 2개씩" % sum(len(e["links"]) for e in ALL),
+      sum(len(e["links"]) for e in ALL) == 832, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1259,8 +1285,8 @@ check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
 for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Snack Paper", "데이즈드"):
     check("잡지에 %s" % name,
           any(name.lower() in (e["title"] + " " + " ".join(e["tags"])).lower() for e in MAG))
-check("팬미팅 %d건 — 공식 포스터·공지·무대" % len(FM),
-      len(FM) == 18 and all(e.get("author") for e in FM), len(FM))
+check("팬미팅 %d건 — 공식 포스터·공지·무대 + 풀버전 9편" % len(FM),
+      len(FM) == 27 and all(e.get("author") for e in FM), len(FM))
 check("팬미팅에 첫 단독 팬미팅 공지·선예매·방콕 발표",
       any("첫 단독 팬미팅" in e["title"] for e in FM) and
       any("선예매" in (e.get("caption") or "") or "선예매" in e["title"] for e in FM) and
@@ -1459,19 +1485,73 @@ print()
 print("[2] 개별 플랫폼 탭 — 정거장 상세와 같은 1열 풀폭 박스 (2026-12-12)")
 for pid in ("instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"):
     rows = plat_list(ALL, pid)
+    # section 으로 묶은 기록(팬미팅 풀버전 9편)은 탭 맨 위 한 박스(.rmsect fmfull)로 빠진다
+    plain = [e for e in rows if not (e.get("section") or "").strip()]
     got = result["plat"][pid]
     h = got["html"]
-    want_cards = sum(len(tl(e)) or 1 for e in rows)   # 사진 없는 기록은 대체 카드 1장
-    check("%s 박스 %d개 · [%s] 배지 · 날짜 · 사진 N장" % (PLABEL[pid], len(rows), PLABEL[pid]),
-          got["tiles"] == len(rows) and
-          h.count('<section class="rmsect pbox"') == len(rows) and
+    want_cards = sum(len(tl(e)) or 1 for e in plain)   # 사진 없는 기록은 대체 카드 1장
+    check("%s 박스 %d개 · [%s] 배지 · 날짜 · 사진 N장" % (PLABEL[pid], len(plain), PLABEL[pid]),
+          got["tiles"] == len(plain) and
+          h.count('<section class="rmsect pbox"') == len(plain) and
           ('<span class="rmpill"' in h and (">" + PLABEL[pid] + "</span>") in h) and
-          h.count('class="pboxdate"') == len(rows) and
-          h.count('class="rmrail"') == len(rows) and
+          h.count('class="pboxdate"') == len(plain) and
+          h.count('class="rmrail"') == len(plain) and
           h.count('class="rmcard') == want_cards and
           'class="igtile' not in h,
           (got["tiles"], h.count('class="pboxdate"'), h.count('class="rmrail"'), h.count('class="rmcard')))
     check("%s 탭에 다른 플랫폼 안 섞임" % PLABEL[pid], got["mixed"] == 0, got["mixed"])
+
+print()
+print("[2a] 🎤 팬미팅 탭 맨 위 — 『검사실의 제안』 팬미팅 풀버전 9편 (2026-12-12)")
+FULL = [e for e in FM if (e.get("section") or "").strip()]
+FULL_IDS = ["2026-08-09-youtube-GpoT7VPcZ3U", "2026-08-22-youtube-En7-nZ50E9o",
+            "2026-08-22-youtube-zp-ESYeNI3c", "2026-08-29-youtube-0s1n27ZbrKA",
+            "2026-09-05-youtube-YEr4EbJof0A", "2026-09-06-youtube-TrkM5alozIU",
+            "2026-10-18-youtube-ArhXuaxcSRs", "2026-10-31-youtube-USCSer8wcPU",
+            "2026-11-21-youtube-sN1Thrw-xBQ"]
+check("section 『검사실의 제안』 팬미팅 풀버전 = 9편",
+      len(FULL) == 9 and all(e.get("section") == "『검사실의 제안』 팬미팅 풀버전" for e in FULL),
+      len(FULL))
+check("9편 id — 8.09 마카오 1차 → 11.21 호치민",
+      sorted(e["id"] for e in FULL) == sorted(FULL_IDS),
+      sorted(set(FULL_IDS) - {e["id"] for e in FULL}))
+check("9편 모두 kind=video · 유튜브 링크 1편(본체) · embed 는 youtube/embed · 태그 1개",
+      all(e["kind"] == "video" and len(e.get("videos") or []) == 1 and
+          e["embed"].startswith("https://www.youtube.com/embed/") and
+          len(e.get("tags") or []) == 1 and e["tags"] == ["검사실의 제안"] and
+          e["thumbs"] == ["assets/youtube/%s.jpg" % e["videos"][0]["name"]] for e in FULL),
+      [(e["id"], e.get("tags")) for e in FULL])
+check("9편 모두 썸네일 파일이 저장소에 있음 (800px JPEG)",
+      all((ROOT / t).is_file() for e in FULL for t in tl(e)),
+      [t for e in FULL for t in tl(e) if not (ROOT / t).is_file()])
+check("9편 길이(초)가 원제·설명과 일치",
+      [f["videos"][0]["dur"] for f in sorted(FULL, key=lambda e: (e["date"], e.get("time") or ""))] ==
+      [4439, 6500, 7382, 6371, 5665, 5867, 6001, 6432, 6165],
+      [f["videos"][0]["dur"] for f in sorted(FULL, key=lambda e: (e["date"], e.get("time") or ""))])
+check("팬미팅 탭 맨 위 = 섹션 박스 1개 · 칸 9장 · 섹션 뒤에 기존 기록 18박스",
+      result["fmSecBoxes"] == 1 and result["fmSecCards"] == 9 and
+      result["fmSecFirst"] is True and result["plat"]["fanmeeting"]["tiles"] == 18,
+      (result["fmSecBoxes"], result["fmSecCards"], result["fmSecFirst"], result["plat"]["fanmeeting"]["tiles"]))
+check("섹션 머리 = 『검사실의 제안』 팬미팅 풀버전 · 영상 9편 · 유튜브",
+      result["fmSecNames"] == ["『검사실의 제안』 팬미팅 풀버전"] and
+      "영상 9편 · 유튜브" in result["fmSecHtml"] and
+      "2026.08.09 → 2026.11.21" in result["fmSecHtml"],
+      result["fmSecNames"])
+check("칸마다 날짜·길이·회차 이름 (08.09 → 11.21 · 1:13:59 → 1:42:45)",
+      result["fmSecDates"] == ["08.09", "08.22", "08.22", "08.29", "09.05", "09.06",
+                               "10.18", "10.31", "11.21"] and
+      result["fmSecDurs"] == ["1:13:59", "1:48:20", "2:03:02", "1:46:11", "1:34:25",
+                              "1:37:47", "1:40:01", "1:47:12", "1:42:45"] and
+      result["fmSecBadges"] == ["마카오 1차", "서울 14:00", "서울 19:00", "방콕 1차", "홍콩 1일차",
+                                "홍콩 2일차", "마카오 앵콜", "방콕 앵콜", "호치민"],
+      (result["fmSecDates"], result["fmSecDurs"], result["fmSecBadges"]))
+check("첫 칸을 누르면 아카이브 안에서 유튜브 임베드가 열림 (GpoT7VPcZ3U)",
+      result["fmLbOpen"] is True and "youtube.com/embed/GpoT7VPcZ3U" in (result["fmLbVid"] or ""),
+      (result["fmLbOpen"], result["fmLbVid"]))
+check("크게 보기에 ‘유튜브에서 보기’ 원문 링크가 함께 있음",
+      "유튜브에서 보기" in (result["fmLbLinks"] or "") and
+      "youtube.com/watch?v=GpoT7VPcZ3U" in (result["fmLbLinks"] or ""),
+      result["fmLbLinks"])
 xhs = result["plat"]["xiaohongshu"]
 check("샤오홍슈 탭 %d개 — 빈 안내 문구 없음" % len(plat_list(ALL, "xiaohongshu")),
       xhs["tiles"] == len(plat_list(ALL, "xiaohongshu")) and "샤오홍슈 게시물이 아직 없어요" not in xhs["html"], xhs["tiles"])

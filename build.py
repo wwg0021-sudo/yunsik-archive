@@ -75,6 +75,12 @@ def load():
             fail("entries 항목에 caption 키 없음: %r" % e.get("id"))
         if not isinstance(e["caption"], str):
             fail("caption 은 문자열이어야 합니다(없으면 \"\"): %s" % e["id"])
+        # section: 탭 맨 위에 한 박스로 묶을 묶음 이름 (지금은 팬미팅 탭의 풀버전 9편)
+        if "section" in e:
+            if not isinstance(e["section"], str) or not e["section"].strip():
+                fail("section 은 묶음 이름 문자열이어야 합니다(없으면 키를 빼세요): %s" % e["id"])
+            if not (e.get("thumbs") or e.get("thumb")):
+                fail("section 으로 묶는 기록에는 썸네일이 있어야 합니다: %s" % e["id"])
         # 중국어·영어 원문 아래에 붙는 한국어 번역 (있으면 원문은 그대로 둔다)
         if "captionKo" in e:
             ko = e["captionKo"]
