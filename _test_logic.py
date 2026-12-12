@@ -1172,9 +1172,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 27박스)" % len(ALL), len(ALL) == 538, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 27박스)" % len(ALL), len(ALL) == 540, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 841, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 869, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1496,7 +1496,7 @@ check("전체보기(all)에 앰배서더 기록이 그대로 (%d건)" % result["
       result["allHasAmb"] == result["allAmbWant"] and result["allAmbWant"] > 0,
       (result["allHasAmb"], result["allAmbWant"]))
 check("행사(promo) 탭에는 행사·매체 게시물만 — 브랜드 공식 광고 없음",
-      len(plat_list(ALL, "promo")) == 10 and not any("brand" in e for e in plat_list(ALL, "promo")),
+      len(plat_list(ALL, "promo")) == 12 and not any("brand" in e for e in plat_list(ALL, "promo")),
       len(plat_list(ALL, "promo")))
 URBAN_IDS = ["2026-12-09-us-holiday-emoz", "2026-12-09-us-holiday-hiphye", "2026-12-09-us-holiday-halcyon",
              "2026-12-09-us-holiday-halcyon-30s", "2026-12-09-us-holiday-haokoreamag", "2026-12-09-us-holiday-coli-01",
@@ -1989,8 +1989,10 @@ print()
 print("[21] 📢 행사 탭 — 같은 주제·같은 날짜는 1박스로 (2026-12-12)")
 MERGED = [e for e in plat_list(ALL, "promo") if e.get("merged")]
 URB = [e for e in MERGED if e["id"] == "2026-12-09-urban-sofistication-holiday"]
-check("행사 탭에 합친 박스 %d개 — 12.09 어반 소피스티케이션 홀리데이" % len(MERGED),
-      [e["id"] for e in MERGED] == ["2026-12-09-urban-sofistication-holiday"], [e["id"] for e in MERGED])
+check("행사 탭에 합친 박스 %d개 — 12.09 어반 · 11.01 프라이웰 닝보 · 11.14 리켄 살롱" % len(MERGED),
+      sorted(e["id"] for e in MERGED) == sorted(["2026-12-09-urban-sofistication-holiday",
+                                                 "2026-11-01-freiol-ningbo-event",
+                                                 "2026-11-14-leecn-perfume-salon"]), [e["id"] for e in MERGED])
 if URB:
     u = URB[0]
     th = tl(u)
