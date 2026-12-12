@@ -28,6 +28,7 @@
 DOM은 최소 스텁으로 대신하고, 렌더 결과 HTML을 세어 확인한다.
 """
 import json
+import os
 import pathlib
 import re
 import sys
@@ -1320,9 +1321,18 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리)" % len(ALL), len(ALL) == 620, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리)" % len(ALL), len(ALL) == 612, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1047, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1035, sum(len(e["links"]) for e in ALL))
+REMOVED_8 = ["2026-11-25-kakaotalk-emoticon", "2026-09-27-weibo-5347874583612581",
+             "2026-09-07-weibo-5340576522178756", "2026-08-20-weibo-5334011182319620",
+             "2026-07-31-weibo-5326782052173197", "2026-07-30-weibo-5326461360935684",
+             "2026-07-29-weibo-5325988426680658", "2026-09-06-youtube-mag"]
+check("12-13 지정 8건(카카오 이모티콘·웨이보 글 6건·유튜브 쇼츠)은 아카이브에서 빠짐",
+      not any(i in {e["id"] for e in ALL} for i in REMOVED_8),
+      [i for i in REMOVED_8 if i in {e["id"] for e in ALL}])
+check("빠진 8건의 썸네일 파일도 남지 않음 (assets/youtube/jKnLoH_UrL0.jpg)",
+      not os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets/youtube/jKnLoH_UrL0.jpg")))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1465,19 +1475,19 @@ check("12-04 〈영원의 밤〉 예고편은 촬영 탭 — 행사 탭에 남�
 WB_MIDS = [l["url"].rstrip("/").split("/")[-1] for e in WB for l in e["links"]
            if "weibo.com/9118458188/" in l["url"]]
 check("웨이보 %d건 — 링크가 모두 웨이보 원문(9118458188)" % len(WB),
-      len(WB) == 86 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
+      len(WB) == 80 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
                             for e in WB), len(WB))
 check("웨이보 = 게시물 하나에 기록 하나 (두 글을 한 기록으로 합치지 않음)",
-      len(WB_MIDS) == 86 and len(set(WB_MIDS)) == 86, (len(WB_MIDS), len(set(WB_MIDS))))
+      len(WB_MIDS) == 80 and len(set(WB_MIDS)) == 80, (len(WB_MIDS), len(set(WB_MIDS))))
 check("웨이보 제목은 윤식이 본문 한 줄 — ‘웨이보 — …’ 접두·중복 날짜 없음",
       not any(e["title"].startswith("웨이보 —") or "웨이보 —" in e["title"] for e in WB) and
       not any(re.match(r"^\d{1,2}/\d{1,2}\s", e["title"]) for e in WB) and
-      len({e["title"] for e in WB}) == 86,
+      len({e["title"] for e in WB}) == 80,
       [e["title"][:24] for e in WB if e["title"].startswith("웨이보")])
-check("웨이보에 영상 26·사진 54·글 6 (본인 계정 전체)",
+check("웨이보에 영상 26·사진 54·글 0 (글 6건은 12-13 지정 8건으로 삭제)",
       len([e for e in WB if e["kind"] == "video"]) == 26 and
       len([e for e in WB if e["kind"] == "photo"]) == 54 and
-      len([e for e in WB if e["kind"] == "news"]) == 6,
+      len([e for e in WB if e["kind"] == "news"]) == 0,
       [e["kind"] for e in WB].count("video"))
 check("웨이보 영상 26편 — 전부 Drive /preview 인라인 재생 연결",
       all("drive.google.com/file/d/" in (v.get("embed") or "") and (v.get("videoUrl") or "")
@@ -1487,20 +1497,20 @@ check("웨이보 영상 26편 — 전부 Drive /preview 인라인 재생 연결"
 check("웨이보 9/26 상하이 글과 9/27 창사 글이 각각 따로",
       any(e["date"] == "2026-09-26" and "상하이" in e["title"] for e in WB) and
       any(e["date"] == "2026-09-27" and "창사" in e["title"] for e in WB) and
-      len([e for e in WB if e["date"] in ("2026-09-26", "2026-09-27")]) == 3,
+      len([e for e in WB if e["date"] in ("2026-09-26", "2026-09-27")]) == 2,
       [(e["date"], e["title"][:16]) for e in WB if e["date"].startswith("2026-09-2")])
-check("웨이보 리포스트 4건 — 원문 계정 표기",
-      len([e for e in WB if any("리포스트 원문" in l["label"] for l in e["links"])]) == 4,
+check("웨이보 리포스트 0건 — 4건 모두 12-13 삭제 대상이었음",
+      len([e for e in WB if any("리포스트 원문" in l["label"] for l in e["links"])]) == 0,
       len([e for e in WB if any("리포스트 원문" in l["label"] for l in e["links"])]))
 
 print()
 print("[1c-1] 💬 웨이보 탭 — 3열 사진 격자 + 전체·사진·영상 갈래 (2026-12-13)")
 check("웨이보 탭 = 3열 격자 칸 %d개 · 1열 박스 0개" % result["wbTiles"],
-      result["wbTiles"] == 86 and result["wbBoxes"] == 0,
+      result["wbTiles"] == 80 and result["wbBoxes"] == 0,
       (result["wbTiles"], result["wbBoxes"]))
 check("칸마다 날짜(MM.DD) %d개 · 장수 배지 %d개 · ▶ 배지 %d개" % (
           result["wbDates"], result["wbMulti"], result["wbPlay"]),
-      result["wbDates"] == 86 and result["wbMulti"] == 53 and result["wbPlay"] == 26,
+      result["wbDates"] == 80 and result["wbMulti"] == 53 and result["wbPlay"] == 26,
       (result["wbDates"], result["wbMulti"], result["wbPlay"]))
 WB_NEWEST = max(WB, key=lambda e: (e["date"], e.get("time") or ""))["id"]
 check("첫 칸 = 최신 웨이보 게시물 (12-11 가면 뒤의 진실)",
@@ -1514,12 +1524,12 @@ check("‘영상’을 누르면 영상 %d칸만 (전부 ▶)" % result["wbVideo
 check("‘사진’을 누르면 사진 %d칸만 (▶ 없음)" % result["wbPhotoTiles"],
       result["wbPhotoTiles"] == 54 and result["wbPhotoPlay"] == 0,
       (result["wbPhotoTiles"], result["wbPhotoPlay"]))
-check("텍스트만 있는 칸(5건 리포스트·라이브)에도 날짜 배지가 붙는다 — 사진 칸과 같은 모양",
-      result["wbDates"] == 86)
-check("‘전체’로 돌아오면 다시 86칸", result["wbBackTiles"] == 86, result["wbBackTiles"])
+check("텍스트만 있는 칸이 사라진 뒤에도 칸마다 날짜 배지가 붙는다 — 사진 칸과 같은 모양",
+      result["wbDates"] == 80)
+check("‘전체’로 돌아오면 다시 80칸", result["wbBackTiles"] == 80, result["wbBackTiles"])
 check("웨이보 격자에 undefined/NaN 없음", result["wbBad"] is False)
 check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
-      len(MAG) == 40 and all(e.get("author") for e in MAG), len(MAG))
+      len(MAG) == 39 and all(e.get("author") for e in MAG), len(MAG))
 _PW = {e["id"]: e["title"] for e in MAG if e["id"] in ("2026-08-30-youtube-mag", "2026-08-31-youtube-mag")}
 check("파워서클 영상 2건 제목 = ‘파워서클 비하인드’ · ‘파워서클 인터뷰’ (날짜만짜리 제목 아님, 12-13)",
       _PW == {"2026-08-30-youtube-mag": "파워서클 비하인드",
@@ -1722,7 +1732,7 @@ check("전체보기(all)에 앰배서더 기록이 그대로 (%d건)" % result["
       result["allHasAmb"] == result["allAmbWant"] and result["allAmbWant"] > 0,
       (result["allHasAmb"], result["allAmbWant"]))
 check("행사(promo) 탭에는 행사·매체 게시물만 — 브랜드 공식 광고 없음",
-      len(plat_list(ALL, "promo")) == 6 and not any("brand" in e for e in plat_list(ALL, "promo")),
+      len(plat_list(ALL, "promo")) == 5 and not any("brand" in e for e in plat_list(ALL, "promo")),
       len(plat_list(ALL, "promo")))
 URBAN_IDS = ["2026-12-09-us-holiday-emoz", "2026-12-09-us-holiday-hiphye", "2026-12-09-us-holiday-halcyon",
              "2026-12-09-us-holiday-halcyon-30s", "2026-12-09-us-holiday-haokoreamag", "2026-12-09-us-holiday-coli-01",

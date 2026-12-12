@@ -10367,30 +10367,6 @@
    "thumb": "assets/youtube/6feNwCs_NuM.jpg"
   },
   {
-   "id": "2026-09-06-youtube-mag",
-   "date": "2026-09-06",
-   "platform": "magazine",
-   "kind": "video",
-   "title": "유튜브 — 9/6 (쇼츠 1편)",
-   "caption": "",
-   "tags": [
-    "Snack Paper"
-   ],
-   "links": [
-    {
-     "label": "유튜브 · [김윤식/박시우] Snack Paper 샤오홍슈 260906 - #김윤식 #박시우 #검사실의제안 #thepr",
-     "url": "https://www.youtube.com/shorts/jKnLoH_UrL0"
-    }
-   ],
-   "author": "안고독한 김윤식",
-   "handle": "유튜브 · 단톡방 공유 클립",
-   "thumbs": [
-    "assets/youtube/jKnLoH_UrL0.jpg"
-   ],
-   "thumb": "assets/youtube/jKnLoH_UrL0.jpg",
-   "magazine": "SnackPaper"
-  },
-  {
    "id": "2026-09-07-anicent-Dc-AE1WT_sG",
    "date": "2026-09-07",
    "time": "11:07",
@@ -16534,27 +16510,6 @@
     "assets/insta/2026-11-25_DgMG3hBiEPU_03.jpg"
    ],
    "thumb": "assets/insta/2026-11-25_DgMG3hBiEPU_01.jpg"
-  },
-  {
-   "id": "2026-11-25-kakaotalk-emoticon",
-   "date": "2026-11-25",
-   "platform": "promo",
-   "kind": "news",
-   "title": "김윤식 카카오톡 이모티콘 출시",
-   "caption": "",
-   "tags": [
-    "이모티콘"
-   ],
-   "links": [
-    {
-     "label": "카카오 이모티콘샵",
-     "url": "https://e.kakao.com/"
-    }
-   ],
-   "thumbs": [],
-   "thumb": null,
-   "author": "카카오 이모티콘샵",
-   "handle": "카카오톡"
   },
   {
    "id": "2026-11-25-rockingzoo-live",
@@ -22919,27 +22874,6 @@
    "embed": "https://drive.google.com/file/d/1-Reehvf2D8HUuFRVkPJCWoEBiOaE7XSG/preview"
   },
   {
-   "id": "2026-07-29-weibo-5325988426680658",
-   "date": "2026-07-29",
-   "time": "13:07",
-   "platform": "weibo",
-   "kind": "news",
-   "title": "영상으로 첫 인사",
-   "caption": "http://t.cn/AXChSrwJ",
-   "tags": [
-    "첫 글"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (07-29 12:07 베이징)",
-     "url": "https://weibo.com/9118458188/5325988426680658"
-    }
-   ],
-   "author": "김윤식",
-   "handle": "웨이보 @金允植_KimYoonSik_",
-   "captionKo": "웨이보에 처음 올린 자동 게시물 — 영상 링크 한 줄만 올라갔어요."
-  },
-  {
    "id": "2026-07-29-weibo-5325989066575867",
    "date": "2026-07-29",
    "time": "13:10",
@@ -23053,56 +22987,6 @@
     "assets/weibo/20260730_1341_5326359419162118_09.jpg"
    ],
    "thumb": "assets/weibo/20260730_1341_5326359419162118_01.jpg"
-  },
-  {
-   "id": "2026-07-30-weibo-5326461360935684",
-   "date": "2026-07-30",
-   "time": "20:26",
-   "platform": "weibo",
-   "kind": "news",
-   "title": "같이 놀러 가요😎 (微博韩流 리포스트)",
-   "caption": "一起来玩吧😎",
-   "tags": [
-    "리포스트"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (07-30 19:26 베이징)",
-     "url": "https://weibo.com/9118458188/5326461360935684"
-    },
-    {
-     "label": "리포스트 원문 (@微博韩流)",
-     "url": "https://m.weibo.cn/status/5326447918975204"
-    }
-   ],
-   "author": "김윤식",
-   "handle": "웨이보 @金允植_KimYoonSik_",
-   "captionKo": "같이 놀러 가요😎 — 웨이보 韩流 계정이 올린 김윤식 초공(초话) 예고를 리포스트했어요."
-  },
-  {
-   "id": "2026-07-31-weibo-5326782052173197",
-   "date": "2026-07-31",
-   "time": "17:41",
-   "platform": "weibo",
-   "kind": "news",
-   "title": "필가로 맨과 시우, 함께 만나요! 많이 기대해 주세요🫶",
-   "caption": "在@费加罗男士 和@parksiwoo朴时宇 一起与大家相见。 大家多多期待吧🫶😽",
-   "tags": [
-    "화보"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (07-31 16:41 베이징)",
-     "url": "https://weibo.com/9118458188/5326782052173197"
-    },
-    {
-     "label": "리포스트 원문 (@费加罗男士)",
-     "url": "https://m.weibo.cn/status/5326741707169544"
-    }
-   ],
-   "author": "김윤식",
-   "handle": "웨이보 @金允植_KimYoonSik_",
-   "captionKo": "필가로 맨(@费加罗男士)에서 박시우와 함께 만나요. 많이 기대해 주세요🫶😽"
   },
   {
    "id": "2026-08-04-weibo-5328221862367077",
@@ -23535,31 +23419,6 @@
     "assets/weibo/20260819_1820_5333677202741687_09.jpg"
    ],
    "thumb": "assets/weibo/20260819_1820_5333677202741687_01.jpg"
-  },
-  {
-   "id": "2026-08-20-weibo-5334011182319620",
-   "date": "2026-08-20",
-   "time": "16:27",
-   "platform": "weibo",
-   "kind": "news",
-   "title": "바퀴벌레가 되지 말아줘😂 (搜狐韩娱 리포스트)",
-   "caption": "바퀴벌레가 되지 말아줘😂",
-   "tags": [
-    "리포스트"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (08-20 15:27 베이징)",
-     "url": "https://weibo.com/9118458188/5334011182319620"
-    },
-    {
-     "label": "리포스트 원문 (@搜狐韩娱)",
-     "url": "https://m.weibo.cn/status/5333943793487139"
-    }
-   ],
-   "author": "김윤식",
-   "handle": "웨이보 @金允植_KimYoonSik_",
-   "captionKo": "바퀴벌레가 되지 말아줘😂 — 搜狐韩娱가 올린 〈오늘은 NG 없이〉 33분 인터뷰 영상을 리포스트했어요."
   },
   {
    "id": "2026-08-21-weibo-5334291334824458",
@@ -24448,31 +24307,6 @@
    ]
   },
   {
-   "id": "2026-09-07-weibo-5340576522178756",
-   "date": "2026-09-07",
-   "time": "19:15",
-   "platform": "weibo",
-   "kind": "news",
-   "title": "즐겁게 촬영했어요! 다들 즐겁게 봐 주세요🩵 (曹璐caolu 리포스트)",
-   "caption": "很愉快的进行了拍摄！请大家也开心地观看吧🩵",
-   "tags": [
-    "리포스트"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (09-07 18:15 베이징)",
-     "url": "https://weibo.com/9118458188/5340576522178756"
-    },
-    {
-     "label": "리포스트 원문 (@曹璐caolu)",
-     "url": "https://m.weibo.cn/status/5340544479526966"
-    }
-   ],
-   "author": "김윤식",
-   "handle": "웨이보 @金允植_KimYoonSik_",
-   "captionKo": "즐겁게 촬영했어요! 다들 즐겁게 봐 주세요🩵 — 曹璐가 진행한 〈曹room〉 인터뷰를 리포스트했어요."
-  },
-  {
    "id": "2026-09-09-weibo-5341261814039962",
    "date": "2026-09-09",
    "time": "16:38",
@@ -24768,27 +24602,6 @@
     "assets/weibo/20260927_1920_5347825597808694_09.jpg"
    ],
    "thumb": "assets/weibo/20260927_1920_5347825597808694_01.jpg"
-  },
-  {
-   "id": "2026-09-27-weibo-5347874583612581",
-   "date": "2026-09-27",
-   "time": "22:35",
-   "platform": "weibo",
-   "kind": "news",
-   "title": "라이브 방송 시작했어요, 빨리 보러 와요",
-   "caption": "我在#微博直播#开播啦，快来看看吧",
-   "tags": [
-    "라이브"
-   ],
-   "links": [
-    {
-     "label": "웨이보 원문 (09-27 21:35 베이징)",
-     "url": "https://weibo.com/9118458188/5347874583612581"
-    }
-   ],
-   "author": "김윤식",
-   "handle": "웨이보 @金允植_KimYoonSik_",
-   "captionKo": "웨이보 라이브로 방송을 시작했어요, 빨리 보러 와요!"
   },
   {
    "id": "2026-09-30-weibo-5348803134625459",
