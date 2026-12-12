@@ -1124,6 +1124,32 @@ out.subToggleBack = String(__registry["instasub"].innerHTML || "").indexOf('data
 chip("all");
 out.subHiddenElsewhere = __registry["instasub"].hidden === true;
 
+/* 24. 📕 샤오홍슈 서브 탭 — 전체 · 이미지 · 영상 (2026-12-13) */
+function xsub(v){ __registry["instasub"]._h["click"](fake("[data-subtab]", v)); }
+chip("xiaohongshu");
+out.xsubHtml = String(__registry["instasub"].innerHTML || "");
+out.xsubShown = __registry["instasub"].hidden === false;
+out.xsubAllTiles = tilesOf();
+out.xsubAllPressed = out.xsubHtml.indexOf('data-subtab="" aria-pressed="true"') !== -1;
+out.xsubHasInstaLabel = out.xsubHtml.indexOf("게시글") !== -1 || out.xsubHtml.indexOf("릴스") !== -1;
+xsub("video");
+out.xsubVidHtml = String(view.innerHTML);
+out.xsubVidTiles = tilesOf();
+out.xsubVidBar = String(__registry["instasub"].innerHTML || "");
+out.xsubVidHasVideo = out.xsubVidHtml.indexOf('data-post="' + XSVIDPOST + '"') !== -1;
+out.xsubVidMixed = 0;
+XSIMGIDS.forEach(function(id){ if (out.xsubVidHtml.indexOf('data-post="' + id + '"') !== -1) out.xsubVidMixed++; });
+out.xsubVidBad = out.xsubVidHtml.indexOf("undefined") !== -1 || out.xsubVidHtml.indexOf("NaN") !== -1;
+xsub("image");
+out.xsubImgHtml = String(view.innerHTML);
+out.xsubImgTiles = tilesOf();
+out.xsubImgHasVideo = out.xsubImgHtml.indexOf('data-post="' + XSVIDPOST + '"') !== -1;
+xsub("image");   /* 같은 버튼을 다시 누르면 전체 */
+out.xsubToggleBack = String(__registry["instasub"].innerHTML || "").indexOf('data-subtab="" aria-pressed="true"') !== -1;
+chip("weibo");
+out.xsubHiddenElsewhere = __registry["instasub"].hidden === true;
+chip("all");
+
 JSON.stringify(out);
 """
 
@@ -1198,6 +1224,11 @@ harness = harness.replace("HIDE_KEY", json.dumps("yunsik_hidden_v1"))
 harness = harness.replace("HIDE_HEAD", json.dumps("윤식 아카이브 삭제 요청:"))
 harness = harness.replace("REEL_IDS", json.dumps([e["id"] for e in REELS]))
 harness = harness.replace("REEL_ID", json.dumps(REELS[0]["id"]))
+XHS = [e for e in ALL if e["platform"] == "xiaohongshu"]
+XHS_VID = [e for e in XHS if e.get("videos")]
+XHS_IMG = [e for e in XHS if not e.get("videos")]
+harness = harness.replace("XSIMGIDS", json.dumps([e["id"] for e in XHS_IMG]))
+harness = harness.replace("XSVIDPOST", json.dumps(XHS_VID[0]["id"]))
 
 HIDE = [e for e in FAN if len(tl(e)) == 2][0]
 HIDE_KEY = "yunsik_hidden_v1"
@@ -1226,9 +1257,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스)" % len(ALL), len(ALL) == 619, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리)" % len(ALL), len(ALL) == 620, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1046, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1047, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1257,7 +1288,7 @@ check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL,
 check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
       len(plat_list(ALL, "xiaohongshu")) == 66 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
-      len(plat_list(ALL, "anicent")) == 27 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
+      len(plat_list(ALL, "anicent")) == 28 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("행사는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
@@ -2180,6 +2211,59 @@ check("게시글 = 릴스 아닌 %d건 (릴스 섞이지 않음)" % (len(IG) - l
       (result["subPostTiles"], len(IG) - len(REELS)))
 check("같은 버튼을 다시 누르면 전체로 돌아옴", result["subToggleBack"] is True)
 check("서브 탭 화면에 undefined/NaN 없음", result["subPostBad"] is False)
+
+
+print()
+print("[24] 📕 샤오홍슈 서브 탭 — 전체 · 이미지 · 영상 (2026-12-13)")
+check("샤오홍슈 탭에서도 서브 탭 줄이 보이고 다른 탭에서는 숨김",
+      result["xsubShown"] is True and result["xsubHiddenElsewhere"] is True,
+      (result["xsubShown"], result["xsubHiddenElsewhere"]))
+check("인스타식 게시글·릴스 라벨이 아니라 이미지·영상 라벨",
+      result["xsubHasInstaLabel"] is False, result["xsubHtml"])
+check("버튼 세 개 — 전체 %d · 이미지 %d · 영상 %d" % (len(XHS), len(XHS_IMG), len(XHS_VID)),
+      ('>전체<span class="n">%d</span>' % len(XHS)) in result["xsubHtml"] and
+      ('>이미지<span class="n">%d</span>' % len(XHS_IMG)) in result["xsubHtml"] and
+      ('>영상<span class="n">%d</span>' % len(XHS_VID)) in result["xsubHtml"],
+      result["xsubHtml"])
+check("기본은 ‘전체’가 눌린 상태", result["xsubAllPressed"] is True)
+check("전체 = 샤오홍슈 %d건 전부" % len(XHS), result["xsubAllTiles"] == len(XHS),
+      "%s vs %s" % (result["xsubAllTiles"], len(XHS)))
+check("영상 = %d건만 (사진 글 %d건 섞이지 않음 · 예: %s)" % (len(XHS_VID), result["xsubVidMixed"], XHS_VID[0]["id"]),
+      result["xsubVidTiles"] == len(XHS_VID) and result["xsubVidHasVideo"] is True and
+      result["xsubVidMixed"] == 0 and
+      ('data-subtab="video" aria-pressed="true"') in result["xsubVidBar"],
+      (result["xsubVidTiles"], result["xsubVidMixed"]))
+check("이미지 = 사진 글 %d건 (영상 글 없음)" % len(XHS_IMG),
+      result["xsubImgTiles"] == len(XHS_IMG) and result["xsubImgHasVideo"] is False,
+      (result["xsubImgTiles"], len(XHS_IMG)))
+check("같은 버튼을 다시 누르면 전체로 돌아옴", result["xsubToggleBack"] is True)
+check("샤오홍슈 영상 화면에 undefined/NaN 없음", result["xsubVidBad"] is False)
+
+print()
+print("[24b] 📕 샤오홍슈 제목 정비 · 애닉 10/19 영상 3편 · 9/26 분리 (2026-12-13)")
+import re as _re
+check("샤오홍슈 66건 제목에 ‘샤오홍슈 —’ 머리말 없음",
+      all(not e["title"].startswith("샤오홍슈") for e in XHS) and
+      all("샤오홍슈 —" not in e["title"] for e in XHS))
+check("샤오홍슈 제목에 중복 날짜(M/D) 없음",
+      all(not _re.search(r"\b\d{1,2}/\d{1,2}\b", e["title"]) for e in XHS),
+      [e["title"] for e in XHS if _re.search(r"\b\d{1,2}/\d{1,2}\b", e["title"])])
+_by = {e["id"]: e for e in ALL}
+cover = _by["2026-10-19-anicent-nylon-cover"]
+_drive = [v for v in cover.get("videos") or [] if "drive.google.com/file/d/" in (v.get("embed") or "")]
+check("애닉 10/19 NYLON 커버 = 영상 3편 모두 드라이브 인라인 재생",
+      cover["kind"] == "video" and len(cover.get("videos") or []) == 3 and len(_drive) == 3,
+      (cover["kind"], len(cover.get("videos") or []), len(_drive)))
+check("애닉 10/19 영상 썸네일이 카드 사진과 1:1로 이어짐",
+      [v.get("thumb") for v in cover["videos"]] == cover["thumbs"], cover.get("thumbs"))
+_0926 = [e for e in ALL if e["date"] == "2026-09-26" and e["platform"] == "anicent"]
+_0924 = [e for e in ALL if e["date"] == "2026-09-24" and e["platform"] == "anicent"]
+check("9/26 XCrossOver = 9/26(7장) · 9/24(5장) 두 게시물로 분리",
+      len(_0924) == 1 and len(_0926) == 1 and
+      len(_0926[0]["thumbs"]) == 7 and len(_0924[0]["thumbs"]) == 5 and
+      "DdvIFOhkTdw" in _0926[0]["links"][0]["url"] and "DdvIHFVkQbP" in _0924[0]["links"][0]["url"] and
+      not any(e.get("merged") for e in _0926 + _0924),
+      ([e["id"] for e in _0926], [e["id"] for e in _0924]))
 
 
 print()
