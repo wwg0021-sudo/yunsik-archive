@@ -1172,9 +1172,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 22박스)" % len(ALL), len(ALL) == 537, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 24박스)" % len(ALL), len(ALL) == 535, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 839, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 835, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1453,10 +1453,10 @@ check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0,
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
       ".rmcard .vtag{" in HTML and ".rmcard .vtag svg{width:12px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
-      len(AMB) == 26 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
+      len(AMB) == 24 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
 check("앰배서더 브랜드 13 = 공식 계정에서 윤식 사진·영상을 확인한 브랜드 (LEECN莉肯 샤오홍슈 공식 계정 포함)",
       {"SnackPaper", "SEROVA", "녹색동행 교통카드", "Mooekiss", "ROCKINGZOO", "XCrossOver", "MARIE DALGAR",
-       "Spes", "Aarye", "Jmoon (极萌)", "SANSHI", "freiol", "LEECN (莉肯)"} == set(AMB_BRANDS), AMB_BRANDS)
+       "Spes", "Aarye", "Jmoon", "SANSHI", "freiol", "LEECN"} == set(AMB_BRANDS), AMB_BRANDS)
 check("앰배서더 이름표 = 브랜드별 · 최신순 · 낱장 전부",
       result["ambBoxes"] == AMB_ST["boxes"] and result["ambNames"] == AMB_ST["names"] and
       result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] + AMB_ST["nil"] and
@@ -1705,7 +1705,7 @@ check("정거장별 기록 수 = archive.json 규칙 매칭",
 check("기록 %d건이 정거장에 붙음 (겹친 기록 %d건)" % (len(ROUTE_SEEN), dup_n), len(ROUTE_SEEN) > 150)
 check("기록 있는 정거장 %d개 · 기록 없는 정거장 %d개" %
       (len([n for n in ROUTE_COUNTS.values() if n]), len([n for n in ROUTE_COUNTS.values() if not n])),
-      len([n for n in ROUTE_COUNTS.values() if not n]) == 2,
+      len([n for n in ROUTE_COUNTS.values() if not n]) == 1,
       sorted([k for k, v in ROUTE_COUNTS.items() if not v]))
 check("대표 사진 %d개 · 빈 자리 %d개" % (thumb_n, 37 - thumb_n),
       result["routeShotImgs"] == thumb_n and result["routeBlank"] == 37 - thumb_n and result["routeShots"] == 37,
