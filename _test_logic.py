@@ -1172,9 +1172,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 18박스)" % len(ALL), len(ALL) == 529, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 22박스)" % len(ALL), len(ALL) == 533, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 823, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 831, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1453,10 +1453,10 @@ check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0,
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
       ".rmcard .vtag{" in HTML and ".rmcard .vtag svg{width:12px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
-      len(AMB) == 18 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 12, AMB_BRANDS)
-check("앰배서더 브랜드 12 = 공식 계정에서 윤식 사진·영상을 확인한 브랜드 (LEECN은 공식 계정 게시물 없음)",
+      len(AMB) == 22 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
+check("앰배서더 브랜드 13 = 공식 계정에서 윤식 사진·영상을 확인한 브랜드 (LEECN莉肯 샤오홍슈 공식 계정 포함)",
       {"SnackPaper", "SEROVA", "绿色出行交通卡", "Mooekiss", "ROCKINGZOO", "XCrossOver", "MARIE DALGAR",
-       "Spes", "Aarye", "Jmoon (极萌)", "SANSHI", "freiol"} == set(AMB_BRANDS), AMB_BRANDS)
+       "Spes", "Aarye", "Jmoon (极萌)", "SANSHI", "freiol", "LEECN (莉肯)"} == set(AMB_BRANDS), AMB_BRANDS)
 check("앰배서더 이름표 = 브랜드별 · 최신순 · 낱장 전부",
       result["ambBoxes"] == AMB_ST["boxes"] and result["ambNames"] == AMB_ST["names"] and
       result["ambTiles"] == AMB_ST["photos"] + AMB_ST["videos"] + AMB_ST["nil"] and
@@ -1477,8 +1477,8 @@ check("앰배서더 박스 제목 = '날짜 · 제목' ('(사진 N장)' 꼬리 �
       len(result["ambTitles"]) == len(AMB) and
       all(re.match(r"^\d{2}\.\d{2} \S", t) and not re.search(r"\(사진\s*\d+\s*장", t) for t in result["ambTitles"]),
       result["ambTitles"][:3])
-check("앰배서더 브랜드 버튼 = 12곳 + 전체 1 · 처음엔 전체 보기", 
-      result["ambChips"] == 13 and result["ambChipAll"] is True and
+check("앰배서더 브랜드 버튼 = 13곳 + 전체 1 · 처음엔 전체 보기", 
+      result["ambChips"] == 14 and result["ambChipAll"] is True and
       sorted([x for x in result["ambChipNames"] if x]) == AMB_BRANDS,
       (result["ambChips"], [x for x in result["ambChipNames"] if x]))
 check("브랜드 버튼을 누르면 그 브랜드 박스만 위로 — 다시 누르면 전체 복귀 (%s)" % result["ambBrand"],
