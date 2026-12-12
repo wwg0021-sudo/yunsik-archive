@@ -20389,8 +20389,8 @@
    ]
   },
   {
-   "id": "2026-09-03-LEECN-amb-video",
-   "date": "2026-09-03",
+   "id": "2026-10-08-LEECN-amb-video",
+   "date": "2026-10-08",
    "platform": "ambassador",
    "brand": "LEECN (莉肯)",
    "kind": "video",
@@ -20418,9 +20418,13 @@
     "assets/ambassador/leecn/2026-08-30-6a938ec3-01.jpg",
     "assets/ambassador/leecn/2026-08-30-6a938fe0-01.jpg",
     "assets/ambassador/leecn/2026-08-30-6a93bc26-01.jpg",
-    "assets/ambassador/leecn/2026-09-03-6a991b00-01.jpg"
+    "assets/ambassador/leecn/2026-09-03-6a991b00-01.jpg",
+    "assets/ambassador/leecn/2026-09-07-6a9e81c7-01.jpg",
+    "assets/ambassador/leecn/2026-10-08-6ac6f930-01.jpg"
    ],
    "thumbMedia": [
+    "샤오홍슈",
+    "샤오홍슈",
     "샤오홍슈",
     "샤오홍슈",
     "샤오홍슈",
@@ -20430,15 +20434,21 @@
     "品牌香氛大使金允植|赴一场心动之约",
     "与金允植共赴香境，心动「无·罪」",
     "心动「植」击|幕后拍摄花絮释出",
-    "大屏回顾|心动「植」遇高光图鉴"
+    "大屏回顾|心动「植」遇高光图鉴",
+    "🎬幕后花絮｜今日份加油「植」送达",
+    "循香为契，「植」此独钟"
    ],
    "thumbDates": [
     "2026-08-30",
     "2026-08-30",
     "2026-08-30",
-    "2026-09-03"
+    "2026-09-03",
+    "2026-09-07",
+    "2026-10-08"
    ],
    "thumbTimes": [
+    "",
+    "",
     "",
     "",
     "",
@@ -20448,7 +20458,9 @@
     "品牌香氛大使金允植|赴一场心动之约",
     "与金允植共赴香境，心动「无·罪」",
     "心动「植」击|幕后拍摄花絮释出",
-    "大屏回顾|心动「植」遇高光图鉴"
+    "大屏回顾|心动「植」遇高光图鉴",
+    "🎬幕后花絮｜今日份加油「植」送达",
+    "循香为契，「植」此独钟"
    ],
    "shotLinks": [
     [
@@ -20473,6 +20485,18 @@
      {
       "label": "원문 보기",
       "url": "https://www.rednote.com/discovery/item/6a991b00000000002601c4e0"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6a9e81c7000000002601e364"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ac6f930000000001b032463"
      }
     ]
    ],
@@ -20504,6 +20528,20 @@
      "videoUrl": "https://drive.google.com/file/d/18Xxkun5Pl62F9qZ6t7xcmU7iNwfU7qAN/view",
      "embed": "https://drive.google.com/file/d/18Xxkun5Pl62F9qZ6t7xcmU7iNwfU7qAN/preview",
      "dur": 46
+    },
+    {
+     "thumb": "assets/ambassador/leecn/2026-09-07-6a9e81c7-01.jpg",
+     "name": "2026-09-07-6a9e81c7",
+     "videoUrl": "https://drive.google.com/file/d/1mrtOlqlxSP6O6Zdh8nfeaLaOCxGu8DRw/view",
+     "embed": "https://drive.google.com/file/d/1mrtOlqlxSP6O6Zdh8nfeaLaOCxGu8DRw/preview",
+     "dur": 15
+    },
+    {
+     "thumb": "assets/ambassador/leecn/2026-10-08-6ac6f930-01.jpg",
+     "name": "2026-10-08-6ac6f930",
+     "videoUrl": "https://drive.google.com/file/d/1oBnbav2jAsP7vVOZ-6ZrakvtrbrcruWu/view",
+     "embed": "https://drive.google.com/file/d/1oBnbav2jAsP7vVOZ-6ZrakvtrbrcruWu/preview",
+     "dur": 23
     }
    ],
    "videoUrl": "https://drive.google.com/file/d/1jdglG6hRbUuH_ePKsg8pwELPqyONCSNT/view",
