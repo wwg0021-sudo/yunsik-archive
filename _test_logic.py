@@ -369,6 +369,30 @@ out.plat = {};
   out.plat[pid] = { tiles: tilesOf(), mixed: mixed(pid), html: platHtml() };
 });
 
+/* 2c. 💬 웨이보 탭 — 3열 사진 격자 + 전체·사진·영상 갈래 (2026-12-13) */
+chip("weibo");
+out.wbTiles = gridOf();
+out.wbBoxes = tilesOf();
+out.wbDates = count(view.innerHTML, 'class="igdate"');
+out.wbMulti = count(view.innerHTML, 'class="igmulti"');
+out.wbPlay = count(view.innerHTML, 'class="igplay"');
+out.wbSeg = count(view.innerHTML, 'data-wbkind="');
+out.wbSegHtml = String(view.innerHTML).match(/<div class="wbkind"[\s\S]*?<\/div>/);
+out.wbSegHtml = out.wbSegHtml ? out.wbSegHtml[0] : "";
+out.wbAllPressed = out.wbSegHtml.indexOf('data-wbkind="all" aria-selected="true"') !== -1;
+out.wbFirstPost = (String(view.innerHTML).match(/data-post="([^"]+)"/) || [])[1] || "";
+out.wbBad = String(view.innerHTML).indexOf("undefined") !== -1 || String(view.innerHTML).indexOf("NaN") !== -1;
+view._h["click"](fake("[data-wbkind]", "video"));
+out.wbVideoTiles = gridOf();
+out.wbVideoPlay = count(view.innerHTML, 'class="igplay"');
+out.wbVideoSegOn = String(view.innerHTML).indexOf('data-wbkind="video" aria-selected="true"') !== -1;
+view._h["click"](fake("[data-wbkind]", "photo"));
+out.wbPhotoTiles = gridOf();
+out.wbPhotoPlay = count(view.innerHTML, 'class="igplay"');
+view._h["click"](fake("[data-wbkind]", "all"));
+out.wbBackTiles = gridOf();
+chip("all");
+
 /* 2b. 🎤 팬미팅 탭 맨 위 — 『검사실의 제안』 팬미팅 풀버전 9편 한 박스 */
 chip("fanmeeting");
 out.fmSecBoxes = count(view.innerHTML, 'class="rmsect fmfull"');
@@ -1172,9 +1196,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 27박스)" % len(ALL), len(ALL) == 540, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스)" % len(ALL), len(ALL) == 619, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 869, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1046, sum(len(e["links"]) for e in ALL))
 check("플랫폼 순서 = 인스타·샤오홍슈·웨이보·애닉이엔티·홍보·앰배서더·유튜브·잡지·팬미팅·포카·라이브·팬캠·촬영·기사",
       PIDS == ["instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassador", "youtube", "magazine", "fanmeeting",
               "poca", "live", "fan", "shoot", "press"], PIDS)
@@ -1285,17 +1309,60 @@ MAG = plat_list(ALL, "magazine")
 FM = plat_list(ALL, "fanmeeting")
 check("유튜브 8건 — 전부 ‘구석구석’", len(YT) == 8 and all(e["tags"] == ["구석구석"] for e in YT),
       [e["title"][:20] for e in YT])
-check("웨이보 %d건 — 링크가 모두 웨이보 원문" % len(WB),
-      len(WB) == 9 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
+WB_MIDS = [l["url"].rstrip("/").split("/")[-1] for e in WB for l in e["links"]
+           if "weibo.com/9118458188/" in l["url"]]
+check("웨이보 %d건 — 링크가 모두 웨이보 원문(9118458188)" % len(WB),
+      len(WB) == 86 and all(any("weibo.com" in l["url"] or "weibo.cn" in l["url"] for l in e["links"])
                             for e in WB), len(WB))
-check("웨이보에 무대·리허설·MEMORIES ON STAGE·Aarye·SANSHI·락킹주",
-      any("MEMORIES ON STAGE" in e["title"] for e in WB) and
-      any("리허설" in e["title"] for e in WB) and
-      any("무대" in e["title"] for e in WB) and
-      any("Aarye" in e["title"] for e in WB) and
-      any("SANSHI" in e["title"] for e in WB) and
-      any("락킹주" in e["title"] or "RockingZoo" in e["title"] for e in WB),
-      [e["title"][:26] for e in WB])
+check("웨이보 = 게시물 하나에 기록 하나 (두 글을 한 기록으로 합치지 않음)",
+      len(WB_MIDS) == 86 and len(set(WB_MIDS)) == 86, (len(WB_MIDS), len(set(WB_MIDS))))
+check("웨이보 제목은 윤식이 본문 한 줄 — ‘웨이보 — …’ 접두·중복 날짜 없음",
+      not any(e["title"].startswith("웨이보 —") or "웨이보 —" in e["title"] for e in WB) and
+      not any(re.match(r"^\d{1,2}/\d{1,2}\s", e["title"]) for e in WB) and
+      len({e["title"] for e in WB}) == 86,
+      [e["title"][:24] for e in WB if e["title"].startswith("웨이보")])
+check("웨이보에 영상 26·사진 54·글 6 (본인 계정 전체)",
+      len([e for e in WB if e["kind"] == "video"]) == 26 and
+      len([e for e in WB if e["kind"] == "photo"]) == 54 and
+      len([e for e in WB if e["kind"] == "news"]) == 6,
+      [e["kind"] for e in WB].count("video"))
+check("웨이보 영상 26편 — 전부 Drive /preview 인라인 재생 연결",
+      all("drive.google.com/file/d/" in (v.get("embed") or "") and (v.get("videoUrl") or "")
+          for e in WB for v in (e.get("videos") or [])) and
+      sum(len(e.get("videos") or []) for e in WB) == 26,
+      sum(1 for e in WB if e.get("videos")))
+check("웨이보 9/26 상하이 글과 9/27 창사 글이 각각 따로",
+      any(e["date"] == "2026-09-26" and "상하이" in e["title"] for e in WB) and
+      any(e["date"] == "2026-09-27" and "창사" in e["title"] for e in WB) and
+      len([e for e in WB if e["date"] in ("2026-09-26", "2026-09-27")]) == 3,
+      [(e["date"], e["title"][:16]) for e in WB if e["date"].startswith("2026-09-2")])
+check("웨이보 리포스트 4건 — 원문 계정 표기",
+      len([e for e in WB if any("리포스트 원문" in l["label"] for l in e["links"])]) == 4,
+      len([e for e in WB if any("리포스트 원문" in l["label"] for l in e["links"])]))
+
+print()
+print("[1c-1] 💬 웨이보 탭 — 3열 사진 격자 + 전체·사진·영상 갈래 (2026-12-13)")
+check("웨이보 탭 = 3열 격자 칸 %d개 · 1열 박스 0개" % result["wbTiles"],
+      result["wbTiles"] == 86 and result["wbBoxes"] == 0,
+      (result["wbTiles"], result["wbBoxes"]))
+check("칸마다 날짜(MM.DD) %d개 · 장수 배지 %d개 · ▶ 배지 %d개" % (
+          result["wbDates"], result["wbMulti"], result["wbPlay"]),
+      result["wbDates"] == 80 and result["wbMulti"] == 53 and result["wbPlay"] == 26,
+      (result["wbDates"], result["wbMulti"], result["wbPlay"]))
+WB_NEWEST = max(WB, key=lambda e: (e["date"], e.get("time") or ""))["id"]
+check("첫 칸 = 최신 웨이보 게시물 (12-11 가면 뒤의 진실)",
+      result["wbFirstPost"] == WB_NEWEST == "2026-12-11-weibo-dazed-behind",
+      (result["wbFirstPost"], WB_NEWEST))
+check("위에 전체·사진·영상 버튼 3개 · 기본은 전체",
+      result["wbSeg"] == 3 and result["wbAllPressed"] is True, result["wbSegHtml"][:90])
+check("‘영상’을 누르면 영상 %d칸만 (전부 ▶)" % result["wbVideoTiles"],
+      result["wbVideoTiles"] == 26 and result["wbVideoPlay"] == 26 and result["wbVideoSegOn"] is True,
+      (result["wbVideoTiles"], result["wbVideoPlay"]))
+check("‘사진’을 누르면 사진 %d칸만 (▶ 없음)" % result["wbPhotoTiles"],
+      result["wbPhotoTiles"] == 54 and result["wbPhotoPlay"] == 0,
+      (result["wbPhotoTiles"], result["wbPhotoPlay"]))
+check("‘전체’로 돌아오면 다시 86칸", result["wbBackTiles"] == 86, result["wbBackTiles"])
+check("웨이보 격자에 undefined/NaN 없음", result["wbBad"] is False)
 check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
       len(MAG) == 41 and all(e.get("author") for e in MAG), len(MAG))
 for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Snack Paper", "데이즈드"):
@@ -1453,7 +1520,7 @@ check("잡지 탭에 다른 플랫폼 안 섞임", result["magViolations"] == 0,
 check("박스 낱장 영상 배지 = 글자 없는 원형 재생 아이콘 (vtag)",
       ".rmcard .vtag{" in HTML and ".rmcard .vtag svg{width:12px" in HTML)
 check("앰배서더 %d건 — 브랜드 %d곳 박스" % (len(AMB), len(AMB_BRANDS)),
-      len(AMB) == 27 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
+      len(AMB) == 29 and all(e.get("brand") for e in AMB) and len(AMB_BRANDS) == 13, AMB_BRANDS)
 check("앰배서더 브랜드 13 = 공식 계정에서 윤식 사진·영상을 확인한 브랜드 (LEECN莉肯 샤오홍슈 공식 계정 포함)",
       {"SnackPaper", "SEROVA", "녹색동행 교통카드", "Mooekiss", "ROCKINGZOO", "XCrossOver", "MARIE DALGAR",
        "Spes", "Aarye", "Jmoon", "SANSHI", "freiol", "LEECN"} == set(AMB_BRANDS), AMB_BRANDS)
@@ -1512,7 +1579,7 @@ check("어반 소피스티케이션 10건은 행사(promo) 1박스로 (카드 11
 
 print()
 print("[2] 개별 플랫폼 탭 — 정거장 상세와 같은 1열 풀폭 박스 (2026-12-12)")
-for pid in ("instagram", "xiaohongshu", "weibo", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"):
+for pid in ("instagram", "xiaohongshu", "anicent", "promo", "youtube", "fanmeeting", "live", "fan", "shoot"):
     rows = plat_list(ALL, pid)
     # section 으로 묶은 기록(팬미팅 풀버전 9편)은 탭 맨 위 한 박스(.rmsect fmfull)로 빠진다
     plain = [e for e in rows if not (e.get("section") or "").strip()]
