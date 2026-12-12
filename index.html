@@ -2336,6 +2336,7 @@
         ' aria-label="' + esc(e.title) + ' 열기">' +
         '<span class="fbi" style="color:' + esc(p.c || "#0284C7") + '">' + platIcon(p.id) + '</span>' +
         '<span class="ft">' + esc(shortTitleOf(e)) + '</span>' +
+        '<span class="igdate">' + esc(shortDate(e.date)) + '</span>' +
       '</button>';
     }
     var v = videoOfThumb(e, 0);

@@ -1347,7 +1347,7 @@ check("웨이보 탭 = 3열 격자 칸 %d개 · 1열 박스 0개" % result["wbTi
       (result["wbTiles"], result["wbBoxes"]))
 check("칸마다 날짜(MM.DD) %d개 · 장수 배지 %d개 · ▶ 배지 %d개" % (
           result["wbDates"], result["wbMulti"], result["wbPlay"]),
-      result["wbDates"] == 80 and result["wbMulti"] == 53 and result["wbPlay"] == 26,
+      result["wbDates"] == 86 and result["wbMulti"] == 53 and result["wbPlay"] == 26,
       (result["wbDates"], result["wbMulti"], result["wbPlay"]))
 WB_NEWEST = max(WB, key=lambda e: (e["date"], e.get("time") or ""))["id"]
 check("첫 칸 = 최신 웨이보 게시물 (12-11 가면 뒤의 진실)",
@@ -1361,6 +1361,8 @@ check("‘영상’을 누르면 영상 %d칸만 (전부 ▶)" % result["wbVideo
 check("‘사진’을 누르면 사진 %d칸만 (▶ 없음)" % result["wbPhotoTiles"],
       result["wbPhotoTiles"] == 54 and result["wbPhotoPlay"] == 0,
       (result["wbPhotoTiles"], result["wbPhotoPlay"]))
+check("텍스트만 있는 칸(5건 리포스트·라이브)에도 날짜 배지가 붙는다 — 사진 칸과 같은 모양",
+      result["wbDates"] == 86)
 check("‘전체’로 돌아오면 다시 86칸", result["wbBackTiles"] == 86, result["wbBackTiles"])
 check("웨이보 격자에 undefined/NaN 없음", result["wbBad"] is False)
 check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
