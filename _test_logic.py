@@ -9,7 +9,7 @@
   · 정거장을 열면 기록을 올린 매체(플랫폼 + 글쓴이)별로 세로 섹션이 나열되고, 섹션 안 사진·영상 카드는
     손가락으로 옆으로 밀어 넘기는 가로 줄에 놓인다 — 매체 헤더에 플랫폼 배지·매체명·장수, 카드를 누르면
     그 정거장 전체를 이어서 넘기는 크게 보기가 열린다 (2026-12-09)
-  · 전체보기에서는 기사(press)·팬캠(fan)·촬영(shoot)을 빼고 사진·영상이 있는 게시물만
+  · 전체보기에서는 기사(press)·팬캠(fan)을 빼고 사진·영상이 있는 게시물만 — 사진 없는 촬영 일정도 빠진다
   · 대분류 13개: 전체보기 / 인스타 / 샤오홍슈 / 웨이보 / 애닉이엔티 / 홍보 / 유튜브 / 잡지 / 팬미팅 / 라이브 / 팬캠 / 촬영 / 기사
     (+ 🗓 달력 · 🧍 전신샷)
   · 인스타·샤오홍슈는 윤식 본인 계정 게시물만, 애닉이엔티는 소속사, 홍보는 브랜드·매체 영상,
@@ -46,10 +46,9 @@ CATS = ["all", "instagram", "xiaohongshu", "weibo", "anicent", "promo", "ambassa
 CHIP_LABELS = ["전체보기", "인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "앰배서더", "유튜브",
                "잡지", "브이로그", "인터뷰", "팬미팅", "포카·스캔본", "라이브", "팬캠", "촬영", "기사"]
 
-# 🎬 비하인드 탭에 남길 12건 — 2026-12-09 사용자가 직접 고른 목록
-BEHIND_12 = [
-    "2026-05-26-jungwoo-bukhansan",
-    "2026-07-08-jungwoo-glamping",
+# 🎬 비하인드 탭에 남길 10건 — 2026-12-09 사용자가 고른 12건에서
+# 12-13 ‘요리하는 박정우’ 채널 북한산·글램핑 2건을 유튜브 탭으로만 옮겨 뺐다.
+BEHIND_10 = [
     "2026-08-14-youtube",
     "2026-09-03-youtube",
     "2026-09-12-youtube",
@@ -218,7 +217,7 @@ def plat_list(rows, pid):
     return [e for e in rows if e["platform"] == pid]
 
 
-FEED = [e for e in ALL if e["platform"] not in ("press", "fan", "shoot", "poca") and tl(e)]
+FEED = [e for e in ALL if e["platform"] not in ("press", "fan", "poca") and tl(e)]
 POCA = plat_list(ALL, "poca")
 MEDIA = [e for e in ALL if tl(e)]
 FAN = plat_list(ALL, "fan")
@@ -331,6 +330,8 @@ out.hasFanIds = false;
 FAN_IDS.forEach(function(id){ if (view.innerHTML.indexOf('data-post="' + id + '"') !== -1) out.hasFanIds = true; });
 out.hasShootIds = false;
 SHOOT_IDS.forEach(function(id){ if (view.innerHTML.indexOf('data-post="' + id + '"') !== -1) out.hasShootIds = true; });
+out.hasShootAllIds = false;
+SHOOT_ALL_IDS.forEach(function(id){ if (view.innerHTML.indexOf('data-post="' + id + '"') !== -1) out.hasShootAllIds = true; });
 out.badHtml = view.innerHTML.indexOf("undefined") !== -1 || view.innerHTML.indexOf("NaN") !== -1;
 out.countText = __registry["count"].innerHTML;
 out.infoText = __registry["info"].innerHTML;
@@ -1252,7 +1253,9 @@ first_feed = max(FEED, key=lambda e: (e["date"], e.get("time") or ""))
 
 harness = harness.replace("PRESS_IDS", json.dumps([e["id"] for e in PRESS]))
 harness = harness.replace("FAN_IDS", json.dumps([e["id"] for e in FAN]))
-harness = harness.replace("SHOOT_IDS", json.dumps([e["id"] for e in SHOOT]))
+# 전체보기는 사진 없는 촬영 일정을 빼고 보여 준다 — 사진이 있는 촬영 기록(12-04 예고편)은 전체보기에도 뜬다
+harness = harness.replace("SHOOT_IDS", json.dumps([e["id"] for e in SHOOT if not tl(e)]))
+harness = harness.replace("SHOOT_ALL_IDS", json.dumps([e["id"] for e in SHOOT]))
 harness = harness.replace("BEHIND_IDS", json.dumps([e["id"] for e in BEHIND]))
 harness = harness.replace("LOOK_SHOTS", json.dumps([it["shot"] for it in LOOKS]))
 harness = harness.replace("IV_JSON", json.dumps([{"id": i["id"], "type": i.get("type")}
@@ -1321,11 +1324,12 @@ check("플랫폼 라벨 = 인스타·샤오홍슈·웨이보·애닉이엔티·�
       [PLABEL[p] for p in PIDS] == ["인스타", "샤오홍슈", "웨이보", "애닉이엔티", "행사", "앰배서더", "유튜브", "잡지", "팬미팅",
                                    "포카·스캔본", "라이브", "팬캠", "촬영", "기사"],
       [PLABEL[p] for p in PIDS])
-check("🎬 비하인드 = 사용자가 고른 12건", [e["id"] for e in BEHIND] == BEHIND_12 or
-      sorted(e["id"] for e in BEHIND) == sorted(BEHIND_12), [e["id"] for e in BEHIND])
+check("🎬 비하인드 = 사용자가 고른 10건 (12-13 북한산·글램핑은 유튜브 탭으로만)",
+      [e["id"] for e in BEHIND] == BEHIND_10 or
+      sorted(e["id"] for e in BEHIND) == sorted(BEHIND_10), [e["id"] for e in BEHIND])
 check("behind 는 true 만 (형식)", all(e["behind"] is True for e in ALL if "behind" in e))
-check("비하인드 12건이 모두 실제 기록", all(i in {e["id"] for e in ALL} for i in BEHIND_12))
-check("비하인드 12건 = 브이로그·비하인드 영상 (영상 칸)",
+check("비하인드 10건이 모두 실제 기록", all(i in {e["id"] for e in ALL} for i in BEHIND_10))
+check("비하인드 10건 = 브이로그·비하인드 영상 (영상 칸)",
       all(e["kind"] == "video" for e in BEHIND),
       [(e["id"], e["kind"]) for e in BEHIND if e["kind"] != "video"])
 check("새 탭 세 개가 앱 탭 목록에도 들어 있음",
@@ -1351,7 +1355,10 @@ check("라이브에 인스타·프롬·도우인·샤오홍슈 라이브", {"인
       {e["tags"][0] for e in LIVE}, sorted({e["tags"][0] for e in LIVE}))
 check("유튜브에는 라이브 다시보기가 섞이지 않음",
       not any(re.search(r"인스타그램 라이브|Fromm Live|도우인 라이브", l["label"]) for e in plat_list(ALL, "youtube") for l in e["links"]))
-check("촬영 5건 — 전부 사진 없음", len(SHOOT) == 5 and all(not tl(e) for e in SHOOT))
+check("촬영 6건 = 사진 없는 촬영 일정 5건 + 12-04 〈영원의 밤〉 예고편 1건",
+      len(SHOOT) == 6 and len([e for e in SHOOT if not tl(e)]) == 5 and
+      [e["id"] for e in SHOOT if tl(e)] == ["2026-12-04-xhs-eternal-night-teaser"],
+      [(e["id"], len(tl(e))) for e in SHOOT])
 check("기사 3건 — 마카오 피날레·어반 소피스티케이션 행사·2026 iMGC 보도", len(PRESS) == 3, len(PRESS))
 check("전신샷 %d착장" % len(LOOKS), 20 <= len(LOOKS) <= 60, len(LOOKS))
 XHS12 = [e for e in ALL if e["id"] == "2026-12-09-xhs-6b19237a"]
@@ -1386,7 +1393,9 @@ check("타일마다 날짜", result["feedDates"] == len(FEED), result["feedDates
 check("전체보기에 기사 카드 없음", result["feedPress"] == 0, result["feedPress"])
 check("전체보기에 기사 항목 없음", result["hasPressIds"] is False)
 check("전체보기에 팬캠 항목 없음", result["hasFanIds"] is False)
-check("전체보기에 촬영 항목 없음", result["hasShootIds"] is False)
+check("전체보기에 사진 없는 촬영 일정은 없음", result["hasShootIds"] is False)
+check("전체보기에 사진 있는 촬영 기록(12-04 〈영원의 밤〉 예고편)은 있음",
+      result["hasShootAllIds"] is True)
 check("전체보기 상단 사설 박스 없음", result["feedNoBlurb"] is True)
 check("undefined/NaN 없음", not result["badHtml"])
 check("헤더 총 건수", str(len(ALL)) in result["countText"], result["countText"])
@@ -1426,17 +1435,27 @@ BY_ID_ALL = {e["id"]: e for e in ALL}
 WB = plat_list(ALL, "weibo")
 MAG = plat_list(ALL, "magazine")
 FM = plat_list(ALL, "fanmeeting")
-check("유튜브 13건 = 2022 구석구석 8편 + 12-13 행사에서 옮긴 채널 영상 5편(브이로그 3·인터뷰 2)",
-      len(YT) == 13 and len([e for e in YT if e["tags"] == ["구석구석"]]) == 8 and
+check("유튜브 14건 = 2022 구석구석 8편 + 12-13 행사에서 옮긴 채널 영상 5편 + 12-01 데이즈드 무비 릴스 1편",
+      len(YT) == 14 and len([e for e in YT if e["tags"] == ["구석구석"]]) == 8 and
       {e["id"] for e in YT} >= {"2026-05-26-jungwoo-bukhansan", "2026-07-08-jungwoo-glamping",
                               "2026-10-23-jungwoo-vlog-cannes", "2026-08-19-sohu-korea-interview",
-                              "2026-09-07-chaoroom-ep40"},
+                              "2026-09-07-chaoroom-ep40", "2026-12-01-dazed-movie-reel"},
       [e["title"][:20] for e in YT])
-check("행사를 떠난 5건은 이제 행사(promo)가 아님 — 브이로그 3건은 behind · 인터뷰 2건은 인터뷰 게시판",
+check("행사를 떠난 5건은 이제 행사(promo)가 아님 — 칸 브이로그만 behind, 북한산·글램핑은 유튜브 탭만, 인터뷰 2건은 인터뷰 게시판",
       not any(e["platform"] == "promo" for e in ALL if e["id"] in MOVE_FROM_PROMO) and
-      all(BY_ID_ALL[i].get("behind") is True for i in MOVE_FROM_PROMO[:3]) and
+      all(not BY_ID_ALL[i].get("behind") for i in ("2026-05-26-jungwoo-bukhansan",
+                                                    "2026-07-08-jungwoo-glamping")) and
+      BY_ID_ALL["2026-10-23-jungwoo-vlog-cannes"].get("behind") is True and
       all(not BY_ID_ALL[i].get("behind") for i in MOVE_FROM_PROMO[3:]),
       [(i, BY_ID_ALL[i]["platform"], BY_ID_ALL[i].get("behind")) for i in MOVE_FROM_PROMO])
+check("12-01 데이즈드 무비 릴스는 유튜브 탭 — 잡지 탭에 남지 않음",
+      BY_ID_ALL["2026-12-01-dazed-movie-reel"]["platform"] == "youtube" and
+      "magazine" not in BY_ID_ALL["2026-12-01-dazed-movie-reel"],
+      (BY_ID_ALL["2026-12-01-dazed-movie-reel"]["platform"],
+       BY_ID_ALL["2026-12-01-dazed-movie-reel"].get("magazine")))
+check("12-04 〈영원의 밤〉 예고편은 촬영 탭 — 행사 탭에 남지 않음",
+      BY_ID_ALL["2026-12-04-xhs-eternal-night-teaser"]["platform"] == "shoot",
+      BY_ID_ALL["2026-12-04-xhs-eternal-night-teaser"]["platform"])
 WB_MIDS = [l["url"].rstrip("/").split("/")[-1] for e in WB for l in e["links"]
            if "weibo.com/9118458188/" in l["url"]]
 check("웨이보 %d건 — 링크가 모두 웨이보 원문(9118458188)" % len(WB),
@@ -1494,7 +1513,7 @@ check("텍스트만 있는 칸(5건 리포스트·라이브)에도 날짜 배지
 check("‘전체’로 돌아오면 다시 86칸", result["wbBackTiles"] == 86, result["wbBackTiles"])
 check("웨이보 격자에 undefined/NaN 없음", result["wbBad"] is False)
 check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
-      len(MAG) == 41 and all(e.get("author") for e in MAG), len(MAG))
+      len(MAG) == 40 and all(e.get("author") for e in MAG), len(MAG))
 for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Snack Paper", "데이즈드"):
     check("잡지에 %s" % name,
           any(name.lower() in (e["title"] + " " + " ".join(e["tags"])).lower() for e in MAG))
@@ -1693,7 +1712,7 @@ check("전체보기(all)에 앰배서더 기록이 그대로 (%d건)" % result["
       result["allHasAmb"] == result["allAmbWant"] and result["allAmbWant"] > 0,
       (result["allHasAmb"], result["allAmbWant"]))
 check("행사(promo) 탭에는 행사·매체 게시물만 — 브랜드 공식 광고 없음",
-      len(plat_list(ALL, "promo")) == 7 and not any("brand" in e for e in plat_list(ALL, "promo")),
+      len(plat_list(ALL, "promo")) == 6 and not any("brand" in e for e in plat_list(ALL, "promo")),
       len(plat_list(ALL, "promo")))
 URBAN_IDS = ["2026-12-09-us-holiday-emoz", "2026-12-09-us-holiday-hiphye", "2026-12-09-us-holiday-halcyon",
              "2026-12-09-us-holiday-halcyon-30s", "2026-12-09-us-holiday-haokoreamag", "2026-12-09-us-holiday-coli-01",
@@ -2398,12 +2417,10 @@ CITY_TITLES = {
     "2026-11-08-youtube": "마카오",
     "2026-11-15-youtube": "방콕",
     "2026-11-16-youtube": "방콕",
-    "2026-05-26-jungwoo-bukhansan": "북한산",
-    "2026-07-08-jungwoo-glamping": "글램핑",
     "2026-10-23-jungwoo-vlog-cannes": "칸",
 }
 _missing = [i for i, w in CITY_TITLES.items() if i not in BEHIND_BY_ID or w not in BEHIND_BY_ID[i]["title"]]
-check("제목마다 도시·장소가 들어 있음 (12건)", not _missing,
+check("제목마다 도시·장소가 들어 있음 (10건)", not _missing,
       [(i, BEHIND_BY_ID.get(i, {}).get("title")) for i in _missing])
 check("브이로그 제목에 ‘브이로그’ 또는 장소가 드러나는 말이 있음",
       all(("브이로그" in e["title"] or "V-Log" in e["title"] or "vlog" in e["title"].lower() or
@@ -2411,7 +2428,7 @@ check("브이로그 제목에 ‘브이로그’ 또는 장소가 드러나는 �
       [e["title"] for e in BEHIND if "브이로그" not in e["title"]])
 check("브이로그 제목은 서로 겹치지 않음", len({e["title"] for e in BEHIND}) == len(BEHIND),
       [e["title"] for e in BEHIND])
-check("행사 탭에 남은 7건은 행사·매체 게시물",
+check("행사 탭에 남은 %d건은 행사·매체 게시물" % len(plat_list(ALL, "promo")),
       all(not e.get("behind") for e in plat_list(ALL, "promo")), [e["id"] for e in plat_list(ALL, "promo")])
 
 
