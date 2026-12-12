@@ -226,6 +226,10 @@ PRESS = plat_list(ALL, "press")
 LIVE = plat_list(ALL, "live")
 SHOOT = plat_list(ALL, "shoot")
 BEHIND = [e for e in ALL if e.get("behind")]
+# 📸 인스타 릴스 — 데이터에 reel 로 표시했거나 원문이 /reel/ 인 기록
+IG = plat_list(ALL, "instagram")
+REELS = sorted([e for e in IG if e.get("reel") or any("/reel/" in str(l.get("url") or "") for l in (e.get("links") or []))],
+               key=lambda e: e["date"])
 
 harness = r"""
 var __registry = {};
@@ -1096,6 +1100,30 @@ out.hideCardBack = view.innerHTML.indexOf('data-post="' + HIDE_ID + '"') !== -1;
 out.hideBadgeOff = __registry["hidebar"].hidden === true;
 chip("all");
 
+/* 23. 📸 인스타 서브 탭 — 전체 · 게시글 · 릴스 (2026-12-13) */
+function sub(v){ __registry["instasub"]._h["click"](fake("[data-subtab]", v)); }
+chip("instagram");
+out.subHtml = String(__registry["instasub"].innerHTML || "");
+out.subBarShown = __registry["instasub"].hidden === false;
+out.subAllTiles = tilesOf();
+out.subAllPressed = out.subHtml.indexOf('data-subtab="" aria-pressed="true"') !== -1;
+sub("reel");
+out.subReelHtml = String(view.innerHTML);
+out.subReelTiles = tilesOf();
+out.subReelBar = String(__registry["instasub"].innerHTML || "");
+out.subReelHasReel = out.subReelHtml.indexOf('data-post="' + REEL_ID + '"') !== -1;
+out.subReelReelCount = 0;
+REEL_IDS.forEach(function(id){ if (out.subReelHtml.indexOf('data-post="' + id + '"') !== -1) out.subReelReelCount++; });
+sub("post");
+out.subPostHtml = String(view.innerHTML);
+out.subPostTiles = tilesOf();
+out.subPostHasReel = out.subPostHtml.indexOf('data-post="' + REEL_ID + '"') !== -1;
+out.subPostBad = out.subPostHtml.indexOf("undefined") !== -1 || out.subReelHtml.indexOf("undefined") !== -1;
+sub("post");   /* 같은 버튼을 다시 누르면 전체 */
+out.subToggleBack = String(__registry["instasub"].innerHTML || "").indexOf('data-subtab="" aria-pressed="true"') !== -1;
+chip("all");
+out.subHiddenElsewhere = __registry["instasub"].hidden === true;
+
 JSON.stringify(out);
 """
 
@@ -1168,6 +1196,8 @@ harness = harness.replace("AUTHOR_ID", json.dumps(author_post["id"]))
 harness = harness.replace("FIRST_ID", json.dumps(first_feed["id"]))
 harness = harness.replace("HIDE_KEY", json.dumps("yunsik_hidden_v1"))
 harness = harness.replace("HIDE_HEAD", json.dumps("윤식 아카이브 삭제 요청:"))
+harness = harness.replace("REEL_IDS", json.dumps([e["id"] for e in REELS]))
+harness = harness.replace("REEL_ID", json.dumps(REELS[0]["id"]))
 
 HIDE = [e for e in FAN if len(tl(e)) == 2][0]
 HIDE_KEY = "yunsik_hidden_v1"
@@ -2125,6 +2155,31 @@ check("사진을 다 숨기면 게시물 카드도 사라짐 (숨긴 %d건 · �
       (result["hideCountAll"], len(_s2), _s2[-1:] if _s2 else None))
 check("되돌리면 카드도 배지도 원래대로",
       result["hideCardBack"] is True and result["hideBadgeOff"] is True)
+
+
+print()
+print("[23] 📸 인스타 서브 탭 — 전체 · 게시글 · 릴스 (2026-12-13)")
+check("서브 탭 줄은 인스타 탭에서만 보이고 다른 탭에서는 숨김",
+      result["subBarShown"] is True and result["subHiddenElsewhere"] is True,
+      (result["subBarShown"], result["subHiddenElsewhere"]))
+check("버튼 세 개 — 전체 %d · 게시글 %d · 릴스 %d" % (len(IG), len(IG) - len(REELS), len(REELS)),
+      ('>전체<span class="n">%d</span>' % len(IG)) in result["subHtml"] and
+      ('>게시글<span class="n">%d</span>' % (len(IG) - len(REELS))) in result["subHtml"] and
+      ('>릴스<span class="n">%d</span>' % len(REELS)) in result["subHtml"],
+      result["subHtml"])
+check("기본은 ‘전체’가 눌린 상태", result["subAllPressed"] is True)
+check("전체 = 인스타 %d건 전부" % len(IG), result["subAllTiles"] == len(IG),
+      "%s vs %s" % (result["subAllTiles"], len(IG)))
+check("릴스 = %d건만 (릴스 %d/%d · 예: %s)" % (len(REELS), result["subReelReelCount"], len(REELS), REELS[0]["id"]),
+      result["subReelTiles"] == len(REELS) and result["subReelReelCount"] == len(REELS) and
+      result["subReelHasReel"] is True and
+      ('data-subtab="reel" aria-pressed="true"') in result["subReelBar"],
+      (result["subReelTiles"], result["subReelReelCount"]))
+check("게시글 = 릴스 아닌 %d건 (릴스 섞이지 않음)" % (len(IG) - len(REELS)),
+      result["subPostTiles"] == len(IG) - len(REELS) and result["subPostHasReel"] is False,
+      (result["subPostTiles"], len(IG) - len(REELS)))
+check("같은 버튼을 다시 누르면 전체로 돌아옴", result["subToggleBack"] is True)
+check("서브 탭 화면에 undefined/NaN 없음", result["subPostBad"] is False)
 
 
 print()

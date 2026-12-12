@@ -4189,6 +4189,7 @@
    "time": "18:14",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 「바보」 릴스",
    "caption": "바보",
    "tags": [
@@ -5030,7 +5031,9 @@
    ],
    "thumbs": [
     "assets/insta/2026-06-25_DaAGYvJmQOI_01.jpg",
-    "assets/insta/2026-06-25_DaAGYvJmQOI_02.jpg"
+    "assets/insta/2026-06-25_DaAGYvJmQOI_02.jpg",
+    "assets/insta/2026-06-25_DaAGYvJmQOI_03.jpg",
+    "assets/insta/2026-06-25_DaAGYvJmQOI_04.jpg"
    ],
    "thumb": "assets/insta/2026-06-25_DaAGYvJmQOI_01.jpg"
   },
@@ -5358,7 +5361,8 @@
    "thumbs": [
     "assets/insta/2026-07-13_Dau1c3rmUeo_01.jpg",
     "assets/insta/2026-07-13_Dau1c3rmUeo_02.jpg",
-    "assets/insta/2026-07-13_Dau1c3rmUeo_03.jpg"
+    "assets/insta/2026-07-13_Dau1c3rmUeo_03.jpg",
+    "assets/insta/2026-07-13_Dau1c3rmUeo_04.jpg"
    ],
    "thumb": "assets/insta/2026-07-13_Dau1c3rmUeo_01.jpg"
   },
@@ -5440,11 +5444,13 @@
     "assets/insta/2026-07-16_Da2sfc-GY-e_01.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_02.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_03.jpg",
+    "assets/insta/2026-07-16_Da2sfc-GY-e_04.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_05.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_06.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_07.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_08.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_09.jpg",
+    "assets/insta/2026-07-16_Da2sfc-GY-e_10.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_11.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_12.jpg",
     "assets/insta/2026-07-16_Da2sfc-GY-e_13.jpg"
@@ -5791,16 +5797,18 @@
     }
    ],
    "thumbs": [
+    "assets/insta/2026-07-24_DbKQhx5mSiX_01.jpg",
     "assets/insta/2026-07-24_DbKQhx5mSiX_02.jpg",
     "assets/insta/2026-07-24_DbKQhx5mSiX_03.jpg"
    ],
-   "thumb": "assets/insta/2026-07-24_DbKQhx5mSiX_02.jpg"
+   "thumb": "assets/insta/2026-07-24_DbKQhx5mSiX_01.jpg"
   },
   {
    "id": "2026-07-24-insta-DbKxI7fqH7w",
    "date": "2026-07-24",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 7/24",
    "caption": "어디서 들었는데.. 제가 챱츄에요?!😽",
    "tags": [
@@ -6149,6 +6157,7 @@
    "date": "2026-07-27",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 7/27",
    "caption": "🧸",
    "tags": [
@@ -6642,6 +6651,7 @@
     "assets/insta/2026-08-03_DbkpZlrGadh_04.jpg",
     "assets/insta/2026-08-03_DbkpZlrGadh_05.jpg",
     "assets/insta/2026-08-03_DbkpZlrGadh_06.jpg",
+    "assets/insta/2026-08-03_DbkpZlrGadh_07.jpg",
     "assets/insta/2026-08-03_DbkpZlrGadh_08.jpg"
    ],
    "thumb": "assets/insta/2026-08-03_DbkpZlrGadh_01.jpg"
@@ -7162,6 +7172,7 @@
    "date": "2026-08-07",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 8/7",
    "caption": "예쁜 쿠키🍪🧸",
    "tags": [
@@ -7599,16 +7610,17 @@
     }
    ],
    "thumbs": [
-    "assets/insta/2026-08-10_Db3L2KLmdto_01.jpg",
+    "assets/insta/2026-08-10_Db3L2KLmdto_02.jpg",
     "assets/insta/2026-08-10_Db3L2KLmdto_03.jpg",
     "assets/insta/2026-08-10_Db3L2KLmdto_04.jpg",
     "assets/insta/2026-08-10_Db3L2KLmdto_05.jpg",
     "assets/insta/2026-08-10_Db3L2KLmdto_07.jpg",
     "assets/insta/2026-08-10_Db3L2KLmdto_08.jpg",
     "assets/insta/2026-08-10_Db3L2KLmdto_09.jpg",
-    "assets/insta/2026-08-10_Db3L2KLmdto_10.jpg"
+    "assets/insta/2026-08-10_Db3L2KLmdto_10.jpg",
+    "assets/insta/2026-08-10_Db3L2KLmdto_11.jpg"
    ],
-   "thumb": "assets/insta/2026-08-10_Db3L2KLmdto_01.jpg",
+   "thumb": "assets/insta/2026-08-10_Db3L2KLmdto_02.jpg",
    "videos": [
     {
      "name": "2026-08-10_Db3L2KLmdto_01",
@@ -7841,6 +7853,7 @@
     "assets/insta/2026-08-14_DcBkqBCmX1t_03.jpg",
     "assets/insta/2026-08-14_DcBkqBCmX1t_04.jpg",
     "assets/insta/2026-08-14_DcBkqBCmX1t_05.jpg",
+    "assets/insta/2026-08-14_DcBkqBCmX1t_06.jpg",
     "assets/insta/2026-08-14_DcBkqBCmX1t_07.jpg",
     "assets/insta/2026-08-14_DcBkqBCmX1t_08.jpg",
     "assets/insta/2026-08-14_DcBkqBCmX1t_09.jpg",
@@ -7935,6 +7948,7 @@
    "time": "00:21",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 「💍」 릴스",
    "caption": "💍",
    "tags": [
@@ -8588,6 +8602,7 @@
    "date": "2026-08-23",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 8/23",
    "caption": "다음부턴 장난 안치겠습니다..! TT",
    "tags": [
@@ -8885,6 +8900,7 @@
    "date": "2026-08-24",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 8/24",
    "caption": "어떤 순간은 이유도 없이 오래 남는다 \n@superellechina",
    "tags": [
@@ -9213,6 +9229,7 @@
    "date": "2026-08-28",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 8/28",
    "caption": "서울🩵🩵",
    "tags": [
@@ -9620,6 +9637,7 @@
    "time": "11:00",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — LEECN 리컨 앰버서더 「무죄(无罪)」 향수 릴스",
    "caption": "향기는 시간의 기억이자, 나 자신을 표현하는 방식입니다.\n\nLEECN莉肯(리컨)의 브랜드 향수 앰버서더가 되어,\n**독점 전용 맞춤 향수 「무죄(无罪)」**를 함께 선보이게 되어 기쁩니다.\n향기에는 경계가 없고, 설렘은 「무죄」입니다.\n\n저와 함께 LEECN莉肯(리컨)의 향기로운 세계에서\n매 순간의 진솔함을 느끼고, 우리만의 특별한 흔적을 남겨보세요.\n\n#LEECN莉肯브랜드향수앰버서더김윤식\n#김윤식 #LEECN莉肯 #莉肯 #LEECN",
    "tags": [
@@ -9935,7 +9953,8 @@
     "assets/insta/2026-09-02_DcyAlchmXCx_04.jpg",
     "assets/insta/2026-09-02_DcyAlchmXCx_05.jpg",
     "assets/insta/2026-09-02_DcyAlchmXCx_06.jpg",
-    "assets/insta/2026-09-02_DcyAlchmXCx_07.jpg"
+    "assets/insta/2026-09-02_DcyAlchmXCx_07.jpg",
+    "assets/insta/2026-09-02_DcyAlchmXCx_08.jpg"
    ],
    "thumb": "assets/insta/2026-09-02_DcyAlchmXCx_01.jpg"
   },
@@ -12806,7 +12825,15 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
-    "assets/insta/2026-10-03_DeBvJnHCOCF_02.jpg"
+    "assets/insta/2026-10-03_DeBvJnHCOCF_02.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_03.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_04.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_05.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_06.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_07.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_08.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_09.jpg",
+    "assets/insta/2026-10-03_DeBvJnHCOCF_10.jpg"
    ],
    "thumb": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg"
   },
@@ -12923,7 +12950,14 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-04_DeEhzrMiAae_01.jpg",
-    "assets/insta/2026-10-04_DeEhzrMiAae_02.jpg"
+    "assets/insta/2026-10-04_DeEhzrMiAae_02.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_03.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_04.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_05.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_06.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_07.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_08.jpg",
+    "assets/insta/2026-10-04_DeEhzrMiAae_09.jpg"
    ],
    "thumb": "assets/insta/2026-10-04_DeEhzrMiAae_01.jpg"
   },
@@ -13239,7 +13273,16 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-06_DeJaK_Ok8W1_01.jpg",
-    "assets/insta/2026-10-06_DeJaK_Ok8W1_02.jpg"
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_02.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_03.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_04.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_05.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_06.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_07.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_08.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_09.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_10.jpg",
+    "assets/insta/2026-10-06_DeJaK_Ok8W1_11.jpg"
    ],
    "thumb": "assets/insta/2026-10-06_DeJaK_Ok8W1_01.jpg"
   },
@@ -13306,7 +13349,16 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-07_DeOI9Hvky-j_01.jpg",
-    "assets/insta/2026-10-07_DeOI9Hvky-j_02.jpg"
+    "assets/insta/2026-10-07_DeOI9Hvky-j_02.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_03.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_04.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_05.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_06.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_07.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_08.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_09.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_10.jpg",
+    "assets/insta/2026-10-07_DeOI9Hvky-j_11.jpg"
    ],
    "thumb": "assets/insta/2026-10-07_DeOI9Hvky-j_01.jpg"
   },
@@ -13398,7 +13450,13 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
-    "assets/insta/2026-10-08_DePSf3Lk-wu_02.jpg"
+    "assets/insta/2026-10-08_DePSf3Lk-wu_02.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_03.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_04.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_05.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_06.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_07.jpg",
+    "assets/insta/2026-10-08_DePSf3Lk-wu_08.jpg"
    ],
    "thumb": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg"
   },
@@ -13691,7 +13749,16 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg",
-    "assets/insta/2026-10-11_DeWJuiMk1ft_02.jpg"
+    "assets/insta/2026-10-11_DeWJuiMk1ft_02.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_03.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_04.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_05.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_06.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_07.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_08.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_09.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_10.jpg",
+    "assets/insta/2026-10-11_DeWJuiMk1ft_11.jpg"
    ],
    "thumb": "assets/insta/2026-10-11_DeWJuiMk1ft_01.jpg"
   },
@@ -13944,6 +14011,7 @@
    "time": "18:36",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 「상하이 찍고! 창사 찍고 ! 베이징은 보너스✌️」 릴스",
    "caption": "상하이 찍고! 창사 찍고 ! 베이징은 보너스✌️",
    "tags": [
@@ -14191,6 +14259,7 @@
    "time": "16:23",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 「@nylonchina Coming soon!」 릴스",
    "caption": "@nylonchina\nComing soon!",
    "tags": [
@@ -14402,7 +14471,13 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg",
-    "assets/insta/2026-10-18_DeqL3jOmb5D_02.jpg"
+    "assets/insta/2026-10-18_DeqL3jOmb5D_02.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_03.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_04.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_05.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_06.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_07.jpg",
+    "assets/insta/2026-10-18_DeqL3jOmb5D_08.jpg"
    ],
    "thumb": "assets/insta/2026-10-18_DeqL3jOmb5D_01.jpg"
   },
@@ -14577,7 +14652,13 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg",
-    "assets/insta/2026-10-19_Deq2fESGQI8_02.jpg"
+    "assets/insta/2026-10-19_Deq2fESGQI8_02.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_03.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_04.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_05.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_06.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_07.jpg",
+    "assets/insta/2026-10-19_Deq2fESGQI8_08.jpg"
    ],
    "thumb": "assets/insta/2026-10-19_Deq2fESGQI8_01.jpg"
   },
@@ -14937,7 +15018,11 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg",
-    "assets/insta/2026-10-25_De6qp7XmSkE_02.jpg"
+    "assets/insta/2026-10-25_De6qp7XmSkE_02.jpg",
+    "assets/insta/2026-10-25_De6qp7XmSkE_03.jpg",
+    "assets/insta/2026-10-25_De6qp7XmSkE_04.jpg",
+    "assets/insta/2026-10-25_De6qp7XmSkE_05.jpg",
+    "assets/insta/2026-10-25_De6qp7XmSkE_06.jpg"
    ],
    "thumb": "assets/insta/2026-10-25_De6qp7XmSkE_01.jpg"
   },
@@ -14959,7 +15044,8 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-26_De_FMaVGbQS_01.jpg",
-    "assets/insta/2026-10-26_De_FMaVGbQS_02.jpg"
+    "assets/insta/2026-10-26_De_FMaVGbQS_02.jpg",
+    "assets/insta/2026-10-26_De_FMaVGbQS_03.jpg"
    ],
    "thumb": "assets/insta/2026-10-26_De_FMaVGbQS_01.jpg"
   },
@@ -15062,7 +15148,11 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg",
-    "assets/insta/2026-10-29_DfE4-sXGW3X_02.jpg"
+    "assets/insta/2026-10-29_DfE4-sXGW3X_02.jpg",
+    "assets/insta/2026-10-29_DfE4-sXGW3X_03.jpg",
+    "assets/insta/2026-10-29_DfE4-sXGW3X_04.jpg",
+    "assets/insta/2026-10-29_DfE4-sXGW3X_05.jpg",
+    "assets/insta/2026-10-29_DfE4-sXGW3X_06.jpg"
    ],
    "thumb": "assets/insta/2026-10-29_DfE4-sXGW3X_01.jpg"
   },
@@ -15105,7 +15195,10 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-30_DfHBC_fmXlK_01.jpg",
-    "assets/insta/2026-10-30_DfHBC_fmXlK_02.jpg"
+    "assets/insta/2026-10-30_DfHBC_fmXlK_02.jpg",
+    "assets/insta/2026-10-30_DfHBC_fmXlK_03.jpg",
+    "assets/insta/2026-10-30_DfHBC_fmXlK_04.jpg",
+    "assets/insta/2026-10-30_DfHBC_fmXlK_05.jpg"
    ],
    "thumb": "assets/insta/2026-10-30_DfHBC_fmXlK_01.jpg"
   },
@@ -15127,7 +15220,11 @@
    ],
    "thumbs": [
     "assets/insta/2026-10-30_DfJWpI4GaGh_01.jpg",
-    "assets/insta/2026-10-30_DfJWpI4GaGh_02.jpg"
+    "assets/insta/2026-10-30_DfJWpI4GaGh_02.jpg",
+    "assets/insta/2026-10-30_DfJWpI4GaGh_03.jpg",
+    "assets/insta/2026-10-30_DfJWpI4GaGh_04.jpg",
+    "assets/insta/2026-10-30_DfJWpI4GaGh_05.jpg",
+    "assets/insta/2026-10-30_DfJWpI4GaGh_06.jpg"
    ],
    "thumb": "assets/insta/2026-10-30_DfJWpI4GaGh_01.jpg"
   },
@@ -15248,9 +15345,16 @@
     }
    ],
    "thumbs": [
-    "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg"
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_01.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_03.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_04.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_05.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_06.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_07.jpg",
+    "assets/insta/2026-11-01_DfOtDVJm7Bb_08.jpg"
    ],
-   "thumb": "assets/insta/2026-11-01_DfOtDVJm7Bb_02.jpg"
+   "thumb": "assets/insta/2026-11-01_DfOtDVJm7Bb_01.jpg"
   },
   {
    "id": "2026-11-01-xhs-6ae737c2",
@@ -15672,7 +15776,13 @@
    ],
    "thumbs": [
     "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg",
-    "assets/insta/2026-11-14_DfuXlfuGU02_02.jpg"
+    "assets/insta/2026-11-14_DfuXlfuGU02_02.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_03.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_04.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_05.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_06.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_07.jpg",
+    "assets/insta/2026-11-14_DfuXlfuGU02_08.jpg"
    ],
    "thumb": "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg"
   },
@@ -15915,7 +16025,12 @@
    ],
    "thumbs": [
     "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg",
-    "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg"
+    "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_03.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_04.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_05.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_06.jpg",
+    "assets/insta/2026-11-20_Df_dOhMmSWD_07.jpg"
    ],
    "thumb": "assets/insta/2026-11-20_Df_dOhMmSWD_01.jpg"
   },
@@ -16228,7 +16343,17 @@
    ],
    "thumbs": [
     "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg",
-    "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg"
+    "assets/insta/2026-11-22_DgEl_9vGedz_02.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_03.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_04.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_05.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_06.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_07.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_08.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_09.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_10.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_11.jpg",
+    "assets/insta/2026-11-22_DgEl_9vGedz_12.jpg"
    ],
    "thumb": "assets/insta/2026-11-22_DgEl_9vGedz_01.jpg"
   },
@@ -16948,6 +17073,7 @@
     "assets/insta/2026-11-28_DgSj65Gk5T4_06.jpg",
     "assets/insta/2026-11-28_DgSj65Gk5T4_07.jpg",
     "assets/insta/2026-11-28_DgSj65Gk5T4_08.jpg",
+    "assets/insta/2026-11-28_DgSj65Gk5T4_09.jpg",
     "assets/insta/2026-11-28_DgSj65Gk5T4_10.jpg"
    ],
    "thumb": "assets/insta/2026-11-28_DgSj65Gk5T4_01.jpg"
@@ -16958,6 +17084,7 @@
    "time": "17:55",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 「다행이다🩵」 릴스",
    "caption": "다행이다🩵",
    "tags": [
@@ -18069,6 +18196,7 @@
    "time": "16:13",
    "platform": "instagram",
    "kind": "video",
+   "reel": true,
    "title": "인스타 — 「몰입했던 순간🎬」 릴스",
    "caption": "몰입했던 순간🎬",
    "tags": [
