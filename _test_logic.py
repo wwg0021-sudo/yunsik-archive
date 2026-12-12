@@ -1520,6 +1520,10 @@ check("‘전체’로 돌아오면 다시 86칸", result["wbBackTiles"] == 86, 
 check("웨이보 격자에 undefined/NaN 없음", result["wbBad"] is False)
 check("잡지 %d건 — 매거진 화보·커버·인터뷰" % len(MAG),
       len(MAG) == 40 and all(e.get("author") for e in MAG), len(MAG))
+_PW = {e["id"]: e["title"] for e in MAG if e["id"] in ("2026-08-30-youtube-mag", "2026-08-31-youtube-mag")}
+check("파워서클 영상 2건 제목 = ‘파워서클 비하인드’ · ‘파워서클 인터뷰’ (날짜만짜리 제목 아님, 12-13)",
+      _PW == {"2026-08-30-youtube-mag": "파워서클 비하인드",
+              "2026-08-31-youtube-mag": "파워서클 인터뷰"}, _PW)
 for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Snack Paper", "데이즈드"):
     check("잡지에 %s" % name,
           any(name.lower() in (e["title"] + " " + " ".join(e["tags"])).lower() for e in MAG))
