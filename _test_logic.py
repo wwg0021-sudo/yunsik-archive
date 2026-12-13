@@ -1357,9 +1357,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 6박스)" % len(ALL), len(ALL) == 618, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스)" % len(ALL), len(ALL) == 616, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1053, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1047, sum(len(e["links"]) for e in ALL))
 REMOVED_8 = ["2026-11-25-kakaotalk-emoticon", "2026-09-27-weibo-5347874583612581",
              "2026-09-07-weibo-5340576522178756", "2026-08-20-weibo-5334011182319620",
              "2026-07-31-weibo-5326782052173197", "2026-07-30-weibo-5326461360935684",
@@ -1489,35 +1489,33 @@ MAG = plat_list(ALL, "magazine")
 FM = plat_list(ALL, "fanmeeting")
 OAK = [e for e in YT if e.get("author") == "STUDIO OAK"]
 OAK_IDS = {e["id"] for e in OAK}
-OAK_BOXES = {"2026-06-12-oak-teaser": ("STUDIO OAK · 예고·티저", 7),
+OAK_BOXES = {"2026-06-19-oak-greeting": ("STUDIO OAK · 인사·대본리딩", 4),
              "2026-06-30-oak-commentary": ("STUDIO OAK · 코멘터리", 5),
              "2026-06-27-oak-behind": ("STUDIO OAK · 비하인드", 5),
-             "2026-06-28-oak-content": ("STUDIO OAK · 채널 콘텐츠", 5),
-             "2026-06-14-oak-shorts-june": ("STUDIO OAK · 쇼츠 6월", 14),
-             "2026-07-01-oak-shorts-july": ("STUDIO OAK · 쇼츠 7월", 43)}
-check("유튜브 %d건 = 2022 구석구석 8편 + 12-13 행사에서 옮긴 채널 영상 5편 + 12-01 데이즈드 무비 릴스 1편 + 12-14 STUDIO OAK 6박스" % len(YT),
-      len(YT) == 20 and len(OAK) == 6 and len([e for e in YT if e["tags"] == ["구석구석"]]) == 8 and
+             "2026-06-28-oak-content": ("STUDIO OAK · 채널 콘텐츠", 5)}
+check("유튜브 %d건 = 2022 구석구석 8편 + 12-13 행사에서 옮긴 채널 영상 5편 + 12-01 데이즈드 무비 릴스 1편 + 12-14 STUDIO OAK 4박스" % len(YT),
+      len(YT) == 18 and len(OAK) == 4 and len([e for e in YT if e["tags"] == ["구석구석"]]) == 8 and
       {e["id"] for e in YT} >= {"2026-05-26-jungwoo-bukhansan", "2026-07-08-jungwoo-glamping",
                               "2026-10-23-jungwoo-vlog-cannes", "2026-08-19-sohu-korea-interview",
                               "2026-09-07-chaoroom-ep40", "2026-12-01-dazed-movie-reel"},
       [e["title"][:20] for e in YT])
-check("STUDIO OAK 6박스 = 예고·티저 7 · 코멘터리 5 · 비하인드 5 · 채널 콘텐츠 5 · 쇼츠 14·43 (79장)",
+check("STUDIO OAK 4박스 = 인사·대본리딩 4 · 코멘터리 5 · 비하인드 5 · 채널 콘텐츠 5 (19장, 쇼츠 제외)",
       {e["id"]: (e["thumbMedia"][0], len(tl(e))) for e in OAK} == OAK_BOXES and
-      sum(len(tl(e)) for e in OAK) == 79,
+      sum(len(tl(e)) for e in OAK) == 19,
       {e["id"]: len(tl(e)) for e in OAK})
 check("OAK 카드마다 assets/youtube/{영상ID}.jpg 썸네일 + 같은 영상의 유튜브 원문 링크",
       all(re.match(r"assets/youtube/[\w-]{6,}\.jpg$", src) and
           any(re.search(r"/([\w-]{6,})\.jpg$", src).group(1) in l["url"] for l in e["shotLinks"][i])
           for e in OAK for i, src in enumerate(tl(e))),
       [e["id"] for e in OAK if not all(re.match(r"assets/youtube/", s) for s in tl(e))])
-check("OAK 카드마다 제목·촬영일·설명·원문 링크가 있고 날짜는 06-12~07-31",
+check("OAK 카드마다 제목·촬영일·설명·원문 링크가 있고 날짜는 06-19~07-31",
       all(len(e["thumbTitles"]) == len(e["thumbDates"]) == len(e["thumbNotes"]) ==
           len(e["shotLinks"]) == len(tl(e)) and
           all("유튜브" in l["label"] and "youtube.com/" in l["url"] for g in e["shotLinks"] for l in g)
           for e in OAK) and
-      min(e["dateFrom"] for e in OAK) == "2026-06-12" and max(e["date"] for e in OAK) == "2026-07-31",
+      min(e["dateFrom"] for e in OAK) == "2026-06-19" and max(e["date"] for e in OAK) == "2026-07-31",
       [(e["id"], e["dateFrom"], e["date"]) for e in OAK])
-check("OAK 6박스는 타임라인 1번(검사실의 제안) 정거장에만 붙음",
+check("OAK 4박스는 타임라인 1번(검사실의 제안) 정거장에만 붙음",
       sorted({st["n"] for st in RST for e in route_rows(st) if e["id"] in OAK_IDS}) == [1],
       sorted({st["n"] for st in RST for e in route_rows(st) if e["id"] in OAK_IDS}))
 check("행사를 떠난 5건은 이제 행사(promo)가 아님 — 칸 브이로그만 behind, 북한산·글램핑은 유튜브 탭만, 인터뷰 2건은 인터뷰 게시판",
@@ -2095,16 +2093,16 @@ check("기록 없는 정거장 — 안내 문구", result["routeEmptyShown"] == 
       "%s/%s" % (result["routeEmptyShown"], result["routeEmptyTiles"]))
 
 print()
-print("[10f-2] 타임라인 1번 『검사실의 제안』 — STUDIO OAK 유튜브 6박스 79편")
+print("[10f-2] 타임라인 1번 『검사실의 제안』 — STUDIO OAK 유튜브 4박스 19편")
 check("1번 정거장이 열림 (머리글 하나)", result["oakStOpen"] is True, result["oakStMeta"])
 OAK_SEC = {g[0].split(" · ", 1)[1]: g[1] for g in result["oakStGroups"] if "STUDIO OAK" in g[0]}
-check("STUDIO OAK 6줄이 각각 따로 (예고·코멘터리·비하인드·콘텐츠·쇼츠 6월·쇼츠 7월)",
-      OAK_SEC == {"STUDIO OAK · 예고·티저": 7, "STUDIO OAK · 코멘터리": 5, "STUDIO OAK · 비하인드": 5,
-                  "STUDIO OAK · 채널 콘텐츠": 5, "STUDIO OAK · 쇼츠 6월": 14, "STUDIO OAK · 쇼츠 7월": 43},
+check("STUDIO OAK 4줄이 각각 따로 (인사·대본리딩·코멘터리·비하인드·채널 콘텐츠)",
+      OAK_SEC == {"STUDIO OAK · 인사·대본리딩": 4, "STUDIO OAK · 코멘터리": 5, "STUDIO OAK · 비하인드": 5,
+                  "STUDIO OAK · 채널 콘텐츠": 5},
       result["oakStGroups"])
-check("줄마다 카드 수 = 7·5·5·5·14·43 (합 79장)", sum(OAK_SEC.values()) == 79, sum(OAK_SEC.values()))
-check("STUDIO OAK 줄 카드 79장이 전부 썸네일로 그려짐", result["oakStCards"] == 79, result["oakStCards"])
-check("영상 카드에 재생 표시가 붙음", result["oakStVideoBtns"] >= 79, result["oakStVideoBtns"])
+check("줄마다 카드 수 = 4·5·5·5 (합 19장)", sum(OAK_SEC.values()) == 19, sum(OAK_SEC.values()))
+check("STUDIO OAK 줄 카드 19장이 전부 썸네일로 그려짐", result["oakStCards"] == 19, result["oakStCards"])
+check("영상 카드에 재생 표시가 붙음", result["oakStVideoBtns"] >= 19, result["oakStVideoBtns"])
 check("STUDIO OAK 줄 화면에 undefined 없음", result["oakStBadHtml"] is False)
 check("끝나고 정거장 화면 유지 (기록 없는 36번으로 복귀)", result["oakStBack"] == 1 and result["oakRestore"] == 1,
       (result["oakStBack"], result["oakRestore"]))
@@ -2115,8 +2113,8 @@ check("크게 보기 카드마다 제목·유튜브 원문 링크",
       result["oakLbTitle"].strip() != "" and "유튜브 원문" in result["oakLbLinks"] and
       "youtube.com/" in result["oakLbLinks"],
       (result["oakLbTitle"], result["oakLbLinks"][:120]))
-check("크게 보기는 그 카드의 작성일·차례(1/43)와 카드 설명을 보여 줌",
-      result["oakLbCap"].startswith("2026.07.01") and "영상 1/43" in result["oakLbCap"] and
+check("크게 보기는 그 카드의 작성일·차례(1/5)와 카드 설명을 보여 줌",
+      result["oakLbCap"].startswith("2026.06.27") and "영상 1/5" in result["oakLbCap"] and
       "STUDIO OAK" in result["oakLbSum"],
       (result["oakLbCap"], result["oakLbSum"][:60]))
 check("정거장을 연 채 탭을 옮기면 쌓아 둔 칸도 걷힘",
