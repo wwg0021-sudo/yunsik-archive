@@ -816,6 +816,8 @@ out.oakLbOpen = false; out.oakLbFrame = ""; out.oakLbTitle = ""; out.oakLbLinks 
   out.oakLbOpen = __registry["lb"].hidden === false;
   out.oakLbFrame = lbFrameSrc();
   out.oakLbTitle = String(__registry["lbtitle"].textContent || "");
+  out.oakLbCap = String(__registry["lbcap"].textContent || "");
+  out.oakLbSum = String(__registry["lbsum"].textContent || "");
   out.oakLbLinks = String(__registry["lblinks"].innerHTML || "");
   userBack();
 })();
@@ -2113,6 +2115,10 @@ check("크게 보기 카드마다 제목·유튜브 원문 링크",
       result["oakLbTitle"].strip() != "" and "유튜브 원문" in result["oakLbLinks"] and
       "youtube.com/" in result["oakLbLinks"],
       (result["oakLbTitle"], result["oakLbLinks"][:120]))
+check("크게 보기는 그 카드의 작성일·차례(1/43)와 카드 설명을 보여 줌",
+      result["oakLbCap"].startswith("2026.07.01") and "영상 1/43" in result["oakLbCap"] and
+      "STUDIO OAK" in result["oakLbSum"],
+      (result["oakLbCap"], result["oakLbSum"][:60]))
 check("정거장을 연 채 탭을 옮기면 쌓아 둔 칸도 걷힘",
       result["routeTabSwitchNav"] == 0 and result["routeTabSwitchView"] is True,
       "%s/%s" % (result["routeTabSwitchNav"], result["routeTabSwitchView"]))

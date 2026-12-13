@@ -3378,16 +3378,22 @@
     var pl = $("lbplat");
     if (pl) pl.innerHTML = '<span class="pchip" style="background:' + esc(p.c || "#0284C7") + '">' +
       '<span class="pi">' + platIcon(p.id) + '</span>' + esc(p.label) + '</span>';
-    var meta = dotDate(e.date) + (e.time ? " " + e.time : "");
+    /* 합친 박스는 카드마다 그 게시물의 작성일·시각(thumbDates·thumbTimes)을 보여 준다 */
+    var hasShotDate = !!(s && s.i !== undefined && s.i !== null && e.thumbDates && e.thumbDates[s.i]);
+    var shotDate = hasShotDate ? e.thumbDates[s.i] : e.date;
+    var shotTime = (s && s.i !== undefined && s.i !== null && e.thumbTimes) ? String(e.thumbTimes[s.i] || "") : String(e.time || "");
+    var meta = dotDate(shotDate) + (shotTime ? " " + shotTime : "");
     var sv = s ? isVideoShot(e, s.i) : true;   /* 이 칸이 영상인지 — 사진 칸에는 영상 UI 를 붙이지 않는다 */
     if (s && s.n) meta += (sv ? " · 영상 " : " · 사진 ") + (s.i + 1) + "/" + s.n;
     else if (sv && isVideo(e)) meta += " · 영상";
     if (e.badge) meta += " · " + e.badge;
     if ($("lbcap")) $("lbcap").textContent = meta;
     if ($("lbtitle")) $("lbtitle").textContent = shotTitleOf(e, s && s.i);
+    /* 합친 박스는 카드마다 그 게시물의 설명(thumbNotes)을 그대로 보여 준다 */
+    var shotNote = (s && s.i !== undefined && s.i !== null && e.thumbNotes && e.thumbNotes[s.i]) ? e.thumbNotes[s.i] : (e.caption || "");
     if ($("lbsum")){
-      $("lbsum").textContent = e.caption || "";
-      $("lbsum").hidden = !e.caption;
+      $("lbsum").textContent = shotNote;
+      $("lbsum").hidden = !shotNote;
     }
     if ($("lbsumko")){
       $("lbsumko").textContent = e.captionKo || "";
