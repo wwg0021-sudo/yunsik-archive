@@ -1357,9 +1357,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스)" % len(ALL), len(ALL) == 616, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 617, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1047, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1048, sum(len(e["links"]) for e in ALL))
 REMOVED_8 = ["2026-11-25-kakaotalk-emoticon", "2026-09-27-weibo-5347874583612581",
              "2026-09-07-weibo-5340576522178756", "2026-08-20-weibo-5334011182319620",
              "2026-07-31-weibo-5326782052173197", "2026-07-30-weibo-5326461360935684",
@@ -1599,7 +1599,7 @@ for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Sna
     check("잡지에 %s" % name,
           any(name.lower() in (e["title"] + " " + " ".join(e["tags"])).lower() for e in MAG))
 check("팬미팅 %d건 — 공식 포스터·공지·무대 + 풀버전 9편" % len(FM),
-      len(FM) == 27 and all(e.get("author") for e in FM), len(FM))
+      len(FM) == 28 and all(e.get("author") for e in FM), len(FM))
 check("팬미팅에 첫 단독 팬미팅 공지·선예매·방콕 발표",
       any("첫 단독 팬미팅" in e["title"] for e in FM) and
       any("선예매" in (e.get("caption") or "") or "선예매" in e["title"] for e in FM) and
@@ -1854,9 +1854,9 @@ check("9편 길이(초)가 원제·설명과 일치",
       [f["videos"][0]["dur"] for f in sorted(FULL, key=lambda e: (e["date"], e.get("time") or ""))] ==
       [4439, 6500, 7382, 6371, 5665, 5867, 6001, 6432, 6165],
       [f["videos"][0]["dur"] for f in sorted(FULL, key=lambda e: (e["date"], e.get("time") or ""))])
-check("팬미팅 탭 맨 위 = 섹션 박스 1개 · 칸 9장 · 섹션 뒤에 기존 기록 18박스",
+check("팬미팅 탭 맨 위 = 섹션 박스 1개 · 칸 9장 · 섹션 뒤에 기존 기록 19박스",
       result["fmSecBoxes"] == 1 and result["fmSecCards"] == 9 and
-      result["fmSecFirst"] is True and result["plat"]["fanmeeting"]["tiles"] == 18,
+      result["fmSecFirst"] is True and result["plat"]["fanmeeting"]["tiles"] == 19,
       (result["fmSecBoxes"], result["fmSecCards"], result["fmSecFirst"], result["plat"]["fanmeeting"]["tiles"]))
 check("섹션 머리 = 『검사실의 제안』 팬미팅 풀버전 · 영상 9편 · 유튜브",
       result["fmSecNames"] == ["『검사실의 제안』 팬미팅 풀버전"] and
