@@ -1634,6 +1634,12 @@
   .rmcard .cdt{position:absolute;right:4px;bottom:4px;z-index:2;padding:1px 4px;border-radius:4px;
     background:rgba(15,23,42,.66);color:#fff;font-size:8.5px;font-weight:800;
     font-variant-numeric:tabular-nums;letter-spacing:.1px;pointer-events:none}
+
+  /* 카드 겉면 회차 라벨 — 날짜 배지(오른쪽 아래) 반대쪽, 112px 카드에서도 읽히게 8.5px 굵게 */
+  .rmcard .rmlabel{position:absolute;left:4px;bottom:4px;z-index:2;max-width:calc(100% - 12px);
+    padding:1px 4px;border-radius:4px;background:rgba(219,39,119,.92);color:#fff;
+    font-size:8.5px;font-weight:800;letter-spacing:.1px;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.35)}
   .bnote{margin:2px 3px 0;font-size:10.5px;font-weight:700;color:var(--ink-3)}
   .bnote b{color:var(--lilac-dd)}
   /* 이름(잡지·브랜드) 묶음 — 이름표 한 줄 + 그 아래 1열 박스들 */
@@ -2216,6 +2222,13 @@
     if (tt && i !== undefined && i !== null && tt[i]) return String(tt[i]);
     return String((e && e.title) || "");
   }
+  /* 카드 겉면 회차 라벨 (2026-12-14) — thumbLabels 가 있는 기록만. 누르기 전에 어느 회차·전후반인지
+     보이도록 카드 왼쪽 아래에 짧은 분홍 알약으로 깐다(날짜 배지는 오른쪽 아래). */
+  function thumbLabelChip(e, i){
+    var a = e && e.thumbLabels;
+    var t = a && a[i] ? String(a[i]) : "";
+    return t ? '<span class="rmlabel">' + esc(t) + '</span>' : "";
+  }
   function videoEmbedOf(v){ return v ? embedUrlOf({ videos: [v] }) : ""; }
   function withAutoplay(u){
     if (!u) return u;
@@ -2607,6 +2620,7 @@
           '<img src="' + esc(src) + '" alt="' + esc(ct) + '" loading="lazy" decoding="async">' +
           (v ? '<span class="vtag" aria-hidden="true">' + playIcon() + '</span>' : '') +
           (cd ? '<span class="cdt" aria-hidden="true">' + esc(cd) + '</span>' : '') +
+          thumbLabelChip(e, i) +
         '</button>');
       });
     }
@@ -3088,6 +3102,7 @@
       ' aria-label="' + esc(ct) + (v ? ' 영상 재생' : ' 크게 보기') + '" title="' + esc(ct) + '">' +
       '<img src="' + esc(s.src) + '" alt="' + esc(ct) + '" loading="lazy" decoding="async">' +
       (v ? '<span class="vtag" aria-hidden="true">' + playIcon() + '</span>' : '') +
+      thumbLabelChip(e, s.i) +
     '</button>';
   }
   /* 정거장 안 — 매체별 세로 섹션 + 섹션마다 가로 슬라이드 한 줄.
