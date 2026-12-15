@@ -2356,7 +2356,7 @@
     "팬미팅"
    ],
    "handle": "인스타 @kimyoonsik_",
-   "summary": "김윤식이 자기 인스타그램(@kimyoonsik_) 스토리에 12-15 17:16 KST에 올린 24초 영상(확인 17:23, 7분 전 게시). 캡션도 링크 스티커도 없고 화면 왼쪽 위에 ‘D-4’ 글자만 얹혀 있다.\n\n검은 커튼을 두른 스튜디오에서 청록빛 데님 재킷에 하늘색 셔츠·검정 끈 넥타이 차림으로 카메라를 보고 웃다가 고개를 돌리는 모습을, 가장자리가 번진 캠코더 화면 같은 테두리로 담았다. ‘D-4’는 12-19 15:00·19:00 연세대학교 백주년기념관 콘서트홀에서 열리는 팬미팅 〈반가워요! 김윤식입니다〉 나흘 전이라는 뜻으로 보인다(12-19에 잡힌 일정은 이 팬미팅 두 회차뿐이다).\n\n원본은 720×1280 H.264 MP4(1.5MB·24.7초, 소리 포함)로 받아 Drive ‘윤식/영상’에 두었고, 아카이브에는 첫 장면을 800px JPEG 커버로 넣었다. 스토리는 24시간 뒤 사라져 원문 링크도 그때 닫힌다.",
+   "summary": "김윤식이 자기 인스타그램(@kimyoonsik_) 스토리에 12-15 17:16 KST에 올린 24초 영상(확인 17:23, 7분 전 게시). 캡션도 링크 스티커도 없고 화면 왼쪽 위에 ‘D-4’ 글자만 얹혀 있다.\n\n검은 커튼을 두른 스튜디오에서 청록빛 데님 재킷에 하늘색 셔츠·검정 끈 넥타이 차림으로 카메라를 보고 웃다가 고개를 돌리는 모습을, 가장자리가 번진 캠코더 화면 같은 테두리로 담았다. ‘D-4’는 12-19 15:00·19:00 연세대학교 백주년기념관 콘서트홀에서 열리는 팬미팅 〈반가워요! 김윤식입니다〉 나흘 전이라는 뜻으로 보인다(12-19에 잡힌 일정은 이 팬미팅 두 회차뿐이다).\n\n원본은 720×1280 H.264 MP4(1.5MB·24.7초, 소리 포함)로 받아 Drive ‘윤식/영상’에 두었고, 아카이브에는 첫 장면을 800px JPEG 커버로 넣고, 카드를 누르면 그 영상이 아카이브 안에서 바로 재생되게 Drive 링크를 연결했다. 스토리는 24시간 뒤 사라져 원문 링크도 그때 닫힌다.",
    "links": [
     {
      "label": "인스타 스토리 원문 (24시간)",
@@ -2364,10 +2364,21 @@
     }
    ],
    "sourceUrl": "https://www.instagram.com/stories/kimyoonsik_/4052559021323802843",
+   "videoUrl": "https://drive.google.com/file/d/1iWviv6e7dLgSkWUYezO85WtxrtI81wHr/view",
+   "embed": "https://drive.google.com/file/d/1iWviv6e7dLgSkWUYezO85WtxrtI81wHr/preview",
    "thumbs": [
     "assets/ys-2026-12-15-ig-story-fanmeeting-d4.jpg"
    ],
-   "thumb": "assets/ys-2026-12-15-ig-story-fanmeeting-d4.jpg"
+   "thumb": "assets/ys-2026-12-15-ig-story-fanmeeting-d4.jpg",
+   "videos": [
+    {
+     "name": "20261215_1716_ig_story-fanmeeting-d4",
+     "thumb": "assets/ys-2026-12-15-ig-story-fanmeeting-d4.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1iWviv6e7dLgSkWUYezO85WtxrtI81wHr/view",
+     "embed": "https://drive.google.com/file/d/1iWviv6e7dLgSkWUYezO85WtxrtI81wHr/preview",
+     "dur": 24
+    }
+   ]
   },
   {
    "id": "2026-06-26-fm-looks-20",
