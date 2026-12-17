@@ -278,6 +278,10 @@ def load():
                 if not isinstance(f, str) or f not in names:
                     fail("정거장 %s(%s)의 filter 가 route.filters 에 없습니다: %r"
                          % (st.get("n"), st.get("name"), f))
+                # layout 은 지금 grid 하나뿐 — 정거장 안 기록을 한 카드 3열 격자로 까는 표시 (2026-12-18)
+                if "layout" in st and st["layout"] != "grid":
+                    fail("정거장 %s(%s)의 layout 은 grid 만 쓸 수 있습니다: %r"
+                         % (st.get("n"), st.get("name"), st.get("layout")))
                 seen_n.append(st.get("n"))
         if len(seen_n) != len(set(seen_n)):
             fail("정거장 n 이 중복되었습니다: %r" % seen_n)

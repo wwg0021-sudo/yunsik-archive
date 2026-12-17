@@ -2151,6 +2151,7 @@
       "name": "녹색동행 교통카드 2.0",
       "item": "영상통화 팬사인회 · 팬 영상 9편",
       "sub": "12.17 · 샤오홍슈 팬 영상 9편",
+      "layout": "grid",
       "thumb": "assets/ys-2026-12-17-videocall-2252.jpg",
       "rules": [
        {
