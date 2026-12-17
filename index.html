@@ -702,13 +702,6 @@
     padding:1px 4px;border-radius:4px;background:rgba(219,39,119,.92);color:#fff;
     font-size:8.5px;font-weight:800;letter-spacing:.1px;white-space:nowrap;overflow:hidden;
     text-overflow:ellipsis;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.35)}
-  .rgcap{display:flex;align-items:baseline;gap:4px;min-width:0;padding:4px 2px 0}
-  .rgwho{
-    min-width:0;font-size:10.5px;font-weight:800;letter-spacing:-.2px;color:var(--ink-2);
-    white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
-  }
-  .rgwhen{flex:none;font-size:9.5px;font-weight:700;font-style:normal;color:var(--ink-3);
-    font-variant-numeric:tabular-nums;letter-spacing:-.1px}
   .rgno{
     position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:22px;height:22px;
     display:flex;align-items:center;justify-content:center;color:#fff;
@@ -3343,7 +3336,8 @@
   /* 정거장 격자 — archive.json 정거장에 "layout":"grid" 를 적어 둔 곳만.
      팬캠 여러 편처럼 같은 종류 기록이 많은 정거장은 계정마다 세로 박스 9개로 쪼개지 않고
      한 카드(팬캠 · 영상 9편) 안에 3열 격자로 깐다(2026-12-18 사용자 지시).
-     칸 = 썸네일 + 재생 아이콘 + 닉네임·올린 시각. 누르면 다른 정거장과 똑같이 크게 보기가 열리고,
+     칸 = 썸네일 + 재생 아이콘 (닉네임·올린 시각 글자는 넣지 않는다 — 2026-12-18 사용자 지시).
+     누르면 다른 정거장과 똑같이 크게 보기가 열리고,
      옆으로 넘기면 이 정거장의 영상이 올라온 순서대로 이어진다. */
   function routeGridTileHTML(e, i, k, stDate){
     var th = thumbsOf(e), src = th[i] || "";
@@ -3363,8 +3357,6 @@
         (v ? '<span class="vtag" aria-hidden="true">' + playIcon() + '</span>' : '') +
         thumbLabelChip(e, i) +
       '</span>' +
-      '<span class="rgcap"><b class="rgwho">' + esc(who) + '</b>' +
-        (when ? '<i class="rgwhen">' + esc(when) + '</i>' : '') + '</span>' +
     '</button>';
   }
   function routeGridHTML(st, rows){
