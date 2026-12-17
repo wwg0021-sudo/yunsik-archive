@@ -258,6 +258,30 @@ def load():
     if photo and photo.startswith("assets/") and not (ASSETS / photo.split("/", 1)[1]).exists():
         fail("프로필 사진이 없습니다: %s" % photo)
 
+    # 🕒 타임라인 종류 필터 — 정거장마다 filter 가 있어야 하고, 없는 이름표는 쓸 수 없다 (2026-12-17)
+    route = data.get("route") or {}
+    filters = route.get("filters")
+    if filters is not None:
+        if not isinstance(filters, list) or not filters:
+            fail("route.filters 는 비어 있지 않은 배열이어야 합니다")
+        if len(filters) != len(set(filters)):
+            fail("route.filters 에 같은 이름이 두 번 들어 있습니다: %r" % filters)
+        if any(not isinstance(f, str) or not f.strip() for f in filters):
+            fail("route.filters 이름이 비었습니다: %r" % filters)
+        if filters[0] != "전체":
+            fail("route.filters 첫 이름은 '전체' 여야 합니다: %r" % filters)
+        names = filters[1:]
+        seen_n = []
+        for per in route.get("periods", []):
+            for st in per.get("stations", []):
+                f = st.get("filter")
+                if not isinstance(f, str) or f not in names:
+                    fail("정거장 %s(%s)의 filter 가 route.filters 에 없습니다: %r"
+                         % (st.get("n"), st.get("name"), f))
+                seen_n.append(st.get("n"))
+        if len(seen_n) != len(set(seen_n)):
+            fail("정거장 n 이 중복되었습니다: %r" % seen_n)
+
     for t in data.get("trips", []):
         for k in ("start", "end"):
             if not t.get(k) or not DATE.match(t[k]):
