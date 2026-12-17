@@ -1080,8 +1080,8 @@
   }
  ],
  "route": {
-  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 38개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
-  "ruleNote": "정거장 기록은 행사 날짜와 그 전후에 올라온 비하인드·화보 공개 게시물을 날짜·태그·키워드로 묶었습니다. 팬 캡처·소장 사진처럼 날짜만 남은 기록과 아직 어느 정거장에도 들어가지 않은 게시물은 전체보기·사진 전체 탭에 그대로 있습니다.",
+  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 39개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
+  "ruleNote": "정거장 기록은 행사 날짜와 그 전후에 올라온 비하인드·화보 공개 게시물을 날짜·태그·키워드로 묶었습니다. 팬 캡처·소장 사진처럼 날짜만 남은 기록과 아직 어느 정거장에도 들어가지 않은 게시물은 전체보기·사진 전체 탭에 그대로 있습니다. 정거장에 \"boxes\" 를 적어 두면 그 정거장만 매체(올린 곳)별로 쪼개지 않고 적힌 순서대로 세 칸(① 개인 인스타 사진 ② 공식 계정·소속사 사진 ③ 영상)으로 고정해 보여 줍니다.",
   "periods": [
    {
     "id": "p1",
@@ -1131,6 +1131,80 @@
      },
      {
       "n": 2,
+      "date": "2026-07-16",
+      "type": "화보",
+      "name": "LOADING·U",
+      "item": "잡지 화보 · 커버·비하인드·인터뷰",
+      "sub": "LOADING 신조 2026.07 · 7.16 발매",
+      "thumb": "assets/mag/loadingu_01.jpg",
+      "boxes": [
+       {
+        "title": "인스타 · 본인 계정",
+        "rules": [
+         {
+          "platforms": [
+           "instagram"
+          ],
+          "notKinds": [
+           "video"
+          ]
+         }
+        ]
+       },
+       {
+        "title": "공식 계정 · 커버·비하인드 사진",
+        "rules": [
+         {
+          "notKinds": [
+           "video"
+          ]
+         }
+        ]
+       },
+       {
+        "title": "영상",
+        "rules": [
+         {
+          "kinds": [
+           "video"
+          ]
+         }
+        ]
+       }
+      ],
+      "rules": [
+       {
+        "dates": [
+         "2026-07-16",
+         "2026-08-03"
+        ],
+        "platforms": [
+         "instagram"
+        ],
+        "kw": [
+         "LOADING"
+        ]
+       },
+       {
+        "tags": [
+         "LOADING U"
+        ]
+       },
+       {
+        "from": "2026-07-14",
+        "to": "2026-07-31",
+        "platforms": [
+         "magazine"
+        ],
+        "kw": [
+         "LOADING"
+        ]
+       }
+      ],
+      "filter": "화보·잡지"
+     },
+     {
+      "n": 3,
       "date": "2026-07-22",
       "type": "화보",
       "name": "마담 피가로",
@@ -1144,12 +1218,23 @@
         "tags": [
          "피가로"
         ]
+       },
+       {
+        "dates": [
+         "2026-08-05"
+        ],
+        "platforms": [
+         "instagram"
+        ],
+        "kw": [
+         "피가로|FIGARO"
+        ]
        }
       ],
       "filter": "화보·잡지"
      },
      {
-      "n": 3,
+      "n": 4,
       "date": "2026-07-26",
       "type": "광고",
       "name": "SnackPaper 1.0",
@@ -1183,7 +1268,7 @@
       "filter": "광고"
      },
      {
-      "n": 4,
+      "n": 5,
       "date": "2026-08-06",
       "type": "광고",
       "name": "녹색동행 교통카드 1.0",
@@ -1213,7 +1298,7 @@
       "filter": "광고"
      },
      {
-      "n": 5,
+      "n": 6,
       "date": "2026-08-09",
       "type": "팬미팅",
       "name": "검사실의 제안 마카오",
@@ -1248,7 +1333,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 6,
+      "n": 7,
       "date": "2026-08-10",
       "type": "광고",
       "name": "XCrossOver",
@@ -1283,7 +1368,7 @@
       "filter": "광고"
      },
      {
-      "n": 7,
+      "n": 8,
       "date": "2026-08-17",
       "type": "광고",
       "name": "SEROVA",
@@ -1304,7 +1389,7 @@
       "filter": "광고"
      },
      {
-      "n": 8,
+      "n": 9,
       "date": "2026-08-19",
       "type": "광고",
       "name": "RockingZoo",
@@ -1334,7 +1419,7 @@
       "filter": "광고"
      },
      {
-      "n": 9,
+      "n": 10,
       "date": "2026-08-21",
       "type": "화보",
       "name": "SUPER ELLE",
@@ -1355,7 +1440,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 10,
+      "n": 11,
       "date": "2026-08-22",
       "type": "팬미팅",
       "name": "검사실의 제안 서울",
@@ -1390,7 +1475,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 11,
+      "n": 12,
       "date": "2026-08-23",
       "type": "광고",
       "name": "Spes",
@@ -1412,7 +1497,7 @@
       "filter": "광고"
      },
      {
-      "n": 12,
+      "n": 13,
       "date": "2026-08-29",
       "type": "팬미팅",
       "name": "검사실의 제안 방콕",
@@ -1445,7 +1530,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 13,
+      "n": 14,
       "date": "2026-08-30",
       "type": "화보",
       "name": "势界 POWERCIRCLES",
@@ -1475,7 +1560,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 14,
+      "n": 15,
       "date": "2026-08-30",
       "type": "광고",
       "name": "LEECN",
@@ -1505,7 +1590,7 @@
     "to": "2026-09-30",
     "stations": [
      {
-      "n": 15,
+      "n": 16,
       "date": "2026-09-02",
       "type": "광고",
       "name": "MARIE DALGAR",
@@ -1527,7 +1612,7 @@
       "filter": "광고"
      },
      {
-      "n": 16,
+      "n": 17,
       "date": "2026-09-05",
       "type": "팬미팅",
       "name": "검사실의 제안 홍콩",
@@ -1559,7 +1644,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 17,
+      "n": 18,
       "date": "2026-09-09",
       "type": "광고",
       "name": "Mooekiss",
@@ -1580,7 +1665,7 @@
       "filter": "광고"
      },
      {
-      "n": 18,
+      "n": 19,
       "date": "2026-09-15",
       "type": "광고",
       "name": "Jmoon",
@@ -1601,7 +1686,7 @@
       "filter": "광고"
      },
      {
-      "n": 19,
+      "n": 20,
       "date": "2026-09-20",
       "type": "광고",
       "name": "Aarye",
@@ -1631,7 +1716,7 @@
     "to": "2026-10-31",
     "stations": [
      {
-      "n": 20,
+      "n": 21,
       "date": "2026-10-03",
       "type": "패션위크",
       "name": "파리 패션위크",
@@ -1668,7 +1753,7 @@
       "filter": "행사"
      },
      {
-      "n": 21,
+      "n": 22,
       "date": "2026-10-05",
       "type": "광고",
       "name": "SANSHI 1.0",
@@ -1689,7 +1774,7 @@
       "filter": "광고"
      },
      {
-      "n": 22,
+      "n": 23,
       "date": "2026-10-12",
       "type": "광고",
       "name": "freiol",
@@ -1711,7 +1796,7 @@
       "filter": "광고"
      },
      {
-      "n": 23,
+      "n": 24,
       "date": "2026-10-16",
       "type": "화보",
       "name": "NYLON 10월호",
@@ -1731,7 +1816,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 24,
+      "n": 25,
       "date": "2026-10-18",
       "type": "팬미팅",
       "name": "마카오 앵콜",
@@ -1771,7 +1856,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 25,
+      "n": 26,
       "date": "2026-10-21",
       "type": "캐스팅",
       "name": "넷플릭스 〈할매〉",
@@ -1788,7 +1873,7 @@
       "filter": "드라마"
      },
      {
-      "n": 26,
+      "n": 27,
       "date": "2026-10-31",
       "type": "팬미팅",
       "name": "방콕 앵콜",
@@ -1833,7 +1918,7 @@
     "to": "2027-01-16",
     "stations": [
      {
-      "n": 27,
+      "n": 28,
       "date": "2026-11-10",
       "type": "발매",
       "name": "2027 시즌그리팅 〈IN BETWEEN〉",
@@ -1854,7 +1939,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 28,
+      "n": 29,
       "date": "2026-11-20",
       "type": "광고",
       "name": "SANSHI 2.0",
@@ -1875,7 +1960,7 @@
       "filter": "광고"
      },
      {
-      "n": 29,
+      "n": 30,
       "date": "2026-11-21",
       "type": "팬미팅",
       "name": "검사실의 제안 호찌민",
@@ -1910,7 +1995,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 30,
+      "n": 31,
       "date": "2026-11-24",
       "type": "촬영",
       "name": "JTBC 〈50일의 썸〉",
@@ -1927,7 +2012,7 @@
       "filter": "드라마"
      },
      {
-      "n": 31,
+      "n": 32,
       "date": "2026-11-26",
       "type": "화보",
       "name": "데이즈드 무비 에디션",
@@ -1948,7 +2033,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 32,
+      "n": 33,
       "date": "2026-11-28",
       "type": "팬미팅",
       "name": "검사실의 제안 마카오 피날레",
@@ -1991,7 +2076,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 33,
+      "n": 34,
       "date": "2026-12-04",
       "type": "영화",
       "name": "영원의 밤",
@@ -2013,7 +2098,7 @@
       "filter": "드라마"
      },
      {
-      "n": 34,
+      "n": 35,
       "date": "2026-12-09",
       "type": "행사",
       "name": "어반 소피스티케이션 홀리데이",
@@ -2057,7 +2142,7 @@
       "filter": "행사"
      },
      {
-      "n": 35,
+      "n": 36,
       "date": "2026-12-19",
       "type": "팬미팅",
       "name": "한국 〈반가워요! 김윤식입니다〉",
@@ -2091,7 +2176,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 36,
+      "n": 37,
       "date": "2026-12-23",
       "type": "시상식",
       "name": "2026 에이판 스타 어워즈",
@@ -2114,7 +2199,7 @@
       "filter": "행사"
      },
      {
-      "n": 37,
+      "n": 38,
       "date": "2027-01-16",
       "type": "팬미팅",
       "name": "태국 〈김윤식 팬미팅 IN BANGKOK〉",
@@ -2136,7 +2221,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 38,
+      "n": 39,
       "date": "2026-12-17",
       "type": "영통",
       "filter": "영통",
@@ -27111,6 +27196,141 @@
     "assets/ambassador/snackpaper/2026-07-26-DbPRGbik-09.jpg"
    ],
    "thumb": "assets/ambassador/snackpaper/2026-07-26-DbPRGbik-01.jpg"
+  },
+  {
+   "id": "2026-07-15-loadingu-teaser",
+   "date": "2026-07-15",
+   "time": "20:36",
+   "platform": "magazine",
+   "kind": "video",
+   "media": true,
+   "title": "LOADING·U — 「Long Days」 티저 (0:29)",
+   "caption": "他们穿过时间，越过山川海洋，行至无人的角落任思绪翻卷。眼底藏着同一片朦胧光影，周遭漫开无声暗流。金允植、朴时宇双人演绎「Long Days」明日13:14，不见不散。",
+   "summary": "LOADING·U 공식 웨이보가 2026-07-15 20:36 KST에 올린 29초 티저 영상. 발매 하루 전 예고편으로, ‘LOADING NEWS’ 신문 지면이 겹쳐지는 오프닝과 금색 ‘Long Days’ 타이틀로 시작해 두 배우가 번갈아 등장하고(박시우가 트럼프 카드를 입에 문 컷, 김윤식 클로즈업), 마지막은 색연필·스티커로 채운 스케치북 위 ‘LOADING’ 로고로 끝난다. 원문 표기 재생 30만 회·리포스트 2,311·댓글 1,183·좋아요 1.6만(12-18 확인). 같은 계정이 07-18 19:36에 올린 11:54 본편 인터뷰와는 별개의 짧은 예고 영상이다. 원본 mp4(852×480)는 Drive ‘윤식/영상/2026-07 LOADING·U Long Days’에 두었다.",
+   "tags": [
+    "LOADING U"
+   ],
+   "author": "LOADING·U",
+   "handle": "웨이보 @LOADING·U",
+   "magazine": "LOADING U",
+   "links": [
+    {
+     "label": "웨이보 원문 (LOADING·U, 2026-07-15 20:36 KST)",
+     "url": "https://m.weibo.cn/status/5321028087582694"
+    },
+    {
+     "label": "Drive 원본 영상 · 2026-07-15_loadingu_teaser_29s.mp4 (0:29 · 852×480 · 1.6MB)",
+     "url": "https://drive.google.com/file/d/1PolI04GjGWGQlfO4dZGfUqjx3_76f-hW/view"
+    },
+    {
+     "label": "Drive 폴더 (윤식/영상/2026-07 LOADING·U Long Days)",
+     "url": "https://drive.google.com/drive/folders/1rIzR7mUnLw_O8kg8qDkQaHYbLn9fKWdy"
+    }
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1PolI04GjGWGQlfO4dZGfUqjx3_76f-hW/view",
+   "embed": "https://drive.google.com/file/d/1PolI04GjGWGQlfO4dZGfUqjx3_76f-hW/preview",
+   "thumbs": [
+    "assets/mag/loadingu_teaser_cover.jpg"
+   ],
+   "thumb": "assets/mag/loadingu_teaser_cover.jpg",
+   "videos": [
+    {
+     "name": "2026-07-15_loadingu_teaser_29s.mp4",
+     "thumb": "assets/mag/loadingu_teaser_cover.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1PolI04GjGWGQlfO4dZGfUqjx3_76f-hW/view",
+     "embed": "https://drive.google.com/file/d/1PolI04GjGWGQlfO4dZGfUqjx3_76f-hW/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-18-loadingu-longdays",
+   "date": "2026-07-18",
+   "time": "19:36",
+   "platform": "magazine",
+   "kind": "video",
+   "media": true,
+   "title": "LOADING·U — 「金允植&朴时宇：Long Days」 본편 인터뷰 (11:54)",
+   "caption": "金允植、朴时宇的对话里，藏着微妙的同频。无论是银幕上无需多言的彼此懂得，还是挚友间互相鼓励和支持的长久陪伴。而最令人感动的从不是刻意营造的画面，而是发自本心、流露眼底，刻着真诚与信任的每个瞬间。 「金允植&朴时宇：Long Days」现已上线。",
+   "summary": "LOADING·U 공식 웨이보가 2026-07-18 19:36 KST에 올린 11:54 본편 인터뷰 영상(1280×720). 나무 슬랫 벽 앞 소파에 나란히 앉은 김윤식·박시우가 서로를 보며 ‘Long Days’ 화보 촬영 이야기와 서로에 대한 인상을 주고받고, 화면 아래에는 중국어 자막이 깔린다. 원문 표기 재생 38만 회·리포스트 4,085·댓글 1,771·좋아요 2.7만(12-18 확인). 단톡방(안고독한 김윤식)이 07-18에 올린 ‘LOADING U MAGAZINE 인터뷰 (bgm제거 버전)’ 유튜브 클립과 같은 인터뷰를 다룬 것으로 보이나, 이 기록이 매거진 공식 원본이다. 원본 mp4는 Drive ‘윤식/영상/2026-07 LOADING·U Long Days’에 두었다.",
+   "tags": [
+    "LOADING U"
+   ],
+   "author": "LOADING·U",
+   "handle": "웨이보 @LOADING·U",
+   "magazine": "LOADING U",
+   "links": [
+    {
+     "label": "웨이보 원문 (LOADING·U, 2026-07-18 19:36 KST)",
+     "url": "https://m.weibo.cn/status/5322099947475418"
+    },
+    {
+     "label": "Drive 원본 영상 · 2026-07-18_loadingu_longdays_11m54s.mp4 (11:54 · 1280×720 · 62MB)",
+     "url": "https://drive.google.com/file/d/1CswvSKqvPVmCIquhjCWMV2y1l9Of6ViJ/view"
+    },
+    {
+     "label": "Drive 폴더 (윤식/영상/2026-07 LOADING·U Long Days)",
+     "url": "https://drive.google.com/drive/folders/1rIzR7mUnLw_O8kg8qDkQaHYbLn9fKWdy"
+    }
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1CswvSKqvPVmCIquhjCWMV2y1l9Of6ViJ/view",
+   "embed": "https://drive.google.com/file/d/1CswvSKqvPVmCIquhjCWMV2y1l9Of6ViJ/preview",
+   "thumbs": [
+    "assets/mag/loadingu_longdays_cover.jpg"
+   ],
+   "thumb": "assets/mag/loadingu_longdays_cover.jpg",
+   "videos": [
+    {
+     "name": "2026-07-18_loadingu_longdays_11m54s.mp4",
+     "thumb": "assets/mag/loadingu_longdays_cover.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1CswvSKqvPVmCIquhjCWMV2y1l9Of6ViJ/view",
+     "embed": "https://drive.google.com/file/d/1CswvSKqvPVmCIquhjCWMV2y1l9Of6ViJ/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-07-29-loadingu-behind",
+   "date": "2026-07-29",
+   "time": "14:13",
+   "platform": "magazine",
+   "kind": "video",
+   "media": true,
+   "title": "LOADING·U — 「Long Days」 비하인드 클립 (0:50)",
+   "caption": "打开童年的秘密盒子，拾起那些被时光收藏的小小欢喜。手里的冰淇淋还未融化，棒棒糖依旧藏着甜蜜的滋味，彩色铅笔在纸面游走，留下只属于彼此的印记。愿这一刻的陪伴，被时间温柔珍藏。让属于少年的美好回忆，定格在这一页彩色篇章里。「金允植&朴时宇：Long Days」售卖截止时间为7月31日24:00，届时该通道将关闭。",
+   "summary": "LOADING·U 공식 웨이보가 2026-07-29 14:13 KST에 올린 50초 비하인드 클립(1280×720). 스케치북에 색연필로 낙서하는 손, 소파에서 롤리팝·아이스크림 소품을 든 두 사람, 창가에서 브이를 하는 컷이 이어지고 캡션은 화보의 ‘어린 시절 추억’ 콘셉트를 설명한다. 캡션 끝에 「金允植&朴时宇：Long Days」 판매 마감이 7월 31일 24:00이라고 적혀 있다. 원문 표기 재생 15만 회·리포스트 1,091·댓글 962·좋아요 1.5만(12-18 확인). 원본 mp4는 Drive ‘윤식/영상/2026-07 LOADING·U Long Days’에 두었다.",
+   "tags": [
+    "LOADING U"
+   ],
+   "author": "LOADING·U",
+   "handle": "웨이보 @LOADING·U",
+   "magazine": "LOADING U",
+   "links": [
+    {
+     "label": "웨이보 원문 (LOADING·U, 2026-07-29 14:13 KST)",
+     "url": "https://m.weibo.cn/status/5326005132855862"
+    },
+    {
+     "label": "Drive 원본 영상 · 2026-07-29_loadingu_50s.mp4 (0:50 · 1280×720 · 7.2MB)",
+     "url": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/view"
+    },
+    {
+     "label": "Drive 폴더 (윤식/영상/2026-07 LOADING·U Long Days)",
+     "url": "https://drive.google.com/drive/folders/1rIzR7mUnLw_O8kg8qDkQaHYbLn9fKWdy"
+    }
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/view",
+   "embed": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/preview",
+   "thumbs": [
+    "assets/mag/loadingu_0729_cover.jpg"
+   ],
+   "thumb": "assets/mag/loadingu_0729_cover.jpg",
+   "videos": [
+    {
+     "name": "2026-07-29_loadingu_50s.mp4",
+     "thumb": "assets/mag/loadingu_0729_cover.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/view",
+     "embed": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/preview"
+    }
+   ]
   }
  ],
  "trips": [
