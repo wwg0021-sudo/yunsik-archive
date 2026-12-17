@@ -2356,6 +2356,53 @@
  ],
  "entries": [
   {
+   "id": "2026-12-17-weibo-fanmeeting-d2",
+   "date": "2026-12-17",
+   "time": "19:18",
+   "platform": "weibo",
+   "kind": "video",
+   "media": true,
+   "title": "D-2",
+   "caption": "D-2\n\n#允植yoonzip##植得一见#",
+   "captionKo": "D-2",
+   "summary": "김윤식이 자기 웨이보(@金允植_KimYoonSik_)에 12-17 19:18 KST(웨이보 표기 18:18 베이징)에 ‘金允植的微博视频’로 올린 12초 세로 영상. 본문은 ‘D-2’ 한 줄과 해시태그 #允植yoonzip#·#植得一见#뿐이고, 조회 15.5만·댓글 3,661·공유 3,581(12-17 22:17 확인)이다.\n\n청록 조명을 깐 스튜디오에서 가죽 재킷에 흰 셔츠·검정 타이를 하고 스툴에 걸터앉은 모습을 천천히 잡다가, 마지막에 ‘KIM YOONSIK FANMEETING / 12.19 SEOUL’ 자막이 얹힌다. ‘D-2’는 12.19 연세대학교 백주년기념관 콘서트홀에서 1·2회차로 열리는 단독 팬미팅 〈반가워요! 김윤식입니다〉 이틀 전이라는 뜻이다.\n\n원본은 웨이보가 내려주는 720×960 H.264 MP4(427KB·12.3초·소리 포함)를 받아 Drive ‘윤식/영상’에 두었다. 같은 주소에 1080p 변형을 요청해도 같은 파일만 내려온다. 아카이브 커버는 웨이보가 올린 1080×1440 이미지를 800px JPEG로 줄여 넣었다.",
+   "tags": [
+    "팬미팅"
+   ],
+   "links": [
+    {
+     "label": "웨이보 원문 (12-17 18:18 베이징)",
+     "url": "https://weibo.com/9118458188/5377163253779071"
+    },
+    {
+     "label": "영상 · 20261217_1918_weibo_5377163253779071.mp4 (427KB)",
+     "url": "https://drive.google.com/file/d/1W9zCPrGi4Fe78dfrO3P-5okd-s82bxT2/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "sourceUrl": "https://weibo.com/9118458188/5377163253779071",
+   "videoUrl": "https://drive.google.com/file/d/1W9zCPrGi4Fe78dfrO3P-5okd-s82bxT2/view",
+   "embed": "https://drive.google.com/file/d/1W9zCPrGi4Fe78dfrO3P-5okd-s82bxT2/preview",
+   "thumbs": [
+    "assets/weibo/2026-12-17_fanmeeting_d2_01.jpg"
+   ],
+   "thumb": "assets/weibo/2026-12-17_fanmeeting_d2_01.jpg",
+   "videos": [
+    {
+     "name": "20261217_1918_weibo_5377163253779071",
+     "thumb": "assets/weibo/2026-12-17_fanmeeting_d2_01.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1W9zCPrGi4Fe78dfrO3P-5okd-s82bxT2/view",
+     "embed": "https://drive.google.com/file/d/1W9zCPrGi4Fe78dfrO3P-5okd-s82bxT2/preview",
+     "dur": 12
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_"
+  },
+  {
    "id": "2026-12-17-insta-story-fanmeeting-d2",
    "date": "2026-12-17",
    "time": "17:18",
