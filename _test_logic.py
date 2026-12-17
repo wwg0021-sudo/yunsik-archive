@@ -1357,9 +1357,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 617, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 621, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1049, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1055, sum(len(e["links"]) for e in ALL))
 REMOVED_8 = ["2026-11-25-kakaotalk-emoticon", "2026-09-27-weibo-5347874583612581",
              "2026-09-07-weibo-5340576522178756", "2026-08-20-weibo-5334011182319620",
              "2026-07-31-weibo-5326782052173197", "2026-07-30-weibo-5326461360935684",
@@ -1398,7 +1398,7 @@ check("인스타는 윤식 본인만 author 없음 (%d건)" % len(plat_list(ALL,
 check("샤오홍슈는 윤식 본인만 (%d건)" % len(plat_list(ALL, "xiaohongshu")),
       len(plat_list(ALL, "xiaohongshu")) == 66 and all(not e.get("author") for e in plat_list(ALL, "xiaohongshu")))
 check("애닉이엔티는 소속사 게시물만 (%d건)" % len(plat_list(ALL, "anicent")),
-      len(plat_list(ALL, "anicent")) == 28 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
+      len(plat_list(ALL, "anicent")) == 30 and all(e.get("author") == "애닉이엔티" for e in plat_list(ALL, "anicent")))
 check("행사는 다른 계정 게시물만 (%d건)" % len(plat_list(ALL, "promo")),
       all(e.get("author") for e in plat_list(ALL, "promo")))
 check("라이브 %d건 — 전부 생방송 기록" % len(LIVE),
@@ -1494,7 +1494,7 @@ OAK_BOXES = {"2026-06-19-oak-greeting": ("STUDIO OAK · 인사·대본리딩", 4
              "2026-06-27-oak-behind": ("STUDIO OAK · 비하인드", 5),
              "2026-06-28-oak-content": ("STUDIO OAK · 채널 콘텐츠", 5)}
 check("유튜브 %d건 = 2022 구석구석 8편 + 12-13 행사에서 옮긴 채널 영상 5편 + 12-01 데이즈드 무비 릴스 1편 + 12-14 STUDIO OAK 4박스" % len(YT),
-      len(YT) == 18 and len(OAK) == 4 and len([e for e in YT if e["tags"] == ["구석구석"]]) == 8 and
+      len(YT) == 19 and len(OAK) == 4 and len([e for e in YT if e["tags"] == ["구석구석"]]) == 8 and
       {e["id"] for e in YT} >= {"2026-05-26-jungwoo-bukhansan", "2026-07-08-jungwoo-glamping",
                               "2026-10-23-jungwoo-vlog-cannes", "2026-08-19-sohu-korea-interview",
                               "2026-09-07-chaoroom-ep40", "2026-12-01-dazed-movie-reel"},
@@ -1599,7 +1599,7 @@ for name in ("LOADING", "피가로", "SUPER ELLE", "POWERCIRCLES", "NYLON", "Sna
     check("잡지에 %s" % name,
           any(name.lower() in (e["title"] + " " + " ".join(e["tags"])).lower() for e in MAG))
 check("팬미팅 %d건 — 공식 포스터·공지·무대 + 풀버전 9편" % len(FM),
-      len(FM) == 28 and all(e.get("author") for e in FM), len(FM))
+      len(FM) == 27 and all(e.get("author") for e in FM), len(FM))
 check("팬미팅에 첫 단독 팬미팅 공지·선예매·방콕 발표",
       any("첫 단독 팬미팅" in e["title"] for e in FM) and
       any("선예매" in (e.get("caption") or "") or "선예매" in e["title"] for e in FM) and
