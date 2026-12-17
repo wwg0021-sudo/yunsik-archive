@@ -2149,8 +2149,8 @@
       "type": "영통",
       "filter": "영통",
       "name": "녹색동행 교통카드 2.0",
-      "item": "영상통화 팬사인회 · 팬 영상 9편",
-      "sub": "12.17 · 샤오홍슈 팬 영상 9편",
+      "item": "영상통화 팬사인회 · 팬 영상 10편",
+      "sub": "12.17 · 샤오홍슈 9편 + 팬 편집 1편",
       "layout": "grid",
       "thumb": "assets/ys-2026-12-17-videocall-2252.jpg",
       "rules": [
@@ -2439,6 +2439,44 @@
   }
  ],
  "entries": [
+  {
+   "id": "2026-12-18-fan-videocall-10",
+   "date": "2026-12-18",
+   "time": "01:24",
+   "platform": "fan",
+   "kind": "video",
+   "media": true,
+   "title": "팬 영상 — 영통 팬싸 「윤식&시우 팀코리아」 (21초)",
+   "caption": "",
+   "summary": "사용자가 2026-12-18 01:24 KST에 보낸 파일(20.7초 · 592×1280 세로 · H.264 + AAC 스테레오 · 7.2MB)을 그대로 Drive에 올려 둔 기록. 12.17 ‘녹색동행 교통카드(绿色同行交通卡)’ 배경지 앞에서 한 영상통화 팬사인회 화면으로, 김윤식이 화면을 보며 웃다가 눈을 감고 크게 웃는 20초가 편집 없이 이어진다. 오른쪽 위에는 박시우의 통화 화면이 작게 붙어 계속 웃고 있고, 화면 아래에는 ‘윤식&시우 팀코리아’ 글자가 얹혀 있다. 올린 계정과 원문 주소는 파일에 남아 있지 않아 확인하지 못했다. 맨 위에 휴대폰 상단 표시(검은 알약 모양)가 함께 찍혀 있어 휴대폰 화면을 그대로 녹화한 팬 공유본으로 보인다(추정). 같은 정거장의 샤오홍슈 팬 영상 9편과는 화면 구성·자막이 달라 중복이 아니다. 커버는 19초 지점을 3:4로 잘라 600×800 JPEG로 넣었다.",
+   "tags": [
+    "영통"
+   ],
+   "links": [
+    {
+     "label": "영상 · 20261218_0124_fan_videocall-bb2ea06b.mp4 (7.2MB, 21초)",
+     "url": "https://drive.google.com/file/d/1XGyUDWiMXnBYGUg8K-_06T2FzMSrFifj/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1XGyUDWiMXnBYGUg8K-_06T2FzMSrFifj/view",
+   "embed": "https://drive.google.com/file/d/1XGyUDWiMXnBYGUg8K-_06T2FzMSrFifj/preview",
+   "thumbs": [
+    "assets/ys-2026-12-18-videocall-0124.jpg"
+   ],
+   "thumb": "assets/ys-2026-12-18-videocall-0124.jpg",
+   "videos": [
+    {
+     "name": "20261218_0124_fan_videocall-bb2ea06b",
+     "thumb": "assets/ys-2026-12-18-videocall-0124.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1XGyUDWiMXnBYGUg8K-_06T2FzMSrFifj/view",
+     "embed": "https://drive.google.com/file/d/1XGyUDWiMXnBYGUg8K-_06T2FzMSrFifj/preview"
+    }
+   ]
+  },
   {
    "id": "2026-12-18-xhs-videocall-09",
    "date": "2026-12-18",
