@@ -825,6 +825,39 @@ out.oakStBack = count(view.innerHTML, 'class="ronehead"');
 __registry["view"]._h["click"](fake("[data-station]", "36"));
 out.oakRestore = count(view.innerHTML, 'class="rempty"');
 
+/* 10f-3. 12.19 한국 정거장(35) — 플랫폼 대신 사진·영상·팬캠 셋으로 묶는다 (2026-12-17) */
+__registry["view"]._h["click"](fake("[data-station]", "35"));
+out.st35Open = count(view.innerHTML, 'class="ronehead"') === 1;
+out.st35Meta = String((view.innerHTML.match(/class="rmeta">([^<]*)</) || ["", ""])[1]);
+out.st35Pills = (function(){
+  var re = /<span class="rmpill"[^>]*>([^<]*)</g, m, a = [];
+  while ((m = re.exec(view.innerHTML))) a.push(m[1]);
+  return a;
+})();
+out.st35Sects = (function(){
+  var re = /<section class="rmsect" data-media="([^"]*)" data-mcount="(\d+)"[\s\S]*?<\/section>/g, m, a = [];
+  while ((m = re.exec(view.innerHTML))) a.push([m[1], Number(m[2])]);
+  return a;
+})();
+out.st35Cards = (function(){
+  var re = /<section class="rmsect" data-media="([^"]*)" data-mcount="\d+"[\s\S]*?<\/section>/g, m, a = [];
+  while ((m = re.exec(view.innerHTML))) {
+    var labels = [], r2 = /aria-label="([^"]*)" title="/g, m2;
+    while ((m2 = r2.exec(m[0]))) labels.push(m2[1]);
+    a.push([m[1], labels]);
+  }
+  return a;
+})();
+out.st35Pics = (function(){
+  var re = /<section class="rmsect"[\s\S]*?<\/section>/g, m, imgs = {};
+  while ((m = re.exec(view.innerHTML))) {
+    var r2 = /<img src="([^"]+)"/g, m2;
+    while ((m2 = r2.exec(m[0]))) imgs[m2[1]] = 1;
+  }
+  return imgs;
+})();
+out.st35Bad = view.innerHTML.indexOf("undefined") !== -1;
+
 /* 10g. 정거장을 연 채 다른 탭으로 오면 쌓아 둔 칸도 걷한다 */
 tab("gallery")._h["click"]();
 out.routeTabSwitchNav = __hist.i - routeBase;
@@ -1357,9 +1390,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 622, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 624, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1058, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1064, sum(len(e["links"]) for e in ALL))
 REMOVED_8 = ["2026-11-25-kakaotalk-emoticon", "2026-09-27-weibo-5347874583612581",
              "2026-09-07-weibo-5340576522178756", "2026-08-20-weibo-5334011182319620",
              "2026-07-31-weibo-5326782052173197", "2026-07-30-weibo-5326461360935684",
@@ -2120,6 +2153,53 @@ check("크게 보기는 그 카드의 작성일·차례(1/5)와 카드 설명을
 check("정거장을 연 채 탭을 옮기면 쌓아 둔 칸도 걷힘",
       result["routeTabSwitchNav"] == 0 and result["routeTabSwitchView"] is True,
       "%s/%s" % (result["routeTabSwitchNav"], result["routeTabSwitchView"]))
+
+print()
+print("[10f-3] 12.19 한국 정거장 — 플랫폼 대신 사진·영상·팬캠 셋으로 묶기 (2026-12-17)")
+ST35 = [st for st in RST if st["n"] == 35][0]
+ST35_ROWS = route_rows(ST35)
+
+
+def _kind(e, i):
+    return "video" if video_of_thumb(e, i) else "photo"
+
+
+ST35_PHOTOS = [src for e in ST35_ROWS for i, src in enumerate(tl(e)) if _kind(e, i) == "photo"]
+ST35_VIDEOS = [src for e in ST35_ROWS for i, src in enumerate(tl(e)) if _kind(e, i) == "video"]
+ST35_VID_ORDER = [e["title"] for e in ST35_ROWS for i, src in enumerate(tl(e)) if _kind(e, i) == "video"]
+check("35번 정거장이 열림", result["st35Open"] is True, result["st35Meta"])
+check("섹션은 사진·영상 둘뿐 — 인스타·웨이보·애닉이엔티로 쪼개지 않음",
+      result["st35Pills"] == ["사진", "영상"], result["st35Pills"])
+check("사진 줄 = 사진 %d장" % len(ST35_PHOTOS),
+      result["st35Sects"][:1] == [["사진", len(ST35_PHOTOS)]], result["st35Sects"])
+check("영상 줄 = 영상 %d편 (11-27 예고 + D-5·D-4·D-3·D-2 인스타·웨이보)" % len(ST35_VIDEOS),
+      result["st35Sects"][1:] == [["영상", len(ST35_VIDEOS)]], result["st35Sects"])
+check("영상 줄 순서 = 날짜·시각 오름차순 (D-5 → D-4 → D-3 → D-2 인스타 → D-2 웨이보)",
+      [c[1] for c in result["st35Cards"]][1:] == [[t + " 영상 재생" for t in ST35_VID_ORDER]],
+      [c[1] for c in result["st35Cards"]])
+_vid_titles = [c[1] for c in result["st35Cards"]][-1] if len(result["st35Cards"]) > 1 else []
+_pos = {}
+for _i, _t in enumerate(_vid_titles):
+    for _k in ("D-5", "D-4", "D-3", "D-2"):
+        if _k in _t and _k not in _pos:
+            _pos[_k] = _i
+check("카운트다운은 D-5 → D-4 → D-3 → D-2 차례",
+      list(_pos) == ["D-5", "D-4", "D-3", "D-2"] and list(_pos.values()) == sorted(_pos.values()),
+      _pos)
+check("사진 줄은 사진만 (영상 포스터가 섞이지 않음)",
+      [c[1] for c in result["st35Cards"]][0] and
+      not any("영상 재생" in t for t in ([c[1] for c in result["st35Cards"]][0])),
+      [c[1] for c in result["st35Cards"]][0])
+check("팬캠 줄은 아직 없으면 만들지 않음 (빈 줄 금지)", "팬캠" not in result["st35Pills"],
+      result["st35Pills"])
+check("정거장 안 사진 = 그 정거장 사진 전부 (플랫폼 상관없이 한 번씩)",
+      set(result["st35Pics"]) == set(ST35_PHOTOS) | set(ST35_VIDEOS),
+      sorted(set(result["st35Pics"]) ^ (set(ST35_PHOTOS) | set(ST35_VIDEOS)))[:3])
+check("정거장 머리에 사진·영상 장수 (매체 수는 안 적음)",
+      ("사진 %d장" % len(ST35_PHOTOS)) in result["st35Meta"] and
+      ("영상 %d편" % len(ST35_VIDEOS)) in result["st35Meta"] and
+      "매체" not in result["st35Meta"], result["st35Meta"])
+check("정거장 35 화면에 undefined 없음", result["st35Bad"] is False)
 
 print()
 print("[13] 전신샷 구역")
