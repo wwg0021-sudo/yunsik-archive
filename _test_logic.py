@@ -1390,9 +1390,9 @@ def check(name, cond, extra=""):
 
 
 print("[0] 데이터 분류")
-check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 634, len(ALL))
+check("기록 %d건 (앰배서더는 브랜드 공식 계정분 29박스 · 2026-12-13 9/26 XCrossOver 2건 분리 · 12-14 STUDIO OAK 4박스 · 팬미팅 착장샷 20장)" % len(ALL), len(ALL) == 633, len(ALL))
 check("링크 %d개 — 앰배서더 브랜드 박스마다 공식 계정·드라이브 폴더 2개" % sum(len(e["links"]) for e in ALL),
-      sum(len(e["links"]) for e in ALL) == 1092, sum(len(e["links"]) for e in ALL))
+      sum(len(e["links"]) for e in ALL) == 1091, sum(len(e["links"]) for e in ALL))
 REMOVED_8 = ["2026-11-25-kakaotalk-emoticon", "2026-09-27-weibo-5347874583612581",
              "2026-09-07-weibo-5340576522178756", "2026-08-20-weibo-5334011182319620",
              "2026-07-31-weibo-5326782052173197", "2026-07-30-weibo-5326461360935684",
@@ -1440,8 +1440,8 @@ check("라이브에 인스타·프롬·도우인·샤오홍슈 라이브", {"인
       {e["tags"][0] for e in LIVE}, sorted({e["tags"][0] for e in LIVE}))
 check("유튜브에는 라이브 다시보기가 섞이지 않음",
       not any(re.search(r"인스타그램 라이브|Fromm Live|도우인 라이브", l["label"]) for e in plat_list(ALL, "youtube") for l in e["links"]))
-check("촬영 6건 = 사진 없는 촬영 일정 5건 + 12-04 〈영원의 밤〉 예고편 1건",
-      len(SHOOT) == 6 and len([e for e in SHOOT if not tl(e)]) == 5 and
+check("촬영 5건 = 사진 없는 촬영 일정 4건 + 12-04 〈영원의 밤〉 예고편 1건",
+      len(SHOOT) == 5 and len([e for e in SHOOT if not tl(e)]) == 4 and
       [e["id"] for e in SHOOT if tl(e)] == ["2026-12-04-xhs-eternal-night-teaser"],
       [(e["id"], len(tl(e))) for e in SHOOT])
 check("기사 3건 — 마카오 피날레·어반 소피스티케이션 행사·2026 iMGC 보도", len(PRESS) == 3, len(PRESS))

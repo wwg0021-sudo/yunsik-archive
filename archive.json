@@ -1139,14 +1139,6 @@
       "thumb": "assets/mag/figaro1_01.jpg",
       "rules": [
        {
-        "dates": [
-         "2026-07-22"
-        ],
-        "platforms": [
-         "shoot"
-        ]
-       },
-       {
         "from": "2026-08-02",
         "to": "2026-08-05",
         "tags": [
@@ -6666,25 +6658,6 @@
    ]
   },
   {
-   "id": "2026-07-22-figaro-shoot",
-   "date": "2026-07-22",
-   "platform": "shoot",
-   "kind": "event",
-   "title": "화보 마담 피가로 촬영",
-   "caption": "",
-   "tags": [
-    "화보"
-   ],
-   "links": [
-    {
-     "label": "일정 원문 (yoonsiksiwookr)",
-     "url": "https://yoonsiksiwookr.github.io/index.html"
-    }
-   ],
-   "thumbs": [],
-   "thumb": null
-  },
-  {
    "id": "2026-07-22-live-wghqU2gbavA",
    "date": "2026-07-22",
    "platform": "live",
@@ -7641,7 +7614,7 @@
      "url": "https://www.youtube.com/watch?v=YZuuc-EmcVE"
     }
    ],
-   "author": "안고독한 김윤식",
+   "author": "비하인드&인터뷰",
    "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
     "assets/youtube/YZuuc-EmcVE.jpg"
@@ -7749,7 +7722,7 @@
      "url": "https://www.youtube.com/watch?v=iQOdQJS9rBg"
     }
    ],
-   "author": "안고독한 김윤식",
+   "author": "비하인드&인터뷰",
    "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
     "assets/youtube/iQOdQJS9rBg.jpg"
@@ -7876,7 +7849,7 @@
      "url": "https://www.youtube.com/watch?v=nwyE8IED6zM"
     }
    ],
-   "author": "안고독한 김윤식",
+   "author": "비하인드&인터뷰",
    "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
     "assets/youtube/nwyE8IED6zM.jpg"
@@ -8000,7 +7973,7 @@
      "url": "https://www.youtube.com/shorts/WHCDVDO-MKQ"
     }
    ],
-   "author": "안고독한 김윤식",
+   "author": "비하인드&인터뷰",
    "handle": "유튜브 · 단톡방 공유 클립",
    "thumbs": [
     "assets/youtube/WHCDVDO-MKQ.jpg"
