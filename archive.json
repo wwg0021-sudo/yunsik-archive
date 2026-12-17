@@ -7712,7 +7712,7 @@
    "date": "2026-08-03",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 8/3",
+   "title": "인스타 — LOADING MAGAZINE 비하인드 (사진 8장)",
    "caption": "LOADING  MAGAZINE",
    "tags": [
     "김윤식"
@@ -8414,7 +8414,7 @@
    "date": "2026-08-09",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 8/9",
+   "title": "인스타 — 마카오 1차 팬미팅 비하인드 · 공연 전 (사진 2장)",
    "caption": "곧 만나👋 等会见",
    "tags": [
     "김윤식"
@@ -8677,7 +8677,7 @@
    "date": "2026-08-10",
    "platform": "instagram",
    "kind": "video",
-   "title": "인스타 — 8/10",
+   "title": "인스타 — 마카오 1차 팬미팅 비하인드 · 공연 후 (사진 2장)",
    "caption": "또만나자!😽",
    "tags": [
     "김윤식"
@@ -9916,7 +9916,7 @@
    "date": "2026-08-24",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 8/24",
+   "title": "인스타 — SUPER ELLE 비하인드 (사진 7장)",
    "caption": "비하인드까지 예뻤던 날🤎",
    "tags": [
     "김윤식"
@@ -10986,7 +10986,7 @@
    "date": "2026-09-02",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 9/2",
+   "title": "인스타 — 势界 POWERCIRCLES 비하인드 (사진 8장)",
    "caption": "파워써클⭕️",
    "tags": [
     "김윤식"
@@ -11569,7 +11569,7 @@
    "date": "2026-09-09",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 9/9",
+   "title": "인스타 — MARIE DALGAR 비하인드 (사진 3장)",
    "caption": "MARIE DALGAR♥️🤎🤍",
    "tags": [
     "김윤식"
@@ -15965,7 +15965,7 @@
    "date": "2026-10-25",
    "platform": "instagram",
    "kind": "photo",
-   "title": "인스타 — 10/25",
+   "title": "인스타 — NYLON 비하인드 (사진 3장)",
    "caption": "나일론 비하인드",
    "tags": [
     "김윤식"
@@ -27329,6 +27329,37 @@
      "thumb": "assets/mag/loadingu_0729_cover.jpg",
      "videoUrl": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/view",
      "embed": "https://drive.google.com/file/d/1UyfBvc1pxRPF8yCpqUm8mV6dI85uoQQq/preview"
+    }
+   ]
+  },
+  {
+   "id": "2026-10-10-macau-fm-photocard",
+   "date": "2026-10-10",
+   "platform": "fanmeeting",
+   "kind": "photo",
+   "title": "검사실의 제안 마카오 팬미팅 특전 — 포토카드 안내 (2장)",
+   "summary": "10-10 팬 카톡방에 돌던 〈검사실의 제안〉 'FAN MEETING IN MACAU' 포토카드 특전 안내 이미지 2장. ① 김윤식·박시우 단인 포토카드 각 4종과 응원 카드 2종, ② 두 사람 커플 포토카드 4종과 랜덤 포토카드·수집 카드(검사실의 제안 로고 카드). 원문은 샤오홍슈(rednote ID 27715862048 · 9632020994). 공지가 10-18 마카오 앙코르 8일 전에 돌아 앙코르 특전으로 보고 정거장 25(마카오 앙콜)에 붙였고, 1차(08-09) 공지였을 가능성도 남아 있다.",
+   "tags": [
+    "특전"
+   ],
+   "thumbs": [
+    "assets/fanmeeting/2026-10-10_macau_fm_benefit_01.jpg",
+    "assets/fanmeeting/2026-10-10_macau_fm_benefit_02.jpg"
+   ],
+   "thumb": "assets/fanmeeting/2026-10-10_macau_fm_benefit_01.jpg",
+   "stations": [
+    25
+   ],
+   "author": "팬 공유 (카톡방)",
+   "caption": "",
+   "links": [
+    {
+     "label": "Drive 폴더 (윤식/포카 스캔본)",
+     "url": "https://drive.google.com/drive/folders/1OCjQHh2ZljCQ1NutgvGO_ko4RXcnm_n0"
+    },
+    {
+     "label": "Drive 폴더 (시우/포카 스캔본)",
+     "url": "https://drive.google.com/drive/folders/1QCaAeJc__SkqXuijeK1wQ76qYSRLURoO"
     }
    ]
   }
