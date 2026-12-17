@@ -1080,7 +1080,7 @@
   }
  ],
  "route": {
-  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 39개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
+  "note": "6월 26일 〈검사실의 제안〉 첫 방송부터 2027년 1월 16일 방콕 팬미팅까지 40개 정거장. 타임라인의 정거장을 누르면 그 자리의 기록이 열립니다.",
   "ruleNote": "정거장 기록은 행사 날짜와 그 전후에 올라온 비하인드·화보 공개 게시물을 날짜·태그·키워드로 묶었습니다. 팬 캡처·소장 사진처럼 날짜만 남은 기록과 아직 어느 정거장에도 들어가지 않은 게시물은 전체보기·사진 전체 탭에 그대로 있습니다. 정거장에 \"boxes\" 를 적어 두면 그 정거장만 매체(올린 곳)별로 쪼개지 않고 적힌 순서대로 세 칸(① 개인 인스타 사진 ② 공식 계정·소속사 사진 ③ 영상)으로 고정해 보여 줍니다.",
   "periods": [
    {
@@ -1874,6 +1874,64 @@
      },
      {
       "n": 27,
+      "date": "2026-10-22",
+      "type": "광고",
+      "filter": "광고",
+      "name": "녹색동행 교통카드 2.0",
+      "item": "교통카드 · 기념 펜던트 교통카드",
+      "sub": "10.22 · 晴窗物语·旧影格调 2종 발매 · 공식 사진 21장 · 영상 8편",
+      "thumb": "assets/ambassador/greencard/2026-10-22-6ad96e35-02.jpg",
+      "boxes": [
+       {
+        "title": "공식 계정 · 교통카드 사진",
+        "rules": [
+         {
+          "platforms": [
+           "ambassador"
+          ],
+          "notKinds": [
+           "video"
+          ]
+         }
+        ]
+       },
+       {
+        "title": "영상",
+        "rules": [
+         {
+          "kinds": [
+           "video"
+          ]
+         }
+        ]
+       }
+      ],
+      "rules": [
+       {
+        "dates": [
+         "2026-10-20",
+         "2026-10-21",
+         "2026-10-22"
+        ],
+        "platforms": [
+         "ambassador"
+        ]
+       },
+       {
+        "dates": [
+         "2026-10-22"
+        ],
+        "platforms": [
+         "fan"
+        ],
+        "kw": [
+         "녹색동행"
+        ]
+       }
+      ]
+     },
+     {
+      "n": 28,
       "date": "2026-10-31",
       "type": "팬미팅",
       "name": "방콕 앵콜",
@@ -1918,7 +1976,7 @@
     "to": "2027-01-16",
     "stations": [
      {
-      "n": 28,
+      "n": 29,
       "date": "2026-11-10",
       "type": "발매",
       "name": "2027 시즌그리팅 〈IN BETWEEN〉",
@@ -1939,7 +1997,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 29,
+      "n": 30,
       "date": "2026-11-20",
       "type": "광고",
       "name": "SANSHI 2.0",
@@ -1960,7 +2018,7 @@
       "filter": "광고"
      },
      {
-      "n": 30,
+      "n": 31,
       "date": "2026-11-21",
       "type": "팬미팅",
       "name": "검사실의 제안 호찌민",
@@ -1995,7 +2053,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 31,
+      "n": 32,
       "date": "2026-11-24",
       "type": "촬영",
       "name": "JTBC 〈50일의 썸〉",
@@ -2012,7 +2070,7 @@
       "filter": "드라마"
      },
      {
-      "n": 32,
+      "n": 33,
       "date": "2026-11-26",
       "type": "화보",
       "name": "데이즈드 무비 에디션",
@@ -2033,7 +2091,7 @@
       "filter": "화보·잡지"
      },
      {
-      "n": 33,
+      "n": 34,
       "date": "2026-11-28",
       "type": "팬미팅",
       "name": "검사실의 제안 마카오 피날레",
@@ -2076,7 +2134,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 34,
+      "n": 35,
       "date": "2026-12-04",
       "type": "영화",
       "name": "영원의 밤",
@@ -2098,7 +2156,7 @@
       "filter": "드라마"
      },
      {
-      "n": 35,
+      "n": 36,
       "date": "2026-12-09",
       "type": "행사",
       "name": "어반 소피스티케이션 홀리데이",
@@ -2142,7 +2200,7 @@
       "filter": "행사"
      },
      {
-      "n": 36,
+      "n": 37,
       "date": "2026-12-19",
       "type": "팬미팅",
       "name": "한국 〈반가워요! 김윤식입니다〉",
@@ -2176,7 +2234,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 37,
+      "n": 38,
       "date": "2026-12-23",
       "type": "시상식",
       "name": "2026 에이판 스타 어워즈",
@@ -2199,7 +2257,7 @@
       "filter": "행사"
      },
      {
-      "n": 38,
+      "n": 39,
       "date": "2027-01-16",
       "type": "팬미팅",
       "name": "태국 〈김윤식 팬미팅 IN BANGKOK〉",
@@ -2221,7 +2279,7 @@
       "filter": "팬미팅"
      },
      {
-      "n": 39,
+      "n": 40,
       "date": "2026-12-17",
       "type": "영통",
       "filter": "영통",
@@ -22080,13 +22138,13 @@
   },
   {
    "id": "2026-10-22-greentransit-photo-1",
-   "date": "2026-10-22",
+   "date": "2026-08-21",
    "platform": "ambassador",
    "brand": "녹색동행 교통카드",
    "kind": "photo",
    "media": true,
    "merged": true,
-   "title": "녹색동행 교통카드 — 사진",
+   "title": "녹색동행 교통카드 1.0 — 사진",
    "caption": "",
    "tags": [
     "녹색동행 교통카드"
@@ -22108,29 +22166,9 @@
     "assets/ambassador/greentransit/6a7ae2b6000000002800be64-01.jpg",
     "assets/ambassador/greentransit/2026-08-21-6a88140e.jpg",
     "assets/ambassador/greentransit/6a88301b0000000008013648-01.jpg",
-    "assets/ambassador/greentransit/6a883e9f0000000008012b7a-01.jpg",
-    "assets/ambassador/greencard/2026-10-21-6ad81d17-02.jpg",
-    "assets/ambassador/greencard/2026-10-21-6ad81d17-03.jpg",
-    "assets/ambassador/greencard/2026-10-21-6ad81d17-05.jpg",
-    "assets/ambassador/greencard/2026-10-21-6ad81d17-07.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad96e35-01.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad96e35-02.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad96e35-03.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad96e35-04.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad96e35-05.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad96e35-06.jpg"
+    "assets/ambassador/greentransit/6a883e9f0000000008012b7a-01.jpg"
    ],
    "thumbMedia": [
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
     "샤오홍슈",
     "샤오홍슈",
     "샤오홍슈",
@@ -22140,45 +22178,15 @@
     "金允植童话奇遇交通卡，陪伴你的出行路！",
     "再来欣赏一波亲签拍立得吧！",
     "金允植暗夜黑白交通卡，陪伴你的出行路！",
-    "金允植西部漫游交通卡，陪伴你的出行路！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦"
+    "金允植西部漫游交通卡，陪伴你的出行路！"
    ],
    "thumbDates": [
     "2026-08-11",
     "2026-08-21",
     "2026-08-21",
-    "2026-08-21",
-    "2026-10-21",
-    "2026-10-21",
-    "2026-10-21",
-    "2026-10-21",
-    "2026-10-22",
-    "2026-10-22",
-    "2026-10-22",
-    "2026-10-22",
-    "2026-10-22",
-    "2026-10-22"
+    "2026-08-21"
    ],
    "thumbTimes": [
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
     "",
     "",
     "",
@@ -22188,17 +22196,7 @@
     "金允植童话奇遇交通卡，陪伴你的出行路！",
     "再来欣赏一波亲签拍立得吧！",
     "金允植暗夜黑白交通卡，陪伴你的出行路！",
-    "金允植西部漫游交通卡，陪伴你的出行路！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
-    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦"
+    "金允植西部漫游交通卡，陪伴你的出行路！"
    ],
    "shotLinks": [
     [
@@ -22224,78 +22222,18 @@
       "label": "원문 보기",
       "url": "https://www.rednote.com/discovery/item/6a883e9f0000000008012b7a"
      }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
-     }
     ]
    ]
   },
   {
    "id": "2026-10-22-greentransit-video",
-   "date": "2026-10-22",
+   "date": "2026-08-14",
    "platform": "ambassador",
    "brand": "녹색동행 교통카드",
    "kind": "video",
    "media": true,
    "merged": true,
-   "title": "녹색동행 교통카드 — 영상",
+   "title": "녹색동행 교통카드 1.0 — 영상",
    "caption": "",
    "tags": [
     "녹색동행 교통카드"
@@ -22323,23 +22261,9 @@
     "assets/ambassador/greentransit/6a75409a00000000330107c4-01.jpg",
     "assets/ambassador/greentransit/6a768de5000000002800be5a-01.jpg",
     "assets/ambassador/greentransit/6a79993c0000000028033916-01.jpg",
-    "assets/ambassador/greentransit/6a7e7ede0000000033010bcd-01.jpg",
-    "assets/ambassador/greentransit/6ad71fe90000000026022b3b-01.jpg",
-    "assets/ambassador/greentransit/6ad70428000000003100a120-01.jpg",
-    "assets/ambassador/greentransit/6ad87150000000002c021197-01.jpg",
-    "assets/ambassador/greentransit/6ad85546000000002c0230ce-01.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad9c3fd-01.jpg",
-    "assets/ambassador/greencard/2026-10-22-6ad9a6af-01.jpg",
-    "assets/ambassador/greentransit/6ad9fb1a000000002a01e4e3-01.jpg"
+    "assets/ambassador/greentransit/6a7e7ede0000000033010bcd-01.jpg"
    ],
    "thumbMedia": [
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
-    "샤오홍슈",
     "샤오홍슈",
     "샤오홍슈",
     "샤오홍슈",
@@ -22361,14 +22285,7 @@
     "采访视频来啦，快来听听他都说了什么吧！",
     "暗夜黑白系列，现场独家拍摄花絮来袭！",
     "童话奇遇系列，现场独家花絮来袭！",
-    "西部漫游版交通卡，现场独家拍摄花絮来袭！",
-    "金允植交通卡旧影格调系列，预热花絮来啦！",
-    "金允植交通卡晴窗物语系列，预热花絮来啦！",
-    "金允植交通卡旧影格调系列现场拍摄花絮来啦",
-    "晴窗物语系列交通卡现场拍摄花絮来啦！",
-    "金允植旧影格调系列交通卡现场拍摄花絮",
-    "金允植晴窗物语系列交通卡现场拍摄花絮",
-    "From金允植的中文语音 · 请查收"
+    "西部漫游版交通卡，现场独家拍摄花絮来袭！"
    ],
    "thumbDates": [
     "2026-08-04",
@@ -22380,23 +22297,9 @@
     "2026-08-07",
     "2026-08-08",
     "2026-08-10",
-    "2026-08-14",
-    "2026-10-20",
-    "2026-10-20",
-    "2026-10-21",
-    "2026-10-21",
-    "2026-10-22",
-    "2026-10-22",
-    "2026-10-22"
+    "2026-08-14"
    ],
    "thumbTimes": [
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
     "",
     "",
     "",
@@ -22418,14 +22321,7 @@
     "采访视频来啦，快来听听他都说了什么吧！",
     "暗夜黑白系列，现场独家拍摄花絮来袭！",
     "童话奇遇系列，现场独家花絮来袭！",
-    "西部漫游版交通卡，现场独家拍摄花絮来袭！",
-    "金允植交通卡旧影格调系列，预热花絮来啦！",
-    "金允植交通卡晴窗物语系列，预热花絮来啦！",
-    "金允植交通卡旧影格调系列现场拍摄花絮来啦",
-    "晴窗物语系列交通卡现场拍摄花絮来啦！",
-    "金允植旧影格调系列交通卡现场拍摄花絮",
-    "金允植晴窗物语系列交通卡现场拍摄花絮",
-    "From金允植的中文语音 · 请查收"
+    "西部漫游版交通卡，现场独家拍摄花絮来袭！"
    ],
    "shotLinks": [
     [
@@ -22486,48 +22382,6 @@
      {
       "label": "원문 보기",
       "url": "https://www.rednote.com/discovery/item/6a7e7ede0000000033010bcd"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad71fe90000000026022b3b"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad70428000000003100a120"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad87150000000002c021197"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad85546000000002c0230ce"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad9c3fd000000003101ca96"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad9a6af000000002403c7e9"
-     }
-    ],
-    [
-     {
-      "label": "원문 보기",
-      "url": "https://www.rednote.com/discovery/item/6ad9fb1a000000002a01e4e3"
      }
     ]
    ],
@@ -22601,13 +22455,435 @@
      "videoUrl": "https://drive.google.com/file/d/1Ae9SREiXEtQmYth9eJT5pIlcgRGy7Hk-/view",
      "embed": "https://drive.google.com/file/d/1Ae9SREiXEtQmYth9eJT5pIlcgRGy7Hk-/preview",
      "dur": 44
+    }
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1gfgPPcFIHL6x3DytirfwM9PfUOUdTB5d/view",
+   "embed": "https://drive.google.com/file/d/1gfgPPcFIHL6x3DytirfwM9PfUOUdTB5d/preview"
+  },
+  {
+   "id": "2026-10-22-greentransit20-photo",
+   "date": "2026-10-22",
+   "platform": "ambassador",
+   "brand": "녹색동행 교통카드",
+   "kind": "photo",
+   "media": true,
+   "merged": true,
+   "title": "녹색동행 교통카드 2.0 — 사진",
+   "caption": "",
+   "tags": [
+    "녹색동행 교통카드"
+   ],
+   "links": [
+    {
+     "label": "브랜드 공식 계정",
+     "url": "https://www.rednote.com/user/profile/654c8d25000000000802d031"
     },
+    {
+     "label": "Drive 폴더 (윤식/사진/앰배서더 원본)",
+     "url": "https://drive.google.com/drive/folders/1WJidccGW-8Y7OWh4cwVHYeGlHzspF0zX"
+    }
+   ],
+   "author": "녹색동행 교통카드",
+   "handle": "샤오홍슈 @绿色同行交通卡",
+   "thumb": "assets/ambassador/greencard/2026-10-20-6ad6d851-01.jpg",
+   "thumbs": [
+    "assets/ambassador/greencard/2026-10-20-6ad6d851-01.jpg",
+    "assets/ambassador/greencard/2026-10-20-6ad6d851-02.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-01.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-02.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-03.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-04.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-05.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-06.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-07.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-08.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad81d17-09.jpg",
+    "assets/ambassador/greencard/2026-10-21-6ad838ee-01.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-01.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-02.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-03.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-04.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-05.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-06.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-07.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-08.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad96e35-09.jpg"
+   ],
+   "thumbMedia": [
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈"
+   ],
+   "thumbTitles": [
+    "金允植纪念版挂件吊坠交通卡即将上线",
+    "金允植纪念版挂件吊坠交通卡即将上线",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植亲笔签名拍立得原件掉落规则",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦"
+   ],
+   "thumbDates": [
+    "2026-10-20",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22"
+   ],
+   "thumbTimes": [
+    "11:56",
+    "11:56",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "11:01",
+    "13:00",
+    "11:00",
+    "11:00",
+    "11:00",
+    "11:00",
+    "11:00",
+    "11:00",
+    "11:00",
+    "11:00",
+    "11:00"
+   ],
+   "thumbNotes": [
+    "金允植纪念版挂件吊坠交通卡即将上线",
+    "金允植纪念版挂件吊坠交通卡即将上线",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植纪念版挂件吊坠交通卡礼盒配置揭晓！",
+    "金允植亲笔签名拍立得原件掉落规则",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦",
+    "金允植纪念版挂件吊坠交通卡礼盒正式揭晓啦"
+   ],
+   "shotLinks": [
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad6d8510000000028038e5f"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad6d8510000000028038e5f"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad81d17000000003301ee6b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad838ee0000000033035aa8"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad96e35000000002c032121"
+     }
+    ]
+   ]
+  },
+  {
+   "id": "2026-10-22-greentransit20-video",
+   "date": "2026-10-22",
+   "platform": "ambassador",
+   "brand": "녹색동행 교통카드",
+   "kind": "video",
+   "media": true,
+   "merged": true,
+   "title": "녹색동행 교통카드 2.0 — 영상",
+   "caption": "",
+   "tags": [
+    "녹색동행 교통카드"
+   ],
+   "links": [
+    {
+     "label": "브랜드 공식 계정",
+     "url": "https://www.rednote.com/user/profile/654c8d25000000000802d031"
+    },
+    {
+     "label": "Drive 폴더 (윤식/영상/앰배서더)",
+     "url": "https://drive.google.com/drive/folders/1p68613ClqauUXPqVxqsuGosMRdhuoIDY"
+    }
+   ],
+   "author": "녹색동행 교통카드",
+   "handle": "샤오홍슈 @绿色同行交通卡",
+   "thumb": "assets/ambassador/greentransit/6ad71fe90000000026022b3b-01.jpg",
+   "thumbs": [
+    "assets/ambassador/greentransit/6ad71fe90000000026022b3b-01.jpg",
+    "assets/ambassador/greentransit/6ad70428000000003100a120-01.jpg",
+    "assets/ambassador/greentransit/6ad87150000000002c021197-01.jpg",
+    "assets/ambassador/greentransit/6ad85546000000002c0230ce-01.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad9c3fd-01.jpg",
+    "assets/ambassador/greencard/2026-10-22-6ad9a6af-01.jpg",
+    "assets/ambassador/greentransit/6ad9fb1a000000002a01e4e3-01.jpg"
+   ],
+   "thumbMedia": [
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈",
+    "샤오홍슈"
+   ],
+   "thumbTitles": [
+    "金允植交通卡旧影格调系列，预热花絮来啦！",
+    "金允植交通卡晴窗物语系列，预热花絮来啦！",
+    "金允植交通卡旧影格调系列现场拍摄花絮来啦",
+    "晴窗物语系列交通卡现场拍摄花絮来啦！",
+    "金允植旧影格调系列交通卡现场拍摄花絮",
+    "金允植晴窗物语系列交通卡现场拍摄花絮",
+    "From金允植的中文语音 · 请查收"
+   ],
+   "thumbDates": [
+    "2026-10-20",
+    "2026-10-20",
+    "2026-10-21",
+    "2026-10-21",
+    "2026-10-22",
+    "2026-10-22",
+    "2026-10-22"
+   ],
+   "thumbTimes": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "thumbNotes": [
+    "金允植交通卡旧影格调系列，预热花絮来啦！",
+    "金允植交通卡晴窗物语系列，预热花絮来啦！",
+    "金允植交通卡旧影格调系列现场拍摄花絮来啦",
+    "晴窗物语系列交通卡现场拍摄花絮来啦！",
+    "金允植旧影格调系列交通卡现场拍摄花絮",
+    "金允植晴窗物语系列交通卡现场拍摄花絮",
+    "From金允植的中文语音 · 请查收"
+   ],
+   "shotLinks": [
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad71fe90000000026022b3b"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad70428000000003100a120"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad87150000000002c021197"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad85546000000002c0230ce"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad9c3fd000000003101ca96"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad9a6af000000002403c7e9"
+     }
+    ],
+    [
+     {
+      "label": "원문 보기",
+      "url": "https://www.rednote.com/discovery/item/6ad9fb1a000000002a01e4e3"
+     }
+    ]
+   ],
+   "videos": [
     {
      "thumb": "assets/ambassador/greentransit/6ad71fe90000000026022b3b-01.jpg",
      "name": "2026-10-20-6ad71fe9",
      "videoUrl": "https://drive.google.com/file/d/16hzz4Q1A6AxxJZTxWx5Qk6TrYUKkp1ma/view",
      "embed": "https://drive.google.com/file/d/16hzz4Q1A6AxxJZTxWx5Qk6TrYUKkp1ma/preview",
-     "dur": 11
+     "dur": 12
     },
     {
      "thumb": "assets/ambassador/greentransit/6ad70428000000003100a120-01.jpg",
@@ -22621,39 +22897,39 @@
      "name": "2026-10-21-6ad87150",
      "videoUrl": "https://drive.google.com/file/d/1cMjNNLLzuZ1oNRHN9hPXTmC7C4-4bGQ9/view",
      "embed": "https://drive.google.com/file/d/1cMjNNLLzuZ1oNRHN9hPXTmC7C4-4bGQ9/preview",
-     "dur": 23
+     "dur": 24
     },
     {
      "thumb": "assets/ambassador/greentransit/6ad85546000000002c0230ce-01.jpg",
      "name": "2026-10-21-6ad85546",
      "videoUrl": "https://drive.google.com/file/d/1Nks5JEfnQb6F3RdRt7-CTqzu9ssfJm4W/view",
      "embed": "https://drive.google.com/file/d/1Nks5JEfnQb6F3RdRt7-CTqzu9ssfJm4W/preview",
-     "dur": 17
+     "dur": 18
     },
     {
      "thumb": "assets/ambassador/greencard/2026-10-22-6ad9c3fd-01.jpg",
      "name": "2026-10-22-6ad9c3fd",
      "videoUrl": "https://drive.google.com/file/d/18224V4aEBa36G-XqTLtgrdVnaa3igUge/view",
      "embed": "https://drive.google.com/file/d/18224V4aEBa36G-XqTLtgrdVnaa3igUge/preview",
-     "dur": null
+     "dur": 27
     },
     {
      "thumb": "assets/ambassador/greencard/2026-10-22-6ad9a6af-01.jpg",
      "name": "2026-10-22-6ad9a6af",
      "videoUrl": "https://drive.google.com/file/d/1EWHkYq5as-H4SDC-xPCi83WPNE81OGzA/view",
      "embed": "https://drive.google.com/file/d/1EWHkYq5as-H4SDC-xPCi83WPNE81OGzA/preview",
-     "dur": null
+     "dur": 37
     },
     {
      "thumb": "assets/ambassador/greentransit/6ad9fb1a000000002a01e4e3-01.jpg",
      "name": "2026-10-22-6ad9fb1a",
      "videoUrl": "https://drive.google.com/file/d/1_H9qh4Ld0Idk9CtlIEsuEJOFrroESs-s/view",
      "embed": "https://drive.google.com/file/d/1_H9qh4Ld0Idk9CtlIEsuEJOFrroESs-s/preview",
-     "dur": 9
+     "dur": 10
     }
    ],
-   "videoUrl": "https://drive.google.com/file/d/1gfgPPcFIHL6x3DytirfwM9PfUOUdTB5d/view",
-   "embed": "https://drive.google.com/file/d/1gfgPPcFIHL6x3DytirfwM9PfUOUdTB5d/preview"
+   "videoUrl": "https://drive.google.com/file/d/16hzz4Q1A6AxxJZTxWx5Qk6TrYUKkp1ma/view",
+   "embed": "https://drive.google.com/file/d/16hzz4Q1A6AxxJZTxWx5Qk6TrYUKkp1ma/preview"
   },
   {
    "id": "2026-08-10-snackpaper-photo-1",
