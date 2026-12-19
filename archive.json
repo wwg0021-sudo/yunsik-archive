@@ -27932,6 +27932,52 @@
      "dur": 13
     }
    ]
+  },
+  {
+   "id": "2026-12-19-insta-reel-dip-magazine-fanmeeting",
+   "date": "2026-12-19",
+   "platform": "magazine",
+   "kind": "video",
+   "media": true,
+   "reel": true,
+   "title": "딥 매거진 릴스 — 12.19 팬미팅 (〈반가워요! 김윤식입니다〉)",
+   "caption": "",
+   "summary": "딥 매거진(@dip_magazine · 패션·뷰티 매거진) 인스타그램 릴스 영상을 재희 님이 2026-12-19 16:02 KST 채팅으로 ‘딥매거진 오늘 팬미’라며 보내 준 것. 720×1280 세로 H.264 MP4 + AAC(8.5MB·36.2초·30fps·소리 포함)다. 12-19 15:00·19:00 연세대학교 백주년기념관 콘서트홀에서 열리는 단독 팬미팅 〈반가워요! 김윤식입니다〉 당일(오늘) 팬미팅 관련 영상으로 보이며, 브리프 원칙대로 영상 내용은 열람하지 않아 따로 요약하지 않았다. 아카이브 커버는 0.5초 지점 프레임을 가로 800px(800×1422) JPEG로 추출해 넣었다. 딥 매거진의 원문 릴스 주소는 확인되지 않아 계정 링크만 두었고, 원본은 Drive ‘윤식/영상’에 20261219_reels_dip_magazine_fanmeeting.mp4로 두었다. 카드를 누르면 Drive 원본이 아카이브 안에서 바로 재생된다.",
+   "tags": [
+    "딥매거진"
+   ],
+   "author": "딥 매거진",
+   "handle": "인스타 @dip_magazine",
+   "magazine": "딥 매거진",
+   "links": [
+    {
+     "label": "딥 매거진 인스타그램 (@dip_magazine · 릴스 원문 주소 미확인)",
+     "url": "https://www.instagram.com/dip_magazine/"
+    },
+    {
+     "label": "Drive 원본 영상 · 20261219_reels_dip_magazine_fanmeeting.mp4 (8.5MB · 36.2초)",
+     "url": "https://drive.google.com/file/d/1d5MoXG7ZmKqFMaE6unQE1v10lfiJjfRR/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "videoUrl": "https://drive.google.com/file/d/1d5MoXG7ZmKqFMaE6unQE1v10lfiJjfRR/view",
+   "embed": "https://drive.google.com/file/d/1d5MoXG7ZmKqFMaE6unQE1v10lfiJjfRR/preview",
+   "thumbs": [
+    "assets/ys-2026-12-19-dip-magazine-reel.jpg"
+   ],
+   "thumb": "assets/ys-2026-12-19-dip-magazine-reel.jpg",
+   "videos": [
+    {
+     "name": "20261219_reels_dip_magazine_fanmeeting",
+     "thumb": "assets/ys-2026-12-19-dip-magazine-reel.jpg",
+     "videoUrl": "https://drive.google.com/file/d/1d5MoXG7ZmKqFMaE6unQE1v10lfiJjfRR/view",
+     "embed": "https://drive.google.com/file/d/1d5MoXG7ZmKqFMaE6unQE1v10lfiJjfRR/preview",
+     "dur": 36
+    }
+   ]
   }
  ],
  "trips": [
