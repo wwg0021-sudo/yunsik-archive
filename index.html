@@ -3443,7 +3443,7 @@
   }
   /* 정거장 묶음 — 사진 / 영상 / 팬캠 셋뿐.
      사진은 사진끼리, 영상은 영상끼리 올라온 시간순으로 모은다.
-     팬캠은 정거장 당일(그 뒤)에 올라온 영상과 라이브·팬캠 기록 — 그날 무대를 찍은 클립·라이브가 여기로 모인다.
+     팬캠은 정거장 당일(그 뒤)에 올라온 팬 영상과 라이브·팬캠 기록 — 그날 무대를 찍은 클립·라이브가 여기로 모인다. 공식 계정(본인·소속사·브랜드·매체·유튜브) 영상은 당일이어도 영상 줄로 간다.
      그런 기록이 아직 없으면 팬캠 줄은 만들지 않는다(빈 줄을 남기지 않는다). */
   var KIND_SECTIONS = [
     { key: "photo", label: "사진", c: "#0369A1", soft: "#E0F2FE" },
@@ -3458,7 +3458,9 @@
     });
     var day = String((st && st.date) || "");
     (rows || []).forEach(function(e){
-      var fan = e.platform === "fan" || e.platform === "live" || (day && String(e.date) >= day);
+      /* 팬캠 — 팬·라이브 기록과, 정거장 당일에 올라온 영상 가운데 팬이 올린 것. 배우 본인·소속사·브랜드·매체·유튜브처럼 공식 계정이 올린 영상은 당일이어도 영상 줄로 간다. */
+      var official = e.platform === "instagram" || e.platform === "xiaohongshu" || e.platform === "weibo" || e.platform === "anicent" || e.platform === "promo" || e.platform === "ambassador" || e.platform === "youtube" || e.platform === "magazine" || e.platform === "fanmeeting" || e.platform === "poca" || e.platform === "shoot" || e.platform === "press";
+      var fan = e.platform === "fan" || e.platform === "live" || (day && String(e.date) >= day && !official);
       var th = thumbsOf(e);
       if (!th.length){
         /* 사진 없이 링크만 있는 기록 — 영상 기록이면 영상 줄, 아니면 사진 줄의 대체 카드 */
