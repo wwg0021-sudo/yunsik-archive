@@ -28963,6 +28963,39 @@
         "assets/youtube/PLvaddpQels.jpg"
       ],
       "thumb": "assets/youtube/PLvaddpQels.jpg"
+    },
+    {
+      "id": "2026-12-19-weibo-somewhere",
+      "date": "2026-12-19",
+      "time": "12:05",
+      "platform": "weibo",
+      "kind": "photo",
+      "title": "I knew there was somewhere I had to be",
+      "caption": "I knew there was somewhere I had to be\n\n#允植yoonzip##植得一见#",
+      "captionKo": "난 가야 할 곳이 있다는 걸 알고 있었어",
+      "tags": [
+        "화보"
+      ],
+      "links": [
+        {
+          "label": "웨이보 원문 (12-19 11:05 베이징)",
+          "url": "https://weibo.com/9118458188/5377794194278603"
+        }
+      ],
+      "thumbs": [
+        "assets/weibo/2026-12-19_somewhere_01.jpg",
+        "assets/weibo/2026-12-19_somewhere_02.jpg",
+        "assets/weibo/2026-12-19_somewhere_03.jpg",
+        "assets/weibo/2026-12-19_somewhere_04.jpg",
+        "assets/weibo/2026-12-19_somewhere_05.jpg",
+        "assets/weibo/2026-12-19_somewhere_06.jpg",
+        "assets/weibo/2026-12-19_somewhere_07.jpg",
+        "assets/weibo/2026-12-19_somewhere_08.jpg",
+        "assets/weibo/2026-12-19_somewhere_09.jpg"
+      ],
+      "thumb": "assets/weibo/2026-12-19_somewhere_01.jpg",
+      "author": "김윤식",
+      "handle": "웨이보 @金允植_KimYoonSik_"
     }
   ],
   "trips": [
