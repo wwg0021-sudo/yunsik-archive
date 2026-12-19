@@ -1861,7 +1861,7 @@
     <button id="qclear" type="button" hidden aria-label="검색어 지우기">✕</button>
   </div>
 
-  <div class="subchips" id="instasub" role="group" aria-label="인스타 게시물 구분 — 전체·게시글·릴스·스토리" hidden></div>
+  <div class="subchips" id="instasub" role="group" aria-label="인스타 게시물 구분 — 전체·게시글·릴스·스토리·매체" hidden></div>
 
   <div class="hidebar" id="hidebar" hidden>
     <button type="button" class="hidepill" id="hidecopy"><span aria-hidden="true">🗑️</span><span id="hidecount">숨긴 0건</span> · 목록 복사</button>
@@ -2048,7 +2048,7 @@
     routeStation: null,    /* 타임라인에서 연 정거장 번호 — null 이면 타임라인 전체 */
     routeFilter: "",       /* 🕒 타임라인 종류 필터 — "" 전체 | 드라마 | 팬미팅 | 행사 | 영통 | 광고 | 화보·잡지 (2026-12-17) */
     platform: "all",       /* all | instagram | xiaohongshu | anicent | promo | youtube | live | fan | shoot | press */
-    subtab: "",            /* 📸📕 인스타·샤오홍슈 서브 탭 — 인스타 "" 전체 | "post" 게시글 | "reel" 릴스 | "story" 스토리 · 샤오홍슈 "" 전체 | "image" 이미지 | "video" 영상 */
+    subtab: "",            /* 📸📕 인스타·샤오홍슈 서브 탭 — 인스타 "" 전체 | "post" 게시글 | "reel" 릴스 | "story" 스토리 | "media" 매체 · 샤오홍슈 "" 전체 | "image" 이미지 | "video" 영상 */
     sort: "desc",
     brand: "",             /* ✨ 앰배서더 — 고른 브랜드만 보기 (빈 문자열이면 전체) */
     q: "",
@@ -2403,12 +2403,41 @@
     if (String(e.id || "").indexOf("-insta-story-") !== -1) return true;
     return String(e.title || "").indexOf("인스타 스토리") === 0;
   }
+  /* 📰 매체 릴스 — 잡지·행사·팬미팅·유튜브 등 다른 탭에 들어 있는 매체 계정의 인스타 릴스·영상 */
+  function isMediaReel(e){
+    if (!e) return false;
+    var p = e.platform;
+    if (p === "instagram" || p === "anicent" || p === "fan") return false;
+    var author = String(e.author || "");
+    var handle = String(e.handle || "");
+    if (author.indexOf("애닉이엔티") !== -1 || handle.indexOf("anicent_official") !== -1) return false;
+    if (!isVideo(e)) return false;
+    if (e.reel === true) return true;
+    var urls = [];
+    var ls = e.links || [];
+    for (var i = 0; i < ls.length; i++) urls.push(String((ls[i] && ls[i].url) || ""));
+    var sls = e.shotLinks || [];
+    for (var j = 0; j < sls.length; j++){
+      var sl = sls[j] || [];
+      for (var k = 0; k < sl.length; k++) urls.push(String((sl[k] && sl[k].url) || ""));
+    }
+    var hasIg = false;
+    for (var u = 0; u < urls.length; u++){
+      if (/\/reel\//.test(urls[u])) return true;
+      if (urls[u].indexOf("instagram.com") !== -1) hasIg = true;
+    }
+    if (hasIg && (handle.indexOf("인스타") !== -1 || String(e.title || "").indexOf("릴스") !== -1 || String(e.id || "").indexOf("insta-reel") !== -1)) return true;
+    return false;
+  }
   function filtered(){
     var q = norm(state.q).trim();
     var out = entries().filter(function(e){
       if (state.platform === BEHIND){ if (!e.behind) return false; }
+      else if (state.platform === "instagram" && state.subtab === "media"){
+        if (!isMediaReel(e)) return false;
+      }
       else if (state.platform !== "all" && e.platform !== state.platform) return false;
-      if (state.platform === "instagram" && state.subtab){
+      if (state.platform === "instagram" && state.subtab && state.subtab !== "media"){
         if (state.subtab === "story"){ if (!isStory(e)) return false; }
         else if (state.subtab === "reel"){ if (!isReel(e)) return false; }
         else if (isReel(e)) return false;
@@ -4236,20 +4265,23 @@
   }
   function subCounts(){
     var q = norm(state.q).trim();
-    var all = 0, reel = 0, video = 0, story = 0;
+    var all = 0, reel = 0, video = 0, story = 0, media = 0;
     var plat = state.platform;
     entries().forEach(function(e){
-      if (e.platform !== plat) return;
+      var matchPlat = (e.platform === plat);
+      var matchMedia = (plat === "instagram" && isMediaReel(e));
+      if (!matchPlat && !matchMedia) return;
       if (q){
         var hay = [e.title, e.caption, e.captionKo, e.date, tagsOf(e).join(" "), platformOf(e.platform).label].join(" ");
         if (norm(hay).indexOf(q) === -1) return;
       }
+      if (matchMedia){ media++; return; }
       all++;
       if (isReel(e)) reel++;
       if (isStory(e)) story++;
       if (isVideo(e)) video++;
     });
-    return { all: all, post: all - reel, reel: reel, story: story, image: all - video, video: video };
+    return { all: all, post: all - reel, reel: reel, story: story, media: media, image: all - video, video: video };
   }
   /* 인스타·샤오홍슈 탭(목록·사진 전체)에서만 서브 탭 줄을 띄운다 — 타임라인·프로필에서는 숨김 */
   function renderInstaSub(){
@@ -4279,8 +4311,8 @@
       bar.innerHTML = one("", "전체", c.all) + one("image", "이미지", c.image) + one("video", "영상", c.video);
       return;
     }
-    bar.setAttribute("aria-label", "인스타 게시물 구분 — 전체·게시글·릴스·스토리");
-    bar.innerHTML = one("", "전체", c.all) + one("post", "게시글", c.post) + one("reel", "릴스", c.reel) + one("story", "스토리", c.story);
+    bar.setAttribute("aria-label", "인스타 게시물 구분 — 전체·게시글·릴스·스토리·매체");
+    bar.innerHTML = one("", "전체", c.all) + one("post", "게시글", c.post) + one("reel", "릴스", c.reel) + one("story", "스토리", c.story) + one("media", "매체", c.media);
   }
   /* ✨ 앰배서더 브랜드 버튼 — 같은 브랜드를 다시 누르면 전체로 돌아간다 */
   function setBrand(name){
