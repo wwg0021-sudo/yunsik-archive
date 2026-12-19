@@ -2227,6 +2227,17 @@
          "팬미팅 D-[1-9]",
          "12\\.19"
         ]
+       },
+       {
+        "dates": [
+         "2026-12-19"
+        ],
+        "platforms": [
+         "weibo"
+        ],
+        "kw": [
+         "Growl"
+        ]
        }
       ],
       "groupBy": "media",
@@ -27978,6 +27989,53 @@
      "dur": 36
     }
    ]
+  },
+  {
+   "id": "2026-12-19-weibo-growl",
+   "date": "2026-12-19",
+   "time": "15:56",
+   "platform": "weibo",
+   "kind": "video",
+   "media": true,
+   "title": "‘Growl’ 좋아해요?",
+   "caption": "”Growl ”\n\n你们喜欢吗？\n\n#允植yoonzip##植得一见#",
+   "captionKo": "‘Growl’ 좋아해요?",
+   "summary": "김윤식이 자기 웨이보(@金允植_KimYoonSik_)에 12-19 15:56 KST(웨이보 표기 14:56 베이징)에 ‘金允植的微博视频’로 올린 2분 12초 세로 영상. 본문은 ‘”Growl ”你们喜欢吗?’(‘Growl’ 좋아해요?)와 해시태그 #允植yoonzip#·#植得一见#뿐이고, 조회 2만·댓글 1,525·공유 1,043·좋아요 7,722(12-19 16:05 KST 확인)이다.\n\n12-19 15:00·19:00 연세대학교 백주년기념관 콘서트홀에서 열리는 단독 팬미팅 〈반가워요! 김윤식입니다〉 1회차가 열리는 날 15:56에 올라온 팬미팅 당일 공식 웨이보 영상이다. 12-17 D-2(12초)·12-18 D-1(24초) 카운트다운 영상에 이어 사흘 연속 올라왔다. 브리프 원칙대로 영상 내용은 열람하지 않아 따로 요약하지 않았다.\n\n원본은 웨이보가 내려준 가장 높은 화질인 720×1280 H.264 MP4 + AAC(39.2MB·131.9초·30fps·소리 포함)를 받아 Drive ‘윤식/영상’에 두었다. 같은 주소에 1080p 변형을 요청해도 720p와 같은 파일 ID만 내려온다. 아카이브 커버는 웨이보가 올린 1080×1440 세로 커버 이미지를 가로 800px(800×1067) JPEG로 줄여 넣었고, 카드를 누르면 그 영상이 아카이브 안에서 바로 재생되게 Drive 링크를 연결했다.",
+   "tags": [
+    "팬미팅"
+   ],
+   "links": [
+    {
+     "label": "웨이보 원문 (12-19 14:56 베이징)",
+     "url": "https://weibo.com/9118458188/5377852297183770"
+    },
+    {
+     "label": "영상 · 20261219_1556_weibo_5377852297183770.mp4 (39.2MB)",
+     "url": "https://drive.google.com/file/d/15Ij5dbHCr2FxfBSP_dJq3loJwhFt4Cbh/view"
+    },
+    {
+     "label": "Drive 영상 폴더 (윤식/영상)",
+     "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+    }
+   ],
+   "sourceUrl": "https://weibo.com/9118458188/5377852297183770",
+   "videoUrl": "https://drive.google.com/file/d/15Ij5dbHCr2FxfBSP_dJq3loJwhFt4Cbh/view",
+   "embed": "https://drive.google.com/file/d/15Ij5dbHCr2FxfBSP_dJq3loJwhFt4Cbh/preview",
+   "thumbs": [
+    "assets/weibo/2026-12-19_fanmeeting_growl.jpg"
+   ],
+   "thumb": "assets/weibo/2026-12-19_fanmeeting_growl.jpg",
+   "videos": [
+    {
+     "name": "20261219_1556_weibo_5377852297183770",
+     "thumb": "assets/weibo/2026-12-19_fanmeeting_growl.jpg",
+     "videoUrl": "https://drive.google.com/file/d/15Ij5dbHCr2FxfBSP_dJq3loJwhFt4Cbh/view",
+     "embed": "https://drive.google.com/file/d/15Ij5dbHCr2FxfBSP_dJq3loJwhFt4Cbh/preview",
+     "dur": 132
+    }
+   ],
+   "author": "김윤식",
+   "handle": "웨이보 @金允植_KimYoonSik_"
   }
  ],
  "trips": [
