@@ -1112,16 +1112,11 @@
                 ]
               },
               {
-                "from": "2026-06-24",
-                "to": "2026-07-24",
                 "tags": [
                   "검사실의 제안"
                 ]
               },
               {
-                "platforms": [
-                  "youtube"
-                ],
                 "tags": [
                   "검사실의 제안"
                 ]
@@ -28102,6 +28097,32 @@
         "assets/xhs/2026-07-20_6a5dc988_07.jpg"
       ],
       "thumb": "assets/xhs/2026-07-20_6a5dc988_01.jpg"
+    },
+    {
+      "id": "2026-09-03-fan-drama-early",
+      "date": "2026-09-03",
+      "platform": "fan",
+      "kind": "photo",
+      "media": true,
+      "title": "〈검사실의 제안〉 2인 스틸·비하인드 (초기 저장분)",
+      "summary": "드라마 〈검사실의 제안〉 박시우·김윤식 2인 컷. 휴대폰에 저장한 날(09-03~09-15) 기준. 휴대폰에 저장해 둔 사진 4장.",
+      "tags": [
+        "검사실의 제안"
+      ],
+      "links": [
+        {
+          "label": "이너프컴퍼니 X",
+          "url": "https://x.com/inuffcompany"
+        }
+      ],
+      "thumbs": [
+        "assets/fan-20260903-01.jpg",
+        "assets/fan-20260903-02.jpg",
+        "assets/fan-20260903-03.jpg",
+        "assets/fan-20260903-04.jpg"
+      ],
+      "thumb": "assets/fan-20260903-01.jpg",
+      "caption": ""
     }
   ],
   "trips": [
