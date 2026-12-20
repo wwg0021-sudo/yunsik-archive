@@ -2236,7 +2236,6 @@
               }
             ],
             "groupBy": "media",
-            "upcoming": true,
             "filter": "팬미팅"
           },
           {
