@@ -2310,11 +2310,40 @@
     if (isVideoShot(e, i)) return list;
     return list.filter(function(l){ return !isVideoLink(l); });
   }
+  /* 🏷️ 화면 표시용 짧은 이름 (2026-12-23 사용자 지시 — "행사 팬캠" 대신 어느 행사인지만, "인사일런스면 인사일런스만")
+     행사·팬 기록 제목에 붙은 지역명·행사·팬캠·팝업·모음 같은 앞뒤 수식어를 떼고 핵심 브랜드/행사 명칭만 보여 준다.
+     원본 archive.json 의 title·tags 는 그대로 두고 화면에 그릴 때만 쓴다. */
+  var SHORT_NAME_EVENT = /행사|팬캠|팬사진|살롱|팝업|일일 ?점장/;
+  var SHORT_NAME_NOISE = /(^|\s)(대만|타이베이|닝보|양저우|광저우|상하이|쿤산|화차오|파리|마카오|방콕|밀라노|홍콩|호찌민|서울|인천|한국|중국|저장성|베이징)(\s|$)|행사|팬캠|팬사진|팬 영상|팬미팅|현장|팝업|살롱|모음|런칭|브랜드|일일 ?점장|레드카펫|시상|출국|귀국|공항|화보|비하인드|영상|사진|셀카|무대|리허설|포토부스|브이로그|영통/;
+  function shortNameOf(e){
+    if (!e) return "";
+    if (e.platform !== "fan" && e.platform !== "promo") return "";
+    if (!SHORT_NAME_EVENT.test(String(e.title || ""))) return "";
+    var tags = (e.tags || []);
+    for (var i = 0; i < tags.length; i++){
+      var tg = String(tags[i] || "").trim();
+      if (!tg || tg.length > 24) continue;
+      if (/^[\d.\-~]+/.test(tg)) continue;                 /* '12-12 현장' 같은 날짜 태그 */
+      if (SHORT_NAME_NOISE.test(tg)) continue;
+      return tg;
+    }
+    return "";
+  }
+  function displayTitleOf(e){
+    return shortNameOf(e) || String((e && e.title) || "");
+  }
+  /* 합친 박스 카드 제목 앞의 '팬캠 01 — ' 같은 카테고리 접두는 화면에서 뗀다 (순번은 '01 · ' 로 남김) */
+  function cleanShotTitle(t){
+    var s = String(t || "");
+    var m = /^(?:팬캠|팬사진|팬 영상|영상|영통|무대 ?영상|사진|화보)\s*(\d+)?\s*[—·-]\s*(.+)$/.exec(s);
+    if (!m) return s;
+    return (m[1] ? m[1] + " · " : "") + m[2];
+  }
   /* 카드 하나의 제목 — 합친 기록은 그 카드 원본 게시물의 제목을 쓴다 */
   function shotTitleOf(e, i){
     var tt = e && e.thumbTitles;
-    if (tt && i !== undefined && i !== null && tt[i]) return String(tt[i]);
-    return String((e && e.title) || "");
+    if (tt && i !== undefined && i !== null && tt[i]) return cleanShotTitle(tt[i]);
+    return displayTitleOf(e);
   }
   /* 카드 겉면 회차 라벨 (2026-12-14) — thumbLabels 가 있는 기록만. 누르기 전에 어느 회차·전후반인지
      보이도록 카드 왼쪽 아래에 짧은 분홍 알약으로 깐다(날짜 배지는 오른쪽 아래). */
@@ -2469,8 +2498,11 @@
   function feedRows(){
     var rows = filtered();
     if (state.platform === "all"){
+      /* 🧱 2026-12-23 사용자 지시 — 전체보기는 컨셉 묶음 없이 올린 순 그대로 3열 격자.
+         타임라인에 올라간 기록(기사·팬캠 저장분, 포카 스캔본)도 빠짐없이 넣는다.
+         빼는 것은 구매품과 사진이 없는 텍스트·일정 기록뿐. */
       return rows.filter(function(e){
-        return e.platform !== PRESS && e.platform !== FAN && e.platform !== POCA && thumbsOf(e).length > 0;
+        return e.platform !== "goods" && thumbsOf(e).length > 0;
       });
     }
     if (state.platform === PRESS) return rows.filter(function(e){ return e.platform === PRESS; });
@@ -2484,7 +2516,8 @@
       var hay = [e.title, e.caption, e.captionKo, e.date, tagsOf(e).join(" "), platformOf(e.platform).label].join(" ");
       return norm(hay).indexOf(q) !== -1;
     });
-    var map = { all: base.length };
+    /* 전체보기 수는 격자에 실제로 그려지는(사진이 있는) 기록만 센다 — 사진 없는 일정 기록은 빠진다 (2026-12-23) */
+    var map = { all: base.filter(function(e){ return thumbsOf(e).length > 0; }).length };
     CATS.forEach(function(c){ if (c !== "all") map[c] = 0; });
     base.forEach(function(e){ map[e.platform] = (map[e.platform] || 0) + 1; });
     map[INTERVIEW] = ivSubCounts().all;
@@ -2591,49 +2624,25 @@
     shoot: ["촬영 기록이 없어요", "확인된 촬영 일정만 ‘🎬 촬영’으로 기록합니다."],
     poca: ["포카 스캔본이 아직 없어요", "소장한 포토카드를 스캔해 두면 여기에 모입니다."]
   };
-  /* ---------- render: 🧱 전체보기 — 컨셉별 3열 격자 (2026-12-15) ----------
-     사용자 지시 "전체보기에서만 3번으로 한번 해보고" / "3번 = 아카이브 전체 사진들을 날짜 무시하고 컨셉별로 쭉 모아 줘".
-     게시물 하나가 한 칸이던 예전 격자와 달리, 게시물의 사진을 전부 칸으로 풀고 같은 컨셉(브랜드·잡지 호수·
-     행사·팬미팅 회차 같은 촬영 세트)끼리 이어 붙인다. 컨셉이 바뀔 때마다 한 줄 머리(.cghead)를 깔고,
-     각 게시물의 첫 사진 위에만 날짜를 얹는다. 누르면 크게 보기가 열리고 좌우로 이 격자의 사진을 넘겨 본다. */
-  var CG_RANK = { "ambassador": 0, "magazine": 1, "promo": 2, "fanmeeting": 3, "anicent": 4, "live": 5, "instagram": 6, "xiaohongshu": 7, "weibo": 8, "youtube": 9, "goods": 10 };
-  function conceptOf(e){
-    var p = e.platform, t = String(e.title || "");
-    if (p === "ambassador") return { rank: 0, key: "brand:" + String(e.brand || ""), head: "✨ " + String(e.brand || "브랜드"), sub: "브랜드 화보·광고 세트" };
-    if (p === "magazine") return { rank: 1, key: "mag:" + String(e.magazine || ""), head: "📚 " + String(e.magazine || "잡지"), sub: "잡지 화보 세트" };
-    if (p === "promo") return { rank: 2, key: "promo:" + String(e.bundleTitle || t).slice(0, 44), head: "📢 " + String(e.bundleTitle || t).slice(0, 44), sub: "행사·화보 세트" };
-    if (p === "fanmeeting") return { rank: 3, key: "fm:" + String(e.bundleTitle || t).slice(0, 44), head: "🎤 " + String(e.bundleTitle || t).slice(0, 44), sub: "팬미팅 세트" };
-    return { rank: 4 + (CG_RANK[p] || 0), key: "post:" + e.id, head: "", sub: "" };
-  }
+  /* ---------- render: 🧱 전체보기 — 올린 순 3열 격자 (2026-12-23) ----------
+     사용자 지시 — 브랜드·컨셉(촬영 세트)별 묶음과 머리줄(.cghead)을 없애고, 모든 기록의 사진을
+     올린 순(최신 날짜·시간순, 상단 정렬 토글을 따름) 그대로 3열 격자에 펼친다.
+     기록 하나의 사진은 원래 순서대로 이어 붙이고, 그 기록의 첫 사진 위에만 날짜를 얹는다.
+     누르면 크게 보기가 열리고 좌우로 이 격자의 사진을 넘겨 본다. */
   function allGridHTML(rows){
-    var shots = [], groups = [], map = {};
-    rows.forEach(function(e, idx){
-      var c = conceptOf(e);
-      var g = map[c.key];
-      if (!g){ g = map[c.key] = { key: c.key, rank: c.rank, head: c.head, sub: c.sub, rows: [], first: idx }; groups.push(g); }
-      g.rows.push(e);
-    });
-    groups.sort(function(a, b){ return a.rank !== b.rank ? a.rank - b.rank : a.first - b.first; });
-    var out = [];
-    groups.forEach(function(g){
-      var total = 0;
-      g.rows.forEach(function(e){ total += thumbsOf(e).length; });
-      if (g.head && g.rows.length > 1){
-        out.push('<div class="cghead"><b>' + esc(g.head) + '</b><span>' + esc(g.sub) + ' · 사진 ' + total + '장</span></div>');
-      }
-      g.rows.forEach(function(e){
-        var t = thumbsOf(e);
-        t.forEach(function(src, i){
-          var v = videoOfThumb(e, i), k = shots.length;
-          shots.push({ e: e, src: src, n: t.length, i: i });
-          var ct = shotTitleOf(e, i);
-          out.push('<button type="button" class="cgtile" data-shot="' + k + '"' +
-            ' aria-label="' + esc(ct) + (v ? ' 영상 재생' : ' 크게 보기') + '" title="' + esc(ct) + '">' +
-            '<img src="' + esc(src) + '" alt="' + esc(ct) + '" loading="lazy" decoding="async">' +
-            (v ? '<span class="cgplay" aria-hidden="true">' + playIcon() + '</span>' : '') +
-            (i === 0 ? '<span class="cgdate">' + esc(shortDate(e.date)) + '</span>' : '') +
-          '</button>');
-        });
+    var shots = [], out = [];
+    rows.forEach(function(e){
+      var t = thumbsOf(e);
+      t.forEach(function(src, i){
+        var v = videoOfThumb(e, i), k = shots.length;
+        shots.push({ e: e, src: src, n: t.length, i: i });
+        var ct = shotTitleOf(e, i);
+        out.push('<button type="button" class="cgtile" data-shot="' + k + '"' +
+          ' aria-label="' + esc(ct) + (v ? ' 영상 재생' : ' 크게 보기') + '" title="' + esc(ct) + '">' +
+          '<img src="' + esc(src) + '" alt="' + esc(ct) + '" loading="lazy" decoding="async">' +
+          (v ? '<span class="cgplay" aria-hidden="true">' + playIcon() + '</span>' : '') +
+          (i === 0 ? '<span class="cgdate">' + esc(shortDate(e.date)) + '</span>' : '') +
+        '</button>');
       });
     });
     state.shots = shots;
@@ -2777,11 +2786,12 @@
     });
     return st;
   }
-  /* 게시물 박스 제목 — 끝에 붙은 '(사진 N장)'·'(영상 N편)' 꼬리만 지운다(장수는 오른쪽에 따로 적는다) */
+  /* 게시물 박스 제목 — 끝에 붙은 '(사진 N장)'·'(영상 N편)' 꼬리만 지운다(장수는 오른쪽에 따로 적는다)
+     행사·팬 기록은 shortNameOf 로 줄인 핵심 명칭을 먼저 쓴다 (2026-12-23) */
   function postBoxTitle(e){
-    var t = String((e && e.title) || "");
+    var t = displayTitleOf(e);
     t = t.replace(/\s*\((?:사진\s*\d+\s*장|영상\s*\d+\s*편)\)\s*$/, "");
-    return t.trim() || String((e && e.title) || "");
+    return t.trim() || displayTitleOf(e);
   }
   /* 🧱 공식계정 탭 — 배우·소속사 계정이 직접 올린 게시물만 모은 탭 (2026-12-15 사용자 지시로 3열 격자).
      웨이보도 같은 기준으로 넣는다("공식계정은 다시 격자무늬로"). 행사·앰배서더·잡지·팬미팅·팬캠·유튜브
@@ -3104,6 +3114,12 @@
      정거장 번호는 archive.json 안에서만 쓰고 화면에는 숫자를 찍지 않는다.
      목록은 최신 정거장이 맨 위 — 기간도 뒤에서부터, 기간 안 정거장도 날짜 내림차순. */
   var ROUTE_RING = { "팬미팅": 1, "패션위크": 1, "전시": 1 };   /* 이중 원으로 그리는 정거장 */
+  /* 정거장 이름표 — 뒤에 붙은 지역명·'행사/팝업 행사' 수식어는 떼고 명칭만 (예: '인사일런스 대만 행사' → '인사일런스', 2026-12-23) */
+  function stationNameOf(st){
+    var n = String((st && st.name) || "");
+    var m = /^(.+?)\s+(?:대만|타이베이|닝보|양저우|광저우|상하이|파리|마카오|방콕|밀라노|홍콩|호찌민|서울|인천)\s+(?:행사|팝업 행사)$/.exec(n);
+    return m ? m[1].trim() : n;
+  }
   function routeData(){ return (DATA && DATA.route) || null; }
   function routePeriods(){ var r = routeData(); return (r && r.periods) || []; }
   function routeStations(){
@@ -3248,11 +3264,11 @@
         var cnt = routeRows(s).length;
         return '<li class="rstop' + (s.upcoming ? ' up' : '') + '">' +
           '<button type="button" data-station="' + esc(s.n) + '" aria-label="' +
-            esc(s.name + ' · ' + dotDate(s.date) + ' · 기록 ' + cnt + '건 열기') + '">' +
+            esc(stationNameOf(s) + ' · ' + dotDate(s.date) + ' · 기록 ' + cnt + '건 열기') + '">' +
             routeDotHTML(s) +
             routeShotHTML(s) +
             '<span class="rtext">' +
-              '<span class="rline1"><b class="rname">' + esc(s.name) + '</b>' +
+              '<span class="rline1"><b class="rname">' + esc(stationNameOf(s)) + '</b>' +
                 '<span class="rwhen">' + esc(shortDate(s.date)) + '</span>' +
                 (s.upcoming ? '<span class="rtag">예정</span>' : '') + '</span>' +
               '<span class="ritem">' + esc(routeItem(s)) + '</span>' +
@@ -3555,9 +3571,9 @@
           (fans ? " · 팬캠 " + fans + "편" : "")
         : " · 매체 " + groups.length + "곳 · 사진 " + photos + "장" + (videos ? " · 영상 " + videos + "편" : ""));
     var head = '<button type="button" class="rback" data-routback="1" aria-label="타임라인으로 돌아가기">← 타임라인으로</button>' +
-      '<section class="ronehead" aria-label="' + esc(st.name) + '">' +
+      '<section class="ronehead" aria-label="' + esc(stationNameOf(st)) + '">' +
         '<div class="rheadrow">' + (String((st && st.thumb) || "").trim() ? routeShotHTML(st) : "") +
-          '<div class="rheadtxt"><h2>' + esc(st.name) + '</h2>' +
+          '<div class="rheadtxt"><h2>' + esc(stationNameOf(st)) + '</h2>' +
             '<span class="rmeta">' + esc(meta) + '</span></div>' +
         '</div>' +
       '</section>';
@@ -3745,7 +3761,7 @@
       $("postcapko").hidden = !capKo;
     }
     if ($("posttags")){
-      var tags = tagsOf(e);
+      var tags = displayTagsOf(e);
       $("posttags").innerHTML = (e.behind ? '<span class="ptag bh">#비하인드</span>' : '') + tags.slice(0, 8).map(function(x){
         return '<button type="button" class="ptag" data-kw="' + esc(x) + '">#' + esc(x) + '</button>';
       }).join("");
@@ -3833,7 +3849,7 @@
       $("lbsumko").textContent = e.captionKo || "";
       $("lbsumko").hidden = !e.captionKo;
     }
-    var tags = tagsOf(e);
+    var tags = displayTagsOf(e);
     if ($("lbtags")) $("lbtags").innerHTML = (e.behind ? '<span class="bhtag">#비하인드</span>' : '') + tags.slice(0, 6).map(function(t){
       return '<span>#' + esc(t) + '<button type="button" class="tagdel" data-tagdel="' + esc(e.id) + '|' + esc(t) +
         '" aria-label="태그 삭제">×</button></span>';
@@ -3850,7 +3866,7 @@
     });
     if ($("lblinks")) $("lblinks").innerHTML = btns;
     if ($("lbdetail")) $("lbdetail").setAttribute("data-entry", e.id);
-    if ($("lbbarcap")) $("lbbarcap").textContent = e.title || "";
+    if ($("lbbarcap")) $("lbbarcap").textContent = displayTitleOf(e);
     if ($("lbhide")) $("lbhide").textContent = (s && s.n > 1) ? "🗑️ 숨기기" : "🗑️ 게시물 숨기기";
     var first = visibleLinksOf(e, s && s.i)[0];
     var openA = $("lbopenlink");
@@ -4176,6 +4192,10 @@
       info = '<b>' + looksOf().length + '</b>착장 전신샷 · 한 착장에 한 컷';
     } else if (state.q.trim() || state.date || state.platform !== "all"){
       info = '<b>' + rows.length + '</b>건 · 전체 ' + total + '건';
+    } else if (state.view === "feed"){
+      /* 전체보기 격자에 실제로 올라간 기록·사진 수 (사진 없는 기록은 격자에 없음) */
+      var av = feedRows();
+      info = '<b>' + av.length + '</b> 기록 · 사진 <b>' + fmtNum(thumbCount(av)) + '</b>장';
     } else {
       info = '<b>' + total + '</b> 기록 · 사진 <b>' + fmtNum(thumbCount(posts())) + '</b>장';
     }
@@ -4621,6 +4641,17 @@
   function tagsOf(e){
     var o = tagStore[e.id];
     return o && o.length ? o.slice() : (e.tags || []).slice();
+  }
+  /* 🏷️ 화면에 보여 줄 태그 — 다른 태그에 수식어만 덧붙인 변형(예: '인사일런스'가 있을 때
+     '인사일런스 대만 행사'·'대만 인사일런스')은 빼고 한 번만 보여 준다 (2026-12-23) */
+  function displayTagsOf(e){
+    var src = tagsOf(e), out = [];
+    src.forEach(function(t){
+      var s = String(t || "");
+      var variant = src.some(function(o){ o = String(o || ""); return o && o !== s && o.length < s.length && s.indexOf(o) !== -1; });
+      if (!variant) out.push(s);
+    });
+    return out.length ? out : src;
   }
   function setTagOverride(eid, list){
     if (!eid) return;
