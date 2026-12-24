@@ -1154,7 +1154,7 @@
 
   /* 📸 인스타 프로필 격자 — 2026-12-24 개편: 인스타 앱 프로필처럼 틈 얇은 3열 · 모서리 각지게 · 타일 위 글자·날짜 배지 없음
      기본(전체·매체)은 3:4 세로, 릴스·스토리 탭은 9:16 길쭉하게(.iggrid.r916) */
-  .iggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:2px -16px 0}
+  .iggrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin:0 -16px 0}
   @media (min-width:620px){ .iggrid{gap:3px} }
   .iggrid.r916 .igtile{aspect-ratio:9/16}
   /* 💬 웨이보 — 전체 / 사진 / 영상 갈래 버튼 (2026-12-13) */
@@ -1718,17 +1718,18 @@
     border-color:#D8B4FE}
   .schip[aria-pressed="true"] .n{opacity:.9}
   .schip:active{transform:scale(.97)}
-  /* 📸 인스타 프로필 탭 바 — 2026-12-24 개편: 전체 · 릴스 · 스토리 · 매체 4탭 (균등 너비 · 라인 아이콘 · 활성 진한 색 + 하단 언더라인) */
-  .subchips.igprof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:6px -16px 0;padding:0;
-    overflow:visible;background:#fff;border-bottom:1px solid var(--line);border-radius:0}
+  /* 📸 인스타 프로필 탭 바 — 2026-12-24 세련 개편: 인스타 앱처럼 글자 없이 아이콘만 4탭(전체·릴스·스토리·매체)
+     라인 아이콘 24px · 활성 #111114 + 가운데 얇은 언더라인 · 비활성 #8E8E93 · 아래 구분선 #EFEFEF */
+  .subchips.igprof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0 -16px;padding:0;
+    overflow:visible;background:#fff;border-bottom:1px solid #EFEFEF;border-radius:0}
   .subchips.igprof[hidden]{display:none}
-  .igtab{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
-    padding:9px 0 8px;border:0;margin:0;background:transparent;color:#A8A29E;font:inherit;font-size:10.5px;
-    font-weight:800;letter-spacing:-.2px;line-height:1.2;cursor:pointer;
-    -webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent}
+  .igtab{position:relative;display:flex;align-items:center;justify-content:center;height:48px;
+    padding:0;border:0;margin:0;background:transparent;color:#8E8E93;cursor:pointer;
+    -webkit-appearance:none;appearance:none;-webkit-tap-highlight-color:transparent;transition:color .15s}
   .igtab svg{width:24px;height:24px;display:block}
-  .igtab[aria-pressed="true"]{color:#111827}
-  .igtab[aria-pressed="true"]::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#111827}
+  .igtab[aria-pressed="true"]{color:#111114}
+  .igtab[aria-pressed="true"]::after{content:"";position:absolute;left:50%;transform:translateX(-50%);
+    bottom:-1px;width:56%;max-width:58px;height:2px;border-radius:1px;background:#111114}
   .igtab:active{opacity:.65}
   /* 합친 박스 카드의 날짜 배지 — 어느 게시물 컷인지 한눈에 (오른쪽 아래, 재생 버튼과 겹치지 않게) */
   .rmcard .cdt{position:absolute;right:4px;bottom:4px;z-index:2;padding:1px 4px;border-radius:4px;
@@ -1857,6 +1858,25 @@
     .tabsbar .chips .chip .em{font-size:10.5px;width:11px;height:11px}
     .tabsbar .chips .chip .em svg{width:11px;height:11px}
   }
+
+  /* =======================================================================
+     2026-12-24 인스타 탭 — 진짜 인스타그램처럼: 검색·건수·정렬·달력·전신샷 유틸리티 줄을
+     4탭 바 위로 올려 슬림하게 두고, 4탭 바 아래에는 0px 간격으로 3열 풀블리드 격자가 곧장 붙는다
+     ======================================================================= */
+  body[data-platform="instagram"] .searchbox{margin:8px 0 0;padding:8px 12px;border-radius:12px;border-color:#EFEFEF;box-shadow:none}
+  body[data-platform="instagram"] .metaline{margin:8px 0 6px;gap:6px;flex-wrap:nowrap;align-items:center}
+  body[data-platform="instagram"] .metaline .info{min-width:0;flex:1 1 auto;overflow:hidden;text-overflow:ellipsis;
+    white-space:nowrap;font-size:11.5px;font-weight:700;color:#8E8E93;letter-spacing:-.1px}
+  body[data-platform="instagram"] .metaline .info b{color:#111114;font-weight:800}
+  body[data-platform="instagram"] .metaline .tools{flex:none;flex-wrap:nowrap;gap:2px}
+  body[data-platform="instagram"] .metaline .sorttoggle{background:transparent;border:0;box-shadow:none;padding:0;gap:1px}
+  body[data-platform="instagram"] .metaline .sorttoggle button{padding:5px 8px;font-size:11.5px;font-weight:800;color:#8E8E93;border-radius:999px}
+  body[data-platform="instagram"] .metaline .sorttoggle button[aria-pressed="true"]{background:#F2F2F7;color:#111114}
+  body[data-platform="instagram"] .metaline .chip-corner{background:transparent;border:0;box-shadow:none;color:#8E8E93;
+    font-size:11.5px;font-weight:800;padding:5px 6px;margin:0;gap:0;border-radius:999px}
+  body[data-platform="instagram"] .metaline .chip-corner[aria-pressed="true"]{background:#F2F2F7;color:#111114;box-shadow:none}
+  body[data-platform="instagram"] .metaline .chip-corner .em{display:none}
+  body[data-platform="instagram"] .metaline .chip-corner .n{display:none}
 </style>
 </head>
 <body>
@@ -2247,12 +2267,14 @@
   function multiIcon(){
     return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="7.5" y="3.5" width="13" height="13" rx="2.4"/><path d="M16.5 20.5h-9a4 4 0 0 1-4-4v-9" stroke-linecap="round"/></svg>';
   }
-  /* 📸 인스타 프로필 탭 줄 아이콘 (2026-12-24) — 전체(3×3 격자) · 릴스 · 스토리(원형) · 매체(프레임 속 인물) */
+  /* 📸 인스타 프로필 탭 줄 아이콘 (2026-12-24 세련 개편 — 실제 인스타그램 아이콘 모양, 선 굵기 1.8 통일)
+     전체 = 둥근 사각형 안을 가로·세로 선으로 나눈 3×3 격자 · 릴스 = 상단 슬레이트 바 + 대각선 빗금 2줄 + 재생 삼각형
+     스토리 = 점선 스토리 링 + 안쪽 원 · 매체 = 둥근 프레임 속 상반신 인물 */
   function igTabIcon(kind){
-    if (kind === "reel") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"><rect x="3.6" y="4.2" width="16.8" height="15.6" rx="4.4"/><path d="M4 9.2h16M8.6 4.5 10.9 9.2M15.4 4.5 13.1 9.2"/><path d="M10.6 12.4v4.2l3.6-2.1z" fill="currentColor" stroke="none"/></svg>';
-    if (kind === "story") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4" stroke-dasharray="2.8 2.9"/><circle cx="12" cy="12" r="4.1"/></svg>';
-    if (kind === "media") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="3.4"/><circle cx="12" cy="9.8" r="2.4"/><path d="M7.6 17.3c.8-2.2 2.4-3.3 4.4-3.3s3.6 1.1 4.4 3.3"/></svg>';
-    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="3.4" y="3.4" width="5" height="5" rx="1.1"/><rect x="9.5" y="3.4" width="5" height="5" rx="1.1"/><rect x="15.6" y="3.4" width="5" height="5" rx="1.1"/><rect x="3.4" y="9.5" width="5" height="5" rx="1.1"/><rect x="9.5" y="9.5" width="5" height="5" rx="1.1"/><rect x="15.6" y="9.5" width="5" height="5" rx="1.1"/><rect x="3.4" y="15.6" width="5" height="5" rx="1.1"/><rect x="9.5" y="15.6" width="5" height="5" rx="1.1"/><rect x="15.6" y="15.6" width="5" height="5" rx="1.1"/></svg>';
+    if (kind === "reel") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="3.2" y="3.4" width="17.6" height="17.2" rx="4.2"/><path d="M3.6 8.6h16.8"/><path d="M8.6 3.8 10.6 8.6M13.4 3.8 15.4 8.6"/><path d="M10.5 11.5v4.5l3.9-2.25z" fill="currentColor" stroke="none"/></svg>';
+    if (kind === "story") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.4" stroke-dasharray="0.1 3.2"/><circle cx="12" cy="12" r="3.3"/></svg>';
+    if (kind === "media") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="4"/><circle cx="12" cy="9.6" r="2.4"/><path d="M7.4 17.6c.8-2.1 2.5-3.2 4.6-3.2s3.8 1.1 4.6 3.2"/></svg>';
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="3.4"/><path d="M9.07 3.2v17.6M14.93 3.2v17.6M3.2 9.07h17.6M3.2 14.93h17.6"/></svg>';
   }
   /* 인스타 프로필 타일 오른쪽 위의 작은 흰색 아이콘 — 겹친 네모(여러 장) · 재생 삼각형(릴스·영상) */
   function igWhiteMultiIcon(){
@@ -4260,6 +4282,7 @@
   /* ---------- render main ---------- */
   function markView(){
     if (document.body) document.body.setAttribute("data-view", state.view);
+    if (document.body) document.body.setAttribute("data-platform", state.platform || "all");
   }
   function inDateBannerHTML(){
     if (!state.date) return "";
@@ -4272,6 +4295,7 @@
     markView();
     renderChips();
     renderInstaSub();
+    placeInstaTools();
     var total = posts().length;
     var rows = filtered();
     var info;
@@ -4468,9 +4492,20 @@
     var tabs = [["", "전체", "all"], ["reel", "릴스", "reel"], ["story", "스토리", "story"], ["media", "매체", "media"]];
     bar.innerHTML = tabs.map(function(t){
       return '<button type="button" class="igtab" data-subtab="' + t[0] + '" aria-pressed="' +
-        (now === t[0] ? "true" : "false") + '" aria-label="' + t[1] + '">' + igTabIcon(t[2]) +
-        '<span>' + t[1] + '</span></button>';
+        (now === t[0] ? "true" : "false") + '" aria-label="' + t[1] + '" title="' + t[1] + '">' + igTabIcon(t[2]) + '</button>';
     }).join("");
+  }
+  /* 📸 인스타 탭 — 유틸리티 줄(건수·정렬·달력·전신샷)을 4탭 바 위로 올리고, 다른 탭에서는 원래 자리로 되돌린다 (2026-12-24) */
+  function placeInstaTools(){
+    var m = document.querySelector ? document.querySelector(".metaline") : null;
+    var sub = $("instasub"), view = $("view");
+    if (!m || !sub || !view || !m.parentNode || !sub.parentNode || !view.parentNode) return;
+    var insta = state.platform === "instagram" && state.view !== "route" && state.view !== "profile";
+    if (insta){
+      if (sub.previousElementSibling !== m) sub.parentNode.insertBefore(m, sub);
+    } else {
+      if (view.previousElementSibling !== m) view.parentNode.insertBefore(m, view);
+    }
   }
   /* ✨ 앰배서더 브랜드 버튼 — 같은 브랜드를 다시 누르면 전체로 돌아간다 */
   function setBrand(name){
