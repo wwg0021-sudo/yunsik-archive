@@ -1303,8 +1303,8 @@
             "n": 6,
             "date": "2026-08-09",
             "type": "팬미팅",
-            "name": "검사실의 제안 마카오",
-            "item": "팬미팅 · 마카오",
+            "name": "마카오 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "1회차 · 8.9 MACAU",
             "thumb": "assets/xhs/2026-08-09_6a780ad0_01.jpg",
             "rules": [
@@ -1445,8 +1445,8 @@
             "n": 11,
             "date": "2026-08-22",
             "type": "팬미팅",
-            "name": "검사실의 제안 서울",
-            "item": "팬미팅 · 서울",
+            "name": "한국 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "2·3회차 · 8.22 14시/19시",
             "thumb": "assets/xhs/2026-08-22_6a89090e_01.jpg",
             "rules": [
@@ -1502,8 +1502,8 @@
             "n": 13,
             "date": "2026-08-29",
             "type": "팬미팅",
-            "name": "검사실의 제안 방콕",
-            "item": "팬미팅 · 방콕",
+            "name": "태국 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "4회차 · 8.29 BANGKOK",
             "thumb": "assets/xhs/2026-08-29_6a924ec8_01.jpg",
             "rules": [
@@ -1617,8 +1617,8 @@
             "n": 17,
             "date": "2026-09-05",
             "type": "팬미팅",
-            "name": "검사실의 제안 홍콩",
-            "item": "팬미팅 · 홍콩",
+            "name": "홍콩 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "5·6회차 · 9.5~6 HONGKONG",
             "thumb": "assets/xhs/2026-09-05_6a9aded1_01.jpg",
             "rules": [
@@ -1821,8 +1821,8 @@
             "n": 25,
             "date": "2026-10-18",
             "type": "팬미팅",
-            "name": "마카오 앵콜",
-            "item": "팬미팅 · 마카오",
+            "name": "마카오 앵콜 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "7회차 · 10.18 MACAU",
             "thumb": "assets/xhs/2026-10-17_6ad375a5_01.jpg",
             "rules": [
@@ -1936,8 +1936,8 @@
             "n": 28,
             "date": "2026-10-31",
             "type": "팬미팅",
-            "name": "방콕 앵콜",
-            "item": "팬미팅 · 방콕",
+            "name": "태국 앵콜 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "8회차 · 10.31 BANGKOK",
             "thumb": "assets/xhs/2026-10-31_6ae5de66_01.jpg",
             "rules": [
@@ -2023,8 +2023,8 @@
             "n": 31,
             "date": "2026-11-21",
             "type": "팬미팅",
-            "name": "검사실의 제안 호찌민",
-            "item": "팬미팅 · 호찌민",
+            "name": "베트남 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "9회차 · 11.21 HO CHI MINH",
             "thumb": "assets/xhs/2026-11-21_6b01335c_01.jpg",
             "rules": [
@@ -2096,8 +2096,8 @@
             "n": 34,
             "date": "2026-11-28",
             "type": "팬미팅",
-            "name": "검사실의 제안 마카오 피날레",
-            "item": "팬미팅 · 마카오",
+            "name": "마카오 팬미팅",
+            "item": "<검사실의 제안>",
             "sub": "10회차 · 11.28 FINAL IN MACAU",
             "thumb": "assets/xhs/2026-11-27_6b098cdb_01.jpg",
             "rules": [
@@ -2205,8 +2205,8 @@
             "n": 37,
             "date": "2026-12-19",
             "type": "팬미팅",
-            "name": "한국 〈반가워요! 김윤식입니다〉",
-            "item": "단독 팬미팅",
+            "name": "한국 팬미팅",
+            "item": "개인 팬미팅",
             "sub": "12.19 · 연세대 백주년기념관",
             "thumb": "assets/anicent/2026-11-23_DgFAdoRhfqD_01.jpg",
             "rules": [
@@ -2272,8 +2272,8 @@
             "n": 39,
             "date": "2027-01-16",
             "type": "팬미팅",
-            "name": "태국 〈김윤식 팬미팅 IN BANGKOK〉",
-            "item": "팬미팅 · 방콕",
+            "name": "태국 팬미팅",
+            "item": "개인 팬미팅",
             "sub": "2027.1.16 · SiamPic Hall",
             "thumb": "assets/2026-12-03-insta-bangkok-fanmeeting-dgerj.jpg",
             "rules": [
@@ -3888,6 +3888,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "호치민",
+      "thumbCountries": [
+        "🇻🇳 베트남"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN HO CHI MINH | 21.11.2026 — 호치민 풀버전 (1시간 42분 45초)",
       "tags": [
         "검사실의 제안"
@@ -3931,6 +3934,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "방콕 앵콜",
+      "thumbCountries": [
+        "🇹🇭 태국"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN BANGKOK | 31.10.2026 — 방콕 앵콜 풀버전 (1시간 47분 12초)",
       "tags": [
         "검사실의 제안"
@@ -3974,6 +3980,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "마카오 앵콜",
+      "thumbCountries": [
+        "🇲🇴 마카오"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN MACAU | 18.10.2026 — 마카오 앵콜 풀버전 (1시간 40분 1초)",
       "tags": [
         "검사실의 제안"
@@ -4017,6 +4026,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "홍콩 2일차",
+      "thumbCountries": [
+        "🇭🇰 홍콩"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN HONGKONG | 06.09.2026 — 홍콩 2일차 풀버전 (1시간 37분 47초)",
       "tags": [
         "검사실의 제안"
@@ -4060,6 +4072,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "홍콩 1일차",
+      "thumbCountries": [
+        "🇭🇰 홍콩"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN HONGKONG | 05.09.2026 — 홍콩 1일차 풀버전 (1시간 34분 25초)",
       "tags": [
         "검사실의 제안"
@@ -4103,6 +4118,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "방콕 1차",
+      "thumbCountries": [
+        "🇹🇭 태국"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN BANGKOK | 29.08.2026 — 방콕 1차 풀버전 (1시간 46분 11초)",
       "tags": [
         "검사실의 제안"
@@ -4146,6 +4164,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "서울 19:00",
+      "thumbCountries": [
+        "🇰🇷 한국"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN SEOUL - 19:00 (KST) | 22.08.2026 — 서울 밤공 풀버전 (2시간 3분 2초)",
       "tags": [
         "검사실의 제안"
@@ -4190,6 +4211,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "서울 14:00",
+      "thumbCountries": [
+        "🇰🇷 한국"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN SEOUL - 14:00 (KST) | 22.08.2026 — 서울 낮공 풀버전 (1시간 48분 20초)",
       "tags": [
         "검사실의 제안"
@@ -4234,6 +4258,9 @@
       "media": true,
       "section": "『검사실의 제안』 팬미팅 풀버전",
       "badge": "마카오 1차",
+      "thumbCountries": [
+        "🇲🇴 마카오"
+      ],
       "title": "[VIETSUB] THE PROSECUTOR'S PROPOSAL FAN MEETING IN MACAU | 09.08.2026 — 마카오 1차 풀버전 (1시간 13분 59초)",
       "tags": [
         "검사실의 제안"
