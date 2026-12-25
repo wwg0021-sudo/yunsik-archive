@@ -467,6 +467,7 @@
     overflow:hidden;text-overflow:ellipsis}
   .hidebar .hideundo{border:1px solid var(--lilac-line);background:#fff;color:var(--lilac-dd);
     font-size:10.5px;font-weight:800;border-radius:999px;padding:6px 10px;font-family:inherit;cursor:pointer}
+  .hidebar .hidedone{border-color:#BFE3C8;background:#F3FBF5;color:#166534}
   .hidetoast{position:fixed;left:50%;bottom:calc(var(--tabh) + env(safe-area-inset-bottom) + 58px);
     transform:translateX(-50%);z-index:80;background:rgba(28,20,46,.94);color:#fff;font-size:11.5px;
     font-weight:700;line-height:1.35;border-radius:12px;padding:9px 14px;max-width:min(88vw,360px);
@@ -1979,7 +1980,9 @@
   .igptile.fallback .fbi svg{width:100%;height:100%}
   .igpgrid.pgrid-34 .igptile{aspect-ratio:3/4}
   .igpgrid.pgrid-916 .igptile{aspect-ratio:9/16}
-  .igpgrid.ytgrid-long{grid-template-columns:repeat(2,minmax(0,1fr))}
+  /* 2026-12-26 최종 — 전체보기·웨이보: 인스타 정사각 3열 (사진·영상 모두 1:1, object-fit:cover) */
+  .igpgrid.pgrid-1 .igptile{aspect-ratio:1/1}
+  .igpgrid.ytgrid-long{grid-template-columns:repeat(3,minmax(0,1fr))}   /* 2026-12-26: 2열 → 3열, 인스타처럼 직각 3열 통일 */
   .igpgrid.ytgrid-long .igptile{aspect-ratio:16/9}
   .igpgrid.ytgrid-short .igptile{aspect-ratio:9/16}
   .igptile .igtdate{position:absolute;left:5px;bottom:5px;z-index:2;padding:2px 6px;border-radius:6px;
@@ -2175,6 +2178,7 @@
   <div class="hidebar" id="hidebar" hidden>
     <button type="button" class="hidepill" id="hidecopy"><span aria-hidden="true">🗑️</span><span id="hidecount">숨긴 0건</span> · 목록 복사</button>
     <button type="button" class="hideundo" id="hideundo">되돌리기</button>
+    <button type="button" class="hideundo hidedone" id="hidedone">처리됨</button>
   </div>
   <div class="hidetoast" id="hidetoast" role="status" aria-live="polite" hidden></div>
 
@@ -3204,27 +3208,36 @@
     }
     return '<div class="ytall view-enter">' + sec("롱폼", longs, "ytgrid ytgrid-long") + sec("숏폼", shorts, "ytgrid ytgrid-short") + '</div>';
   }
-  /* 💬 웨이보 (2026-12-26) — 사진이 1장뿐인 게시물은 3열 격자 타일로 당겨 붙이고, 2장 이상은 기존 1열 박스(안쪽 3열 사진 격자)로 둔다. */
-  function weiboHTML(rows){
-    var shots = [], out = [], buf = [];
-    function flush(){
-      if (!buf.length) return;
-      out.push('<div class="igpgrid weibogrid view-enter">' + buf.join("") + '</div>');
-      buf = [];
-    }
+  /* 💬 웨이보 (2026-12-26 최종 지시) — 박스 없이 직각 3열 격자.
+     · 전체 → 게시물 하나가 1:1 정사각 타일 하나 (인스타 프로필 격자처럼 대표 1컷 + 여러 장이면 겹친 네모 배지 · 영상이면 재생 배지)
+     · 사진 → 게시물의 사진을 박스 없이 전부 풀어서 3열 정사각 격자로 이어 붙인다 (9장 = 3×3이 딱 맞물림). 누르면 크게 보기.
+     · 영상 → 쇼츠 비율(9:16) 세로 3열 타일.
+     이전에 1장 게시물 타일과 9장 박스가 섞여 오른쪽 2칸이 비던 문제를 없앴다. */
+  function weiboPhotoGridHTML(rows){
+    var shots = [], out = [];
     rows.forEach(function(e){
       var t = thumbsOf(e);
-      if (t.length === 1){
-        buf.push(postTileHTML(e, { badge: isVideoShot(e, 0) ? "play" : "", date: true }));
-        return;
-      }
-      flush();
-      out.push(postBoxHTML(e, shots));
+      t.forEach(function(src, i){
+        var v = videoOfThumb(e, i), k = shots.length;
+        shots.push({ e: e, src: src, n: t.length, i: i });
+        var ct = shotTitleOf(e, i);
+        out.push('<button type="button" class="igptile" data-shot="' + k + '"' +
+          ' aria-label="' + esc(ct) + (v ? ' 영상 재생' : ' 크게 보기') + '" title="' + esc(ct) + '">' +
+          '<img src="' + esc(src) + '" alt="' + esc(ct) + '" loading="lazy" decoding="async">' +
+          (v ? igTileBadge("play") : "") +
+          (i === 0 ? '<span class="igtdate">' + esc(shortDate(e.date)) + '</span>' : "") +
+        '</button>');
+      });
     });
-    flush();
     state.shots = shots;
     state.shotIdx = indexShots(shots);
-    return '<div class="weibowrap view-enter">' + out.join("") + '</div>';
+    return '<div class="igpgrid pgrid-1 weibophoto view-enter">' + out.join("") + '</div>';
+  }
+  function weiboHTML(rows){
+    if (state.wbKind === "photo") return weiboPhotoGridHTML(rows);
+    /* 영상 갈래는 쇼츠 비율(9:16) 세로 타일 (2026-12-26 최종 — "그냥 쇼츠크기로 하자") */
+    if (state.wbKind === "video") return postGridHTML(rows, "pgrid-916", { badge: "play" });
+    return postGridHTML(rows, "pgrid-1");
   }
   function feedHTML(rows){
     if (!rows.length){
@@ -3234,8 +3247,8 @@
     }
     if (isBoxPlatform(state.platform)) return boxesHTML(rows);
     if (state.platform === POCA) return pocaHTML(rows);
-    /* 💬 웨이보 — 위에 전체·사진·영상 갈래 버튼을 두고, 아래는 1장 게시물은 3열 타일·2장 이상은 1열 박스(안쪽 3열 격자)
-       (2026-12-26 시우 아카이브 개편 이식 — 1장 게시물 3열 타일). */
+    /* 💬 웨이보 — 위에 전체·사진·영상 갈래 버튼을 두고, 아래는 박스 없는 직각 3열 격자
+       (전체 = 게시물 1컷 정사각 타일 · 사진 = 모든 사진 펼침 정사각 · 영상 = 쇼츠 9:16, 2026-12-26 최종). */
     if (state.platform === WEIBO){
       var wr = weiboRows(rows);
       return wbKindHTML(rows) +
@@ -3255,9 +3268,14 @@
     if (state.platform === BEHIND) return postGridHTML(rows, "pgrid-916", { badge: "play" });
     if (state.platform === "live") return postGridHTML(rows, "pgrid-916", { badge: "play", date: true });
     if (state.platform === "fan") return postGridHTML(rows, "pgrid-34");
-    /* 개별 플랫폼 탭은 정거장 상세와 같은 1열 풀폭 박스, 전체보기는 날짜 대신 컨셉별로 사진을 쭉 모은 3열 격자 (2026-12-15) */
+    /* 🏢 애닉이엔티 · 📕 샤오홍슈 — 2026-12-26: 1열 박스 대신 인스타처럼 직각·틈 2px 3열 격자
+       (게시글 1칸 타일 = 대표 1컷 + 여러 장이면 겹친 네모 배지, 영상이면 재생 배지). */
+    if (state.platform === "anicent" || state.platform === "xiaohongshu") return postGridHTML(rows, "pgrid-34");
+    /* 개별 플랫폼 탭은 정거장 상세와 같은 1열 풀폭 박스.
+       🧱 전체보기 — 2026-12-26 최종: 사진을 낱장으로 풀지 않고 게시물 하나를 대표 1컷 타일로 묶어
+       인스타처럼 직각 1:1 정사각 3열 격자로 (여러 장 = 겹친 네모 배지, 영상 = 재생 배지, 누르면 게시물 상세). */
     if (state.platform !== "all") return postBoxListHTML(rows);
-    return allGridHTML(rows);
+    return postGridHTML(rows, "pgrid-1");
   }
 
   /* 🐶 붕방찹츄윤식 — 짧은 클립을 탭에서 바로 자동재생(음소거)으로 돌린다 */
@@ -5594,6 +5612,7 @@
     if ($("lbhide")) $("lbhide").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); hideLBShot(); });
     if ($("hidecopy")) $("hidecopy").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); copyHidden(); });
     if ($("hideundo")) $("hideundo").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); unhideAll(); });
+    if ($("hidedone")) $("hidedone").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); markHiddenDone(); });
     if ($("lbprev")) $("lbprev").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(-1); });
     if ($("lbnext")) $("lbnext").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(1); });
     document.addEventListener("keydown", function(ev){
@@ -6101,6 +6120,40 @@
     renderHideBar();
     hideToast("숨긴 사진을 모두 되돌렸어요");
   }
+  /* 🗑️ 삭제 요청 처리 완료 — 저장소에 반영된(지워진) 요청을 목록에서 비운다 (2026-12-26, siwoo-archive 와 같은 버튼·문구).
+     되돌리기(unhideAll)와 달리 숨긴 사진을 다시 보이게 하지 않고, 요청 목록만 깔끔하게 비운다. */
+  function markHiddenDone(){
+    if (!hiddenStore.length) return;
+    hiddenStore = [];
+    saveHidden();
+    applyHidden();
+    render();
+    renderHideBar();
+    hideToast("처리됨 — 숨김 목록을 비웠어요");
+  }
+  /* 이미 처리된 숨김 요청은 자동 정리 — archive.json 에서 이미 지워진 기록(예: 삭제 완료된 4건)이나
+     이미 빠진 사진을 가리키는 항목은 불러올 때 목록에서 스스로 빠진다 (2026-12-26). */
+  function pruneHidden(){
+    if (!hiddenStore.length) return 0;
+    var byId = {};
+    ((DATA && DATA.entries) || []).forEach(function(e){ byId[e.id] = e; });
+    var keep = [], removed = 0;
+    hiddenStore.forEach(function(it){
+      var e = it && byId[it.entryId];
+      if (!e){ removed++; return; }
+      if (it.asset && it.asset !== "*"){
+        var raw = (e.thumbs || []).slice();
+        if (e.thumb && raw.indexOf(e.thumb) === -1) raw.push(e.thumb);
+        if (raw.indexOf(it.asset) === -1 && e.thumb !== it.asset){ removed++; return; }
+      }
+      keep.push(it);
+    });
+    if (removed){
+      hiddenStore = keep;
+      saveHidden();
+    }
+    return removed;
+  }
   function hiddenListText(){
     var lines = [HIDDEN_HEAD];
     hiddenStore.forEach(function(it){
@@ -6374,6 +6427,7 @@
       return;
     }
     DATA = data;
+    pruneHidden();
     applyHidden();
     var prof = data.profile || {};
     if (prof.role && $("herorole")) $("herorole").textContent = prof.role;
