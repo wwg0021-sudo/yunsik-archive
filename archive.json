@@ -6853,33 +6853,6 @@
       "thumb": "assets/youtube/drnACHeSHds.jpg"
     },
     {
-      "id": "2026-07-05-netflix-halmae-shoot",
-      "date": "2026-07-05",
-      "platform": "shoot",
-      "kind": "event",
-      "title": "넷플릭스 〈할매〉 촬영",
-      "caption": "",
-      "tags": [
-        "할매"
-      ],
-      "links": [
-        {
-          "label": "나무위키 〈할매〉 촬영 기간",
-          "url": "https://namu.wiki/w/%ED%95%A0%EB%A7%A4(%EB%93%9C%EB%9D%BC%EB%A7%88)"
-        },
-        {
-          "label": "스탭 공고 (7/5 크랭크인 이후 6~7개월)",
-          "url": "https://www.filmmakers.co.kr/proCrewRecruiting/28636512"
-        },
-        {
-          "label": "KtN 11-21 배우 인사이트",
-          "url": "http://www.k-trendynews.com/news/articleView.html?idxno=207085"
-        }
-      ],
-      "thumbs": [],
-      "thumb": null
-    },
-    {
       "id": "2026-07-06-xhs-6a4b60da",
       "date": "2026-07-06",
       "time": "17:01",
@@ -18098,53 +18071,6 @@
       "thumb": "assets/youtube/K-9TO2G6vpc.jpg"
     },
     {
-      "id": "2026-11-01-jtbc-fifty-days-shoot",
-      "date": "2026-11-24",
-      "platform": "shoot",
-      "kind": "event",
-      "title": "JTBC 〈50일의 썸〉 촬영",
-      "caption": "",
-      "tags": [
-        "50일의 썸"
-      ],
-      "links": [
-        {
-          "label": "조이뉴스24 10-01 (10월 말~11월 초 촬영 시작 예정 보도)",
-          "url": "https://www.joynews24.com/view/2010923"
-        },
-        {
-          "label": "KtN 11-05 (촬영에 박차)",
-          "url": "http://www.k-trendynews.com/news/articleView.html?idxno=206631"
-        },
-        {
-          "label": "캐스팅맵 작품 정보",
-          "url": "https://castingmap.co.kr/casting-board/40"
-        }
-      ],
-      "thumbs": [],
-      "thumb": null
-    },
-    {
-      "id": "2026-11-24-jtbc-fifty-days-first-shoot",
-      "date": "2026-11-24",
-      "platform": "shoot",
-      "kind": "event",
-      "title": "JTBC 〈50일의 썸〉 첫 촬영",
-      "caption": "",
-      "tags": [
-        "50일의 썸"
-      ],
-      "links": [
-        {
-          "label": "〈50일의 썸〉 작품 정보 (캐스팅맵)",
-          "url": "https://castingmap.co.kr/casting-board/40"
-        }
-      ],
-      "thumbs": [],
-      "thumb": null,
-      "endDate": "2026-11-25"
-    },
-    {
       "id": "2026-11-25-insta-DgMG3hBiEPU",
       "date": "2026-11-25",
       "platform": "instagram",
@@ -18979,27 +18905,6 @@
         "assets/insta/2026-12-02_DgcvbUGE2fn_08.jpg"
       ],
       "thumb": "assets/insta/2026-12-02_DgcvbUGE2fn_01.jpg"
-    },
-    {
-      "id": "2026-12-02-jtbc-fifty-days-shoot-ep",
-      "date": "2026-12-02",
-      "platform": "shoot",
-      "kind": "event",
-      "title": "JTBC 〈50일의 썸〉 촬영 (추정)",
-      "caption": "",
-      "tags": [
-        "50일의 썸"
-      ],
-      "links": [
-        {
-          "label": "〈50일의 썸〉 작품 정보 (캐스팅맵)",
-          "url": "https://castingmap.co.kr/casting-board/40"
-        }
-      ],
-      "thumbs": [],
-      "thumb": null,
-      "time": "15:00",
-      "endDate": "2026-12-03"
     },
     {
       "id": "2026-12-03-anicent-DgeAbERIya0",
