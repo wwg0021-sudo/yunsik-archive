@@ -241,6 +241,11 @@ def load():
             fail("잡지 기록에는 magazine(잡지명, 못 정하면 빈 문자열) 키가 있어야 합니다: %s" % e["id"])
         if e["platform"] in ("instagram", "xiaohongshu") and e.get("author"):
             fail("인스타·샤오홍슈는 윤식 본인 계정만 — author 를 두지 않습니다: %s" % e["id"])
+        # mediaTab:true = 매체·다른 채널이 올린 유튜브 영상을 '유튜브 → 매체' 하위 탭에만 넣는 기록 (2026-12-26 시우 아카이브 이식)
+        if "mediaTab" in e and not isinstance(e["mediaTab"], bool):
+            fail("mediaTab 은 true/false 여야 합니다: %s" % e["id"])
+        if e.get("mediaTab") and e["platform"] not in ("youtube", "instagram"):
+            fail("mediaTab 기록은 platform 이 youtube 또는 instagram 이어야 합니다: %s" % e["id"])
         if e.get("time") and not TIME.match(e["time"]):
             fail("time 형식 오류(%s): %r" % (e["id"], e["time"]))
         if e.get("endDate"):
@@ -393,6 +398,20 @@ def load():
                 seen_n.append(st.get("n"))
         if len(seen_n) != len(set(seen_n)):
             fail("정거장 n 이 중복되었습니다: %r" % seen_n)
+
+    # 타임라인 정거장 핀(stations)은 실제 정거장 번호만 가리켜야 한다 (2026-12-26 추가 — 시우 아카이브와 같은 검사)
+    all_ns = [st.get("n") for per in (data.get("route") or {}).get("periods", []) for st in per.get("stations", [])]
+    for e in data["entries"]:
+        if "stations" in e:
+            pins = e["stations"]
+            if (not isinstance(pins, list) or not pins
+                    or not all(isinstance(n, int) and not isinstance(n, bool) for n in pins)):
+                fail("stations 는 정거장 번호 정수 배열이어야 합니다: %s" % e["id"])
+            if len(set(pins)) != len(pins):
+                fail("stations 정거장 번호가 중복입니다: %s" % e["id"])
+            for pin in pins:
+                if pin not in all_ns:
+                    fail("기록 %s 의 stations 정거장 번호가 없습니다: %s" % (e["id"], pin))
 
     for t in data.get("trips", []):
         for k in ("start", "end"):
