@@ -16,28 +16,33 @@
       "label": "인스타",
       "emoji": "📸",
       "c": "#C13584",
-      "soft": "#FCE9F3"
+      "soft": "#FCE9F3",
+      "iconImg": "assets/icons/instagram.png"
     },
     {
       "id": "xiaohongshu",
       "label": "샤오홍슈",
       "emoji": "📕",
       "c": "#D92B3F",
-      "soft": "#FDE9EC"
+      "soft": "#FDE9EC",
+      "iconImg": "assets/icons/xiaohongshu.png"
     },
     {
       "id": "weibo",
       "label": "웨이보",
       "emoji": "💬",
       "c": "#E6162D",
-      "soft": "#FDE8EA"
+      "soft": "#FDE8EA",
+      "iconImg": "assets/icons/weibo.png"
     },
     {
       "id": "anicent",
       "label": "애닉이엔티",
       "emoji": "🏢",
       "c": "#4338CA",
-      "soft": "#E9EAFE"
+      "soft": "#E9EAFE",
+      "iconImg": "assets/icons/anicent_pfp.png",
+      "iconRound": true
     },
     {
       "id": "promo",
@@ -58,7 +63,8 @@
       "label": "유튜브",
       "emoji": "▶️",
       "c": "#B45309",
-      "soft": "#FDEEE5"
+      "soft": "#FDEEE5",
+      "iconImg": "assets/icons/youtube.png"
     },
     {
       "id": "magazine",
