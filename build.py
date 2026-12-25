@@ -241,11 +241,9 @@ def load():
             fail("잡지 기록에는 magazine(잡지명, 못 정하면 빈 문자열) 키가 있어야 합니다: %s" % e["id"])
         if e["platform"] in ("instagram", "xiaohongshu") and e.get("author"):
             fail("인스타·샤오홍슈는 윤식 본인 계정만 — author 를 두지 않습니다: %s" % e["id"])
-        # mediaTab:true = 매체·다른 채널이 올린 유튜브 영상을 '유튜브 → 매체' 하위 탭에만 넣는 기록 (2026-12-26 시우 아카이브 이식)
-        if "mediaTab" in e and not isinstance(e["mediaTab"], bool):
-            fail("mediaTab 은 true/false 여야 합니다: %s" % e["id"])
-        if e.get("mediaTab") and e["platform"] not in ("youtube", "instagram"):
-            fail("mediaTab 기록은 platform 이 youtube 또는 instagram 이어야 합니다: %s" % e["id"])
+        # 유튜브 탭은 매체 영상까지 한데 모은다 — mediaTab 필드는 두지 않는다 (2026-12-26)
+        if "mediaTab" in e:
+            fail("mediaTab 필드는 쓰지 않습니다(유튜브 하위 매체탭 없음): %s" % e["id"])
         if e.get("time") and not TIME.match(e["time"]):
             fail("time 형식 오류(%s): %r" % (e["id"], e["time"]))
         if e.get("endDate"):
