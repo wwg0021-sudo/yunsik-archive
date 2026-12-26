@@ -29457,6 +29457,47 @@
       "stations": [
         35
       ]
+    },
+    {
+      "id": "2026-12-18-eternal-night-full",
+      "date": "2026-12-18",
+      "time": "15:17",
+      "platform": "shoot",
+      "kind": "video",
+      "title": "단편영화 〈영원의 밤(永恒之夜)〉 본편 풀버전 (김윤식·임솔지 주연 · 28분 04초)",
+      "caption": "",
+      "summary": "이준(小李浚_) 감독의 단편영화 〈영원의 밤(永恒之夜)〉 28분 04초(1684.3초) 본편 풀버전. 2026-12-18 15:17 KST에 X에 올라온 640×360 MP4 파일(34MB · 평균 약 170kbps)로, 중국어·영어 자막이 화면에 박혀 있고 오른쪽 위에 비리비리(小李浚_) 워터마크가 보인다. 5:30 무렵 숲속에서 김윤식·임솔지가 나란히 앉아 이야기를 나누는 장면을 3:4 세로로 잘라 아카이브 썸네일로 담았다. 아카이브에는 썸네일 사진과 Google Drive '윤식/영상' 링크만 두었고, 영상 파일은 Drive에만 보관한다.",
+      "tags": [
+        "영원의 밤"
+      ],
+      "author": "이준 (小李浚_)",
+      "handle": "비리비리 @小李浚_ · X 재업로드",
+      "links": [
+        {
+          "label": "영상 · 20261218_151710_ETERNAL-NIGHT-full.mp4 (34MB · 28분 04초 · 640×360)",
+          "url": "https://drive.google.com/file/d/1D2vIfBoMT_rOKT7Fkxt7p6SAEmFrXlGO/view"
+        },
+        {
+          "label": "Drive 영상 폴더 (윤식/영상)",
+          "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+        }
+      ],
+      "thumbs": [
+        "assets/ys-2026-12-18-eternal-night-full.jpg"
+      ],
+      "thumb": "assets/ys-2026-12-18-eternal-night-full.jpg",
+      "videos": [
+        {
+          "name": "20261218_151710_ETERNAL-NIGHT-full",
+          "thumb": "assets/ys-2026-12-18-eternal-night-full.jpg",
+          "videoUrl": "https://drive.google.com/file/d/1D2vIfBoMT_rOKT7Fkxt7p6SAEmFrXlGO/view",
+          "embed": "https://drive.google.com/file/d/1D2vIfBoMT_rOKT7Fkxt7p6SAEmFrXlGO/preview",
+          "dur": 1684
+        }
+      ],
+      "stations": [
+        35
+      ]
     }
   ],
   "trips": [
