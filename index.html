@@ -3009,10 +3009,11 @@
     rows.forEach(function(e){ (isPinned(e) ? head : tail).push(e); });
     return (head.length && tail.length) ? head.concat(tail) : rows;
   }
-  /* ▶️ 유튜브 서브 탭 — 2026-12-28 사용자 지시 "하위탭 검사실의 제안 탭 구석구석탭 만들어":
+  /* ▶️ 유튜브 서브 탭 — 전체 · 검사실의 제안 · 구석구석 · 요리하는 박정우 (2026-12-28 사용자 지시):
      검사실의 제안 = 제목·캡션·태그·링크에 '검사실의 제안'이 있는 드라마 관련 영상(STUDIO OAK 4묶음),
-     구석구석 = 제목·캡션·태그·링크에 '구석구석'이 있는 2022 한국가스공사 콘텐츠 8편.
-     어느 쪽에도 정확히 안 맞는 나머지 8편은 '전체'에만 둔다. */
+     구석구석 = 제목·캡션·태그·링크에 '구석구석'이 있는 2022 한국가스공사 콘텐츠 8편,
+     요리하는 박정우 = 글쓴이(author)가 '요리하는 박정우'이거나 태그가 '박정우 브이로그'인 브이로그 3편.
+     어느 쪽에도 정확히 안 맞는 나머지 5편은 '전체'에만 둔다. */
   function youtubeHay(e){
     var parts = [e.title, e.caption, e.captionKo, tagsOf(e).join(" ")];
     (e.links || []).forEach(function(l){ parts.push((l && l.label) || ""); });
@@ -3020,6 +3021,11 @@
   }
   function isYouTubeGeomsil(e){ return !!e && e.platform === "youtube" && /검사실의\s*제안/.test(youtubeHay(e)); }
   function isYouTubeGuseok(e){ return !!e && e.platform === "youtube" && /구석구석/.test(youtubeHay(e)); }
+  function isYouTubeJeongwoo(e){
+    if (!e || e.platform !== "youtube") return false;
+    if (String(e.author || "").trim() === "요리하는 박정우") return true;
+    return (e.tags || []).indexOf("박정우 브이로그") !== -1;
+  }
   /* 🎬 브이로그 탭 — behind:true 기록 가운데 소속사(애닉이엔티) 게시물은 뺀다 (2026-12-26 시우 아카이브 이식) */
   function isBehindEntry(e){ return !!e && !!e.behind && e.platform !== "anicent"; }
   function filtered(){
@@ -3030,10 +3036,11 @@
         if (!isMediaReel(e)) return false;
       }
       else if (state.platform === "youtube"){
-        /* 유튜브 탭은 매체 영상까지 전부 한데 모은다 — 하위 탭은 전체·검사실의 제안·구석구석 (2026-12-28) */
+        /* 유튜브 탭은 매체 영상까지 전부 한데 모은다 — 하위 탭은 전체·검사실의 제안·구석구석·요리하는 박정우 (2026-12-28) */
         if (e.platform !== "youtube") return false;
         if (state.subtab === "geomsil"){ if (!isYouTubeGeomsil(e)) return false; }
         else if (state.subtab === "guseok"){ if (!isYouTubeGuseok(e)) return false; }
+        else if (state.subtab === "jungwoo"){ if (!isYouTubeJeongwoo(e)) return false; }
       }
       else if (state.platform === "anicent"){
         /* 🏢 애닉이엔티 — 소속사 게시물 + 팬미팅에 분류된 @anicent_official 릴스도 함께 (2026-12-28) */
@@ -3294,7 +3301,7 @@
     return '<div class="igpgrid ' + (cls || "") + ' view-enter">' +
       rows.map(function(e){ return postTileHTML(e, opt); }).join("") + '</div>';
   }
-  /* ▶️ 유튜브 탭 (2026-12-28 개편) — 하위탭 전체·검사실의 제안·구석구석 + 16:9 2열 격자.
+  /* ▶️ 유튜브 탭 (2026-12-28 개편) — 하위탭 전체·검사실의 제안·구석구석·요리하는 박정우 + 16:9 2열 격자.
      서브 탭 필터는 filtered() 가 먼저 걸러 두므로 들어온 rows 를 날짜순 그대로 2열로 그린다. */
   function youtubeHTML(rows){
     return postGridHTML(rows, "ytgrid2", { badge: "play" });
@@ -5468,18 +5475,18 @@
       render();
       return;
     }
-    /* 인스타(4탭) · 유튜브(전체·검사실의 제안·구석구석)는 누른 탭에 그대로 머문다. 샤오홍슈·인터뷰는 같은 버튼을 다시 누르면 전체로 */
+    /* 인스타(4탭) · 유튜브(전체·검사실의 제안·구석구석·요리하는 박정우)는 누른 탭에 그대로 머문다. 샤오홍슈·인터뷰는 같은 버튼을 다시 누르면 전체로 */
     if (state.platform === "instagram" || state.platform === "youtube") state.subtab = name;
     else state.subtab = (state.subtab === name) ? "" : name;
     render();
   }
   function subCounts(){
     var q = norm(state.q).trim();
-    var all = 0, reel = 0, video = 0, story = 0, media = 0, geomsil = 0, guseok = 0;
+    var all = 0, reel = 0, video = 0, story = 0, media = 0, geomsil = 0, guseok = 0, jungwoo = 0;
     var plat = state.platform;
     entries().forEach(function(e){
       if (plat === "youtube"){
-        /* ▶️ 유튜브 서브 탭 — 전체·검사실의 제안·구석구석 (2026-12-28) */
+        /* ▶️ 유튜브 서브 탭 — 전체·검사실의 제안·구석구석·요리하는 박정우 (2026-12-28) */
         if (e.platform !== "youtube") return;
         if (q){
           var yhay = [e.title, e.caption, e.captionKo, e.date, tagsOf(e).join(" "), platformOf(e.platform).label].join(" ");
@@ -5488,6 +5495,7 @@
         all++;
         if (isYouTubeGeomsil(e)) geomsil++;
         if (isYouTubeGuseok(e)) guseok++;
+        if (isYouTubeJeongwoo(e)) jungwoo++;
         return;
       }
       if (plat === "anicent"){
@@ -5514,7 +5522,7 @@
       if (isStory(e)) story++;
       if (isVideo(e)) video++;
     });
-    return { all: all, post: all - reel, reel: reel, story: story, media: media, image: all - video, video: video, geomsil: geomsil, guseok: guseok };
+    return { all: all, post: all - reel, reel: reel, story: story, media: media, image: all - video, video: video, geomsil: geomsil, guseok: guseok, jungwoo: jungwoo };
   }
   /* 인스타·샤오홍슈 탭(목록·사진 전체)에서만 서브 탭 줄을 띄운다 — 타임라인·프로필에서는 숨김 */
   function renderInstaSub(){
@@ -5531,12 +5539,12 @@
       return '<button type="button" class="schip" data-subtab="' + v + '" aria-pressed="' +
         (now === v ? "true" : "false") + '">' + label + '<span class="n">' + n + '</span></button>';
     };
-    /* ▶️ 유튜브 — 전체·검사실의 제안·구석구석 서브 탭 (2026-12-28) */
+    /* ▶️ 유튜브 — 전체·검사실의 제안·구석구석·요리하는 박정우 서브 탭 (2026-12-28) */
     if (plat === "youtube"){
       var yc = subCounts();
-      bar.setAttribute("aria-label", "유튜브 게시물 구분 — 전체·검사실의 제안·구석구석");
+      bar.setAttribute("aria-label", "유튜브 게시물 구분 — 전체·검사실의 제안·구석구석·요리하는 박정우");
       bar.innerHTML = one("", "전체", yc.all) + one("geomsil", "검사실의 제안", yc.geomsil) +
-        one("guseok", "구석구석", yc.guseok);
+        one("guseok", "구석구석", yc.guseok) + one("jungwoo", "요리하는 박정우", yc.jungwoo);
       return;
     }
     /* 🏢 애닉이엔티 — 전체 · 사진 · 동영상(쇼츠·릴스) 서브 탭 (2026-12-28). 0건인 탭은 흐리게 비활성 */
