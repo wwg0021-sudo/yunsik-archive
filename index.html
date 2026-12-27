@@ -2010,6 +2010,15 @@
   .igptile.fallback .fbi svg{width:100%;height:100%}
   .igpgrid.pgrid-34 .igptile{aspect-ratio:3/4}
   .igpgrid.pgrid-916 .igptile{aspect-ratio:9/16}
+  /* 🏢 애닉이엔티 — 사진 / 동영상(쇼츠·릴스) 서브 탭 + 전체에서 두 묶음 (2026-12-28 사용자 지시 "애닉도 쇼츠부분 만들어")
+     · 사진 탭 = 3:4 직각 3열, 동영상 탭 = 9:16 쇼츠 크기 직각 3열 풀블리드(틈 2px, .pgrid-916)
+     · 0건인 서브 탭은 흐리게 비활성(.zero) */
+  .schip.zero{opacity:.4;cursor:default}
+  .schip.zero:active{transform:none}
+  .ansection + .ansection{margin-top:12px}
+  .anshead{display:flex;align-items:baseline;gap:6px;padding:10px 16px 6px}
+  .anshead b{font-size:12.5px;font-weight:800;color:var(--ink-2);letter-spacing:-.2px}
+  .anshead span{font-size:11px;font-weight:700;color:#94A3B8;font-variant-numeric:tabular-nums}
   /* 2026-12-26 최종 — 전체보기·웨이보: 인스타 정사각 3열 (사진·영상 모두 1:1, object-fit:cover) */
   .igpgrid.pgrid-1 .igptile{aspect-ratio:1/1}
   .igpgrid.ytgrid-long{grid-template-columns:repeat(3,minmax(0,1fr))}   /* 2026-12-26: 2열 → 3열, 인스타처럼 직각 3열 통일 */
@@ -2445,7 +2454,7 @@
     routeStation: null,    /* 타임라인에서 연 정거장 번호 — null 이면 타임라인 전체 */
     routeFilter: "",       /* 🕒 타임라인 종류 필터 — "" 전체 | 드라마 | 팬미팅 | 행사 | 영통 | 광고 | 화보·잡지 (2026-12-17) */
     platform: "all",       /* all | instagram | xiaohongshu | anicent | promo | youtube | live | fan | shoot | press */
-    subtab: "",            /* 📸📕 인스타·샤오홍슈 서브 탭 — 인스타 "" 전체 | "reel" 릴스 | "story" 스토리 | "media" 매체 (2026-12-24 프로필 4탭) · 샤오홍슈 "" 전체 | "image" 이미지 | "video" 영상 */
+    subtab: "",            /* 📸📕🏢 인스타·샤오홍슈·애닉이엔티 서브 탭 — 인스타 "" 전체 | "reel" 릴스 | "story" 스토리 | "media" 매체 (2026-12-24 프로필 4탭) · 샤오홍슈 "" 전체 | "image" 이미지 | "video" 영상 · 애닉이엔티 "" 전체 | "photo" 사진 | "video" 동영상(쇼츠·릴스, 2026-12-28) */
     sort: "desc",
     brand: "",             /* ✨ 앰배서더 — 고른 브랜드만 보기 (빈 문자열이면 전체) */
     q: "",
@@ -2903,6 +2912,11 @@
     }
     return false;
   }
+  /* 🏢 애닉이엔티 동영상(쇼츠·릴스) — kind:video 이거나 원문이 인스타 릴스(/reel/)인 게시물 (2026-12-28) */
+  function isAnicentVideo(e){
+    if (!e || e.platform !== "anicent") return false;
+    return isVideo(e) || isReel(e);
+  }
   /* 📸 스토리 — 인스타 스토리 기록(id 에 -insta-story- 가 있거나 제목이 '인스타 스토리'로 시작) */
   function isStory(e){
     if (!e) return false;
@@ -3027,6 +3041,11 @@
       if (state.platform === "xiaohongshu" && state.subtab){
         if (state.subtab === "video"){ if (!isVideo(e)) return false; }
         else if (isVideo(e)) return false;
+      }
+      /* 🏢 애닉이엔티 — 사진 게시물과 동영상(쇼츠·릴스)을 서브 탭으로 나눠 본다 (2026-12-28) */
+      if (state.platform === "anicent" && state.subtab){
+        if (state.subtab === "video"){ if (!isAnicentVideo(e)) return false; }
+        else if (state.subtab === "photo"){ if (isAnicentVideo(e)) return false; }
       }
       if (state.date && e.date !== state.date) return false;
       if (!q) return true;
@@ -3312,6 +3331,10 @@
   }
   function feedHTML(rows){
     if (!rows.length){
+      if (state.platform === "anicent" && state.subtab === "video")
+        return emptyHTML("애닉이엔티 동영상이 아직 없어요", "소속사 애닉이엔티(@anicent_official)가 올린 릴스·동영상이 여기에 모입니다.");
+      if (state.platform === "anicent" && state.subtab === "photo")
+        return emptyHTML("애닉이엔티 사진 게시물이 아직 없어요", "소속사 애닉이엔티(@anicent_official)가 올린 사진 게시물이 여기에 모입니다.");
       var em = EMPTY_PLAT[state.platform];
       if (em) return emptyHTML(em[0], em[1]);
       return emptyHTML("조건에 맞는 게시물이 없어요", "다른 플랫폼이나 키워드로 찾아보세요.");
@@ -3339,9 +3362,21 @@
     if (state.platform === BEHIND) return postGridHTML(rows, "pgrid-916", { badge: "play" });
     if (state.platform === "live") return postGridHTML(rows, "pgrid-916", { badge: "play", date: true });
     if (state.platform === "fan") return postGridHTML(rows, "pgrid-34");
-    /* 🏢 애닉이엔티 · 📕 샤오홍슈 — 2026-12-26: 1열 박스 대신 인스타처럼 직각·틈 2px 3열 격자
-       (게시글 1칸 타일 = 대표 1컷 + 여러 장이면 겹친 네모 배지, 영상이면 재생 배지). */
-    if (state.platform === "anicent" || state.platform === "xiaohongshu") return postGridHTML(rows, "pgrid-34");
+    /* 🏢 애닉이엔티 — 2026-12-28 사용자 지시 "애닉도 쇼츠부분 만들어":
+       사진 게시물과 동영상(쇼츠·릴스)을 서브 탭으로 나눈다.
+       전체 = 📸 사진(3:4 직각 3열) → 🎬 동영상(9:16 쇼츠 크기 직각 3열 풀블리드 + 재생 배지) 두 묶음,
+       사진 탭 = 3:4 3열, 동영상 탭 = 9:16 3열(모든 칸에 재생 배지). */
+    if (state.platform === "anicent"){
+      var av = rows.filter(isAnicentVideo), ap = rows.filter(function(e){ return !isAnicentVideo(e); });
+      if (state.subtab === "video") return postGridHTML(av, "pgrid-916", { badge: "play" });
+      if (state.subtab === "photo") return postGridHTML(ap, "pgrid-34");
+      var asec = "";
+      if (ap.length) asec += '<div class="ansection"><div class="anshead"><b>📸 사진</b><span>' + ap.length + '건</span></div>' + postGridHTML(ap, "pgrid-34") + '</div>';
+      if (av.length) asec += '<div class="ansection"><div class="anshead"><b>🎬 동영상 · 쇼츠</b><span>' + av.length + '편</span></div>' + postGridHTML(av, "pgrid-916", { badge: "play" }) + '</div>';
+      return '<div class="anall view-enter">' + asec + '</div>';
+    }
+    /* 📕 샤오홍슈 — 2026-12-26: 1열 박스 대신 인스타처럼 직각·틈 2px 3열 격자(3:4) */
+    if (state.platform === "xiaohongshu") return postGridHTML(rows, "pgrid-34");
     /* 개별 플랫폼 탭은 정거장 상세와 같은 1열 풀폭 박스.
        🧱 전체보기 — 2026-12-26 최종: 사진을 낱장으로 풀지 않고 게시물 하나를 대표 1컷 타일로 묶어
        인스타처럼 직각 1:1 정사각 3열 격자로 (여러 장 = 겹친 네모 배지, 영상 = 재생 배지, 누르면 게시물 상세). */
@@ -5338,8 +5373,13 @@
       state.shots = shotsOf(fr);
       state.shotIdx = indexShots(state.shots);
       view.innerHTML = dateBannerHTML(fr) + feedHTML(fr);
-      /* ▶️ 유튜브는 롱폼 → 숏폼 두 묶음 순서, 💬 웨이보 갈래는 걸러진 목록 순서가 화면 순서 */
-      if (state.platform === "youtube" && state.subtab !== "long" && state.subtab !== "short"){
+      /* 🏢 애닉이엔티 전체는 사진 → 동영상 두 묶음 순서, 서브 탭은 걸러진 목록 순서가 화면 순서 (2026-12-28) */
+      if (state.platform === "anicent"){
+        if (state.subtab === "video") state.viewNavIds = navIdsOfRows(fr.filter(isAnicentVideo));
+        else if (state.subtab === "photo") state.viewNavIds = navIdsOfRows(fr.filter(function(x){ return !isAnicentVideo(x); }));
+        else state.viewNavIds = navIdsOfRows(fr.filter(function(x){ return !isAnicentVideo(x); }))
+          .concat(navIdsOfRows(fr.filter(isAnicentVideo)));
+      } else if (state.platform === "youtube" && state.subtab !== "long" && state.subtab !== "short"){
         state.viewNavIds = navIdsOfRows(fr.filter(function(x){ return !isYouTubeShort(x); }))
           .concat(navIdsOfRows(fr.filter(isYouTubeShort)));
       } else if (state.platform === WEIBO){
@@ -5391,11 +5431,12 @@
     state.wbKind = "all";
     state.platform = id;
     state.brand = "";
-    if (id !== "instagram" && id !== "xiaohongshu" && id !== INTERVIEW && id !== "youtube") state.subtab = "";
+    if (id !== "instagram" && id !== "xiaohongshu" && id !== INTERVIEW && id !== "youtube" && id !== "anicent") state.subtab = "";
     if (id === INTERVIEW && prev !== INTERVIEW) state.subtab = "";
     if (id === "xiaohongshu" && prev !== "xiaohongshu") state.subtab = "";
     if (id === "instagram" && prev !== "instagram") state.subtab = "";
     if (id === "youtube" && prev !== "youtube") state.subtab = "";
+    if (id === "anicent" && prev !== "anicent") state.subtab = "";
     if (isBoxPlatform(id)) state.view = "feed";
     if (id === "all") state.view = "feed";
     if (id === INTERVIEW) state.view = "feed";
@@ -5417,6 +5458,14 @@
      인스타(2026-12-24 프로필 4탭)는 인스타 앱처럼 누른 탭에 그대로 머문다. */
   function setSubTab(name){
     name = name || "";
+    /* 🏢 애닉이엔티 — 전체·사진·동영상 탭. 0건인 탭은 눌러도 넘어가지 않는다 (2026-12-28) */
+    if (state.platform === "anicent"){
+      var ac = subCounts();
+      if ((name === "photo" && !ac.image) || (name === "video" && !ac.video)) return;
+      state.subtab = name;
+      render();
+      return;
+    }
     /* 인스타(4탭) · 유튜브(전체·롱폼·숏폼)는 누른 탭에 그대로 머문다. 샤오홍슈·인터뷰는 같은 버튼을 다시 누르면 전체로 */
     if (state.platform === "instagram" || state.platform === "youtube") state.subtab = name;
     else state.subtab = (state.subtab === name) ? "" : name;
@@ -5436,6 +5485,17 @@
         }
         all++;
         if (isYouTubeShort(e)) short++; else long++;
+        return;
+      }
+      if (plat === "anicent"){
+        /* 🏢 애닉이엔티 서브 탭 — 전체 · 사진 · 동영상(쇼츠·릴스) (2026-12-28) */
+        if (e.platform !== "anicent") return;
+        if (q){
+          var ahay = [e.title, e.caption, e.captionKo, e.date, tagsOf(e).join(" "), platformOf(e.platform).label].join(" ");
+          if (norm(ahay).indexOf(q) === -1) return;
+        }
+        all++;
+        if (isAnicentVideo(e)) video++;
         return;
       }
       var matchPlat = (e.platform === plat);
@@ -5458,7 +5518,7 @@
     var bar = $("instasub");
     if (!bar) return;
     var plat = state.platform;
-    var on = (plat === "instagram" || plat === "xiaohongshu" || plat === INTERVIEW || plat === "youtube") &&
+    var on = (plat === "instagram" || plat === "xiaohongshu" || plat === INTERVIEW || plat === "youtube" || plat === "anicent") &&
       state.view !== "route" && state.view !== "profile" && !state.looks;
     bar.hidden = !on;
     bar.className = "subchips";
@@ -5474,6 +5534,20 @@
       bar.setAttribute("aria-label", "유튜브 게시물 구분 — 전체·롱폼·숏폼");
       bar.innerHTML = one("", "전체", yc.all) + one("long", "롱폼", yc.long) +
         one("short", "숏폼", yc.short);
+      return;
+    }
+    /* 🏢 애닉이엔티 — 전체 · 사진 · 동영상(쇼츠·릴스) 서브 탭 (2026-12-28). 0건인 탭은 흐리게 비활성 */
+    if (plat === "anicent"){
+      var ac = subCounts();
+      bar.setAttribute("aria-label", "애닉이엔티 게시물 구분 — 전체·사진·동영상");
+      var adefs = [["", "전체", ac.all], ["photo", "사진", ac.image], ["video", "동영상", ac.video]];
+      bar.innerHTML = adefs.map(function(t){
+        var zero = t[2] === 0;
+        return '<button type="button" class="schip' + (zero ? ' zero' : '') + '" data-subtab="' + t[0] +
+          '" aria-pressed="' + (now === t[0] ? "true" : "false") + '"' +
+          (zero ? ' aria-disabled="true" disabled' : '') + '>' + t[1] +
+          '<span class="n">' + t[2] + '</span></button>';
+      }).join("");
       return;
     }
     /* 🎙 인터뷰 — 영상 인터뷰와 서면(텍스트·잡지) 인터뷰를 나눠 본다 (2026-12-13) */
