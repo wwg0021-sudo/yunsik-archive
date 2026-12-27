@@ -2153,6 +2153,36 @@
   .offappbtn .ar{font-size:11px;line-height:1}
   .offappbtn:active{transform:scale(.97);background:var(--lilac-soft)}
   body[data-platform="instagram"] .offapp{margin:8px 0 0}
+
+  /* ===== 2026-12-27 🏷️ 상세 모달 태그 편집 · ‹ › 게시글 이동 · 사진 손가락 스와이프 ===== */
+  .post .ptags{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+  .post .ptags .ptagwrap{display:inline-flex;align-items:center;gap:0;background:var(--lilac-soft);border-radius:999px;padding:0 1px 0 0}
+  .post .ptags .ptagwrap .ptag{background:transparent;border-radius:999px;padding:2.5px 4px 2.5px 8px}
+  .post .ptags .ptagdel{border:0;background:transparent;color:var(--lilac-d);font-family:inherit;font-size:12px;
+    font-weight:800;line-height:1;padding:0 5px 1px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .post .ptags .ptagdel:active{opacity:.6}
+  .post .ptags .ptagadd{border:1px dashed #7DD3FC;background:#fff;color:var(--lilac-dd);font-family:inherit;
+    font-size:10.5px;font-weight:800;border-radius:999px;padding:2.5px 9px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .post .ptags .ptag.bh{cursor:default}
+  .post .ptags .tagedit{background:transparent;border:0;padding:0;border-radius:0}
+  .lb .tagedit{background:transparent!important;border:0!important;padding:0!important}
+  .ptagmeta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;margin-top:7px}
+  .ptagmeta[hidden]{display:none}
+  .ptagnote{font-size:9.8px;font-weight:700;color:var(--ink-3);line-height:1.35}
+  .ptagcopy{border:1px solid var(--lilac-line);background:#fff;color:var(--lilac-dd);font-family:inherit;
+    font-size:10px;font-weight:800;border-radius:999px;padding:2.5px 8px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .ptagcopy[hidden]{display:none}
+  .tagedit{display:inline-flex;align-items:center;gap:3px}
+  .tagedit .taginput{width:104px}
+  .tagok{border:0;border-radius:7px;background:var(--lilac-d);color:#fff;font-family:inherit;font-size:10px;
+    font-weight:800;line-height:1;padding:4px 7px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .lb .tagedit .taginput{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.3);color:#fff;font-size:11px;padding:3px 6px;border-radius:7px}
+  .lb .tagok{background:#7DD3FC;color:#0B1220}
+  .pmedia{touch-action:pan-y}
+  .pmedia img{transition:transform .16s ease;will-change:transform}
+  .pswipe{font-size:9.3px;font-weight:700;color:var(--ink-3);margin-left:2px;opacity:.85}
+  .lb .lbbtn[hidden]{display:none}
+  .post .pnav[disabled]{opacity:.35}
 </style>
 </head>
 <body>
@@ -2259,8 +2289,8 @@
       <img id="postimg" data-pimg="1" alt="">
       <div class="pph" id="postph" hidden><span class="pphi" id="postphicon"></span><span class="ppht">사진 없음 · 원문에서 확인</span></div>
       <span class="playbig" id="postplay" hidden aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-      <button class="pnav prev" type="button" id="postprev" data-pnav="-1" aria-label="이전 사진">‹</button>
-      <button class="pnav next" type="button" id="postnext" data-pnav="1" aria-label="다음 사진">›</button>
+      <button class="pnav prev" type="button" id="postprev" data-pnav="-1" aria-label="이전 게시글" title="이전 게시글">‹</button>
+      <button class="pnav next" type="button" id="postnext" data-pnav="1" aria-label="다음 게시글" title="다음 게시글">›</button>
     </div>
     <div class="pdots" id="postdots"></div>
     <div class="pbody">
@@ -2268,6 +2298,10 @@
       <button class="pmore" type="button" id="postmore" data-pmore="1" hidden>더 보기</button>
       <div class="pcapko" id="postcapko" hidden></div>
       <div class="ptags" id="posttags"></div>
+      <div class="ptagmeta" id="posttagmeta">
+        <span class="ptagnote" id="posttagnote">태그 추가·삭제는 이 브라우저에만 저장됨 · 상단 바에서 복사</span>
+        <button type="button" class="ptagcopy" id="posttagcopy" data-tagcopy="1" hidden>태그 수정분 복사</button>
+      </div>
       <div class="pmeta" id="postmeta"></div>
       <div class="plinks" id="postlinks"></div>
     </div>
@@ -2313,8 +2347,8 @@
       <span class="lbpos" id="lbpos"></span>
       <button class="lbclose" type="button" id="lbclose" aria-label="닫기">✕</button>
     </div>
-    <button class="lbbtn prev" type="button" id="lbprev" aria-label="이전">‹</button>
-    <button class="lbbtn next" type="button" id="lbnext" aria-label="다음">›</button>
+    <button class="lbbtn prev" type="button" id="lbprev" aria-label="이전 게시글" title="이전 게시글">‹</button>
+    <button class="lbbtn next" type="button" id="lbnext" aria-label="다음 게시글" title="다음 게시글">›</button>
     <div class="lbedge left" id="lbedgeL" aria-hidden="true"></div>
     <div class="lbedge right" id="lbedgeR" aria-hidden="true"></div>
     <div class="lbbar" id="lbbar">
@@ -2425,7 +2459,9 @@
     post: null,            /* 열린 게시물 { e: entry, i: 사진 번호 } */
     art: null,             /* 🗞 열린 기사 페이지 { e: entry } — 왼쪽 사진 · 오른쪽 기사 제목 목록 */
     memoEdit: null, lbmKey: null, lbmLabel: "",
-    lbOpen: false          /* 라이트박스가 떠 있는지 — 영상만 열면 state.lb 가 null 일 수 있어 따로 둔다 */
+    lbOpen: false,         /* 라이트박스가 떠 있는지 — 영상만 열면 state.lb 가 null 일 수 있어 따로 둔다 */
+    lbShotsBackup: null,   /* 라이트박스(게시글 사진만)를 닫으면 바깥 목록의 state.shots 로 돌려놓는다 (2026-12-27) */
+    viewNavIds: []         /* 지금 보고 있는 탭·필터·정렬 목록의 게시글 id 순서 — ‹ › 이전/다음 게시글 기준 (2026-12-27) */
   };
 
   /* ---------- 휴대폰 뒤로가기로 열린 창 닫기 ----------
@@ -3594,6 +3630,7 @@
       rows.filter(function(e){ return !used[e.id]; }).map(function(e){ return postBoxHTML(e, shots); }).join("");
     state.shots = shots;
     state.shotIdx = indexShots(shots);
+    state.viewNavIds = navIdsOfShots(shots);
     return '<div class="pboxlist view-enter">' + body + '</div>';
   }
 
@@ -3644,6 +3681,7 @@
     }).join("");
     state.shots = shots;
     state.shotIdx = indexShots(shots);
+    state.viewNavIds = navIdsOfShots(shots);
     var note = state.brand ? '<p class="bnote"><b>' + esc(state.brand) + '</b> 박스만 보는 중 — 같은 버튼을 다시 누르면 전체 보기</p>' : '';
     return '<div class="boxwrap view-enter">' + boxSortBarHTML() + note + secs + '</div>';
   }
@@ -4140,6 +4178,10 @@
     }).join("");
     state.shots = shots;
     state.shotIdx = indexShots(shots);
+    /* 사진 없는 대체 카드(data-post)까지 포함해 박스 순서대로 게시글 이동 기준을 적는다 */
+    var navShots = [];
+    groups.forEach(function(g){ (g.shots || []).forEach(function(s){ navShots.push(s); }); });
+    state.viewNavIds = navIdsOfShots(navShots);
     return '<div class="rmedia view-enter">' + body + '</div>';
   }
   /* 정거장 격자 — archive.json 정거장에 "layout":"grid" 를 적어 둔 곳만.
@@ -4189,6 +4231,7 @@
     });
     state.shots = shots;
     state.shotIdx = indexShots(shots);
+    state.viewNavIds = navIdsOfShots(shots);
     var p = platformOf((rows[0] && rows[0].platform) || "fan");
     var count = [photos ? "사진 " + photos + "장" : "", videos ? "영상 " + videos + "편" : ""]
       .filter(function(x){ return !!x; }).join(" · ") || "기록 " + rows.length + "건";
@@ -4366,6 +4409,83 @@
     if (!t.length) return [{ e: e, src: "", n: 0, i: 0 }];
     return t.map(function(src, i){ return { e: e, src: src, n: t.length, i: i }; });
   }
+  /* ---------- 2026-12-27 ‹ › 이전/다음 '게시글' 기준 ----------
+     지금 보고 있는 탭·필터·정렬 목록의 게시글 순서(state.viewNavIds)를 render() 가 채워 둔다.
+     화살표는 사진이 아니라 이 목록의 이전/다음 게시글로 넘어가고(새 게시글은 첫 사진부터),
+     사진 넘기기는 게시글 안에서 손가락 좌우 스와이프로만 한다. */
+  function navIdsOfRows(rows){
+    var out = [], seen = {};
+    (rows || []).forEach(function(e){
+      var id = e && e.id;
+      if (!id || seen[id]) return;
+      seen[id] = 1; out.push(id);
+    });
+    return out;
+  }
+  function navIdsOfShots(shots){
+    var out = [], seen = {};
+    (shots || []).forEach(function(s){
+      var e = s && s.e;
+      if (!e || !e.id || seen[e.id]) return;
+      seen[e.id] = 1; out.push(e.id);
+    });
+    return out;
+  }
+  function entryById(id){
+    if (!id) return null;
+    var list = entries();
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+  function postNavNeighbors(e){
+    var ids = state.viewNavIds || [], id = e && e.id;
+    var i = ids.indexOf ? ids.indexOf(id) : -1;
+    if (i < 0) return { prev: null, next: null, idx: -1, len: ids.length };
+    return { prev: i > 0 ? entryById(ids[i - 1]) : null,
+             next: i < ids.length - 1 ? entryById(ids[i + 1]) : null,
+             idx: i, len: ids.length };
+  }
+  function overlayEntry(){
+    if (typeof state.lb === "number"){
+      var s = (state.shots || [])[state.lb];
+      if (s && s.e) return s.e;
+    }
+    if (state.post && state.post.e) return state.post.e;
+    var d = $("lbdetail");
+    var id = d && d.getAttribute ? d.getAttribute("data-entry") : "";
+    return id ? entryById(id) : null;
+  }
+  function updateLBArrows(e){
+    var nb = postNavNeighbors(e);
+    var p = $("lbprev"), n = $("lbnext");
+    if (p){ p.hidden = !nb.prev; p.disabled = !nb.prev; p.setAttribute("aria-label", "이전 게시글"); p.title = "이전 게시글"; }
+    if (n){ n.hidden = !nb.next; n.disabled = !nb.next; n.setAttribute("aria-label", "다음 게시글"); n.title = "다음 게시글"; }
+  }
+  function updatePostNavButtons(e){
+    var nb = postNavNeighbors(e);
+    var p = $("postprev"), n = $("postnext");
+    if (p){ p.hidden = !nb.prev; p.disabled = !nb.prev; p.setAttribute("aria-label", "이전 게시글"); p.title = "이전 게시글"; }
+    if (n){ n.hidden = !nb.next; n.disabled = !nb.next; n.setAttribute("aria-label", "다음 게시글"); n.title = "다음 게시글"; }
+  }
+  /* 이전/다음 게시글로 — 상세 모달·라이트박스 어느 쪽이 열려 있든 함께 맞춘다. 새 게시글은 0번(첫 사진)부터 */
+  function stepEntry(d){
+    var cur = overlayEntry();
+    if (!cur) return false;
+    var nb = postNavNeighbors(cur);
+    var t = d < 0 ? nb.prev : nb.next;
+    if (!t) return false;
+    var shots = postShotsOf(t);
+    state.shots = shots;
+    state.shotIdx = indexShots(shots);
+    if (state.post){ state.post.e = t; state.post.i = 0; state.post.open = false; renderPost(); }
+    if (state.lbOpen) openLB(0, true);
+    return true;
+  }
+  function shotsOfEntryWithin(shots, eid){
+    var out = [];
+    (shots || []).forEach(function(s){ if (s && s.e && s.e.id === eid) out.push(s); });
+    return out;
+  }
   function openPost(id){
     var e = null;
     for (var i = 0; i < entries().length; i++) if (entries()[i].id === id) { e = entries()[i]; break; }
@@ -4418,18 +4538,17 @@
     if ($("postmedia")) $("postmedia").className = "pmedia" + (t.length ? "" : " noimg");
     if (t.length === 0 && $("postphicon")) $("postphicon").innerHTML = platIcon(p.id);
     if (play) play.hidden = !v;
-    var nav = t.length > 1;
-    if ($("postprev")) $("postprev").hidden = !nav;
-    if ($("postnext")) $("postnext").hidden = !nav;
+    updatePostNavButtons(e);
     if ($("postdots")){
-      if (!nav) $("postdots").innerHTML = "";
-      else if (t.length <= 12){
-        var dots = [];
-        for (var d = 0; d < t.length; d++)
-          dots.push('<i class="pdot' + (d === i ? " on" : "") + '"></i>');
-        $("postdots").innerHTML = dots.join("");
-      } else {
-        $("postdots").innerHTML = '<span class="pcount">' + (i + 1) + ' / ' + t.length + '</span>';
+      if (t.length < 2) $("postdots").innerHTML = "";
+      else {
+        var dots = "";
+        if (t.length <= 12){
+          for (var d = 0; d < t.length; d++)
+            dots += '<i class="pdot' + (d === i ? " on" : "") + '"></i>';
+        }
+        $("postdots").innerHTML = dots + '<span class="pcount">' + (i + 1) + ' / ' + t.length + '</span>' +
+          '<span class="pswipe">밀어서 넘기기</span>';
       }
     }
     var cap = String(e.caption || "");
@@ -4450,9 +4569,18 @@
     }
     if ($("posttags")){
       var tags = displayTagsOf(e);
-      $("posttags").innerHTML = (e.behind ? '<span class="ptag bh">#비하인드</span>' : '') + tags.slice(0, 8).map(function(x){
-        return '<button type="button" class="ptag" data-kw="' + esc(x) + '">#' + esc(x) + '</button>';
-      }).join("");
+      $("posttags").innerHTML = (e.behind ? '<span class="ptag bh">#비하인드</span>' : '') + tags.map(function(x){
+        return '<span class="ptagwrap"><button type="button" class="ptag" data-kw="' + esc(x) + '">#' + esc(x) + '</button>' +
+          '<button type="button" class="ptagdel" data-tagdel="' + esc(e.id) + '|' + esc(x) +
+          '" aria-label="' + esc(x) + ' 태그 삭제">×</button></span>';
+      }).join("") + '<button type="button" class="ptagadd" data-tagadd="' + esc(e.id) + '">+ 태그</button>';
+    }
+    if ($("posttagmeta")){
+      var ovn = tagOverrideCount();
+      if ($("posttagnote")) $("posttagnote").textContent = ovn
+        ? (ovn + "개 기록의 태그를 고쳤어요 · 이 브라우저에 저장됨 · 상단 바에서 복사")
+        : "태그 추가·삭제는 이 브라우저에만 저장됨 · 상단 바에서 복사";
+      if ($("posttagcopy")) $("posttagcopy").hidden = ovn === 0;
     }
     if ($("postmeta")){
       $("postmeta").textContent = p.label + (e.badge ? " · " + e.badge : "") + (isVid && isVideo(e) ? " · 영상" : "");
@@ -4475,16 +4603,17 @@
       $("postlinks").innerHTML = btns;
     }
   }
-  function stepPost(d){
+  /* 게시글 안의 사진 넘기기 — 손가락 좌우 스와이프 전용 (화살표는 이전/다음 게시글) */
+  function stepPhoto(d){
     var st = state.post;
-    if (!st) return;
+    if (!st) return false;
     var t = thumbsOf(st.e);
-    if (t.length < 2) return;
+    if (t.length < 2) return false;
     var n = st.i + d;
-    if (n < 0) n = t.length - 1;
-    if (n > t.length - 1) n = 0;
+    if (n < 0 || n > t.length - 1) return false;
     st.i = n;
     renderPost();
+    return true;
   }
   function shortLabel(s){
     var t = String(s || "");
@@ -4766,11 +4895,10 @@
       $("lbsumko").hidden = !e.captionKo;
     }
     var tags = displayTagsOf(e);
-    if ($("lbtags")) $("lbtags").innerHTML = (e.behind ? '<span class="bhtag">#비하인드</span>' : '') + tags.slice(0, 6).map(function(t){
+    if ($("lbtags")) $("lbtags").innerHTML = (e.behind ? '<span class="bhtag">#비하인드</span>' : '') + tags.map(function(t){
       return '<span>#' + esc(t) + '<button type="button" class="tagdel" data-tagdel="' + esc(e.id) + '|' + esc(t) +
-        '" aria-label="태그 삭제">×</button></span>';
+        '" aria-label="' + esc(t) + ' 태그 삭제">×</button></span>';
     }).join("") +
-      (tags.length > 6 ? '<span>+' + (tags.length - 6) + '</span>' : '') +
       '<button type="button" class="tagadd" data-tagadd="' + esc(e.id) + '">+ 태그</button>';
     var btns = "";
     if (sv && isVideo(e) && videoOpenUrl(e) !== "#")
@@ -4824,7 +4952,7 @@
     lbFrameEl = frame;
     return frame;
   }
-  function openLB(k){
+  function openLB(k, keepNav){
     var shots = state.shots || [];
     if (!shots.length) return;
     k = Number(k);
@@ -4836,6 +4964,20 @@
     var lb = $("lb");
     if (!lb) return;
     var fresh = !state.lbOpen;
+    /* 2026-12-27 — 라이트박스는 '지금 게시글의 사진'만 담는다. 바깥 목록(격자)에서 바로 열면
+       그 게시글의 사진만 꺼내 쓰고(넘기기 = 손가락 스와이프), 닫을 때 바깥 목록의 state.shots 로 돌려놓는다.
+       상세 모달에서 연 경우(state.post)는 모달이 이미 게시글 사진 목록을 넣어 둔 상태 그대로 쓴다. */
+    if (fresh && !keepNav && !state.post){
+      state.lbShotsBackup = { shots: state.shots, idx: state.shotIdx };
+      var group = shotsOfEntryWithin(shots, s.e.id);
+      if (!group.length) group = [s];
+      var li = 0;
+      for (var gi = 0; gi < group.length; gi++) if (group[gi] === s) { li = gi; break; }
+      state.shots = group;
+      state.shotIdx = indexShots(group);
+      k = li;
+      shots = group;
+    }
     state.lb = k;
     state.lbRange = [0, Math.max(0, shots.length - 1)];
     if ($("lbpos")) $("lbpos").textContent = lbPosText(k);
@@ -4861,6 +5003,7 @@
       if ($("lbphtx")) $("lbphtx").textContent = (KIND_LABEL[s.e.kind] || "기록") + " · 사진은 없어요";
     }
     renderLBDetail(s.e, s);
+    updateLBArrows(s.e);
     state.lbmKey = null;
     state.lbmLabel = "";
     lb.hidden = false;
@@ -4894,6 +5037,15 @@
     var lb = $("lb"), img = $("lbimg");
     if (!lb || !$("lbvidbox")) return;
     var fresh = !state.lbOpen;
+    /* 2026-12-27 — 바깥 목록에서 바로 연 영상도 그 게시글의 사진 목록으로 바꿔 끼운다(사진 넘기기=스와이프) */
+    if (fresh && !state.post){
+      var vShots = state.shots || [];
+      var vGroup = shotsOfEntryWithin(vShots, e.id);
+      if (!vGroup.length) vGroup = postShotsOf(e);
+      state.lbShotsBackup = { shots: vShots, idx: state.shotIdx };
+      state.shots = vGroup;
+      state.shotIdx = indexShots(vGroup);
+    }
     /* 크게 보기에서 지금 보고 있는 칸이 이 기록의 칸이면 그 칸의 영상을 재생한다
        (여러 편을 한 박스로 합친 기록에서 어떤 카드를 눌렀든 첫 영상이 나오던 문제) */
     var shots = state.shots || [];
@@ -4926,6 +5078,7 @@
     lb.className = "lb lb-video" + (lbInfoOpen() ? " lb-info" : "");
     lbVideoShow(url);
     renderLBDetail(e, pv ? cur : null);
+    updateLBArrows(e);
     state.lbmKey = cardKey(e.id);
     state.lbmLabel = e.id + " · " + dotDate(e.date) + " · 영상";
     lb.hidden = false;
@@ -4954,6 +5107,12 @@
     state.lbRange = null;
     state.lbmKey = null;
     state.lbmLabel = "";
+    if (state.lbShotsBackup){
+      /* 게시글 사진만 담아 두었던 라이트박스 목록을 바깥 목록으로 되돌린다 (타일 번호 data-shot 기준) */
+      state.shots = state.lbShotsBackup.shots || [];
+      state.shotIdx = state.lbShotsBackup.idx || {};
+      state.lbShotsBackup = null;
+    }
     if (document.body) document.body.className = String(document.body.className || "").replace(/\s*lb-open/g, "");
   }
   function stepLB(d){
@@ -5146,6 +5305,7 @@
     var view = $("view");
     state.shots = [];
     state.shotIdx = {};
+    state.viewNavIds = [];
     if (state.view === "route"){
       var cur = state.routeStation ? routeStation(state.routeStation) : null;
       if (state.routeStation && !cur) state.routeStation = null;
@@ -5178,7 +5338,18 @@
       state.shots = shotsOf(fr);
       state.shotIdx = indexShots(state.shots);
       view.innerHTML = dateBannerHTML(fr) + feedHTML(fr);
+      /* ▶️ 유튜브는 롱폼 → 숏폼 두 묶음 순서, 💬 웨이보 갈래는 걸러진 목록 순서가 화면 순서 */
+      if (state.platform === "youtube" && state.subtab !== "long" && state.subtab !== "short"){
+        state.viewNavIds = navIdsOfRows(fr.filter(function(x){ return !isYouTubeShort(x); }))
+          .concat(navIdsOfRows(fr.filter(isYouTubeShort)));
+      } else if (state.platform === WEIBO){
+        state.viewNavIds = navIdsOfRows(weiboRows(fr));
+      }
     }
+    /* 2026-12-27 — ‹ › 화살표의 이전/다음 '게시글' 기준. 빌더가 화면 순서를 이미 채웠으면 그대로,
+       아니면 지금 그린 사진 목록(state.shots) 순서에서 게시글 순서를 뽑는다. */
+    if (!state.viewNavIds || !state.viewNavIds.length)
+      state.viewNavIds = navIdsOfShots(state.shots);
 
     var count = $("count");
     if (count) count.innerHTML = '<b>' + total + '</b><span>기록 · 사진 ' + fmtNum(thumbCount(posts())) + '</span>';
@@ -5517,6 +5688,7 @@
       }
     });
     var postBox = $("post");
+    var pmSwipedAt = 0;   /* 방금 손가락 스와이프로 사진을 넘겼으면 그 탭의 '크게 보기' 클릭은 무시 (2026-12-27) */
     if (postBox) postBox.addEventListener("click", function(ev){
       var el = ev.target;
       var pn = el && el.closest ? el.closest("[data-pin]") : null;
@@ -5535,7 +5707,13 @@
       var cl = el && el.closest ? el.closest("[data-pclose]") : null;
       if (cl) { closePost(); return; }
       var pv = el && el.closest ? el.closest("[data-pnav]") : null;
-      if (pv) { stepPost(Number(pv.getAttribute("data-pnav"))); return; }
+      if (pv) { stepEntry(Number(pv.getAttribute("data-pnav"))); return; }
+      var tdel = el && el.closest ? el.closest("[data-tagdel]") : null;
+      if (tdel) { deleteTagOf(tdel.getAttribute("data-tagdel")); return; }
+      var tadd = el && el.closest ? el.closest("[data-tagadd]") : null;
+      if (tadd) { startTagInput(tadd.getAttribute("data-tagadd"), tadd); return; }
+      var tcopy = el && el.closest ? el.closest("[data-tagcopy]") : null;
+      if (tcopy) { copyTags(); return; }
       var zm = el && el.closest ? el.closest("[data-zoom]") : null;
       if (zm) { zoomPost(zm.getAttribute("data-zoom")); return; }
       var md = el && el.closest ? el.closest("[data-pmore]") : null;
@@ -5553,20 +5731,57 @@
       var mb = el && el.closest ? el.closest("[data-memo]") : null;
       if (mb) { openMemoModal(mb.getAttribute("data-memo")); return; }
       var img = el && el.closest ? el.closest("[data-pimg]") : null;
-      if (img) { if (state.post) zoomPost(state.post.i); return; }
+      if (img) {
+        var nowT = (new Date()).getTime();
+        if (nowT - pmSwipedAt < 420) return;   /* 스와이프 직후의 들뜬 탭은 무시 */
+        if (state.post) zoomPost(state.post.i);
+        return;
+      }
       if (ev.target === postBox) closePost();
     });
-    var tX = 0, tY = 0, tOn = false;
-    if (postBox) postBox.addEventListener("touchstart", function(ev){
-      if (!ev.touches || !ev.touches.length) return;
-      tOn = true; tX = ev.touches[0].clientX; tY = ev.touches[0].clientY;
+    /* 2026-12-27 — 상세 모달의 사진 넘기기는 손가락 좌우 스와이프만 (#postmedia 안에서만).
+       모달 전체에 걸었던 옛 스와이프(사진 넘기기)는 지워 세로 스크롤·게시글 이동과 부딪히지 않게 했다. */
+    var pmEl = $("postmedia");
+    var pmX = 0, pmY = 0, pmOn = false, pmMoved = false, pmLock = "";
+    if (pmEl) pmEl.addEventListener("touchstart", function(ev){
+      if (!ev.touches || ev.touches.length !== 1) return;
+      pmOn = true; pmMoved = false; pmLock = "";
+      pmX = ev.touches[0].clientX; pmY = ev.touches[0].clientY;
     }, { passive: true });
-    if (postBox) postBox.addEventListener("touchmove", function(ev){
-      if (!tOn || !ev.touches || !ev.touches.length) return;
-      var dx = ev.touches[0].clientX - tX, dy = ev.touches[0].clientY - tY;
-      if (Math.abs(dx) > Math.abs(dy) && Math.abs(dx) > 42) { tOn = false; stepPost(dx < 0 ? 1 : -1); }
+    if (pmEl) pmEl.addEventListener("touchmove", function(ev){
+      if (!pmOn || !state.post || !ev.touches || ev.touches.length !== 1) return;
+      var dx = ev.touches[0].clientX - pmX, dy = ev.touches[0].clientY - pmY;
+      if (!pmLock && (Math.abs(dx) > 8 || Math.abs(dy) > 8))
+        pmLock = (Math.abs(dx) > Math.abs(dy) * 1.1) ? "x" : "y";
+      if (pmLock !== "x") return;
+      var pt = thumbsOf(state.post.e);
+      if (pt.length < 2) return;
+      pmMoved = true;
+      var pimg = $("postimg");
+      if (pimg && !pimg.hidden){
+        pimg.style.transition = "none";
+        pimg.style.transform = "translateX(" + Math.round(dx * 0.35) + "px)";
+      }
     }, { passive: true });
-    if (postBox) postBox.addEventListener("touchend", function(){ tOn = false; }, { passive: true });
+    if (pmEl) pmEl.addEventListener("touchend", function(ev){
+      if (!pmOn) return;
+      pmOn = false;
+      var pimg = $("postimg");
+      if (pimg){ pimg.style.transition = "transform .16s ease"; pimg.style.transform = ""; }
+      if (!pmMoved || !state.post){ pmMoved = false; return; }
+      pmMoved = false;
+      var ct = ev.changedTouches && ev.changedTouches[0];
+      var dx = ct ? ct.clientX - pmX : 0, dy = ct ? ct.clientY - pmY : 0;
+      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)){
+        pmSwipedAt = (new Date()).getTime();
+        stepPhoto(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+    if (pmEl) pmEl.addEventListener("touchcancel", function(){
+      pmOn = false; pmMoved = false;
+      var pimg = $("postimg");
+      if (pimg){ pimg.style.transition = "transform .16s ease"; pimg.style.transform = ""; }
+    }, { passive: true });
 
     var calEl = $("cal");
     if (calEl) calEl.addEventListener("click", function(ev){
@@ -5649,8 +5864,8 @@
     if ($("hidecopy")) $("hidecopy").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); copyHidden(); });
     if ($("hideundo")) $("hideundo").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); unhideAll(); });
     if ($("hidedone")) $("hidedone").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); markHiddenDone(); });
-    if ($("lbprev")) $("lbprev").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(-1); });
-    if ($("lbnext")) $("lbnext").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepLB(1); });
+    if ($("lbprev")) $("lbprev").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepEntry(-1); });
+    if ($("lbnext")) $("lbnext").addEventListener("click", function(ev){ if (ev.stopPropagation) ev.stopPropagation(); stepEntry(1); });
     document.addEventListener("keydown", function(ev){
       var tg = ev.target;
       if (tg && (tg.tagName === "INPUT" || tg.tagName === "TEXTAREA")) return;
@@ -5665,9 +5880,11 @@
         return;
       }
       var el = $("lb");
-      if (!el || el.hidden) return;
-      if (ev.key === "ArrowLeft") stepLB(-1);
-      else if (ev.key === "ArrowRight") stepLB(1);
+      var lbShown = el && !el.hidden;
+      if (!lbShown && !state.post) return;
+      /* 2026-12-27 — 키보드 ←/→ 도 화면의 ‹ › 와 똑같이 이전/다음 '게시글' */
+      if (ev.key === "ArrowLeft") { if (stepEntry(-1) && ev.preventDefault) ev.preventDefault(); }
+      else if (ev.key === "ArrowRight") { if (stepEntry(1) && ev.preventDefault) ev.preventDefault(); }
     });
     /* 인터뷰 목록은 li[role=button] 이라 Enter·Space 로도 열린다 */
     $("view").addEventListener("keydown", function(ev){
@@ -5738,7 +5955,9 @@
   }
   function tagsOf(e){
     var o = tagStore[e.id];
-    return o && o.length ? o.slice() : (e.tags || []).slice();
+    /* [] 로 비워 둔 덮어쓰기도 '태그 없음'으로 지킨다 — 마지막 태그를 ×로 지우면 원래 태그가 되살아나던 문제 (2026-12-27) */
+    if (o) return o.slice();
+    return (e.tags || []).slice();
   }
   /* 🏷️ 화면에 보여 줄 태그 — 다른 태그에 수식어만 덧붙인 변형(예: '인사일런스'가 있을 때
      '인사일런스 대만 행사'·'대만 인사일런스')은 빼고 한 번만 보여 준다 (2026-12-23) */
@@ -5751,13 +5970,30 @@
     });
     return out.length ? out : src;
   }
+  function tagOverrideCount(){
+    var n = 0;
+    for (var k in tagStore) if (tagStore[k]) n++;
+    return n;
+  }
+  /* 태그를 고친 뒤 화면 전체 + 열려 있는 라이트박스·상세 모달을 한 번에 맞춘다 (2026-12-27).
+     render() 가 목록의 state.shots 를 다시 채우므로, 라이트박스가 떠 있으면 그 목록을 돌려놓고 상세를 다시 그린다. */
+  function refreshTagViews(){
+    var lbBack = null;
+    if (state.lbOpen && typeof state.lb === "number")
+      lbBack = { shots: state.shots, idx: state.shotIdx, lb: state.lb };
+    renderTagbar();
+    render();
+    if (lbBack){
+      state.shots = lbBack.shots; state.shotIdx = lbBack.idx; state.lb = lbBack.lb;
+      refreshLB();
+    } else if (state.lbOpen) refreshLB();
+    if (state.post) renderPost();
+  }
   function setTagOverride(eid, list){
     if (!eid) return;
     tagStore[eid] = list;
     saveTags();
-    renderTagbar();
-    render();
-    refreshLB();
+    refreshTagViews();
   }
   function deleteTagOf(spec){
     var parts = String(spec || "").split("|");
@@ -5769,33 +6005,57 @@
     }
     setTagOverride(parts[0], base.filter(function(x){ return x !== parts[1]; }));
   }
+  /* 2026-12-27 — 모바일에서도 저장이 되게: Enter · '추가' 버튼 · (값이 있는) blur 모두 저장,
+     빈 값으로 blur/Esc 하면 취소. 상세 모달·라이트박스 어느 쪽에서 눌러도 같은 함수를 쓴다. */
   function startTagInput(eid, btn){
     if (!btn || !btn.parentNode || typeof document.createElement !== "function") return;
+    var wrap = document.createElement("span");
+    wrap.className = "tagedit";
     var inp = document.createElement("input");
     inp.className = "taginput";
-    inp.setAttribute("placeholder", "태그 입력 후 Enter");
+    inp.setAttribute("type", "text");
+    inp.setAttribute("placeholder", "태그 입력");
     inp.setAttribute("data-taginput", eid);
-    btn.parentNode.replaceChild(inp, btn);
-    if (inp.focus) inp.focus();
-    function commit(){
+    inp.setAttribute("enterkeyhint", "done");
+    inp.setAttribute("autocomplete", "off");
+    var ok = document.createElement("button");
+    ok.setAttribute("type", "button");
+    ok.className = "tagok";
+    ok.textContent = "추가";
+    wrap.appendChild(inp);
+    wrap.appendChild(ok);
+    btn.parentNode.replaceChild(wrap, btn);
+    var done = false;
+    function finish(save){
+      if (done) return;
+      done = true;
       var v = String(inp.value || "").replace(/^#/, "").trim();
-      if (!v) { render(); return; }
-      var ent = entries().filter(function(x){ return x.id === eid; })[0];
-      var base = tagStore[eid] ? tagStore[eid].slice() : (ent ? (ent.tags || []).slice() : []);
-      if (base.indexOf(v) === -1) base.push(v);
-      setTagOverride(eid, base);
+      if (save && v){
+        var ent = entries().filter(function(x){ return x.id === eid; })[0];
+        var base = tagStore[eid] ? tagStore[eid].slice() : (ent ? (ent.tags || []).slice() : []);
+        if (base.indexOf(v) === -1) base.push(v);
+        setTagOverride(eid, base);
+      } else {
+        refreshTagViews();
+      }
     }
-    inp.addEventListener("keydown", function(ev){
-      if (ev.key === "Enter") { if (ev.preventDefault) ev.preventDefault(); commit(); }
-      else if (ev.key === "Escape") render();
+    ok.addEventListener("click", function(ev){
+      if (ev && ev.stopPropagation) ev.stopPropagation();
+      finish(true);
     });
-    inp.addEventListener("blur", function(){ render(); });
+    inp.addEventListener("keydown", function(ev){
+      if (ev.key === "Enter") { if (ev.preventDefault) ev.preventDefault(); finish(true); }
+      else if (ev.key === "Escape") { if (ev.stopPropagation) ev.stopPropagation(); finish(false); }
+    });
+    inp.addEventListener("blur", function(){
+      finish(String(inp.value || "").replace(/^#/, "").trim().length > 0);
+    });
+    if (inp.focus) inp.focus();
   }
   function renderTagbar(){
     var bar = $("tagbar");
     if (!bar) return;
-    var n = 0;
-    for (var k in tagStore) if (tagStore[k]) n++;
+    var n = tagOverrideCount();
     bar.hidden = n === 0;
     var note = $("tagnote");
     if (note) note.textContent = n ? (n + "개 기록의 태그를 고쳤어요 · 이 브라우저에만 저장됩니다") : "";
@@ -5803,14 +6063,18 @@
   function copyTags(){
     var json = JSON.stringify(tagStore, null, 1);
     var note = $("tagnote");
+    var pnote = $("posttagnote");
+    var n = tagOverrideCount();
     try {
       if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText){
         navigator.clipboard.writeText(json);
-        if (note) note.textContent = "복사했어요 · 태그 수정분 " + Object.keys(tagStore).length + "건";
+        if (note) note.textContent = "복사했어요 · 태그 수정분 " + n + "건";
+        if (pnote) pnote.textContent = "복사했어요 · 태그 수정분 " + n + "건";
         return;
       }
     } catch (e) {}
     if (note) note.textContent = json.length > 80 ? json.slice(0, 80) + "…" : json;
+    if (pnote) pnote.textContent = "복사했어요 · 태그 수정분 " + n + "건";
   }
 
   /* ---------- 수정 메모(localStorage) ---------- */
