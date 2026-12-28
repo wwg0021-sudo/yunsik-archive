@@ -16757,29 +16757,6 @@
       "handle": "인스타 @anicent_official"
     },
     {
-      "id": "2026-11-20-hochiminh-departure",
-      "date": "2026-11-20",
-      "platform": "fan",
-      "kind": "video",
-      "title": "출국 영상 — 호찌민 팬미팅 가는 인천공항 (MTN STAR·디스패치)",
-      "caption": "",
-      "tags": [
-        "출국"
-      ],
-      "links": [
-        {
-          "label": "MTN STAR 1",
-          "url": "https://www.youtube.com/watch?v=Ly6bM6oOwpU"
-        }
-      ],
-      "thumbs": [
-        "assets/ys-mtn-1.jpg",
-        "assets/ys-dispatch.jpg"
-      ],
-      "thumb": "assets/ys-mtn-1.jpg",
-      "time": "17:40"
-    },
-    {
       "id": "2026-11-20-insta-Df_dOhMmSWD",
       "date": "2026-11-20",
       "platform": "instagram",
@@ -16842,40 +16819,6 @@
           "thumb": "assets/xhs/2026-11-20_6affd137_01.jpg",
           "videoUrl": "https://drive.google.com/file/d/1k9DiJ70MDo7Sbc-BQnE3B5EQI0bfetwC/view",
           "embed": "https://drive.google.com/file/d/1k9DiJ70MDo7Sbc-BQnE3B5EQI0bfetwC/preview"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-21-chat-videos",
-      "date": "2026-11-21",
-      "platform": "fan",
-      "kind": "video",
-      "title": "카톡방 영상 — 호찌민 팬미팅 무대 뒤",
-      "caption": "",
-      "tags": [
-        "안고독한 김윤식"
-      ],
-      "links": [
-        {
-          "label": "Drive 영상 폴더 (윤식/영상)",
-          "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-        },
-        {
-          "label": "영상 1 · 20261121_150433_606.mp4",
-          "url": "https://drive.google.com/file/d/1hBCqzcOZSun9w9nqHZ3tF6lDIhQsjQKE/view"
-        }
-      ],
-      "thumbs": [
-        "assets/chat/thumbs/20261121_150433_606.jpg"
-      ],
-      "thumb": "assets/chat/thumbs/20261121_150433_606.jpg",
-      "time": "15:04",
-      "videos": [
-        {
-          "name": "20261121_150433_606",
-          "thumb": "assets/chat/thumbs/20261121_150433_606.jpg",
-          "videoUrl": "https://drive.google.com/file/d/1hBCqzcOZSun9w9nqHZ3tF6lDIhQsjQKE/view",
-          "embed": "https://drive.google.com/file/d/1hBCqzcOZSun9w9nqHZ3tF6lDIhQsjQKE/preview"
         }
       ]
     },
@@ -17016,85 +16959,6 @@
           "thumb": "assets/xhs/2026-11-21_6b01335c_01.jpg",
           "videoUrl": "https://drive.google.com/file/d/1zl2UOo3ad1CCAHBd9IseLXgda_0qRUMM/view",
           "embed": "https://drive.google.com/file/d/1zl2UOo3ad1CCAHBd9IseLXgda_0qRUMM/preview"
-        }
-      ]
-    },
-    {
-      "id": "2026-11-22-chat-photos",
-      "date": "2026-11-22",
-      "platform": "fan",
-      "kind": "photo",
-      "title": "카톡방 사진 — SANSHI 2.0 예약판매·영상통화",
-      "caption": "",
-      "tags": [
-        "SANSHI"
-      ],
-      "links": [
-        {
-          "label": "Drive 사진 폴더 (윤식/사진)",
-          "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-        },
-        {
-          "label": "Drive 영상 폴더 (윤식/영상)",
-          "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
-        },
-        {
-          "label": "영상 1 · 20261122_070719_607.mp4",
-          "url": "https://drive.google.com/file/d/1dk_w8YPJSyROf33GgsPt9-NYpoqvvzmR/view"
-        },
-        {
-          "label": "영상 2 · 20261122_070828_608.mp4",
-          "url": "https://drive.google.com/file/d/1hp44hGtfzjGYrTV4P7hRlvgigUUSG_yP/view"
-        },
-        {
-          "label": "영상 3 · 20261122_142159_617.mp4",
-          "url": "https://drive.google.com/file/d/1st3yPEOEaYbAjBhESbVk4ib2TlnEUVpc/view"
-        },
-        {
-          "label": "영상 4 · 20261122_142608_618.mp4",
-          "url": "https://drive.google.com/file/d/19GFA4tKcF2bea8wjxoXUbA_oo7YztqCW/view"
-        }
-      ],
-      "thumbs": [
-        "assets/chat/20261122_111744_609.jpg",
-        "assets/chat/20261122_111744_610.jpg",
-        "assets/chat/20261122_111808_611.jpg",
-        "assets/chat/20261122_115718_612.jpg",
-        "assets/chat/20261122_115718_613.jpg",
-        "assets/chat/20261122_120129_614.jpg",
-        "assets/chat/20261122_133452_615.jpg",
-        "assets/chat/20261122_133452_616.jpg",
-        "assets/chat/thumbs/20261122_070719_607.jpg",
-        "assets/chat/thumbs/20261122_070828_608.jpg",
-        "assets/chat/thumbs/20261122_142159_617.jpg",
-        "assets/chat/thumbs/20261122_142608_618.jpg"
-      ],
-      "thumb": "assets/chat/20261122_111744_609.jpg",
-      "time": "07:07",
-      "videos": [
-        {
-          "name": "20261122_070719_607",
-          "thumb": "assets/chat/thumbs/20261122_070719_607.jpg",
-          "videoUrl": "https://drive.google.com/file/d/1dk_w8YPJSyROf33GgsPt9-NYpoqvvzmR/view",
-          "embed": "https://drive.google.com/file/d/1dk_w8YPJSyROf33GgsPt9-NYpoqvvzmR/preview"
-        },
-        {
-          "name": "20261122_070828_608",
-          "thumb": "assets/chat/thumbs/20261122_070828_608.jpg",
-          "videoUrl": "https://drive.google.com/file/d/1hp44hGtfzjGYrTV4P7hRlvgigUUSG_yP/view",
-          "embed": "https://drive.google.com/file/d/1hp44hGtfzjGYrTV4P7hRlvgigUUSG_yP/preview"
-        },
-        {
-          "name": "20261122_142159_617",
-          "thumb": "assets/chat/thumbs/20261122_142159_617.jpg",
-          "videoUrl": "https://drive.google.com/file/d/1st3yPEOEaYbAjBhESbVk4ib2TlnEUVpc/view",
-          "embed": "https://drive.google.com/file/d/1st3yPEOEaYbAjBhESbVk4ib2TlnEUVpc/preview"
-        },
-        {
-          "name": "20261122_142608_618",
-          "thumb": "assets/chat/thumbs/20261122_142608_618.jpg",
-          "videoUrl": "https://drive.google.com/file/d/19GFA4tKcF2bea8wjxoXUbA_oo7YztqCW/view",
-          "embed": "https://drive.google.com/file/d/19GFA4tKcF2bea8wjxoXUbA_oo7YztqCW/preview"
         }
       ]
     },
@@ -17708,34 +17572,6 @@
       "alsoAnicent": true
     },
     {
-      "id": "2026-11-28-chat-photos",
-      "date": "2026-11-28",
-      "platform": "fan",
-      "kind": "photo",
-      "title": "카톡방 사진 — 마카오 피날레 리허설·무대",
-      "caption": "",
-      "tags": [
-        "마카오"
-      ],
-      "links": [
-        {
-          "label": "Drive 사진 폴더 (윤식/사진)",
-          "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-        }
-      ],
-      "thumbs": [
-        "assets/chat/20261128_161715_629.jpg",
-        "assets/chat/20261128_161715_630.jpg",
-        "assets/chat/20261128_161715_631.jpg",
-        "assets/chat/20261128_222908_632.jpg",
-        "assets/chat/20261128_223828_633.jpg",
-        "assets/chat/20261128_223828_634.jpg",
-        "assets/chat/20261128_223828_635.jpg"
-      ],
-      "thumb": "assets/chat/20261128_161715_629.jpg",
-      "time": "16:17"
-    },
-    {
       "id": "2026-11-28-insta-DgSj65Gk5T4",
       "date": "2026-11-28",
       "platform": "instagram",
@@ -17898,28 +17734,6 @@
           "embed": "https://drive.google.com/file/d/1eHnPkafzBca_R92CElKYc3YTgLEpj-zW/preview"
         }
       ]
-    },
-    {
-      "id": "2026-11-29-chat-photos",
-      "date": "2026-11-29",
-      "platform": "fan",
-      "kind": "photo",
-      "title": "카톡방 사진 — 마카오 피날레 피아노 악보",
-      "caption": "",
-      "tags": [
-        "마카오"
-      ],
-      "links": [
-        {
-          "label": "Drive 사진 폴더 (윤식/사진)",
-          "url": "https://drive.google.com/drive/folders/1cCBPAFzauU1Ca3NHH7TJy_vU6PgPQxj9"
-        }
-      ],
-      "thumbs": [
-        "assets/chat/20261129_145528_636.jpg"
-      ],
-      "thumb": "assets/chat/20261129_145528_636.jpg",
-      "time": "14:55"
     },
     {
       "id": "2026-11-30-anicent-DgWZUQGhxbY",
@@ -29874,11 +29688,6 @@
       "shot": "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg",
       "id": "2026-11-20-insta-Df_dOhMmSWD",
       "date": "2026-11-20"
-    },
-    {
-      "shot": "assets/chat/thumbs/20261121_150433_606.jpg",
-      "id": "2026-11-21-chat-videos",
-      "date": "2026-11-21"
     },
     {
       "shot": "assets/chat/20261127_142040_621.jpg",
