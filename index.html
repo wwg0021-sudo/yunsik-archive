@@ -2541,6 +2541,8 @@
     if (navBound) return;
     if (typeof window !== "undefined" && window && typeof window.addEventListener === "function"){
       window.addEventListener("popstate", onNavPop);
+      /* 🔗 주소의 #post=<id> 가 바뀌면 그 게시글을 바로 연다 (2026-12-28 딥링크) */
+      window.addEventListener("hashchange", function(){ openDeepLinkedPost(); });
       navBound = true;
       /* 지금 칸에 0(열린 창 없음) 표시를 심어 둔다 — 표시가 없으면 첫 뒤로가기의 state 가
          null 이라 열린 창을 한꺼번에 닫았다. 기존 state 는 지우지 않고 합친다. */
@@ -4530,6 +4532,33 @@
     var out = [];
     (shots || []).forEach(function(s){ if (s && s.e && s.e.id === eid) out.push(s); });
     return out;
+  }
+  /* 🔗 게시글 바로 열기 딥링크 — #post=<id> 또는 ?post=<id> (2026-12-28)
+     예전에는 location.hash 를 쓰는 곳이 없어서 새로 붙였다. archive.json 은 건드리지 않는다. */
+  function deepLinkPostId(){
+    try {
+      var h = String(location.hash || "");
+      var m = /^#post=(.+)$/.exec(h);
+      if (m) return decodeURIComponent(m[1]);
+      if (typeof URLSearchParams !== "undefined" && location.search){
+        var q = new URLSearchParams(location.search).get("post");
+        if (q) return q;
+      }
+    } catch (e) {}
+    return "";
+  }
+  function openDeepLinkedPost(){
+    var id = deepLinkPostId();
+    if (!id) return false;
+    var list = entries();
+    for (var i = 0; i < list.length; i++){
+      if (list[i].id === id){
+        if (state.post && state.post.e && state.post.e.id === id) return true;
+        openPost(id);
+        return true;
+      }
+    }
+    return false;
   }
   function openPost(id){
     var e = null;
@@ -7001,6 +7030,7 @@
     bind();
     syncTabs();
     render();
+    openDeepLinkedPost();   /* 🔗 #post=<id> 로 들어오면 그 게시글 상세를 바로 연다 */
   }
   function start(){
     var fb = fallbackData();
