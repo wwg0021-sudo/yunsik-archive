@@ -29523,6 +29523,53 @@
         "assets/insta/2026-12-28_DhfKVDtmTlZ_04.jpg"
       ],
       "thumb": "assets/insta/2026-12-28_DhfKVDtmTlZ_01.jpg"
+    },
+    {
+      "id": "2026-12-29-anicent-story-kimyoonsik",
+      "date": "2026-12-29",
+      "time": "17:00",
+      "platform": "anicent",
+      "kind": "video",
+      "title": "애닉이엔티 인스스 — 김윤식 (@kimyoonsik_)",
+      "caption": "",
+      "summary": "애닉이엔티(@anicent_official)가 2026-12-29 17시 무렵(18:04 KST 확인 기준 ‘1 hour ago’) 인스타그램 스토리에 올린 40초 영상. 1초에 한 장씩 같은 화면이 이어지는 40프레임(1fps) 스토리로, 파란 LED 화면을 배경으로 흰 줄무늬가 들어간 검정·흰 가죽 라이더 재킷에 흰 상의를 받쳐 입고 양쪽 귀에 파란 인이어를 낀 김윤식이 카메라를 올려다보며 머리를 살짝 기울인 상반신 사진이다. 화면 오른쪽 아래에 흰 글씨 ‘@kimyoonsik_’이 작게 새겨져 있다. 캡션·태그·링크 스티커는 없다.\n\n인스타에 올라온 원본은 720×1280 H.264 MP4 + AAC(40.0초 · 898,254바이트)로, 화면 내용이 가로로 90도 돌아간 채 들어 있다. 지시대로 회전·보정·필터 없이 원본 파일 그대로 아카이브에 넣었고(assets/anicent/2026-12-29_story_kimyoonsik.mp4 · MD5 5c910679f3ba55b682d460209c07a97f), 커버는 똑바로 세운 첫 장면을 가로 800px(800×450) JPEG로 뽑았다. 원본 영상은 Drive ‘윤식/영상’에도 #애닉이엔티_인스스_2026-12-29_김윤식.mp4로 링크 공개 백업했다(MD5 일치). 스토리는 24시간 뒤 사라진다.",
+      "tags": [
+        "김윤식"
+      ],
+      "author": "애닉이엔티",
+      "handle": "인스타 @anicent_official",
+      "links": [
+        {
+          "label": "인스타 스토리 (애닉이엔티 @anicent_official · 24시간 후 소멸)",
+          "url": "https://www.instagram.com/stories/anicent_official/"
+        },
+        {
+          "label": "영상 파일 (아카이브 내장 · 720×1280 · 40초 · 원본 그대로)",
+          "url": "https://wwg0021-sudo.github.io/yunsik-archive/assets/anicent/2026-12-29_story_kimyoonsik.mp4"
+        },
+        {
+          "label": "Drive 원본 백업 · #애닉이엔티_인스스_2026-12-29_김윤식.mp4 (720×1280 · 40초)",
+          "url": "https://drive.google.com/file/d/1_4zH4GyAZ2iKQsjPtigemD2if5mIZV6y/view"
+        },
+        {
+          "label": "Drive 영상 폴더 (윤식/영상)",
+          "url": "https://drive.google.com/drive/folders/1fn2WMq7A0Gu0OEzMGFM6dxe53RvEmTGE"
+        }
+      ],
+      "sourceUrl": "https://www.instagram.com/stories/anicent_official/",
+      "videoUrl": "https://wwg0021-sudo.github.io/yunsik-archive/assets/anicent/2026-12-29_story_kimyoonsik.mp4",
+      "thumbs": [
+        "assets/anicent/2026-12-29_story_kimyoonsik.jpg"
+      ],
+      "thumb": "assets/anicent/2026-12-29_story_kimyoonsik.jpg",
+      "videos": [
+        {
+          "name": "2026-12-29_story_kimyoonsik",
+          "thumb": "assets/anicent/2026-12-29_story_kimyoonsik.jpg",
+          "videoUrl": "https://wwg0021-sudo.github.io/yunsik-archive/assets/anicent/2026-12-29_story_kimyoonsik.mp4",
+          "dur": 40
+        }
+      ]
     }
   ],
   "trips": [
