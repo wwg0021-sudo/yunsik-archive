@@ -2865,7 +2865,8 @@
       "thumb": "assets/anicent/2026-12-21_DhM0P_PxvkB_01.jpg",
       "thumbs": [
         "assets/anicent/2026-12-21_DhM0P_PxvkB_01.jpg"
-      ]
+      ],
+      "alsoAnicent": true
     },
     {
       "id": "2026-12-20-anicent-DhKNv-ihWTp",
@@ -9143,7 +9144,8 @@
       ],
       "thumb": "assets/anicent/2026-08-10_Db20s0lESx4_01.jpg",
       "author": "애닉이엔티",
-      "handle": "인스타 @anicent_official"
+      "handle": "인스타 @anicent_official",
+      "alsoAnicent": true
     },
     {
       "id": "2026-08-10-anicent-Db2EQY6xMp_",
@@ -11126,7 +11128,8 @@
       ],
       "thumb": "assets/anicent/2026-08-31_DcskKAZkdxS_01.jpg",
       "author": "애닉이엔티",
-      "handle": "인스타 @anicent_official"
+      "handle": "인스타 @anicent_official",
+      "alsoAnicent": true
     },
     {
       "id": "2026-08-31-anicent-DcsphWVEQ_F",
@@ -11838,7 +11841,8 @@
       ],
       "thumb": "assets/anicent/2026-09-08_DdAx3nEEfSI_01.jpg",
       "author": "애닉이엔티",
-      "handle": "인스타 @anicent_official"
+      "handle": "인스타 @anicent_official",
+      "alsoAnicent": true
     },
     {
       "id": "2026-09-08-youtube",
@@ -17055,7 +17059,8 @@
       ],
       "thumb": "assets/anicent/2026-11-23_DgFAdoRhfqD_01.jpg",
       "author": "애닉이엔티",
-      "handle": "인스타 @anicent_official"
+      "handle": "인스타 @anicent_official",
+      "alsoAnicent": true
     },
     {
       "id": "2026-11-23-insta-DgFAdoRhfqD",
@@ -17940,7 +17945,8 @@
       ],
       "thumb": "assets/anicent/2026-12-03_DgeAbERIya0_01.jpg",
       "author": "애닉이엔티",
-      "handle": "인스타 @anicent_official"
+      "handle": "인스타 @anicent_official",
+      "alsoAnicent": true
     },
     {
       "id": "2026-12-03-insta-bangkok-fanmeeting",
@@ -17965,7 +17971,8 @@
       "time": "17:30",
       "sourceUrl": "https://www.instagram.com/p/Dgerj-BhMvO/",
       "author": "애닉이엔티",
-      "handle": "인스타 @anicent_official"
+      "handle": "인스타 @anicent_official",
+      "alsoAnicent": true
     },
     {
       "id": "2026-12-03-weibo-memories-on-stage",
