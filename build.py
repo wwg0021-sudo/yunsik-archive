@@ -96,10 +96,45 @@ def _bx_hit(r, e, labels):
     return True
 
 
+def _route_station_rows(st, data, labels):
+    """정거장에 붙는 기록 — index.html 의 routeRows 와 같은 규칙.
+    2026-12-31 팬캠 분리: 팬캠(platform fan)은 일반 정거장(규칙·핀)에 붙이지 않고
+    팬캠 모음 정거장(fanVault)에만 모은다. keepFan(APAN) 정거장은 예전 그대로 팬캠도 포함한다."""
+    entries = data.get("entries") or []
+    if st.get("fanVault"):
+        keep_sts = [s for per in (data.get("route") or {}).get("periods", [])
+                    for s in per.get("stations", []) if s.get("keepFan")]
+        out = []
+        for e in entries:
+            if e.get("platform") != "fan":
+                continue
+            kept = False
+            for ks in keep_sts:
+                if ks.get("n") in (e.get("stations") or []) or any(
+                        _bx_hit(r, e, labels) for r in ks.get("rules") or []):
+                    kept = True
+                    break
+            if not kept:
+                out.append(e)
+        return out
+    out = []
+    for e in entries:
+        if e.get("platform") == "fan" and not st.get("keepFan"):
+            continue
+        if st.get("n") in (e.get("stations") or []) or any(
+                _bx_hit(r, e, labels) for r in st.get("rules") or []):
+            out.append(e)
+    return out
+
+
 def check_station_boxes(data, fail):
     labels = {p.get("id"): p.get("label", "") for p in data.get("platforms") or []}
     for per in (data.get("route") or {}).get("periods", []):
         for st in per.get("stations", []):
+            for flag in ("fanVault", "keepFan"):
+                if flag in st and not isinstance(st.get(flag), bool):
+                    fail("정거장 %s(%s)의 %s 는 true/false 만: %r"
+                         % (st.get("n"), st.get("name"), flag, st.get(flag)))
             boxes = st.get("boxes")
             if boxes is None:
                 continue
@@ -129,9 +164,7 @@ def check_station_boxes(data, fail):
                             if v not in KIND_VALUES:
                                 fail("정거장 %s(%s)의 %s 값은 photo·video 만: %r"
                                      % (st.get("n"), st.get("name"), k, v))
-            rows = [e for e in data.get("entries") or []
-                    if st.get("n") in (e.get("stations") or [])
-                    or any(_bx_hit(r, e, labels) for r in st.get("rules") or [])]
+            rows = _route_station_rows(st, data, labels)
             loose = [e.get("id") for e in rows
                      if not any(_bx_hit(r, e, labels) for b in boxes for r in b.get("rules") or [])]
             if loose:
