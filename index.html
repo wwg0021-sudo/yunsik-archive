@@ -875,6 +875,13 @@
   .rone .rtgrid.vid .rmcard{grid-column:span 2;aspect-ratio:9/16}
   .rone .rtgrid.vid .rmcard.land{grid-column:span 3;aspect-ratio:16/9}
   .rone .rtgrid.vid .rmcard.land.w1{grid-column:1 / -1}
+  /* 2026-12-31 사용자 지시 — '풀버전' 영상(section 이 팬미팅 풀버전이거나 제목에 풀버전)은
+     동영상 탭 맨 첫 줄에 1열 풀폭으로 세로로 쌓아 크게 보여 준다.
+     가로 풀버전은 16:9, 세로 풀버전은 4:5 로 잘라 보여 주고, 왼쪽 위 라벨은 '풀버전 · 34분'. */
+  .rone .rtgrid.vid .rmcard.fullv{grid-column:1 / -1;aspect-ratio:4/5}
+  .rone .rtgrid.vid .rmcard.fullv.land{aspect-ratio:16/9}
+  .rone .rtgrid.vid .rmcard.fullv .rmvlabel{font-size:11px;font-weight:800;padding:3px 7px;border-radius:6px;
+    background:rgba(3,105,161,.92);letter-spacing:-.1px}
   .rone .rtgrid .rmcard .vtag{width:30px;height:30px}
   .rone .rtgrid .rmcard .vtag svg{width:11px;height:11px}
   /* 정거장 격자 카드 — 날짜 배지(왼쪽 아래)·회차 라벨(오른쪽 아래) */
@@ -4398,7 +4405,7 @@
     var v = videoOfThumb(e, s.i);
     var ct = shotTitleOf(e, s.i);
     /* opt.land = 가로 영상 · opt.wide = 한 줄 가득(w1) · 유튜브 쇼츠는 실측 비율로도 가로가 되지 않게 data-noland */
-    return '<button class="rmcard' + (v ? " vid" : "") + ((opt && opt.land) ? " land" : "") + ((opt && opt.wide) ? " w1" : "") +
+    return '<button class="rmcard' + (v ? " vid" : "") + ((opt && opt.full) ? " fullv" : "") + ((opt && opt.land) ? " land" : "") + ((opt && opt.wide) ? " w1" : "") +
       '" type="button" data-shot="' + k + '"' + ((v && ytShortVideo(e, v)) ? ' data-noland="1"' : '') +
       ' aria-label="' + esc(ct) + (v ? ' 영상 재생' : ' 크게 보기') + '" title="' + esc(ct) + '">' +
       '<img src="' + esc(s.src) + '" alt="' + esc(ct) + '" loading="lazy" decoding="async">' +
@@ -4475,16 +4482,58 @@
     if (!n || /^영상$/.test(n)) n = (platformOf(pf).label || "");
     return n;
   }
+  /* 2026-12-31 사용자 지시 — '풀버전' 영상은 동영상 탭 맨 첫 줄에 1열 풀폭으로 세로로 크게 쌓고,
+     썸네일 왼쪽 위 라벨에 '풀버전 · 34분' 처럼 초를 뺀 분 단위 길이를 단다.
+     · 풀버전 판정 = section 에 '팬미팅 풀버전' 이 있거나 제목에 '풀버전'
+     · 길이 = videos[].dur(초)를 분으로 내림 — 1시간 이상은 '1시간 27분', 그 아래는 '34분' (초는 뺀다) */
+  function routeFullVersionOf(e){
+    if (!e) return false;
+    if (String(e.section || "").indexOf("팬미팅 풀버전") >= 0) return true;
+    return /풀버전/.test(String(e.title || ""));
+  }
+  function routeDurMinText(sec){
+    var d = Number(sec);
+    if (!d || !isFinite(d) || d < 60) return "";
+    var m = Math.floor(d / 60);
+    if (m >= 60){
+      var h = Math.floor(m / 60), r = m % 60;
+      return h + "시간" + (r ? " " + r + "분" : "");
+    }
+    return m + "분";
+  }
+  function routeFullVersionLabel(s){
+    var e = s && s.e, v = videoOfThumb(e, s.i);
+    var sec = v && Number(v.dur);
+    if (!sec){
+      var t = String((e && (e.title || "")) || "") + " " + String((e && e.summary) || "").slice(0, 80);
+      var mh = t.match(/(\d+)\s*시간\s*(\d+)\s*분/);
+      if (mh) sec = (Number(mh[1]) * 60 + Number(mh[2])) * 60;
+      else { var mm = t.match(/(\d+)\s*분/); if (mm) sec = Number(mm[1]) * 60; }
+    }
+    var d = routeDurMinText(sec);
+    return "풀버전" + (d ? " · " + d : "");
+  }
   function routeVideoUnifiedHTML(groups){
-    var shots = [], navShots = [], lands = [], ports = [];
+    var shots = [], navShots = [], fulls = [], lands = [], ports = [];
     (groups || []).forEach(function(g){
       (g.shots || []).forEach(function(s){
         if (!s.src) return;
         if (!videoOfThumb(s.e, s.i)) return;
-        (routeShotIsLandscape(s) ? lands : ports).push(s);
+        if (routeFullVersionOf(s.e)) fulls.push(s);
+        else (routeShotIsLandscape(s) ? lands : ports).push(s);
       });
     });
     var body = "";
+    if (fulls.length){
+      var fcards = fulls.map(function(s){
+        var k = shots.length; shots.push(s); navShots.push(s);
+        return routeMediaCardHTML(s, k, { full: true, land: routeShotIsLandscape(s), vlabel: routeFullVersionLabel(s) });
+      }).join("");
+      body += '<section class="rtbox rtvidfull" data-media="풀버전" aria-label="풀버전">' +
+        '<div class="rtbhead"><div class="rmleft"><b class="rmname">풀버전</b></div>' +
+        '<span class="rmcount">영상 ' + fulls.length + '편</span></div>' +
+        '<div class="rtgrid vid">' + fcards + '</div></section>';
+    }
     if (lands.length){
       var fullAt = (lands.length % 2 === 1) ? lands.length - 1 : -1;
       var lcards = lands.map(function(s, oi){
@@ -4568,6 +4617,7 @@
     for (i = 0; i < grid.children.length; i++){
       if (grid.children[i].classList && grid.children[i].classList.contains("rmcard")) cards.push(grid.children[i]);
     }
+    cards = cards.filter(function(x){ return !x.classList.contains("fullv"); });
     if (!cards.length) return;
     for (i = 0; i < cards.length; i++){
       var c = cards[i];
