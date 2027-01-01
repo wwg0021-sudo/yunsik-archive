@@ -332,6 +332,12 @@ def load():
                 fail("looks shot 이 기록 %s 의 사진이 아닙니다: %s" % (it["id"], it["shot"]))
             if it["date"] != e["date"]:
                 fail("looks 날짜가 기록과 다릅니다(%s): %s vs %s" % (it["id"], it["date"], e["date"]))
+            z = it.get("zoom")
+            if z is not None:
+                if (not isinstance(z, dict)
+                        or not all(isinstance(z.get(k), (int, float)) and not isinstance(z.get(k), bool) for k in ("scale", "x", "y"))
+                        or z["scale"] <= 1):
+                    fail("looks zoom 은 {scale(>1), x, y} 숫자여야 합니다: %r" % it)
             seen.append(it["shot"])
         dup = sorted({s for s in seen if seen.count(s) > 1})
         if dup:

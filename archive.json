@@ -29971,17 +29971,22 @@
     {
       "shot": "assets/insta/2019-10-16_B3rm0ikp20p_01.jpg",
       "id": "2019-10-16-insta-B3rm0ikp20p",
-      "date": "2019-10-16"
-    },
-    {
-      "shot": "assets/insta/2021-08-26_CTCfSDEFguu_01.jpg",
-      "id": "2021-08-26-insta-CTCfSDEFguu",
-      "date": "2021-08-26"
+      "date": "2019-10-16",
+      "zoom": {
+        "scale": 1.935,
+        "x": 35.5,
+        "y": 48.3
+      }
     },
     {
       "shot": "assets/insta/2021-10-14_CVAyMJpPpe0_02.jpg",
       "id": "2021-10-14-insta-CVAyMJpPpe0",
-      "date": "2021-10-14"
+      "date": "2021-10-14",
+      "zoom": {
+        "scale": 2.288,
+        "x": 76.1,
+        "y": 55.4
+      }
     },
     {
       "shot": "assets/chat/thumbs/20260922_212125_46.jpg",
@@ -29991,52 +29996,17 @@
     {
       "shot": "assets/chat/20260922_203834_39.jpg",
       "id": "2026-09-22-chat-photos",
-      "date": "2026-09-22"
+      "date": "2026-09-22",
+      "zoom": {
+        "scale": 1.387,
+        "x": 55.2,
+        "y": 100.0
+      }
     },
     {
       "shot": "assets/chat/20260925_123615_119.jpg",
       "id": "2026-09-25-chat-photos",
       "date": "2026-09-25"
-    },
-    {
-      "shot": "assets/chat/20260925_124554_138.jpg",
-      "id": "2026-09-25-chat-photos",
-      "date": "2026-09-25"
-    },
-    {
-      "shot": "assets/chat/20260926_125656_227.jpg",
-      "id": "2026-09-26-chat-photos",
-      "date": "2026-09-26"
-    },
-    {
-      "shot": "assets/chat/20260927_211302_263.jpg",
-      "id": "2026-09-27-chat-photos",
-      "date": "2026-09-27"
-    },
-    {
-      "shot": "assets/chat/thumbs/20260928_091804_272.jpg",
-      "id": "2026-09-28-chat-photos",
-      "date": "2026-09-28"
-    },
-    {
-      "shot": "assets/chat/20260929_113406_283.jpg",
-      "id": "2026-09-29-chat-photos",
-      "date": "2026-09-29"
-    },
-    {
-      "shot": "assets/chat/20260929_131104_290.jpg",
-      "id": "2026-09-29-chat-photos",
-      "date": "2026-09-29"
-    },
-    {
-      "shot": "assets/chat/20261001_235308_332.jpg",
-      "id": "2026-10-01-chat-photos",
-      "date": "2026-10-01"
-    },
-    {
-      "shot": "assets/chat/20261003_134246_367.jpg",
-      "id": "2026-10-03-chat-photos",
-      "date": "2026-10-03"
     },
     {
       "shot": "assets/insta/2026-10-03_DeBvJnHCOCF_01.jpg",
@@ -30049,69 +30019,24 @@
       "date": "2026-10-06"
     },
     {
-      "shot": "assets/chat/20261006_195632_392.jpg",
-      "id": "2026-10-06-chat-photos",
-      "date": "2026-10-06"
-    },
-    {
-      "shot": "assets/insta/2026-10-07_DeOI9Hvky-j_02.jpg",
-      "id": "2026-10-07-insta-DeOI9Hvky-j",
-      "date": "2026-10-07"
-    },
-    {
-      "shot": "assets/insta/2026-10-08_DePSf3Lk-wu_01.jpg",
-      "id": "2026-10-08-insta-DePSf3Lk-wu",
-      "date": "2026-10-08"
-    },
-    {
-      "shot": "assets/chat/20261011_195235_448.jpg",
-      "id": "2026-10-11-chat-photos",
-      "date": "2026-10-11"
-    },
-    {
-      "shot": "assets/chat/20261011_195235_449.jpg",
-      "id": "2026-10-11-chat-photos",
-      "date": "2026-10-11"
-    },
-    {
-      "shot": "assets/chat/20261011_195235_454.jpg",
-      "id": "2026-10-11-chat-photos",
-      "date": "2026-10-11"
-    },
-    {
-      "shot": "assets/chat/20261016_173515_549.jpg",
-      "id": "2026-10-16-chat-photos",
-      "date": "2026-10-16"
-    },
-    {
       "shot": "assets/chat/20261017_142753_598.jpg",
       "id": "2026-10-17-chat-photos",
       "date": "2026-10-17"
     },
     {
-      "shot": "assets/insta/2026-11-14_DfuXlfuGU02_01.jpg",
-      "id": "2026-11-14-insta-DfuXlfuGU02",
-      "date": "2026-11-14"
-    },
-    {
       "shot": "assets/insta/2026-11-20_Df_dOhMmSWD_02.jpg",
       "id": "2026-11-20-insta-Df_dOhMmSWD",
-      "date": "2026-11-20"
-    },
-    {
-      "shot": "assets/chat/20261127_142040_621.jpg",
-      "id": "2026-11-27-chat-photos",
-      "date": "2026-11-27"
+      "date": "2026-11-20",
+      "zoom": {
+        "scale": 1.801,
+        "x": 19.1,
+        "y": 100.0
+      }
     },
     {
       "shot": "assets/chat/20261127_142040_626.jpg",
       "id": "2026-11-27-chat-photos",
       "date": "2026-11-27"
-    },
-    {
-      "shot": "assets/2026-12-03-weibo-memories-on-stage.jpg",
-      "id": "2026-12-03-weibo-memories-on-stage",
-      "date": "2026-12-03"
     }
   ]
 }
