@@ -30076,6 +30076,37 @@
       "author": "애닉이엔티",
       "handle": "인스타 @anicent_official",
       "alsoAnicent": true
+    },
+    {
+      "id": "2027-01-01-xhs-6b3788bf",
+      "date": "2027-01-01",
+      "time": "20:07",
+      "platform": "xiaohongshu",
+      "kind": "video",
+      "title": "HAPPY NEW YEAR 😽 (올리브 가디건 손키스)",
+      "caption": "2027年也请多多关照！ #允植YoonZip #金允植 #KIMYOONSIK #新年快乐",
+      "captionKo": "2027년에도 잘 부탁드립니다! #윤식YoonZip #김윤식 #KIMYOONSIK #새해 복 많이 받으세요",
+      "tags": [
+        "金允植"
+      ],
+      "links": [
+        {
+          "label": "샤오홍슈 원문",
+          "url": "https://www.rednote.com/discovery/item/6b3788bf0000000034002bbd"
+        }
+      ],
+      "thumbs": [
+        "assets/2027-01-01-xhs-6b3788bf.jpg"
+      ],
+      "thumb": "assets/2027-01-01-xhs-6b3788bf.jpg",
+      "videos": [
+        {
+          "name": "HAPPY NEW YEAR 😽 (올리브 가디건 손키스)",
+          "thumb": "assets/2027-01-01-xhs-6b3788bf.jpg",
+          "videoUrl": "https://www.rednote.com/discovery/item/6b3788bf0000000034002bbd",
+          "dur": 16
+        }
+      ]
     }
   ],
   "trips": [
