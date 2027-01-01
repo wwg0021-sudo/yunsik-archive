@@ -7335,13 +7335,18 @@
   }
   /* 라이트박스의 ‘숨기기’ 버튼 → 범위 선택 시트 (이 탭에서만 빼기 / 아카이브 전체 삭제) */
   var hideScopeTarget = null;
-  function openHideScope(){
-    var s = (state.shots || [])[state.lb];
-    if (!s || !s.e) return;
+  /* 범위 선택 시트 열기 — 라이트박스 숨기기 버튼(인자 없음)과 게시물 상세의 [data-hide](게시글·사진 지정) 둘 다 이 문을 쓴다 (2027-01-01). */
+  function openHideScope(e, i){
+    if (!e){
+      var s = (state.shots || [])[state.lb];
+      if (!s || !s.e) return;
+      e = s.e;
+      i = s.src ? s.i : -1;
+    }
+    var idx = (i === undefined || i === null || i === "" || isNaN(Number(i))) ? -1 : Number(i);
     var tab = currentTabInfo();
-    var e = s.e;
-    hideScopeTarget = { e: e, i: s.src ? s.i : -1, tabKey: tab.key, tabName: tab.name, scoped: !!tab.scoped };
-    var title = shotTitleOf(e, s.src ? s.i : undefined) || e.title || "";
+    hideScopeTarget = { e: e, i: idx, tabKey: tab.key, tabName: tab.name, scoped: !!tab.scoped };
+    var title = shotTitleOf(e, idx >= 0 ? idx : undefined) || e.title || "";
     if ($("hsinfo")) $("hsinfo").textContent = tab.name + " · " + dotDate(e.date) + (title ? " · " + title : "");
     var tb = $("hstab");
     if (tb){ tb.disabled = !tab.scoped; tb.setAttribute("aria-disabled", tab.scoped ? "false" : "true"); }
@@ -7375,7 +7380,7 @@
     var parts = String(spec || "").split("|");
     var list = entries();
     for (var i = 0; i < list.length; i++)
-      if (list[i].id === parts[0]) { hideShotAction(list[i], parts[1]); return; }
+      if (list[i].id === parts[0]) { openHideScope(list[i], parts[1]); return; }
   }
   function unhideAll(){
     if (!hiddenStore.length) return;
