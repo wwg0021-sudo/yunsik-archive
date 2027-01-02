@@ -5111,7 +5111,7 @@
           (pinIcon() + (pinnedNow ? " 고정 해제" : " 상단 고정")) + '</button>';
       }
       btns += '<button type="button" class="linkbtn danger" data-hide="' + esc(e.id) + '|' + i + '">' +
-        (t.length > 1 ? "🗑️ 이 사진 숨기기" : "🗑️ 이 게시물 숨기기") + '</button>' +
+        (t.length > 1 ? "🗑️ 이 사진 숨기기 ▾" : "🗑️ 이 게시물 숨기기 ▾") + '</button>' +
         '<button type="button" class="linkbtn" data-memo="' + esc(e.id) + '">💬 메모</button>';
       if (t.length) btns += '<button type="button" class="linkbtn" data-zoom="' + i + '">🔍 크게 보기</button>';
       visibleLinksOf(e, i).slice(0, 6).forEach(function(l){
@@ -6484,12 +6484,12 @@
       var tg = ev.target;
       if (tg && (tg.tagName === "INPUT" || tg.tagName === "TEXTAREA")) return;
       if (ev.key === "Escape"){
-        /* 맨 위 창부터 — 순서 바꾸기 → 선택 모드 → 메모 시트 → 라이트박스 → 상세 → 타임라인 정거장 */
+        /* 맨 위 창부터 — 숨기기 범위 시트 → 순서 바꾸기 → 선택 모드 → 메모 시트 → 라이트박스 → 상세 → 타임라인 정거장 */
+        var hsEl = $("hidescope");
+        if (hsEl && !hsEl.hidden) { closeHideScope(); return; }   /* 시트만 닫고 선택 모드는 그대로 (2027-01-03) */
         if (reorderMode) { reorderFinish(); return; }
         if (state.bmemo) { closeBatchMemoModal(); return; }
         if (selMode) { selExit(); return; }
-        var hsEl = $("hidescope");
-        if (hsEl && !hsEl.hidden) { closeHideScope(); return; }
         if (state.memoEdit || state.memoPhoto) { closeMemoModal(); return; }
         if (state.lbOpen) { closeLB(); return; }
         if (state.post) { closePost(); return; }
@@ -7335,6 +7335,7 @@
   }
   /* 라이트박스의 ‘숨기기’ 버튼 → 범위 선택 시트 (이 탭에서만 빼기 / 아카이브 전체 삭제) */
   var hideScopeTarget = null;
+  var HIDE_SCOPE_TITLE = "🗑️ 숨기기 — 범위를 골라 주세요";
   /* 범위 선택 시트 열기 — 라이트박스 숨기기 버튼(인자 없음)과 게시물 상세의 [data-hide](게시글·사진 지정) 둘 다 이 문을 쓴다 (2027-01-01). */
   function openHideScope(e, i){
     if (!e){
@@ -7346,6 +7347,7 @@
     var idx = (i === undefined || i === null || i === "" || isNaN(Number(i))) ? -1 : Number(i);
     var tab = currentTabInfo();
     hideScopeTarget = { e: e, i: idx, tabKey: tab.key, tabName: tab.name, scoped: !!tab.scoped };
+    if ($("hstitle")) $("hstitle").textContent = HIDE_SCOPE_TITLE;
     var title = shotTitleOf(e, idx >= 0 ? idx : undefined) || e.title || "";
     if ($("hsinfo")) $("hsinfo").textContent = tab.name + " · " + dotDate(e.date) + (title ? " · " + title : "");
     var tb = $("hstab");
@@ -7353,6 +7355,30 @@
     if ($("hstabtitle")) $("hstabtitle").textContent = tab.scoped ? (tab.name + "에서만 빼기") : "이 탭에서만 빼기";
     if ($("hstabnote")) $("hstabnote").textContent = tab.scoped
       ? ("‘" + tab.name + "’ 탭에서만 안 보이고 다른 탭에서는 그대로 보여요. 복사 문구는 [탭에서만 빼기 요청 · " + tab.name + "]로 적혀요")
+      : ("‘" + tab.name + "’에서는 이 탭에서만 빼기를 쓸 수 없어요 — 아래 ‘아카이브 전체 삭제’만 고를 수 있어요");
+    if ($("hsnote")) $("hsnote").textContent = tab.scoped
+      ? "‘아카이브 전체 삭제’는 모든 탭과 아카이브 원본에서 지워 달라는 요청이에요. 고르면 이 브라우저에서 바로 숨겨져요."
+      : "전체보기는 모든 탭을 한데 모은 화면이라 ‘이 탭에서만 빼기’가 없어요. 전체에서 지우려면 ‘아카이브 전체 삭제’를 눌러 주세요.";
+    var sh = $("hidescope");
+    if (sh) sh.hidden = false;
+  }
+  /* 길게 눌러 여러 개 고른 선택 모드의 「🗑️ N건 숨기기」 → 라이트박스·상세와 같은 범위 선택 시트 (2027-01-03).
+     고른 항목 전부를 시트 대상에 담아 두고, 범위를 고르면 chooseHideScope 가 한 번에 숨긴다.
+     시트를 취소·바깥 클릭·Esc로 닫아도 선택 모드는 그대로 남아 다시 고르거나 취소할 수 있다. */
+  function openHideScopeMulti(){
+    if (!selMode || !selOrder.length) return;
+    var items = [];
+    selOrder.forEach(function(k){ if (selOn[k]) items.push(selOn[k]); });
+    if (!items.length) return;
+    var tab = currentTabInfo();
+    hideScopeTarget = { multi: true, items: items, i: -1, tabKey: tab.key, tabName: tab.name, scoped: !!tab.scoped };
+    if ($("hstitle")) $("hstitle").textContent = "🗑️ 숨기기 — 선택한 " + items.length + "건, 범위를 골라 주세요";
+    if ($("hsinfo")) $("hsinfo").textContent = tab.name + " · 선택한 " + items.length + "건";
+    var tb = $("hstab");
+    if (tb){ tb.disabled = !tab.scoped; tb.setAttribute("aria-disabled", tab.scoped ? "false" : "true"); }
+    if ($("hstabtitle")) $("hstabtitle").textContent = tab.scoped ? (tab.name + "에서만 빼기") : "이 탭에서만 빼기";
+    if ($("hstabnote")) $("hstabnote").textContent = tab.scoped
+      ? ("선택한 " + items.length + "건 모두 ‘" + tab.name + "’ 탭에서만 안 보이고 다른 탭에서는 그대로 보여요. 복사 문구는 [탭에서만 빼기 요청 · " + tab.name + "]로 적혀요")
       : ("‘" + tab.name + "’에서는 이 탭에서만 빼기를 쓸 수 없어요 — 아래 ‘아카이브 전체 삭제’만 고를 수 있어요");
     if ($("hsnote")) $("hsnote").textContent = tab.scoped
       ? "‘아카이브 전체 삭제’는 모든 탭과 아카이브 원본에서 지워 달라는 요청이에요. 고르면 이 브라우저에서 바로 숨겨져요."
@@ -7370,6 +7396,11 @@
     if (!t) return;
     if (scope === "tab" && !t.scoped) return;
     closeHideScope();
+    if (t.multi){
+      /* 여러 개 선택 모드 — 고른 범위로 선택한 항목 전부를 한 번에 숨기고 선택 모드를 끝낸다 */
+      selHidePicked(scope === "tab" ? { scope: "tab", tabKey: t.tabKey, tabName: t.tabName } : { scope: "all" });
+      return;
+    }
     if (scope === "tab")
       hideShotAction(t.e, t.i, { scope: "tab", tabKey: t.tabKey, tabName: t.tabName });
     else
@@ -7607,17 +7638,34 @@
     if (document.body && document.body.classList) document.body.classList.remove("sel-open");
     selBarSync();
   }
-  function selHidePicked(){
+  /* 선택 모드에서 고른 항목을 한 번에 숨긴다. opts.scope === "tab" 이면 ‘이 탭에서만 빼기’(탭 키·이름 필요),
+     아니면 ‘아카이브 전체 삭제’. 범위는 「N건 숨기기」→ 숨기기 범위 시트에서 고른다 (2027-01-03). */
+  function selHidePicked(opts){
     if (!selMode || !selOrder.length) return;
+    var scope = (opts && opts.scope === "tab") ? "tab" : "all";
+    var tk = scope === "tab" ? String((opts && opts.tabKey) || "") : "";
+    var tn = scope === "tab" ? String((opts && opts.tabName) || "이 탭") : "";
+    if (scope === "tab" && !tk) return;
     var whole = {}, added = 0;
+    var ts = (typeof Date !== "undefined" ? Date.now() : 0);
     selOrder.forEach(function(k){ var it = selOn[k]; if (it && it.asset === "*") whole[it.entryId] = true; });
     selOrder.forEach(function(k){
       var it = selOn[k];
       if (!it) return;
       if (it.asset !== "*" && whole[it.entryId]) return;   /* 같은 게시물 전체를 이미 고르면 낱장은 건너뜀 */
-      if (hiddenMap[hiddenKey(it.entryId, it.asset)]) return;
-      hiddenStore.push({ entryId: it.entryId, asset: it.asset, title: it.title, date: it.date,
-        ts: (typeof Date !== "undefined" ? Date.now() : 0) });
+      if (scope === "tab"){
+        if (hasHiddenScopeItem(it.entryId, it.asset, "all", "") || hasHiddenScopeItem(it.entryId, it.asset, "tab", tk)) return;
+        hiddenStore.push({ entryId: it.entryId, asset: it.asset, title: it.title, date: it.date, ts: ts,
+          scope: "tab", tabKey: tk, tabName: tn });
+      } else {
+        if (hasHiddenScopeItem(it.entryId, it.asset, "all", "")) return;
+        /* 같은 사진에 탭 전용 항목이 이미 있으면 전체 삭제가 덮으므로 탭 전용은 정리한다 */
+        hiddenStore = hiddenStore.filter(function(x){
+          if (!x || String(x.entryId) !== String(it.entryId) || x.asset !== it.asset) return true;
+          return hiddenScopeOf(x) !== "tab";
+        });
+        hiddenStore.push({ entryId: it.entryId, asset: it.asset, title: it.title, date: it.date, ts: ts, scope: "all" });
+      }
       added++;
     });
     saveHidden();
@@ -7625,8 +7673,11 @@
     selExit();
     render();
     renderHideBar();
-    hideToast(added ? ("🗑️ " + added + "건 숨겼어요 — 검색창 아래 배지에서 목록을 복사해 슈에게 보내 주세요")
-                    : "이미 숨긴 항목이에요");
+    if (!added){ hideToast("이미 숨긴 항목이에요"); return; }
+    if (scope === "tab")
+      hideToast("🗑️ " + tn + "에서만 " + added + "건 뺐어요 — 다른 탭에서는 그대로 보여요. 검색창 아래 배지에서 목록을 복사해 슈에게 보내 주세요");
+    else
+      hideToast("🗑️ " + added + "건 숨겼어요 — 검색창 아래 배지에서 목록을 복사해 슈에게 보내 주세요");
   }
   function selCancelPress(){
     if (selTimer){ clearTimeout(selTimer); selTimer = null; }
@@ -7687,7 +7738,7 @@
     });
     if ($("selhide")) $("selhide").addEventListener("click", function(ev){
       if (ev && ev.stopPropagation) ev.stopPropagation();
-      selHidePicked();
+      openHideScopeMulti();   /* 바로 전체 숨김하지 않고 범위 선택 시트 (이 탭에서만 빼기 / 아카이브 전체 삭제) */
     });
     if ($("selcancel")) $("selcancel").addEventListener("click", function(ev){
       if (ev && ev.stopPropagation) ev.stopPropagation();
