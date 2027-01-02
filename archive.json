@@ -14009,16 +14009,22 @@
     {
       "id": "2026-10-03-nylon-web1",
       "date": "2026-10-03",
+      "time": "02:43",
       "platform": "magazine",
       "kind": "photo",
-      "title": "NYLON尼龙 — 웨이보 웹화보 (9장)",
-      "caption": "",
+      "title": "NYLON尼龙 — 김윤식의 파리 밤, 요지 야마모토에서 시작 🖤 (샤오홍슈 18장)",
+      "caption": "巴黎天色渐暗，@金允植 已经准备好出发Yohji Yamamoto 2027春夏大秀啦～换好今晚的look，沿着塞纳河边走走拍拍，先在巴黎街头留下几张出发照📷 今晚的大秀又会看到什么？一起期待一下吧👀\n\n#NYLON尼龙 #RedFaceOfFashion100 #金允植 #金允植巴黎时装周 #小红书时装周群聊 #KimYoonsik",
+      "captionKo": "파리 하늘은 어두워지고, @金允植 은 Yohji Yamamoto 2027 봄·여름 쇼에 나갈 준비를 마쳤어요~ 오늘 밤의 룩으로 갈아입고 센강을 따라 걸으며 사진을 찍고, 파리 거리에서 출발하는 모습을 먼저 몇 컷 남겼어요📷 오늘 밤 쇼에서는 또 무엇을 보게 될까요? 함께 기대해 봐요👀\n\n#NYLON尼龙 #RedFaceOfFashion100 #金允植 #金允植巴黎时装周 #小红书时装周群聊 #KimYoonsik",
       "tags": [
         "NYLON"
       ],
       "author": "NYLON尼龙 (나일론 차이나)",
-      "handle": "웨이보 @NYLON_CHINA (더쿠 경유)",
+      "handle": "샤오홍슈 尼龙 NYLON (공식) · 웨이보 @NYLON_CHINA",
       "links": [
+        {
+          "label": "샤오홍슈 원문",
+          "url": "https://www.rednote.com/discovery/item/6abfed27000000001b023956"
+        },
         {
           "label": "더쿠 원문 (수집 글)",
           "url": "https://theqoo.net/kimyoonsik/4363621227"
@@ -14037,7 +14043,16 @@
         "assets/mag/nylon_web1_06.jpg",
         "assets/mag/nylon_web1_07.jpg",
         "assets/mag/nylon_web1_08.jpg",
-        "assets/mag/nylon_web1_09.jpg"
+        "assets/mag/nylon_web1_09.jpg",
+        "assets/mag/nylon_web1_10.jpg",
+        "assets/mag/nylon_web1_11.jpg",
+        "assets/mag/nylon_web1_12.jpg",
+        "assets/mag/nylon_web1_13.jpg",
+        "assets/mag/nylon_web1_14.jpg",
+        "assets/mag/nylon_web1_15.jpg",
+        "assets/mag/nylon_web1_16.jpg",
+        "assets/mag/nylon_web1_17.jpg",
+        "assets/mag/nylon_web1_18.jpg"
       ],
       "thumb": "assets/mag/nylon_web1_01.jpg",
       "magazine": "NYLON 尼龙"
